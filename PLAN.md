@@ -95,6 +95,26 @@ klingt. Die echte Leistung ist Fleiß an Parsern und Filtern. Das können wir
 sauberer machen: zweite Quelle, Gegenlesen durch eine andere Modellfamilie,
 vollständig reproduzierbar.
 
+Zwei weitere Nachbarn, gelesen am 10.12.2026:
+- github.com/0hEve/lean-german-law (MIT, seit 9.12.): derselbe Korpus, alle
+  6.153 Vorschriften; Verweise per Zitatparser, die Fehlerlisten vom
+  Lean-Kern bewiesen, Trefferquote je Liste an gelesenen Stichproben mit
+  Intervall. Dazu Strukturprüfung (Inhaltsübersicht gegen Text, Zählung),
+  Ermächtigungsgrundlagen der Verordnungen nach Art. 80 GG, Legaldefinitionen
+  und ein Abgleich mit NeuRIS. Abgleich der Listen über Quelle und Ziel
+  (untere Grenze, die Kennungen passen nicht überall): Von ihren 2.082
+  Verweisen auf weggefallene Normen kennen wir 941, davon 357 offen und 584
+  ausgefiltert; 1.141 haben nur sie, 298 nur wir. Bei fehlenden Zielnormen
+  kennen wir 118 ihrer 425, wir führen 449, die sie nicht haben. Folgerung:
+  ihre Listen als zweite Lesung für V01 und V02 nehmen und die drei Klassen
+  prüfen, die uns fehlen (Art. 80, Inhaltsübersicht, nicht ausführbare
+  Änderungsbefehle).
+- github.com/KhalilouKarl/normvm (Code EUPL 1.2, Daten CC BY 4.0, seit
+  10.12.): Lean 4 und Rust für Rechenregeln in 32 Gesetzen (Steuer,
+  Kindergeld, Insolvenz), Suche nach Sprungstellen an Betragsgrenzen. Das
+  berührt Strang E (Größen und Grenzen). Die README ist sehr dicht an
+  Behauptungen; nichts davon ist von uns nachgerechnet.
+
 ## Zielbild: deutsches Gegenstück zu offenesrecht.at
 
 Mathias' Wort vom 10.12.2026, abends: Wir bauen ein Gegenstück zu
