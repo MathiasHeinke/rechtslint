@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "toter_verweis",
+    "stelle": "zu § 20 Absatz 2 Satz 2, § 32 Satz 2, § 37 Satz 2",
+    "begruendung": "Anlage IV verweist auf § 20 Absatz 2 Satz 2 BBesG, doch § 20 BBesG weist heute keine nummerierten Absätze und insbesondere keinen Absatz 2 auf. Da die Anlage ausdrücklich ab dem 1. März 2024 gilt und nichts im Text diese Abweichung erklärt, liegt ein toter Verweis auf eine nicht vorhandene Gliederungsstelle vor."
+  },
+  {
+    "fall": 2,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 1278, 1279 der Reichsversicherungsordnung",
+    "begruendung": "§ 6 Abs. 3 und 4 verweisen ohne Fassungsangabe oder historischen Vorbehalt auf §§ 1278, 1279 RVO, wobei Absatz 3 offen für Versicherungsfälle nach dem 31. Dezember 1956 formuliert ist. Da die Einheit § 1278 in der RVO heute nicht mehr vorhanden ist und nichts im gezeigten Text dies erklärt, ist der Verweis tot."
+  },
+  {
+    "fall": 3,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 20 Abs. 2 des Flüchtlingshilfegesetzes",
+    "begruendung": "§ 22a ist ausdrücklich mit „Übergangsvorschriften“ überschrieben und regelt abgeschlossene Altfälle für Ansprüche, die vor dem 31. Juli 1992 zustanden und bis zum 31. Juli 1995 geltend gemacht werden konnten. Der Verweis auf § 20 Abs. 2 FlüHG meint erkennbar das damalige Recht."
+  },
+  {
+    "fall": 4,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1)",
+    "begruendung": "Die Berlin-Klausel benennt das Dritte Überleitungsgesetz ausdrücklich mit Ausfertigungsdatum und Fundstelle im Bundesgesetzblatt. Es handelt sich erkennbar um einen historischen Verweis auf eine konkret datierte Vorschrift."
+  },
+  {
+    "fall": 5,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 1278 und 1279 der Reichsversicherungsordnung, §§ 55 und 56 des Angestelltenversicherungsgesetzes",
+    "begruendung": "Art. 1 § 6 Abs. 3 und 4 verweisen ohne Angabe einer früheren Fassung, eines Datums oder einer zeitlichen Beschränkung auf §§ 1278 und 1279 RVO, wobei Absatz 3 offen für Versicherungsfälle nach dem 31. Dezember 1956 gilt. Da § 1278 in der RVO heute fehlt und nichts im gezeigten Text das erklärt, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 6,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 165 Abs. 1 Nr. 3 der Reichsversicherungsordnung",
+    "begruendung": "Art. 3 § 3 des Finanzänderungsgesetzes 1967 ist erkennbar eine Übergangs- und Altfallregelung für Personen, die bei Inkrafttreten dieses Gesetzes bestimmte Leistungen erhielten, mit einer Erklärungsfrist bis zum 30. Juni 1968. Der Verweis auf § 165 Abs. 1 Nr. 3 RVO bezieht sich ersichtlich auf das damalige Recht."
+  },
+  {
+    "fall": 7,
+    "urteil": "toter_verweis",
+    "stelle": "§ 29 Abs. 1 des Berufsbildungsgesetzes",
+    "begruendung": "§ 2 Abs. 2 verweist auf eine Rechtsverordnung gemäß § 29 Abs. 1 BBiG zur Anrechnung des Berufsgrundbildungsjahres, während § 29 BBiG heute die persönliche Eignung regelt und keinen nummerierten Absatz 1 enthält. Nichts im Text kennzeichnet den Verweis als historisch oder auf eine frühere Fassung bezogen."
+  },
+  {
+    "fall": 8,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 7b Absatz 5 Satz 4 sowie des § 15 Absatz 1 und des § 15b Absatz 1 des Berlinförderungsgesetzes",
+    "begruendung": "Durch die sprachliche Trennung mit „sowie“ bezieht sich „§ 7b Absatz 5 Satz 4“ erkennbar auf das Einkommensteuergesetz selbst, während nur § 15 Absatz 1 und § 15b Absatz 1 zum Berlinförderungsgesetz gehören. Ein Verweis auf einen § 7b des Berlinförderungsgesetzes steht so nicht im Text."
+  }
+]

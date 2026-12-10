@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "durch Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes als erfüllt",
+    "begruendung": "Der Verweis auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes steht so im Text. AltZertG § 7 besteht heute und regelt genau das genannte individuelle Produktinformationsblatt für Altersvorsorge- und Basisrentenverträge."
+  },
+  {
+    "fall": 10,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "bei Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes ausdrücklich",
+    "begruendung": "Der Verweis auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes steht so im Text. AltZertG § 7 existiert heute und betrifft genau das individuelle Produktinformationsblatt für Altersvorsorge- und Basisrentenverträge."
+  },
+  {
+    "fall": 11,
+    "urteil": "toter_verweis",
+    "stelle": "Grundwehrdienst von der in § 5 Absatz 1a bestimmten Dauer",
+    "begruendung": "§ 11 Absatz 2 Nummer 2 Buchstabe a WehrPflG verweist auf die in § 5 Absatz 1a bestimmte Dauer. WehrPflG § 5 hat heute jedoch nur die Absätze 1 bis 3 und keinen Absatz 1a, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 12,
+    "urteil": "toter_verweis",
+    "stelle": "Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes",
+    "begruendung": "§ 19 BtMAHV verweist uneingeschränkt im Präsens auf § 14 des Dritten Überleitungsgesetzes. Im Dritten Überleitungsgesetz existiert heute jedoch kein § 14 mehr, und der Text kennzeichnet den Verweis nicht als historisch."
+  },
+  {
+    "fall": 13,
+    "urteil": "toter_verweis",
+    "stelle": "zur Ausübung einer qualifizierten beruflichen Tätigkeit im Sinne von § 1 Abs. 2 des Berufsbildungsgesetzes befähigt werden",
+    "begruendung": "§ 3 verweist für das Ziel der Berufsausbildung („qualifizierte berufliche Tätigkeit“) auf § 1 Abs. 2 BBiG. Der heutige § 1 Abs. 2 BBiG regelt jedoch nur die Berufsausbildungsvorbereitung als Heranführung an eine Berufsausbildung; die gemeinte Vorschrift findet sich dort nicht mehr, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 14,
+    "urteil": "toter_verweis",
+    "stelle": "oder nach § 57 Absatz 2, 3 oder 5 des Windenergie-auf-See-Gesetzes",
+    "begruendung": "§ 4 Absatz 1 verweist für Maßnahmen zum Schutz der Meeresumwelt auf § 57 Absatz 2, 3 oder 5 WindSeeG. Der heutige § 57 WindSeeG enthält keine nummerierten Absätze und regelt die Zweckbindung von Zahlungen, sodass der Verweis ins Leere geht."
+  },
+  {
+    "fall": 15,
+    "urteil": "toter_verweis",
+    "stelle": "Anlage 3 (§ 13 Abs. 2)",
+    "begruendung": "Die Überschrift der Anlage 3 verweist intern auf § 13 Abs. 2 des Dritten Überleitungsgesetzes. Eine Einheit § 13 existiert im Dritten Überleitungsgesetz heute nicht mehr, und der Text erklärt diesen Wegfall nicht."
+  },
+  {
+    "fall": 16,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Anlage II A (Anlage IV des BBesG)",
+    "begruendung": "Die Klammerangabe lautet ausdrücklich „Anlage IV des BBesG“ und meint damit erkennbar das Bundesbesoldungsgesetz. Der angegebene heutige Stand sucht jedoch fälschlich nach einer Anlage IV in der Bekanntmachung BesÜV2Bek 1993-06-02 selbst."
+  }
+]

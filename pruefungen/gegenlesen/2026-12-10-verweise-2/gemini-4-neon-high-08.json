@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 57,
+    "urteil": "toter_verweis",
+    "stelle": "§ 121 Abs. 1 und § 122 Abs. 1 Satz 1, 2 BBG",
+    "begruendung": "Der Verweis auf § 122 Abs. 1 Satz 1, 2 BBG steht als laufende Zuständigkeitsregel ohne historischen Vorbehalt im Text. Im heutigen BBG 2009 betrifft § 122 die Geschäftsordnung des Bundespersonalausschusses und hat keinen nummerierten Absatz 1."
+  },
+  {
+    "fall": 58,
+    "urteil": "toter_verweis",
+    "stelle": "§ 121 Abs. 1 und § 122 Abs. 1 Satz 1, 2 BBG",
+    "begruendung": "Der Verweis auf § 122 Abs. 1 Satz 1, 2 BBG steht als laufende Zuständigkeitsregel ohne historischen Vorbehalt im Text. Im heutigen BBG 2009 betrifft § 122 die Geschäftsordnung des Bundespersonalausschusses und hat keinen nummerierten Absatz 1."
+  },
+  {
+    "fall": 59,
+    "urteil": "toter_verweis",
+    "stelle": "§ 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1)",
+    "begruendung": "Die Berlin-Klausel verweist im Präsens als Geltungsanordnung auf § 13 Abs. 1 des Dritten Überleitungsgesetzes und verwendet dabei nur dessen übliches Vollzitat, ohne altes oder Übergangsrecht zu kennzeichnen. Im heutigen ÜblG 3 ist § 13 nicht mehr vorhanden."
+  },
+  {
+    "fall": 60,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 381 Abs. 3 Sätze 2 und 3 der Reichsversicherungsordnung",
+    "begruendung": "§ 6 SVSaarAnglG ist ausdrücklich eine Übergangsregelung für Personen, die bei Inkrafttreten dieses Abschnitts im Saarland wegen eines Rentenantrags versicherungspflichtig waren. Der Ausschluss von § 381 Abs. 3 Sätze 2 und 3 RVO bezieht sich erkennbar auf diese historischen Übergangsfälle."
+  },
+  {
+    "fall": 61,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 381 Abs. 3 Sätze 2 und 3 der Reichsversicherungsordnung",
+    "begruendung": "§ 6 SVSaarAnglG ist ausdrücklich eine Übergangsregelung für Personen, die bei Inkrafttreten dieses Abschnitts im Saarland wegen eines Rentenantrags versicherungspflichtig waren. Der Ausschluss von § 381 Abs. 3 Sätze 2 und 3 RVO bezieht sich erkennbar auf diese historischen Übergangsfälle."
+  },
+  {
+    "fall": 62,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 1.21 der schifffahrtspolizeilichen Vorschriften",
+    "begruendung": "Der Text verweist ausdrücklich auf § 1.21 der schifffahrtspolizeilichen Vorschriften und nicht auf eine Stelle der BinSchUO 2018 selbst. Die Prüfung einer Einheit 1-21 in der BinSchUO 2018 trifft daher ein anderes Regelwerk als gemeint."
+  },
+  {
+    "fall": 63,
+    "urteil": "toter_verweis",
+    "stelle": "Nummer 4 der Anlage 1 zur Biomassestrom-Nachhaltigkeitsverordnung",
+    "begruendung": "Absatz 1 verweist dynamisch auf die Biomassestrom-Nachhaltigkeitsverordnung in der jeweils geltenden Fassung, und Absatz 2 knüpft daran mit dem Verweis auf Nummer 4 der Anlage 1 an. Die heutige BioSt-NachV 2021 enthält jedoch keine Anlage 1."
+  },
+  {
+    "fall": 64,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 10e Absatz 1 bis 5, den §§ 10f, 10h, 15b des Berlinförderungsgesetzes",
+    "begruendung": "Aus der Stellung in § 10g EStG und dem unmittelbaren Zusammenhang mit Satz 1 (§ 10e Absatz 6, § 10h Satz 3 oder § 10i) ergibt sich, dass mit den §§ 10e, 10f und 10h Vorschriften des EStG gemeint sind und nur § 15b aus dem Berlinförderungsgesetz. Die Prüfung von § 10f im BerlinFG verfehlt daher das gemeinte Gesetz."
+  }
+]

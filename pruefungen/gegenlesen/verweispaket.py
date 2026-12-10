@@ -6,6 +6,7 @@ Stichprobe und schreibt Lesepakete für ein Modell einer anderen Familie.
 Der Leser erfährt nicht, wer den Fund hat.
 
   python3 -I pruefungen/gegenlesen/verweispaket.py bauen  <zielordner>
+  python3 -I pruefungen/gegenlesen/verweispaket.py bauen-aus-abgleich <zielordner>
   python3 -I pruefungen/gegenlesen/verweispaket.py lesen  <zielordner> [--parallel 3]
   python3 -I pruefungen/gegenlesen/verweispaket.py werten <zielordner>
 """
@@ -179,7 +180,11 @@ def bauen(ziel):
             n_ok += 1
             if n_ok >= (JE_GRUPPE if 'beide' not in name else JE_GRUPPE // 2):
                 break
-    # Vergleichsfälle: aufgelöste Verweise ohne Befund, stabil gezogen
+    schreiben(ziel, faelle + vergleichsfaelle(10))
+
+
+def vergleichsfaelle(anzahl):
+    """Aufgelöste Verweise ohne Befund, stabil gezogen."""
     kand = []
     for datei in sorted(os.listdir(os.path.join(WURZEL, 'daten', 'bund')), key=lambda s: sha((s,)))[:60]:
         g = gesetz(datei[:-5])
@@ -189,7 +194,10 @@ def bauen(ziel):
                     zi = v['ziel'].split('/')
                     kand.append({'gruppe': 'vergleich', 'roh': v['roh'], 'ziel_absatz': v.get('ziel_absatz'),
                                  'schluessel': [datei[:-5], lab(n['id'].split('/')[-1]), zi[1], lab(zi[2])]})
-    faelle += sorted(kand, key=lambda f: sha(tuple(f['schluessel'])))[:10]
+    return sorted(kand, key=lambda f: sha(tuple(f['schluessel'])))[:anzahl]
+
+
+def schreiben(ziel, faelle):
     faelle.sort(key=lambda f: sha(tuple(f['schluessel']) + ('misch',)))
     for i, f in enumerate(faelle, 1):
         f['fall'] = i
@@ -208,6 +216,41 @@ def bauen(ziel):
         open(os.path.join(ziel, f'paket-{p // JE_PAKET + 1:02d}.md'), 'w', encoding='utf-8').write('\n'.join(stuecke))
     zaehl = collections.Counter(f['gruppe'] for f in faelle)
     print(len(faelle), 'Fälle,', (len(faelle) + JE_PAKET - 1) // JE_PAKET, 'Pakete:', dict(zaehl))
+
+
+ABGLEICH = os.path.join(WURZEL, 'pruefungen', 'abgleich-lean-german-law')
+# (Datei, Seite, Anfang des Grundes, Fälle)
+AUSWAHL = [
+    ('repealed-target', 'nur_sie', 'unser-parser', 12),
+    ('unit-missing', 'nur_sie', 'unser-parser', 12),
+    ('path-missing', 'nur_sie', 'unser-parser', 12),
+    ('path-missing', 'nur_sie', 'absatz-steht-im-zieltext', 12),
+    ('path-missing', 'nur_sie', 'absatz-1-einer-norm-ohne-zaehlung', 8),
+    ('repealed-target', 'nur_sie', 'unser-filter: berlin-klausel', 6),
+    ('repealed-target', 'nur_sie', 'unser-filter: erledigtes-gesetz', 8),
+    ('repealed-target', 'nur_sie', 'unser-filter: uebergangsvorschrift', 8),
+]
+
+
+def bauen_aus_abgleich(ziel):
+    """Stichproben aus den Tabellen des Abgleichs (Strang A), je Seite und Grund."""
+    os.makedirs(ziel, exist_ok=True)
+    faelle = []
+    for datei, seite, grund, anzahl in AUSWAHL:
+        zeilen = [r for r in csv.DictReader(open(os.path.join(ABGLEICH, datei + '.tsv'), encoding='utf-8'), delimiter='\t')
+                  if r['seite'] == seite and r['grund'].startswith(grund)]
+        gewaehlt = 0
+        for r in sorted(zeilen, key=lambda r: sha((r['quelle'], r['ziel'], r['ziel_absatz'], r['text']))):
+            q, z = r['quelle'].split('/'), r['ziel'].split('/')
+            if len(q) < 3 or len(z) < 3 or norm(q[1], lab(q[2]))[1] is None:
+                continue
+            faelle.append({'gruppe': f'{datei} | {seite} | {grund}', 'grund': r['grund'], 'roh': r['text'],
+                           'schluessel': [q[1], lab(q[2]), z[1], lab(z[2])], 'ziel_absatz': r['ziel_absatz'] or None})
+            gewaehlt += 1
+            if gewaehlt >= anzahl:
+                break
+        print(f'{datei} | {seite} | {grund}: {gewaehlt} von {len(zeilen)}')
+    schreiben(ziel, faelle + vergleichsfaelle(8))
 
 
 def lies_paket(ziel, name):
@@ -258,6 +301,8 @@ if __name__ == '__main__':
     befehl, ziel = sys.argv[1], sys.argv[2]
     if befehl == 'bauen':
         bauen(ziel)
+    elif befehl == 'bauen-aus-abgleich':
+        bauen_aus_abgleich(ziel)
     elif befehl == 'lesen':
         lesen(ziel, int(sys.argv[sys.argv.index('--parallel') + 1]) if '--parallel' in sys.argv else 3)
     else:

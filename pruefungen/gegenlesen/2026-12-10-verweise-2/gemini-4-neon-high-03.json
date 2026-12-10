@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "toter_verweis",
+    "stelle": "Aufgaben eines Geprüften Industriemeisters/einer Geprüften Industriemeisterin - Fachrichtung Mechatronik gemäß § 1 Abs. 3",
+    "begruendung": "§ 3 Abs. 3 IndMechaAusbV verweist ausdrücklich auf § 1 Abs. 3 derselben Verordnung. § 1 führt heute jedoch nur die nummerierten Absätze 1, 2 und 4 und keinen Absatz 3, ohne dass der Text dies als Übergangs- oder Altrecht erklärt."
+  },
+  {
+    "fall": 18,
+    "urteil": "unklar",
+    "stelle": "In Ergänzung des § 32 Abs. 1 Nr. 3 werden nicht abgelöst Ansprüche der in § 30 bezeichneten Art",
+    "begruendung": "Der Verweis auf § 32 Abs. 1 Nr. 3 steht im Text, und eine eigene Einheit „32“ ist im AKG nicht vorhanden. Da die Quelle jedoch eine Sammeleinheit „§§ 30 bis 67“ ohne Wiedergabe ihres Inhalts nennt, lässt sich aus dem gezeigten Text allein nicht sicher entscheiden, ob § 32 weggefallen ist."
+  },
+  {
+    "fall": 19,
+    "urteil": "toter_verweis",
+    "stelle": "§ 22 Absatz 4,auch i. V. m. Absatz 5 BinSchPersV",
+    "begruendung": "Die Gebührennummer 1091 verweist auf § 22 Absatz 4, auch in Verbindung mit Absatz 5 BinSchPersV. § 22 BinSchPersV enthält heute jedoch nur die nummerierten Absätze 1 bis 4 und keinen Absatz 5, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 20,
+    "urteil": "gewollt_historisch",
+    "stelle": "die in § 12 Abs. 1 des Gesetzes über das Kreditwesen vorgeschriebene Grenze für Anlagen",
+    "begruendung": "§ 5 KredWGÄndG 3 ist eine zeitlich gebundene Übergangsvorschrift für die am 1. Januar 1985 geänderte Anlagegrenze mit Erfüllungsfrist bis zum 1. Januar 1990. Der Verweis meint erkennbar die damalige Fassung des § 12 Abs. 1 KWG und nicht den heutigen § 12 KredWG zu potentiell systemrelevanten Instituten."
+  },
+  {
+    "fall": 21,
+    "urteil": "gewollt_historisch",
+    "stelle": "Die §§ 7b und 7d dieses Gesetzes sowie die §§ 81, 82d, 82g und 82i der Einkommensteuer-Durchführungsverordnung",
+    "begruendung": "§ 57 EStG enthält besondere Anwendungs- und Übergangsregeln aus Anlass der Herstellung der Einheit Deutschlands für das in Artikel 3 des Einigungsvertrages genannte Gebiet und die Zeit ab 1990. Der Verweis auf § 7d EStG betrifft damit erkennbar historisches Übergangsrecht und Altfälle der Wiedervereinigungszeit."
+  },
+  {
+    "fall": 22,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Bis zum Inkrafttreten des besonderen Bundesgesetzes nach § 198 Abs. 3",
+    "begruendung": "§ 198 Abs. 3 StVollzG ist im heutigen Wortlaut vorhanden und regelt genau das im Verweis genannte besondere Bundesgesetz. Der Verweis trifft die gemeinte Vorschrift."
+  },
+  {
+    "fall": 23,
+    "urteil": "gewollt_historisch",
+    "stelle": "auf diese Berichtigung sind die §§ 47, 73 bis 75 des D-Markbilanzgesetzes anzuwenden",
+    "begruendung": "§ 99 AuslSchuldAbkAG betrifft Altfälle der steuerlichen Eröffnungsbilanz für den 21. Juni 1948 im Rahmen des Auslandsschuldenabkommens von 1953. Absatz 1 nennt das gemeinte Gesetz ausdrücklich mit Datum und Fundstelle als das D-Markbilanzgesetz vom 21. August 1949 (WiGBl. S. 279), sodass erkennbar historisches Recht gemeint ist."
+  },
+  {
+    "fall": 24,
+    "urteil": "gewollt_historisch",
+    "stelle": "eine Berichtigung von Wertansätzen nach §§ 47, 73 bis 75 des D-Markbilanzgesetzes",
+    "begruendung": "Auch der Verweis in § 99 Abs. 3 AuslSchuldAbkAG bezieht sich auf Altfälle aus der D-Mark-Eröffnungsbilanz für den 21. Juni 1948 und das in Absatz 1 mit Datum und Fundstelle genannte D-Markbilanzgesetz vom 21. August 1949 (WiGBl. S. 279). Er meint erkennbar historisches Recht."
+  }
+]

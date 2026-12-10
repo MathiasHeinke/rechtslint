@@ -1,0 +1,1112 @@
+[
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "§ 20 Absatz 2 Satz 2, § 32 Satz 2, § 37 Satz 2",
+  "schluessel": [
+   "bbesg",
+   "anlage-iv",
+   "bbesg",
+   "20"
+  ],
+  "ziel_absatz": "2",
+  "fall": 1
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§§ 1278, 1279 der Reichsversicherungsordnung",
+  "schluessel": [
+   "rag-8",
+   "6",
+   "rvo",
+   "1278"
+  ],
+  "ziel_absatz": null,
+  "fall": 2
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 20 Abs. 2 des Flüchtlingshilfegesetzes",
+  "schluessel": [
+   "fl-hg",
+   "22a",
+   "fl-hg",
+   "20"
+  ],
+  "ziel_absatz": "2",
+  "fall": 3
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "umstbausparkv",
+   "23",
+   "blg-3",
+   "14"
+  ],
+  "ziel_absatz": null,
+  "fall": 4
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§§ 1278 und 1279 der Reichsversicherungsordnung, §§ 55 und 56 des Angestelltenversicherungsgesetzes",
+  "schluessel": [
+   "rag-20",
+   "art-1-6",
+   "rvo",
+   "1278"
+  ],
+  "ziel_absatz": null,
+  "fall": 5
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§ 165 Abs. 1 Nr. 3 der Reichsversicherungsordnung",
+  "schluessel": [
+   "fin-ndg-1967",
+   "art-3-3",
+   "rvo",
+   "165"
+  ],
+  "ziel_absatz": "1",
+  "fall": 6
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 29 Abs. 1 des Berufsbildungsgesetzes",
+  "schluessel": [
+   "physlabausbv",
+   "2",
+   "bbig-2005",
+   "29"
+  ],
+  "ziel_absatz": "1",
+  "fall": 7
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anderes ziel (bund/estg/10e)",
+  "roh": "§ 7b Absatz 5 Satz 4 sowie des § 15 Absatz 1 und des § 15b Absatz 1 des Berlinförderungsgesetzes",
+  "schluessel": [
+   "estg",
+   "10e",
+   "berlinfg",
+   "7b"
+  ],
+  "ziel_absatz": null,
+  "fall": 8
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 9
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 10
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§ 5 Absatz 1a",
+  "schluessel": [
+   "wehrpflg",
+   "11",
+   "wehrpflg",
+   "5"
+  ],
+  "ziel_absatz": "1a",
+  "fall": 11
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "btmahv",
+   "19",
+   "blg-3",
+   "14"
+  ],
+  "ziel_absatz": null,
+  "fall": 12
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 1 Abs. 2 des Berufsbildungsgesetzes",
+  "ziel_absatz": "2",
+  "schluessel": [
+   "mschnausbv-2004",
+   "3",
+   "bbig-2005",
+   "1"
+  ],
+  "fall": 13
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: liest diesen absatz nicht aus der kette",
+  "roh": "§ 57 Absatz 2, 3 oder 5 des Windenergie-auf-See-Gesetzes",
+  "schluessel": [
+   "windseev-1",
+   "4",
+   "windseeg",
+   "57"
+  ],
+  "ziel_absatz": "5",
+  "fall": 14
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "§ 13 Abs. 2",
+  "schluessel": [
+   "blg-3",
+   "anlage-3",
+   "blg-3",
+   "13"
+  ],
+  "ziel_absatz": "2",
+  "fall": 15
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage IV",
+  "schluessel": [
+   "bes-v2bek-1993-06-02",
+   "anlage-ii-a",
+   "bes-v2bek-1993-06-02",
+   "anlage-iv"
+  ],
+  "ziel_absatz": null,
+  "fall": 16
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§ 1 Abs. 3",
+  "schluessel": [
+   "indmechaausbv",
+   "3",
+   "indmechaausbv",
+   "1"
+  ],
+  "ziel_absatz": "3",
+  "fall": 17
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 32 Abs. 1 Nr. 3",
+  "schluessel": [
+   "akg",
+   "110",
+   "akg",
+   "32"
+  ],
+  "ziel_absatz": "1",
+  "fall": 18
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: liest diesen absatz nicht aus der kette",
+  "roh": "Absatz 5 BinSchPersV",
+  "schluessel": [
+   "bmvi-ws-bgebv",
+   "anlage",
+   "binschpersv",
+   "22"
+  ],
+  "ziel_absatz": "5",
+  "fall": 19
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 12 Abs. 1 des Gesetzes über das Kreditwesen",
+  "schluessel": [
+   "kredwg-ndg-3",
+   "5",
+   "kredwg",
+   "12"
+  ],
+  "ziel_absatz": "1",
+  "fall": 20
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§§ 7b und 7d dieses Gesetzes sowie die §§ 81, 82d, 82g und 82i der Einkommensteuer-Durchführungsverordnung",
+  "schluessel": [
+   "estg",
+   "57",
+   "estg",
+   "7d"
+  ],
+  "ziel_absatz": null,
+  "fall": 21
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 198 Abs. 3",
+  "schluessel": [
+   "stvollzg",
+   "199",
+   "stvollzg",
+   "198"
+  ],
+  "ziel_absatz": "3",
+  "fall": 22
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§§ 47, 73 bis 75 des D-Markbilanzgesetzes",
+  "schluessel": [
+   "auslschuldabkag",
+   "99",
+   "dmbilg",
+   "75"
+  ],
+  "ziel_absatz": null,
+  "fall": 23
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§§ 47, 73 bis 75 des D-Markbilanzgesetzes",
+  "schluessel": [
+   "auslschuldabkag",
+   "99",
+   "dmbilg",
+   "75"
+  ],
+  "ziel_absatz": null,
+  "fall": 24
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§ 171e sowie § 12 Absatz 1 und 1a der Sozialversicherungs-Rechnungsverordnung",
+  "schluessel": [
+   "sgb-5",
+   "280",
+   "svrv-1999",
+   "171e"
+  ],
+  "ziel_absatz": null,
+  "fall": 25
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "Absätzen 3, 5 und 6 dieses Artikels",
+  "schluessel": [
+   "seezustbv",
+   "1",
+   "seezustbv",
+   "1"
+  ],
+  "ziel_absatz": "6",
+  "fall": 26
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 13 Abs. 1 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "afg-116g",
+   "art-3",
+   "blg-3",
+   "13"
+  ],
+  "ziel_absatz": "1",
+  "fall": 27
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "Absatz 4",
+  "schluessel": [
+   "bsig-2025",
+   "66~2",
+   "bsig-2025",
+   "66"
+  ],
+  "ziel_absatz": "4",
+  "fall": 28
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlagen 12 und 13 der Finanz- und Risikotragfähigkeitsinformationenverordnung",
+  "schluessel": [
+   "pr-fbv-2015",
+   "14",
+   "finav",
+   "anlage-12"
+  ],
+  "ziel_absatz": null,
+  "fall": 29
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 5 Absatz 2",
+  "schluessel": [
+   "fr-hv",
+   "6a",
+   "fr-hv",
+   "5"
+  ],
+  "ziel_absatz": "2",
+  "fall": 30
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "akg",
+   "111",
+   "blg-3",
+   "14"
+  ],
+  "ziel_absatz": null,
+  "fall": 31
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "Absätze 1 bis 4",
+  "schluessel": [
+   "vvg-2008",
+   "7",
+   "vvg-2008",
+   "7"
+  ],
+  "ziel_absatz": "4",
+  "fall": 32
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 6 Absatz 1 des Pflegefachassistenzgesetzes",
+  "schluessel": [
+   "pflafinv",
+   "13",
+   "pflfassg",
+   "6"
+  ],
+  "ziel_absatz": "1",
+  "fall": 33
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 2 Absatz 2 und § 8 Absatz 2",
+  "schluessel": [
+   "kvermg",
+   "9",
+   "kvermg",
+   "8"
+  ],
+  "ziel_absatz": "2",
+  "fall": 34
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§§ 1278, 1279 der Reichsversicherungsordnung",
+  "schluessel": [
+   "rag-12",
+   "6",
+   "rvo",
+   "1278"
+  ],
+  "ziel_absatz": null,
+  "fall": 35
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)",
+  "roh": "§ 104 Abs. 3 des Wirtschaftsstrafgesetzes",
+  "schluessel": [
+   "wistrg-1954",
+   "16",
+   "wistrg-1954",
+   "104"
+  ],
+  "ziel_absatz": null,
+  "fall": 36
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "Absatzes 2",
+  "schluessel": [
+   "svsaaranglg",
+   "19",
+   "svsaaranglg",
+   "19"
+  ],
+  "ziel_absatz": "2",
+  "fall": 37
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "Absatzes 1 Satz 2",
+  "schluessel": [
+   "svsaaranglg",
+   "19",
+   "svsaaranglg",
+   "19"
+  ],
+  "ziel_absatz": "1",
+  "fall": 38
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 30 Abs. 2",
+  "schluessel": [
+   "svorgsaarg",
+   "32",
+   "svorgsaarg",
+   "30"
+  ],
+  "ziel_absatz": "2",
+  "fall": 39
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+  "schluessel": [
+   "zpoeg",
+   "36",
+   "zpo",
+   "621"
+  ],
+  "ziel_absatz": "1",
+  "fall": 40
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+  "schluessel": [
+   "zpoeg",
+   "36",
+   "zpo",
+   "621"
+  ],
+  "ziel_absatz": "1",
+  "fall": 41
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+  "schluessel": [
+   "zpoeg",
+   "36",
+   "zpo",
+   "621"
+  ],
+  "ziel_absatz": "1",
+  "fall": 42
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage 3 EnergieStV",
+  "schluessel": [
+   "zollkostv",
+   "anlage-1",
+   "energiestv",
+   "anlage-3"
+  ],
+  "ziel_absatz": null,
+  "fall": 43
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "3",
+  "schluessel": [
+   "ausglmechv-2015",
+   "14",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 44
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 10 Absatz 2 des Pflegefachassistenzgesetzes",
+  "schluessel": [
+   "pflfassaprv",
+   "93",
+   "pflfassg",
+   "10"
+  ],
+  "ziel_absatz": "2",
+  "fall": 45
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage 6",
+  "schluessel": [
+   "pbzugv",
+   "6",
+   "pbzugv",
+   "anlage-6"
+  ],
+  "ziel_absatz": null,
+  "fall": 46
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 47a",
+  "schluessel": [
+   "stvzo-2012",
+   "anlage-xxiv",
+   "stvzo-2012",
+   "47a"
+  ],
+  "ziel_absatz": null,
+  "fall": 47
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 47a",
+  "schluessel": [
+   "stvzo-2012",
+   "anlage-xxiv",
+   "stvzo-2012",
+   "47a"
+  ],
+  "ziel_absatz": null,
+  "fall": 48
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: uebergangsvorschrift",
+  "grund": "unser-filter: uebergangsvorschrift",
+  "roh": "§ 19 des Patentgesetzes",
+  "schluessel": [
+   "erstrg",
+   "14",
+   "patg",
+   "19"
+  ],
+  "ziel_absatz": null,
+  "fall": 49
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "4",
+  "schluessel": [
+   "ausglmechv-2015",
+   "7",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 50
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+  "schluessel": [
+   "bsv-2001",
+   "3",
+   "alg",
+   "anlage-1"
+  ],
+  "ziel_absatz": null,
+  "fall": 51
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+  "schluessel": [
+   "bsv-2001",
+   "3",
+   "alg",
+   "anlage-1"
+  ],
+  "ziel_absatz": null,
+  "fall": 52
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 48 Absatz 1 der Bundeslaufbahnverordnung",
+  "schluessel": [
+   "gtdbwvaprv",
+   "37",
+   "blv-2026",
+   "48"
+  ],
+  "ziel_absatz": "1",
+  "fall": 53
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 18 Absatz 1 des Vierten Buches",
+  "schluessel": [
+   "sgb-14",
+   "48",
+   "sgb-4",
+   "18"
+  ],
+  "ziel_absatz": "1",
+  "fall": 54
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "kfzabkgbrg",
+   "art-4",
+   "blg-3",
+   "14"
+  ],
+  "ziel_absatz": null,
+  "fall": 55
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 15 Absatz 3, § 28 Absatz 1 Nummer 5",
+  "schluessel": [
+   "ebo",
+   "40",
+   "ebo",
+   "15"
+  ],
+  "ziel_absatz": "3",
+  "fall": 56
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 121 Abs. 1 und § 122 Abs. 1 Satz 1, 2 BBG",
+  "schluessel": [
+   "dbbeamtrano-1976",
+   "v",
+   "bbg-2009",
+   "122"
+  ],
+  "ziel_absatz": "1",
+  "fall": 57
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 121 Abs. 1 und § 122 Abs. 1 Satz 1, 2 BBG",
+  "schluessel": [
+   "dbbeamtrano-1976",
+   "v",
+   "bbg-2009",
+   "122"
+  ],
+  "ziel_absatz": "1",
+  "fall": 58
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: berlin-klausel",
+  "grund": "unser-filter: berlin-klausel",
+  "roh": "§ 13 Abs. 1 des Dritten Überleitungsgesetzes",
+  "schluessel": [
+   "rag-4",
+   "11",
+   "blg-3",
+   "13"
+  ],
+  "ziel_absatz": "1",
+  "fall": 59
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§ 381 Abs. 3 Sätze 2 und 3 der Reichsversicherungsordnung",
+  "schluessel": [
+   "svsaaranglg",
+   "6",
+   "rvo",
+   "381"
+  ],
+  "ziel_absatz": "3",
+  "fall": 60
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§ 381 Abs. 3 Sätze 2 und 3 der Reichsversicherungsordnung",
+  "schluessel": [
+   "svsaaranglg",
+   "6",
+   "rvo",
+   "381"
+  ],
+  "ziel_absatz": "3",
+  "fall": 61
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "§ 1.21",
+  "schluessel": [
+   "binschuo-2018",
+   "20",
+   "binschuo-2018",
+   "1-21"
+  ],
+  "ziel_absatz": null,
+  "fall": 62
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "Nummer 4 der Anlage 1 zur Biomassestrom-Nachhaltigkeitsverordnung",
+  "schluessel": [
+   "ehv-2020",
+   "3",
+   "biost-nachv-2021",
+   "anlage-1"
+  ],
+  "ziel_absatz": null,
+  "fall": 63
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)",
+  "roh": "§ 10e Absatz 1 bis 5, den §§ 10f, 10h, 15b des Berlinförderungsgesetzes",
+  "schluessel": [
+   "estg",
+   "10g",
+   "berlinfg",
+   "10f"
+  ],
+  "ziel_absatz": null,
+  "fall": 64
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: liest diesen absatz nicht aus der kette",
+  "roh": "§ 57 Absatz 2 bis 5 des Windenergie-auf-See-Gesetzes",
+  "schluessel": [
+   "windseev-1",
+   "40",
+   "windseeg",
+   "57"
+  ],
+  "ziel_absatz": "5",
+  "fall": 65
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "349",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2c",
+  "fall": 66
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "349",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2c",
+  "fall": 67
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§ 33 Abs. 5 und 8 sowie § 35 Abs. 1 des Wehrpflichtgesetzes",
+  "schluessel": [
+   "bgsg",
+   "53",
+   "wehrpflg",
+   "33"
+  ],
+  "ziel_absatz": "8",
+  "fall": 68
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "353",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2b",
+  "fall": 69
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "353",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2b",
+  "fall": 70
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar",
+  "roh": "§ 6",
+  "schluessel": [
+   "blg-3",
+   "anlage-3",
+   "blg-3",
+   "6"
+  ],
+  "ziel_absatz": null,
+  "fall": 71
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 45 des Bundesbeamtengesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "postbatzv",
+   "2",
+   "bbg-2009",
+   "45"
+  ],
+  "fall": 72
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-1-einer-norm-ohne-zaehlung",
+  "grund": "absatz-1-einer-norm-ohne-zaehlung",
+  "roh": "§ 72 Abs. 1 Satz 9",
+  "schluessel": [
+   "hrg",
+   "74",
+   "hrg",
+   "72"
+  ],
+  "ziel_absatz": "1",
+  "fall": 73
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "343",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2c",
+  "fall": 74
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "schluessel": [
+   "sgb-5",
+   "343",
+   "sgb-5",
+   "342"
+  ],
+  "ziel_absatz": "2b",
+  "fall": 75
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: unpruefbar (mehrdeutig)",
+  "roh": "§§ 29 bis 31 des Stabilisierungsfondsgesetzes",
+  "schluessel": [
+   "ensig-1975",
+   "29",
+   "fmstfg",
+   "31"
+  ],
+  "ziel_absatz": null,
+  "fall": 76
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "§ 2.19 der Binnenschiffsuntersuchungsordnung",
+  "schluessel": [
+   "rheinschpersv",
+   "9-05",
+   "binschuo-2018",
+   "2-19"
+  ],
+  "ziel_absatz": null,
+  "fall": 77
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§ 1282 Abs. 2 der Reichsversicherungsordnung und § 59 Abs. 2 des Angestelltenversicherungsgesetzes",
+  "schluessel": [
+   "rag-3",
+   "3",
+   "rvo",
+   "1282"
+  ],
+  "ziel_absatz": "2",
+  "fall": 78
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-filter: erledigtes-gesetz",
+  "grund": "unser-filter: erledigtes-gesetz",
+  "roh": "§ 1282 Abs. 2 der Reichsversicherungsordnung und § 59 Abs. 2 des Angestelltenversicherungsgesetzes",
+  "schluessel": [
+   "rag-3",
+   "3",
+   "rvo",
+   "1282"
+  ],
+  "ziel_absatz": "2",
+  "fall": 79
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 23 des Energiesteuergesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "ebev-2030",
+   "anlage-1",
+   "energiestg",
+   "23"
+  ],
+  "fall": 80
+ },
+ {
+  "gruppe": "path-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anderes ziel (bund/sokasig/4)",
+  "roh": "§§ 40 a und 40 b und 52 Abs. 52a EStG",
+  "schluessel": [
+   "sokasig",
+   "anlage-29",
+   "estg",
+   "52"
+  ],
+  "ziel_absatz": "52a",
+  "fall": 81
+ },
+ {
+  "gruppe": "path-missing | nur_sie | absatz-steht-im-zieltext",
+  "grund": "absatz-steht-im-zieltext (bei uns vorhanden)",
+  "roh": "§ 15 Absatz 2 Satz 1",
+  "schluessel": [
+   "ebo",
+   "28",
+   "ebo",
+   "15"
+  ],
+  "ziel_absatz": "2",
+  "fall": 82
+ },
+ {
+  "gruppe": "unit-missing | nur_sie | unser-parser",
+  "grund": "unser-parser: anlagen pruefen wir nicht",
+  "roh": "Anlage IV",
+  "schluessel": [
+   "bes-v2bek-1993-06-02",
+   "anlage-iii-a",
+   "bes-v2bek-1993-06-02",
+   "anlage-iv"
+  ],
+  "ziel_absatz": null,
+  "fall": 83
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)",
+  "roh": "§ 14 Abs. 1 Ziff. 2",
+  "schluessel": [
+   "strsaareg",
+   "54",
+   "strsaareg",
+   "14"
+  ],
+  "ziel_absatz": "1",
+  "fall": 84
+ },
+ {
+  "gruppe": "repealed-target | nur_sie | unser-parser",
+  "grund": "unser-parser-sieht-verweis-nicht",
+  "roh": "§ 85 LuftPersV",
+  "schluessel": [
+   "luftpersvdv-2",
+   "15",
+   "luftpersv",
+   "85"
+  ],
+  "ziel_absatz": null,
+  "fall": 85
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 32 Absatz 1 des Kreditwesengesetzes",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "wphg",
+   "3",
+   "kredwg",
+   "32"
+  ],
+  "fall": 86
+ }
+]

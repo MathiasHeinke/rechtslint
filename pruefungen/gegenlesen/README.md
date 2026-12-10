@@ -78,3 +78,45 @@ Lesart, mit Vorsicht wegen der kleinen Stichproben:
 Dateien in `2026-12-10-verweise/`: `paket-NN.md`, `schluessel.json`
 (Fallnummer zu Gruppe und Schlüssel), `gemini-4-neon-high-NN.json`,
 `urteile.jsonl`.
+
+## 2026-12-10, zweites Paket: strittige Gruppen aus dem Abgleich
+
+Quelle der Fälle: die Tabellen in `pruefungen/abgleich-lean-german-law/`
+(Seite `nur_sie`, nach Grund), gezogen mit
+`verweispaket.py bauen-aus-abgleich`. 86 Fälle in 11 Paketen, derselbe Leser,
+dasselbe Verfahren.
+
+| Gruppe (alle „nur lean-german-law“) | Fälle | toter Verweis | gewollt historisch | in Ordnung | kein solcher Verweis | unklar |
+| --- | --- | --- | --- | --- | --- | --- |
+| Absatz fehlt, Grund: unser Parser | 12 | 9 | 0 | 0 | 2 | 1 |
+| Norm weggefallen, Grund: unser Parser | 12 | 7 | 3 | 0 | 2 | 0 |
+| Norm fehlt, Grund: unser Parser | 12 | 2 | 3 | 0 | 7 | 0 |
+| Absatz fehlt, laut Abgleich steht er im Zieltext | 12 | 0 | 0 | 12 | 0 | 0 |
+| „Absatz 1“ einer Norm ohne Zählung | 8 | 4 | 1 | 1 | 1 | 1 |
+| unser Filter: Berlin-Klausel | 6 | 4 | 2 | 0 | 0 | 0 |
+| unser Filter: erledigtes Gesetz | 8 | 3 | 5 | 0 | 0 | 0 |
+| unser Filter: Übergangsvorschrift | 8 | 0 | 6 | 0 | 1 | 1 |
+| Vergleichsfälle | 8 | 1 | 0 | 7 | 0 | 0 |
+
+Lesart:
+- Wo der Abgleich sagt, der Absatz stehe im Zieltext, gibt der Leser uns in
+  12 von 12 Fällen recht: Dort irrt der Parser des Nachbarprojekts.
+- Wo der Abgleich unseren Parser als Ursache nennt, sind bei fehlenden
+  Absätzen 9 von 12 und bei weggefallenen Normen 7 von 12 echte tote
+  Verweise, die uns entgehen (etwa `bund/wehrpflg/11` auf § 5 Abs. 1a,
+  `bund/windseev-1/4` auf § 57 Abs. 5 WindSeeG, `bund/indmechaausbv/3` auf
+  § 1 Abs. 3). Bei fehlenden Normen liegt der Fehler dagegen meist beim
+  Nachbarprojekt (7 von 12 „kein solcher Verweis“).
+- „Absatz 1“ einer Norm ohne Zählung ist nicht durchweg ein Artefakt: In vier
+  von acht Fällen regelt die Zielnorm heute etwas anderes (§ 29 BBiG,
+  § 48 BLV, § 122 BBG). Das sind Verweise auf eine Neufassung gleichen
+  Namens, also Klasse V05.
+- Unser Filter „Übergangsvorschrift“ hält: kein toter Verweis in acht Fällen.
+  Bei „Berlin-Klausel“ und „erledigtes Gesetz“ liest ein Leser ohne Vorwissen
+  die Hälfte als toten Verweis, weil der Text im Präsens steht. Ob wir diese
+  Fälle weiter aussortieren oder als eigene Klasse zeigen, ist eine
+  Entscheidung über die Darstellung, keine über den Parser.
+- Der Vergleichsfall mit Mangel ist wieder `bund/mschnausbv-2004/3`.
+
+Dateien in `2026-12-10-verweise-2/`: wie oben.
+

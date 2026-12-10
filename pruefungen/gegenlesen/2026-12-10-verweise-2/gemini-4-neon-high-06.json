@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 41,
+    "urteil": "gewollt_historisch",
+    "stelle": "In einem Verfahren nach § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+    "begruendung": "§ 36 ZPOEG ist erkennbar eine Übergangsvorschrift für Altfälle im Zusammenhang mit dem Gesetz zur Änderung des Unterhaltsrechts zum Stichtag 1. Januar 2008 (vgl. Nummern 6 und 7). Der Verweis auf § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 ZPO meint daher historisches Verfahrensrecht für damals anhängige Verfahren."
+  },
+  {
+    "fall": 42,
+    "urteil": "gewollt_historisch",
+    "stelle": "In einem Verfahren nach § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+    "begruendung": "§ 36 ZPOEG ist erkennbar eine Übergangsvorschrift für Altfälle im Zusammenhang mit dem Gesetz zur Änderung des Unterhaltsrechts zum Stichtag 1. Januar 2008 (vgl. Nummern 6 und 7). Der Verweis auf § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 ZPO meint daher historisches Verfahrensrecht für damals anhängige Verfahren."
+  },
+  {
+    "fall": 43,
+    "urteil": "toter_verweis",
+    "stelle": "Bestimmung des Markierstoff-2-Gehalts mittels Hochdruckflüssigkeitschromatographien (Anlage 3 EnergieStV)",
+    "begruendung": "Nummer F.13.4 des geltenden Gebührentarifs verweist ohne historischen oder übergangsrechtlichen Vorbehalt auf Anlage 3 EnergieStV. Diese Anlage ist heute als weggefallen geführt, sodass der Verweis ins Leere geht."
+  },
+  {
+    "fall": 44,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "die Anerkennung von Herkunftsnachweisen für Strom aus erneuerbaren Energien aus dem Ausland nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes besteht heute und regelt genau die Anerkennung ausländischer Herkunftsnachweise durch das Umweltbundesamt. Der Verweis trifft die gemeinte Vorschrift."
+  },
+  {
+    "fall": 45,
+    "urteil": "toter_verweis",
+    "stelle": "die Erstellung der Prognosen der Pflegeschule nach § 10 Absatz 2 des Pflegefachassistenzgesetzes",
+    "begruendung": "§ 93 Absatz 3 PflFAssAPrV verweist ohne Vorbehalt oder historische Einschränkung auf § 10 Absatz 2 des Pflegefachassistenzgesetzes. Nach dem angegebenen heutigen Stand ist eine Einheit „10“ im PflFAssG jedoch nicht vorhanden, und nichts im gezeigten Text erklärt dies."
+  },
+  {
+    "fall": 46,
+    "urteil": "gewollt_historisch",
+    "stelle": "die in Anlage 6 der bis zum Ablauf des 4. März 2013 geltenden Fassung aufgeführten Abschlussprüfungen",
+    "begruendung": "§ 6 Absatz 2 PBZugV verweist ausdrücklich auf Anlage 6 in der bis zum Ablauf des 4. März 2013 geltenden Fassung für Altfälle mit Ausbildungsbeginn vor dem 4. Dezember 2011. Dass Anlage 6 heute weggefallen ist, entspricht genau diesem historischen Übergangsverweis."
+  },
+  {
+    "fall": 47,
+    "urteil": "toter_verweis",
+    "stelle": "CO-Angaben in % ggf. vor und nach Katalysator ggf. Referenzwert gem. § 47a angeben",
+    "begruendung": "Anlage XXIV Nummer 8.2 StVZO verweist auf einen Referenzwert gemäß § 47a StVZO, ohne dass der Text einen historischen oder übergangsrechtlichen Bezug erkennen lässt. § 47a StVZO ist heute als weggefallen geführt."
+  },
+  {
+    "fall": 48,
+    "urteil": "toter_verweis",
+    "stelle": "CO-Angaben in % ggf. vor und nach Katalysator ggf. Referenzwert gem. § 47a angeben",
+    "begruendung": "Anlage XXIV Nummer 8.2 StVZO verweist auf einen Referenzwert gemäß § 47a StVZO, ohne dass der Text einen historischen oder übergangsrechtlichen Bezug erkennen lässt. § 47a StVZO ist heute als weggefallen geführt."
+  }
+]

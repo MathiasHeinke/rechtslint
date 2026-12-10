@@ -1,0 +1,38 @@
+[
+  {
+    "fall": 81,
+    "urteil": "toter_verweis",
+    "stelle": "sowie der nach §§ 40 a und 40 b und 52 Abs. 52a EStG pauschal zu versteuernde Bruttoarbeitslohn",
+    "begruendung": "Der Text verweist ohne Fassungsangabe oder Übergangshinweis auf § 52 Abs. 52a EStG. Im heutigen § 52 EStG existiert kein nummerierter Absatz 52a."
+  },
+  {
+    "fall": 82,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "wenn die Fahrzeuge auf Strecken mit Zugbeeinflussung nach § 15 Absatz 2 Satz 1 verkehren",
+    "begruendung": "§ 28 Abs. 1 Nr. 4 EBO verweist auf § 15 Absatz 2 Satz 1 EBO. Diese Vorschrift besteht heute und regelt genau die entsprechende Zugbeeinflussung auf Strecken."
+  },
+  {
+    "fall": 83,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Anlage III A (Anlage IV des BBesG)",
+    "begruendung": "Der Klammerzusatz verweist ausdrücklich auf die Anlage IV des BBesG und damit auf ein anderes Gesetz, nicht auf eine Anlage IV der BesÜV2Bek 1993-06-02."
+  },
+  {
+    "fall": 84,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 14 Abs. 1 Ziff. 2 des saarländischen Einkommensteuergesetzes in der Fassung der Bekanntmachung vom 5. März 1958 (Amtsblatt des Saarlandes S. 257)",
+    "begruendung": "Der Verweis meint nicht einen § 14 des StRSaarEG, sondern ausdrücklich § 14 Abs. 1 Ziff. 2 des historischen saarländischen Einkommensteuergesetzes in der Fassung von 1958 und damit ein anderes Gesetz als angegeben."
+  },
+  {
+    "fall": 85,
+    "urteil": "toter_verweis",
+    "stelle": "§ 15 Wolkenflugberechtigung für Segelflugzeugführer (zu § 85 LuftPersV)",
+    "begruendung": "Die Überschrift verweist ausdrücklich auf § 85 LuftPersV, der heute als weggefallen geführt wird. Nichts im gezeigten Text erklärt den Verweis als historisches Recht."
+  },
+  {
+    "fall": 86,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes",
+    "begruendung": "§ 3 WpHG verweist auf die Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes. § 32 Abs. 1 KredWG besteht heute und regelt genau diese Erlaubnispflicht."
+  }
+]

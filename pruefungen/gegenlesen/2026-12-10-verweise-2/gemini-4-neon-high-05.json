@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 33,
+    "urteil": "unklar",
+    "stelle": "im Sinne des § 6 Absatz 1 des Pflegefachassistenzgesetzes",
+    "begruendung": "Der Verweis steht so in § 13 Abs. 1a PflAFinV, der zudem Regelungen ab dem 1. bzw. 10. Januar 2027 betrifft. Da die Quelle für das PflFAssG eine Sammeleinheit „§§ 4 bis 13“ ohne deren Text nennt, lässt sich aus den gezeigten Angaben nicht entscheiden, ob § 6 Abs. 1 dort enthalten, noch nicht in Kraft oder weggefallen ist."
+  },
+  {
+    "fall": 34,
+    "urteil": "gewollt_historisch",
+    "stelle": "Befugnisse aus § 2 Absatz 2 und § 8 Absatz 2",
+    "begruendung": "§ 9 KVermG ist ausdrücklich als „Übergangsbestimmung“ überschrieben und gilt nur für den historisch abgeschlossenen Übergangszeitraum „Bis zur Länderbildung“. Der Verweis auf den inzwischen weggefallenen § 8 Abs. 2 meint daher erkennbar Übergangsrecht für diese damalige Phase."
+  },
+  {
+    "fall": 35,
+    "urteil": "toter_verweis",
+    "stelle": "in den §§ 1278, 1279 der Reichsversicherungsordnung",
+    "begruendung": "Der Verweis steht in § 6 Abs. 3 und 4 RAG 12 und zeigt auf §§ 1278, 1279 RVO, die heute nicht mehr vorhanden sind. Der gezeigte Text nennt weder eine frühere Fassung noch Übergangsrecht oder eine Beschränkung auf Altfälle (Abs. 3 erfasst ausdrücklich Versicherungsfälle nach dem 31. Dezember 1956)."
+  },
+  {
+    "fall": 36,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach § 104 Abs. 3 des Wirtschaftsstrafgesetzes in der früher geltenden Fassung",
+    "begruendung": "Der Text verweist ausdrücklich auf „§ 104 Abs. 3 des Wirtschaftsstrafgesetzes in der früher geltenden Fassung“ und grenzt diese in Satz 1 zudem von „dieses Gesetzes“ ab. Es ist erkennbar historisches Recht gemeint."
+  },
+  {
+    "fall": 37,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "(3) Bei der Anwendung des Absatzes 2 ist",
+    "begruendung": "§ 19 SVSaarAnglG führt Artikel 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes in einer Nummernliste ohne eigene Absätze ein. Der Verweis „Absatzes 2“ in „(3)“ steht innerhalb einer dort wiedergegebenen Fremdfassung und meint erkennbar den unmittelbar davorstehenden Absatz dieser Vorschrift, nicht einen Absatz 2 des § 19 SVSaarAnglG."
+  },
+  {
+    "fall": 38,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "unbeschadet des Absatzes 1 Satz 2",
+    "begruendung": "Der Verweis steht innerhalb des Anführungszeichentextes von § 19 Nr. 5 SVSaarAnglG, der eine abweichende Fassung von „Artikel 6 § 6 Abs. 1 bis 3“ des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes anordnet. Er meint erkennbar den dort zitierten Absatz 1 Satz 2 jener Vorschrift und keinen Absatz 1 von § 19 SVSaarAnglG."
+  },
+  {
+    "fall": 39,
+    "urteil": "toter_verweis",
+    "stelle": "in der Auskunfts- und Beratungsstelle in Saarbrücken (§ 30 Abs. 2)",
+    "begruendung": "§ 32 Abs. 1 Satz 2 SVOrgSaarG verweist direkt auf § 30 Abs. 2 desselben Gesetzes, der heute als weggefallen geführt wird. Auch wenn Satz 1 die Personalübernahme beim Inkrafttreten regelt, erklärt nichts im Text, dass der Verweis auf § 30 Abs. 2 eine frühere Fassung oder aufgehobenes Recht meint."
+  },
+  {
+    "fall": 40,
+    "urteil": "gewollt_historisch",
+    "stelle": "In einem Verfahren nach § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung",
+    "begruendung": "§ 36 EGZPO regelt Übergangsbestimmungen aus Anlass des Gesetzes zur Änderung des Unterhaltsrechts zum 1. Januar 2008, wie insbesondere Nummern 6 und 7 (vor dem 1. Januar 2008 geschlossene mündliche Verhandlungen und fällige Unterhaltsleistungen) zeigen. Der Verweis auf den inzwischen weggefallenen § 621 ZPO meint erkennbar Übergangsrecht für diese Altfälle."
+  }
+]

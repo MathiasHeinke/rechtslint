@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 49,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 19 des Patentgesetzes der Deutschen Demokratischen Republik",
+    "begruendung": "Der Text verweist nicht auf das bundesdeutsche Patentgesetz (PatG), sondern ausdrücklich auf § 19 des Patentgesetzes der Deutschen Demokratischen Republik im Rahmen einer Überleitungsvorschrift für 1992 anhängige Verfahren. Die geprüfte Zielstelle im PatG ist daher ein anderes Gesetz als das im Text gemeinte."
+  },
+  {
+    "fall": 50,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "Der Verweis steht wörtlich so im Text und trifft genau die heutige Vorschrift des § 79 Absatz 4 EEG 2014. Diese regelt das vom Umweltbundesamt betriebene Herkunftsnachweisregister."
+  },
+  {
+    "fall": 51,
+    "urteil": "gewollt_historisch",
+    "stelle": "Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Beitragssatzverordnung 2001 setzt ausdrücklich nur die monatlichen Zuschussbeträge für das Kalenderjahr 2001 (in DM) in Anlage 1 des Gesetzes über die Alterssicherung der Landwirte fest. Der Verweis meint damit erkennbar den abgeschlossenen historischen Rechtsstand bzw. Altfälle des Jahres 2001."
+  },
+  {
+    "fall": 52,
+    "urteil": "gewollt_historisch",
+    "stelle": "Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Beitragssatzverordnung 2001 setzt die monatlichen Zuschussbeträge (auch für das Beitrittsgebiet, in DM) ausdrücklich nur für das Kalenderjahr 2001 in Anlage 1 des Gesetzes über die Alterssicherung der Landwirte fest. Der Verweis bezieht sich daher erkennbar auf historisches Recht für das Kalenderjahr 2001."
+  },
+  {
+    "fall": 53,
+    "urteil": "toter_verweis",
+    "stelle": "§ 48 Absatz 1 der Bundeslaufbahnverordnung",
+    "begruendung": "Der Verweis auf § 48 Absatz 1 der Bundeslaufbahnverordnung zur berufspraktischen Einführung geht ins Leere, da § 48 BLV 2026 keinen nummerierten Absatz 1 führt und inhaltlich einen anderen Gegenstand (Verleihung eines Amtes der neuen Laufbahn) regelt. Nichts im Text deutet auf Übergangs- oder historisches Recht hin."
+  },
+  {
+    "fall": 54,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 18 Absatz 1 des Vierten Buches",
+    "begruendung": "Die gemeinte Vorschrift (§ 18 SGB IV zur Bezugsgröße) existiert heute und wird durch den Verweis inhaltlich genau getroffen. Dass § 18 SGB IV heute keine nummerierten Absätze mehr führt, ändert nicht daran, dass der alleinige Regelungsinhalt des Paragraphen exakt die gemeinte Bezugsgröße ist."
+  },
+  {
+    "fall": 55,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1)",
+    "begruendung": "Art. 4 ist eine historische Berlin-Klausel in einem Vertragsgesetz von 1971 und nennt das Dritte Überleitungsgesetz ausdrücklich mit Datum und Fundstelle (4. Januar 1952, Bundesgesetzbl. I S. 1). Der Verweis meint damit erkennbar historisches Überleitungsrecht."
+  },
+  {
+    "fall": 56,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 15 Absatz 3, § 28 Absatz 1 Nummer 5",
+    "begruendung": "Der Verweis auf § 15 Absatz 3 EBO steht im Text und trifft genau die heutige Vorschrift zur Zugbeeinflussung auf Strecken mit mehr als 160 km/h. Der in derselben Klammer mitgenannte § 28 Absatz 1 Nummer 5 ist nicht als Prüfstelle abgedruckt, sodass sich die Prüfung auf die gezeigte Zielstelle § 15 Absatz 3 bezieht."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 65,
+    "urteil": "toter_verweis",
+    "stelle": "§ 57 Absatz 2 bis 5 des Windenergie-auf-See-Gesetzes",
+    "begruendung": "Der Verweis auf § 57 Absatz 2 bis 5 des Windenergie-auf-See-Gesetzes steht im Text, doch § 57 WindSeeG enthält heute keine nummerierten Absätze (insbesondere keinen Absatz 5) und regelt zudem die Zweckbindung von Zahlungen. Ein Hinweis auf früheres Recht fehlt im Text."
+  },
+  {
+    "fall": 66,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis auf § 342 Absatz 2a, 2b und 2c steht in § 349 Absatz 2 SGB V, und § 342 SGB V zur elektronischen Patientenakte ist einschließlich des gezeigten Absatzes 2c vorhanden und passt inhaltlich."
+  },
+  {
+    "fall": 67,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis auf § 342 Absatz 2a, 2b und 2c steht in § 349 Absatz 2 SGB V, und § 342 SGB V zur elektronischen Patientenakte ist einschließlich des gezeigten Absatzes 2c vorhanden und passt inhaltlich."
+  },
+  {
+    "fall": 68,
+    "urteil": "toter_verweis",
+    "stelle": "§ 33 Abs. 5 und 8 sowie § 35 Abs. 1 des Wehrpflichtgesetzes",
+    "begruendung": "§ 53 Absatz 3 BGSG verweist auf § 33 Absatz 5 und 8 des Wehrpflichtgesetzes, doch § 33 WehrPflG besitzt heute nur die Absätze 1 bis 5 und keinen Absatz 8. Der Text enthält keinen Hinweis darauf, dass historisches Recht gemeint ist."
+  },
+  {
+    "fall": 69,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis auf § 342 Absatz 2a, 2b und 2c steht in § 353 SGB V, und § 342 SGB V zur elektronischen Patientenakte ist einschließlich des gezeigten Absatzes 2b (mit Bezug auf Absatz 2a und die Anwendungsfälle der elektronischen Patientenakte) vorhanden und trifft die gemeinte Regelung."
+  },
+  {
+    "fall": 70,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis auf § 342 Absatz 2a, 2b und 2c steht in § 353 SGB V, und § 342 SGB V zur elektronischen Patientenakte ist einschließlich des gezeigten Absatzes 2b (mit Bezug auf Absatz 2a und die Anwendungsfälle der elektronischen Patientenakte) vorhanden und trifft die gemeinte Regelung."
+  },
+  {
+    "fall": 71,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "vom 2. März 1951 (Bundesgesetzbl. I S. 157) mit der Abweichung, daß in § 6",
+    "begruendung": "Die Angabe „§ 6“ in Nummer 14 der Anlage 3 meint erkennbar nicht einen § 6 des Dritten Überleitungsgesetzes (ÜblG 3), sondern § 6 des dort ausdrücklich genannten Gesetzes vom 2. März 1951 über die vermögensrechtlichen Verhältnisse der Bundesautobahnen und sonstigen Bundesstraßen des Fernverkehrs."
+  },
+  {
+    "fall": 72,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 45 des Bundesbeamtengesetzes",
+    "begruendung": "Der Verweis auf § 45 des Bundesbeamtengesetzes steht in § 2 Absatz 2 PostBATZV, und § 45 BBG ist heute vorhanden und regelt genau die dort genannte begrenzte Dienstfähigkeit."
+  }
+]

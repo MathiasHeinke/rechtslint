@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 73,
+    "urteil": "unklar",
+    "stelle": "§ 72 Abs. 1 Satz 9",
+    "begruendung": "§ 72 HRG besteht zwar und regelt Anpassungsfristen für Landesgesetze, führt aber keinen nummerierten Absatz 1. Da der gezeigte Text nach dem zweiten Satz abbricht, lässt sich nicht entscheiden, ob ein neunter Satz im unnummerierten Text noch vorhanden oder weggefallen ist."
+  },
+  {
+    "fall": 74,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis auf § 342 Absatz 2a, 2b und 2c steht so in § 343 Nummer 11 SGB V. Der gezeigte Stand von § 342 SGB V bestätigt das Bestehen der Vorschrift und des geprüften Absatzes 2c zur elektronischen Patientenakte."
+  },
+  {
+    "fall": 75,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 342 Absatz 2a, 2b und 2c",
+    "begruendung": "Der Verweis steht wörtlich in § 343 Nummer 11 SGB V und trifft auf den bestehenden § 342 Absatz 2b SGB V, der ausdrücklich Umfang und Nutzung der Anwendungsfälle der elektronischen Patientenakte sowie Absatz 2a regelt."
+  },
+  {
+    "fall": 76,
+    "urteil": "toter_verweis",
+    "stelle": "Die §§ 29 bis 31 des Stabilisierungsfondsgesetzes gelten entsprechend.",
+    "begruendung": "§ 29 Absatz 7 EnSiG ordnet die entsprechende Geltung der §§ 29 bis 31 des Stabilisierungsfondsgesetzes an, ohne dass ein historischer Bezug ersichtlich wäre. Im heutigen Stabilisierungsfondsgesetz (FMStFG) ist § 31 neben den §§ 28 bis 30 jedoch nicht vorhanden."
+  },
+  {
+    "fall": 77,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Anhang II § 2.19 der Binnenschiffsuntersuchungsordnung",
+    "begruendung": "Der Text verweist auf Anhang II § 2.19 der Binnenschiffsuntersuchungsordnung, während der geprüfte Stand nur das Fehlen einer Einheit 2-19 unter den §§ 1 bis 5 im Hauptteil der BinSchUO 2018 ausweist. Zudem handelt es sich um eine Altfallregelung für vor dem 1. Juli 2016 betriebene Fahrzeuge und bereits absolvierte Schulungen."
+  },
+  {
+    "fall": 78,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1282 Abs. 2 der Reichsversicherungsordnung und § 59 Abs. 2 des Angestelltenversicherungsgesetzes",
+    "begruendung": "§ 3 des Dritten Rentenanpassungsgesetzes betrifft erkennbar historische Altfälle (Versicherungsfälle der Jahre 1957 bis 1959, Bemessungsgrundlage 1960, DM-Beträge). Der Verweis auf § 1282 Abs. 2 RVO meint damit ersichtlich das damalige Rentenrecht, auch wenn die Einheit in der heutigen RVO nicht mehr vorhanden ist."
+  },
+  {
+    "fall": 79,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1282 Abs. 2 der Reichsversicherungsordnung und § 59 Abs. 2 des Angestelltenversicherungsgesetzes",
+    "begruendung": "§ 3 des Dritten Rentenanpassungsgesetzes regelt erkennbar historische Altfälle (Versicherungsfälle der Jahre 1957 bis 1959, Bemessungsgrundlage 1960, DM-Beträge). Auch der zweite Verweis in Absatz 2 auf § 1282 Abs. 2 RVO meint damit ersichtlich das damalige Recht."
+  },
+  {
+    "fall": 80,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 23 des Energiesteuergesetzes",
+    "begruendung": "Der Verweis steht wörtlich in Anlage 1 Nummer 2 Buchstabe d Doppelbuchstabe dd der EBeV 2030. § 23 des Energiesteuergesetzes existiert heute und regelt genau die dort in Bezug genommene Entstehung der Steuer für sonstige Energieerzeugnisse."
+  }
+]

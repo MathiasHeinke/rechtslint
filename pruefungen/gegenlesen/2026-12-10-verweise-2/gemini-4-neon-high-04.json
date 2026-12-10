@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 25,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "gilt § 171e sowie § 12 Absatz 1 und 1a der Sozialversicherungs-Rechnungsverordnung entsprechend",
+    "begruendung": "„§ 171e“ verweist ersichtlich auf § 171e des SGB V selbst (wie alle anderen Paragrafen ohne Gesetzeszusatz in § 280), nicht auf die Sozialversicherungs-Rechnungsverordnung. Die Prüfung gegen SVRV 1999 trifft daher ein anderes Gesetz als das gemeinte."
+  },
+  {
+    "fall": 26,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "hinsichtlich der nach den Absätzen 3, 5 und 6 dieses Artikels zulässigen Maßnahmen",
+    "begruendung": "„dieses Artikels“ bezieht sich auf den unmittelbar zuvor genannten Artikel 220 des Seerechtsübereinkommens der Vereinten Nationen von 1982, nicht auf § 1 SeeZustBV. Die geprüfte Stelle (SeeZustBV § 1) ist erkennbar nicht gemeint."
+  },
+  {
+    "fall": 27,
+    "urteil": "toter_verweis",
+    "stelle": "Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.",
+    "begruendung": "Art. 3 verweist ohne historische Einschränkung auf § 13 Abs. 1 des Dritten Überleitungsgesetzes. Im heutigen ÜblG 3 ist § 13 nicht mehr vorhanden, und nichts im Text erklärt diesen Wegfall."
+  },
+  {
+    "fall": 28,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Die Befugnis nach Absatz 4 kann unter Bedingungen oder Auflagen erteilt werden.",
+    "begruendung": "Absatz 5 des § 66 („Notifizierung und Akkreditierung“) verweist auf Absatz 4 derselben Vorschrift, der im heutigen Wortlaut direkt darüber steht und genau diese Befugnis regelt. Der angegebene Prüfstand betrachtet dagegen einen zweiten, gleich bezifferten § 66 („Anwendungsbestimmungen und Übergangsregelung“)."
+  },
+  {
+    "fall": 29,
+    "urteil": "toter_verweis",
+    "stelle": "zur Handhabung der Meldepflicht gemäß den Positionen 378 bis 430 der Anlagen 12 und 13 der Finanz- und Risikotragfähigkeitsinformationenverordnung",
+    "begruendung": "§ 14 Absatz 1 verweist für die laufende Prüfung auf die Anlagen 12 und 13 der FinaV. Anlage 12 der FinaV ist heute weggefallen, ohne dass der Text dies erklärt oder auf altes Recht einschränkt."
+  },
+  {
+    "fall": 30,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "die Beratung, Unterstützung und Begleitung der Erziehungsberechtigten als medizinisch-therapeutische Leistung nach § 5 Absatz 2",
+    "begruendung": "§ 5 Absatz 2 FrühV ist im heutigen Wortlaut vorhanden und regelt genau die Beratung der Erziehungsberechtigten im Rahmen der medizinischen Leistungen. Der Verweis trifft die gemeinte Stelle."
+  },
+  {
+    "fall": 31,
+    "urteil": "toter_verweis",
+    "stelle": "Rechtsverordnungen, die auf Grund dieses Gesetzes erlassen werden, gelten in Berlin (West) nach § 14 des Dritten Überleitungsgesetzes.",
+    "begruendung": "§ 111 Satz 2 verweist im Präsens auf § 14 des Dritten Überleitungsgesetzes, der im heutigen ÜblG 3 nicht mehr existiert. Datum und Fundstelle in Satz 1 sind lediglich das übliche Vollzitat des ÜblG 3 und kennzeichnen keinen gewollten Verweis auf altes Recht."
+  },
+  {
+    "fall": 32,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Die Absätze 1 bis 4 sind auf Versicherungsverträge über ein Großrisiko im Sinn des § 210 Absatz 2 nicht anzuwenden.",
+    "begruendung": "Die Absätze 1 bis 4 des § 7 VVG bestehen im heutigen Wortlaut und regeln die Informationspflichten des Versicherers. Der Binnenverweis in Absatz 5 trifft sie zutreffend."
+  }
+]
