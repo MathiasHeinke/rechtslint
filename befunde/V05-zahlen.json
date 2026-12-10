@@ -1,7 +1,7 @@
 {
  "code": "V05",
- "vor_filter": 1268,
- "nach_filter": 384,
+ "vor_filter": 1265,
+ "nach_filter": 381,
  "gefiltert_nach_grund": {
   "erledigtes-gesetz": 47,
   "fassung": 87,
@@ -14,12 +14,12 @@
  "kandidaten_in_uebergangsvorschriften": 0,
  "kandidaten_an_bereichsgrenzen": 2,
  "stufen": {
-  "kandidat": 350,
+  "kandidat": 348,
   "gelesen": 22,
-  "verworfen": 12
+  "verworfen": 11
  },
  "ebenen": {
-  "absatz": 218,
-  "norm": 166
+  "absatz": 216,
+  "norm": 165
  }
 }

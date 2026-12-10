@@ -5,38 +5,38 @@
   "schluessel": {
    "gemeinsam": 465,
    "nur_sie": 1744,
-   "nur_wir": 252
+   "nur_wir": 225
   },
   "zeilen": {
    "gemeinsam": 521,
    "nur_sie": 2000,
-   "nur_wir": 263
+   "nur_wir": 234
   },
   "gruende_nur_sie": {
-   "unser-filter: erledigtes-gesetz": 765,
-   "unser-filter: berlin-klausel": 651,
+   "unser-filter: erledigtes-gesetz": 762,
+   "unser-filter: berlin-klausel": 647,
    "unser-filter: uebergangsvorschrift": 280,
    "unser-filter: abgeloeste-jahresfassung": 65,
-   "unser-parser: unpruefbar": 48,
+   "unser-parser: unpruefbar": 53,
    "unser-parser: anlagen pruefen wir nicht": 42,
-   "unser-filter: fassung": 31,
+   "unser-filter: fassung": 29,
    "lueckenhafter-bestand": 28,
    "andere-klasse-bei-uns": 21,
-   "unser-parser-sieht-verweis-nicht": 16,
+   "unser-parser-sieht-verweis-nicht": 17,
    "unser-parser: anderes ziel": 11,
    "unser-filter: eingangsformel": 11,
-   "unser-parser: historisch": 9,
+   "unser-parser: historisch": 11,
    "unser-filter: tarifvertrag": 7,
    "unser-filter: aenderung": 5,
-   "unser-parser: anderes regelwerk oder nicht zuordenbar": 4,
+   "unser-parser: anderes regelwerk oder nicht zuordenbar": 5,
    "unser-filter: zitat": 3,
    "ziel-bei-uns-geltend": 2,
    "kennung-nicht-zuordenbar": 1
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 217,
-   "blosser-absatzverweis": 28,
-   "datierte-fassung-im-zitat": 18
+   "nicht-in-ihren-listen": 195,
+   "blosser-absatzverweis": 24,
+   "datierte-fassung-im-zitat": 15
   },
   "ihr_urteil_nur_sie": {
    "real": 32,
@@ -49,12 +49,12 @@
   "schluessel": {
    "gemeinsam": 82,
    "nur_sie": 343,
-   "nur_wir": 53
+   "nur_wir": 32
   },
   "zeilen": {
    "nur_sie": 394,
    "gemeinsam": 101,
-   "nur_wir": 53
+   "nur_wir": 32
   },
   "gruende_nur_sie": {
    "andere-klasse-bei-uns": 84,
@@ -67,14 +67,14 @@
    "unser-parser: anderes regelwerk oder nicht zuordenbar": 12,
    "unser-filter: tarifvertrag": 11,
    "unser-filter: fassung": 10,
-   "unser-parser-sieht-verweis-nicht": 8,
+   "unser-parser-sieht-verweis-nicht": 9,
    "unser-filter: eingangsformel": 7,
    "unser-filter: abgeloeste-jahresfassung": 6,
-   "unser-parser: anderes ziel": 5
+   "unser-parser: anderes ziel": 4
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 48,
-   "datierte-fassung-im-zitat": 5
+   "nicht-in-ihren-listen": 29,
+   "datierte-fassung-im-zitat": 3
   },
   "ihr_urteil_nur_sie": {
    "real": 36,
@@ -85,27 +85,27 @@
   "unser_code": "V02 Ebene absatz",
   "ihre_zeilen": 1407,
   "schluessel": {
-   "gemeinsam": 222,
-   "nur_sie": 829,
-   "nur_wir": 137
+   "gemeinsam": 223,
+   "nur_sie": 828,
+   "nur_wir": 84
   },
   "zeilen": {
-   "nur_sie": 1147,
-   "gemeinsam": 260,
-   "nur_wir": 140
+   "nur_sie": 1146,
+   "gemeinsam": 261,
+   "nur_wir": 84
   },
   "gruende_nur_sie": {
    "nummer-oder-buchstabe": 500,
    "absatz-1-einer-norm-ohne-zaehlung": 155,
    "andere-klasse-bei-uns": 137,
    "unser-filter: abgeloeste-jahresfassung": 76,
-   "unser-filter: erledigtes-gesetz": 73,
+   "unser-filter: erledigtes-gesetz": 72,
    "unser-filter: uebergangsvorschrift": 57,
    "absatz-steht-im-zieltext": 50,
-   "unser-parser: unpruefbar": 23,
+   "unser-parser: unpruefbar": 22,
    "unser-filter: tarifvertrag": 18,
-   "unser-parser: anderes ziel": 15,
-   "unser-parser-sieht-verweis-nicht": 13,
+   "unser-parser-sieht-verweis-nicht": 15,
+   "unser-parser: anderes ziel": 14,
    "gleicher-verweis-anderer-absatz": 12,
    "unser-filter: fassung": 4,
    "unser-parser: anderes regelwerk oder nicht zuordenbar": 3,
@@ -117,12 +117,12 @@
    "unser-parser: historisch": 1
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 93,
-   "blosser-absatzverweis": 44,
+   "nicht-in-ihren-listen": 72,
+   "blosser-absatzverweis": 9,
    "datierte-fassung-im-zitat": 3
   },
   "ihr_urteil_nur_sie": {
-   "real": 44,
+   "real": 43,
    "artefact": 16
   }
  },

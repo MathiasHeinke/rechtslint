@@ -2,7 +2,7 @@
  "V06": {
   "seiten": {
    "gemeinsam": 283,
-   "nur_wir": 192,
+   "nur_wir": 190,
    "nur_sie": 146
   },
   "gruende_nur_sie": {
@@ -12,7 +12,7 @@
    "unser-parser: unpruefbar": 2
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 192
+   "nicht-in-ihren-listen": 190
   }
  },
  "T04": {

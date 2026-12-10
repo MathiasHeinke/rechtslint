@@ -138,6 +138,24 @@ FAELLE = [
      [('?', 'unaufgeloest')]),
     # Neufassung ohne Absatzzählung: „§ 29 Abs. 1 BBiG“ einer Verordnung von 1996 meint das alte Gesetz (V05)
     ('bund/physlabausbv', 'Abweichend von § 29 Abs. 1 des Berufsbildungsgesetzes', [('bund/bbig-2005/29', 'fehlt')]),
+    # nachgestelltes Buch ohne Artikel (SGB VI § 174)
+    ('bund/sgb-6', 'gelten die Vorschriften über den Gesamtsozialversicherungsbeitrag (§§ 28d bis 28n und 28r Viertes Buch).',
+     [('bund/sgb-4/28d', 'ok'), ('bund/sgb-4/28n', 'ok'), ('bund/sgb-4/28r', 'ok')]),
+    # Plural: „§§ 12 Abs. 2 bis 4 und 13“ meint § 13, nicht Absatz 13 (DSLBSA § 14)
+    ('bund/dslbsa', 'Die §§ 12 Abs. 2 bis 4 und 13 gelten entsprechend.', ['bund/dslbsa/12', 'bund/dslbsa/13']),
+    # „dieser Verordnung“ in einem Gesetz: die zuvor genannte Verordnung (WHG § 63)
+    ('bund/whg-2009', 'Druckgeräte im Sinne von § 2 Satz 1 Nummer 3 der Druckgeräteverordnung und Baugruppen im Sinne von '
+                      '§ 2 Satz 1 Nummer 1 dieser Verordnung', ['bund/gsgv-14-2016/2', ('bund/gsgv-14-2016/2', 'ok')]),
+    # untergliederter Artikel: Art. 102 EGInsO besteht aus Art. 102 § 1 bis § 11
+    ('bund/rpflg-1969', 'Verfahren nach den Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung',
+     [('bund/eginso/art-102', 'ok'), ('bund/eginso/art-102c', 'ok')]),
+    # Zustimmungsgesetz: ein Artikel ohne Namen kann das Abkommen meinen
+    ('bund/eurocontrol-bk-ndprotg', 'Die nach Artikel 3 Abs. 2 Buchstaben b bis f in Verbindung mit Artikel 6 Abs. 1 '
+                                    'Buchstabe a der Vereinbarung', [('bund/eurocontrol-bk-ndprotg/art-3', 'unpruefbar'), ('?', 'unaufgeloest')]),
+    # Überschrift eines Katalogpunkts in derselben Zeile (StPO § 100b)
+    ('bund/stpo', '6. aus dem Gesetz über die Kontrolle von Kriegswaffen:\na) eine Straftat nach § 19 Absatz 2,\n'
+                  '8. aus dem Neue-psychoaktive-Stoffe-Gesetz:Straftaten nach § 4 Absatz 3 Nummer 1,',
+     ['bund/krwaffkontrg/19', 'bund/npsg/4']),
 ]
 
 HISTORISCH = [

@@ -91,7 +91,7 @@ def datum_aus_text(s):
 
 class Bestand:
     """Welche Normen ein Gesetz hat: Schlüssel -> Status, Absätze; dazu weggefallene Bereiche."""
-    __slots__ = ('normen', 'bereiche', 'ohne_text', 'hat_par', 'hat_art', 'doppelt', 'luecke_par', 'luecke_art')
+    __slots__ = ('normen', 'bereiche', 'ohne_text', 'hat_par', 'hat_art', 'doppelt', 'luecke_par', 'luecke_art', 'gegliedert')
 
     def __init__(self, G):
         self.normen = {}
@@ -128,6 +128,8 @@ class Bestand:
                 if self.normen[basis][0] == 'geltend':
                     continue
             self.normen[basis] = eintrag
+        # „Art 102 § 1“ bis „§ 11“: der Artikel ist untergliedert, nicht weggefallen (EGInsO Art. 102)
+        self.gegliedert = {k.rsplit('-', 1)[0] for k in self.normen if re.fullmatch(r'art-\d+[a-z]*-\d+[a-z]*', k)}
         self.luecke_par = self._luecke(False)
         self.luecke_art = self._luecke(True)
 
