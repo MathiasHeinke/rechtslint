@@ -116,6 +116,23 @@ Zwei weitere Nachbarn, gelesen am 10.12.2026:
   nicht haben (Art. 80, Inhaltsübersicht, nicht ausführbare Änderungsbefehle).
   Strittige Gruppen liest Gemini 4 Neon blind gegen
   (`pruefungen/gegenlesen/2026-12-10-verweise/`).
+
+  Ergebnis am 11.12.2026: Der genaue Abgleich steht in
+  `pruefungen/abgleich-lean-german-law/`, die Klassen V06, T04 und T05 sind
+  gebaut, und Neon hat sieben Pakete gelesen (`pruefungen/gegenlesen/`).
+  Gemeinsame Funde und „Norm weggefallen“ tragen. Bei „Norm fehlt“ und
+  „Absatz fehlt“, die nur wir melden, blieb nach zwei Runden Musterkorrektur
+  rund ein Drittel Fehlauflösung; deshalb sind diese Alleinfunde vollständig
+  gelesen, und die Stufe im Befund folgt dem Urteil (`gelesen`, `verworfen`,
+  gefiltert als gewollt historisch). Lehre: Nach einer Korrektur nur an
+  frischen Fällen nachlesen, und wenn der Fehleranteil nicht sinkt, den Rest
+  lesen statt weiter Muster zu jagen.
+  Preis der Vorsicht: 15 als echt gelesene Funde sind aus dem Bestand
+  gefallen (Verweise aus Anlagen, die wir nicht prüfen; `bgsg/53` jetzt
+  mehrdeutig; `amg-1976/97` und `fmstbg/2` als bloße Absatzverweise).
+  Unentdeckbar ohne Fassungsgeschichte: `mschnausbv-2004/3` (BBiG 1969) und
+  inhaltliche Verschiebungen innerhalb eines Gesetzes (`ausbberaufhv-4`,
+  § 104 BBiG).
 - github.com/KhalilouKarl/normvm (Code EUPL 1.2, Daten CC BY 4.0, seit
   10.12.): Lean 4 und Rust für Rechenregeln in 32 Gesetzen (Steuer,
   Kindergeld, Insolvenz), Suche nach Sprungstellen an Betragsgrenzen. Das
@@ -426,5 +443,10 @@ in `marke/`; beides ist ignoriert.
   Mitmachen schon vor Name, Domain und Impressum gebaut wird.
 - Anbieterangabe und Impressum, sobald die Seite öffentlich auffindbar wird.
 - Ob ein Mensch mit juristischem Blick die Spitzenbeispiele gegenliest.
+- Ob Berlin-Klauseln (649) und Verweise in erledigten Gesetzen (786), die
+  das Nachbarprojekt lean-german-law meldet und wir aussortieren, als eigene
+  Klasse sichtbar werden.
+- Ob namenlose Zitate eines anderen Gesetzes (FamFG § 152 Abs. 4 zitiert das
+  BGB ohne Namen) eine eigene Klasse werden.
 - Sachsen-Anhalt: Kann die dortige Initiative einen amtlichen Datenabzug des
   Landesrechts besorgen? Das wäre sauberer als jeder Abruf vom Portal.
