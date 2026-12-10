@@ -101,14 +101,21 @@ Zwei weitere Nachbarn, gelesen am 10.12.2026:
   Lean-Kern bewiesen, Trefferquote je Liste an gelesenen Stichproben mit
   Intervall. Dazu Strukturprüfung (Inhaltsübersicht gegen Text, Zählung),
   Ermächtigungsgrundlagen der Verordnungen nach Art. 80 GG, Legaldefinitionen
-  und ein Abgleich mit NeuRIS. Abgleich der Listen über Quelle und Ziel
-  (untere Grenze, die Kennungen passen nicht überall): Von ihren 2.082
-  Verweisen auf weggefallene Normen kennen wir 941, davon 357 offen und 584
-  ausgefiltert; 1.141 haben nur sie, 298 nur wir. Bei fehlenden Zielnormen
-  kennen wir 118 ihrer 425, wir führen 449, die sie nicht haben. Folgerung:
-  ihre Listen als zweite Lesung für V01 und V02 nehmen und die drei Klassen
-  prüfen, die uns fehlen (Art. 80, Inhaltsübersicht, nicht ausführbare
-  Änderungsbefehle).
+  und ein Abgleich mit NeuRIS. Abgleich der Listen über Quelle und Ziel,
+  nach Ebenen getrennt (untere Grenze, die Kennungen passen nicht überall):
+
+  | Klasse | ihre Liste | auch bei uns offen | bei uns ausgefiltert | nur sie | nur wir |
+  | --- | --- | --- | --- | --- | --- |
+  | Verweis auf weggefallene Norm | 2.082 | 243 | 435 | 1.404 | 80 |
+  | Zielnorm fehlt | 425 | 44 | 40 | 341 | 127 |
+  | Zielabsatz fehlt | 974 | 120 | 33 | 821 | 267 |
+  | Zielabsatz weggefallen | führen sie nicht | | | | 353 |
+
+  Folgerung: ihre Listen als zweite Lesung für V01 und V02 nehmen, klären,
+  warum uns so viele ihrer Funde fehlen, und die drei Klassen prüfen, die wir
+  nicht haben (Art. 80, Inhaltsübersicht, nicht ausführbare Änderungsbefehle).
+  Strittige Gruppen liest Gemini 4 Neon blind gegen
+  (`pruefungen/gegenlesen/2026-12-10-verweise/`).
 - github.com/KhalilouKarl/normvm (Code EUPL 1.2, Daten CC BY 4.0, seit
   10.12.): Lean 4 und Rust für Rechenregeln in 32 Gesetzen (Steuer,
   Kindergeld, Insolvenz), Suche nach Sprungstellen an Betragsgrenzen. Das
