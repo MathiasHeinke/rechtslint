@@ -366,9 +366,12 @@ und Datum nach `befunde/zurueckgezogen.jsonl` und bleibt dort sichtbar.
 | V03 | Verweis auf aufgehobenes Gesetz | B |
 | V04 | Verweis auf aufgehobenes EU-Recht | B |
 | V05 | Verweis trifft Neufassung gleichen Namens mit anderem Inhalt | A |
+| V06 | Verordnung nennt eine Ermächtigungsgrundlage, die heute fehlt oder weggefallen ist (loses Ende, keine Unwirksamkeit) | A |
 | T01 | unmögliches Datum | A |
 | T02 | doppeltes Wort, Tippfehler | A |
 | T03 | doppelte oder lückenhafte Zählung | A |
+| T04 | Inhaltsübersicht passt nicht zum Gesetz | A |
+| T05 | amtlicher Vermerk: Änderungsbefehl nicht ausführbar oder Konsolidierung nicht abgeschlossen | A |
 | A01 | abgelaufene Frist, erledigte Übergangsvorschrift | B |
 | A02 | alte Währung | B |
 | A03 | alte Behörde, alter Staat | B |
@@ -398,7 +401,7 @@ wechselt keinen Zweig und pusht nicht.
 
 | Ordner | Besitzer |
 | --- | --- |
-| `rechtslint/` (Python-Paket), `daten/`, `md/`, `befunde/V01 V02 V05 T*` | A |
+| `rechtslint/` (Python-Paket), `daten/`, `md/`, `befunde/V01 V02 V05 V06 T*`, `pruefungen/abgleich-lean-german-law/` | A |
 | `pruefungen/altlasten/`, `befunde/V03 V04 A*` | B |
 | `pruefungen/graph/`, `pruefungen/auslegung/`, `fallstudien/`, `befunde/K* O*` | C |
 | `pruefungen/groessen/`, `befunde/Q*` | E |
