@@ -1,28 +1,29 @@
 {
  "code": "V02",
- "vor_filter": 1285,
- "nach_filter": 418,
+ "vor_filter": 1272,
+ "nach_filter": 380,
  "gefiltert_nach_grund": {
   "eingangsformel": 187,
-  "uebergangsvorschrift": 194,
-  "fassung": 270,
+  "fassung": 317,
+  "uebergangsvorschrift": 161,
   "abgeloeste-jahresfassung": 47,
-  "erledigtes-gesetz": 113,
+  "erledigtes-gesetz": 110,
+  "gewollt-historisch-gelesen": 15,
   "berlin-klausel": 9,
-  "aenderung": 2,
+  "aenderung": 1,
   "zitat": 4,
   "tarifvertrag": 41
  },
  "kandidaten_in_uebergangsvorschriften": 0,
  "kandidaten_an_bereichsgrenzen": 0,
  "stufen": {
-  "kandidat": 390,
-  "verworfen": 5,
-  "gelesen": 23
+  "kandidat": 269,
+  "verworfen": 29,
+  "gelesen": 82
  },
  "ebenen": {
-  "norm": 122,
-  "absatz": 285,
-  "absatz-intern": 11
+  "norm": 115,
+  "absatz": 257,
+  "absatz-intern": 8
  }
 }

@@ -138,6 +138,8 @@ FAELLE = [
      [('?', 'unaufgeloest')]),
     # Neufassung ohne Absatzzählung: „§ 29 Abs. 1 BBiG“ einer Verordnung von 1996 meint das alte Gesetz (V05)
     ('bund/physlabausbv', 'Abweichend von § 29 Abs. 1 des Berufsbildungsgesetzes', [('bund/bbig-2005/29', 'fehlt')]),
+    # „1,25 v. H.“ ist eine Menge, kein Absatz 25 (PKDBSA § 16)
+    ('bund/pkdbsa', 'vorbehaltlich eines Rentenabschlags nach § 16 Abs. 1a, 1,25 v. H. des Ruhegehalts', [('bund/pkdbsa/16', 'ok')]),
     # nachgestelltes Buch ohne Artikel (SGB VI § 174)
     ('bund/sgb-6', 'gelten die Vorschriften über den Gesamtsozialversicherungsbeitrag (§§ 28d bis 28n und 28r Viertes Buch).',
      [('bund/sgb-4/28d', 'ok'), ('bund/sgb-4/28n', 'ok'), ('bund/sgb-4/28r', 'ok')]),
@@ -159,6 +161,8 @@ FAELLE = [
 ]
 
 HISTORISCH = [
+    # die datierte Fassung steht im selben Satz, nicht direkt hinter der Kette
+    ('bund/bgbeg', 'Für § 578 Absatz 1 gilt das Bürgerliche Gesetzbuch in der bis zum 31. Dezember 2024 geltenden Fassung.', True),
     ('bund/beeg', 'sind § 8 Absatz 1 und § 9 des Bundeserziehungsgeldgesetzes in der bis zum 31. Dezember 2006 geltenden Fassung weiter anzuwenden.', True),
     ('bund/bgbeg', '§ 578 Absatz 1 des Bürgerlichen Gesetzbuchs in der bis einschließlich 31. Dezember 2024 geltenden Fassung', True),
     ('bund/bgbeg', '§ 1092 Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs in der seit dem 17. Oktober 2024 geltenden Fassung ist anzuwenden', False),

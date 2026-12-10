@@ -3,25 +3,26 @@
   "unser_code": "V01",
   "ihre_zeilen": 2521,
   "schluessel": {
-   "gemeinsam": 465,
-   "nur_sie": 1744,
-   "nur_wir": 225
+   "gemeinsam": 442,
+   "nur_sie": 1767,
+   "nur_wir": 207
   },
   "zeilen": {
-   "gemeinsam": 521,
-   "nur_sie": 2000,
-   "nur_wir": 234
+   "gemeinsam": 496,
+   "nur_sie": 2025,
+   "nur_wir": 216
   },
   "gruende_nur_sie": {
-   "unser-filter: erledigtes-gesetz": 762,
+   "unser-filter: erledigtes-gesetz": 759,
    "unser-filter: berlin-klausel": 647,
-   "unser-filter: uebergangsvorschrift": 280,
+   "unser-filter: uebergangsvorschrift": 269,
    "unser-filter: abgeloeste-jahresfassung": 65,
    "unser-parser: unpruefbar": 53,
+   "unser-filter: fassung": 49,
    "unser-parser: anlagen pruefen wir nicht": 42,
-   "unser-filter: fassung": 29,
    "lueckenhafter-bestand": 28,
-   "andere-klasse-bei-uns": 21,
+   "andere-klasse-bei-uns": 20,
+   "unser-filter: gewollt-historisch-gelesen": 20,
    "unser-parser-sieht-verweis-nicht": 17,
    "unser-parser: anderes ziel": 11,
    "unser-filter: eingangsformel": 11,
@@ -34,9 +35,9 @@
    "kennung-nicht-zuordenbar": 1
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 195,
+   "nicht-in-ihren-listen": 179,
    "blosser-absatzverweis": 24,
-   "datierte-fassung-im-zitat": 15
+   "datierte-fassung-im-zitat": 13
   },
   "ihr_urteil_nur_sie": {
    "real": 32,
@@ -47,34 +48,35 @@
   "unser_code": "V02 Ebene norm",
   "ihre_zeilen": 495,
   "schluessel": {
-   "gemeinsam": 82,
-   "nur_sie": 343,
-   "nur_wir": 32
+   "gemeinsam": 81,
+   "nur_sie": 344,
+   "nur_wir": 26
   },
   "zeilen": {
-   "nur_sie": 394,
-   "gemeinsam": 101,
-   "nur_wir": 32
+   "nur_sie": 395,
+   "gemeinsam": 100,
+   "nur_wir": 26
   },
   "gruende_nur_sie": {
    "andere-klasse-bei-uns": 84,
-   "unser-filter: uebergangsvorschrift": 58,
-   "unser-filter: erledigtes-gesetz": 56,
    "lueckenhafter-bestand": 55,
+   "unser-filter: erledigtes-gesetz": 53,
+   "unser-filter: uebergangsvorschrift": 52,
    "unser-parser: anlagen pruefen wir nicht": 31,
    "unser-parser: unpruefbar": 27,
    "unser-filter: berlin-klausel": 24,
+   "unser-filter: fassung": 19,
    "unser-parser: anderes regelwerk oder nicht zuordenbar": 12,
    "unser-filter: tarifvertrag": 11,
-   "unser-filter: fassung": 10,
    "unser-parser-sieht-verweis-nicht": 9,
    "unser-filter: eingangsformel": 7,
    "unser-filter: abgeloeste-jahresfassung": 6,
-   "unser-parser: anderes ziel": 4
+   "unser-parser: anderes ziel": 4,
+   "unser-filter: gewollt-historisch-gelesen": 1
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 29,
-   "datierte-fassung-im-zitat": 3
+   "nicht-in-ihren-listen": 25,
+   "datierte-fassung-im-zitat": 1
   },
   "ihr_urteil_nur_sie": {
    "real": 36,
@@ -85,31 +87,32 @@
   "unser_code": "V02 Ebene absatz",
   "ihre_zeilen": 1407,
   "schluessel": {
-   "gemeinsam": 223,
-   "nur_sie": 828,
-   "nur_wir": 84
+   "gemeinsam": 215,
+   "nur_sie": 836,
+   "nur_wir": 58
   },
   "zeilen": {
-   "nur_sie": 1146,
-   "gemeinsam": 261,
-   "nur_wir": 84
+   "nur_sie": 1155,
+   "gemeinsam": 252,
+   "nur_wir": 58
   },
   "gruende_nur_sie": {
    "nummer-oder-buchstabe": 500,
-   "absatz-1-einer-norm-ohne-zaehlung": 155,
-   "andere-klasse-bei-uns": 137,
+   "absatz-1-einer-norm-ohne-zaehlung": 156,
+   "andere-klasse-bei-uns": 135,
    "unser-filter: abgeloeste-jahresfassung": 76,
    "unser-filter: erledigtes-gesetz": 72,
-   "unser-filter: uebergangsvorschrift": 57,
+   "unser-filter: uebergangsvorschrift": 55,
    "absatz-steht-im-zieltext": 50,
    "unser-parser: unpruefbar": 22,
    "unser-filter: tarifvertrag": 18,
    "unser-parser-sieht-verweis-nicht": 15,
    "unser-parser: anderes ziel": 14,
+   "unser-filter: fassung": 13,
    "gleicher-verweis-anderer-absatz": 12,
-   "unser-filter: fassung": 4,
    "unser-parser: anderes regelwerk oder nicht zuordenbar": 3,
    "unser-filter: eingangsformel": 3,
+   "unser-filter: gewollt-historisch-gelesen": 3,
    "kennung-nicht-zuordenbar": 2,
    "unser-filter: aenderung": 2,
    "unser-parser: liest diesen absatz nicht aus der kette": 2,
@@ -117,9 +120,8 @@
    "unser-parser: historisch": 1
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 72,
-   "blosser-absatzverweis": 9,
-   "datierte-fassung-im-zitat": 3
+   "nicht-in-ihren-listen": 52,
+   "blosser-absatzverweis": 6
   },
   "ihr_urteil_nur_sie": {
    "real": 43,

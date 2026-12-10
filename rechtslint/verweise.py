@@ -126,6 +126,12 @@ FREMDES_WERK = (r'\b(?:Anh[aä]ng\w*|Anlage)\s+[IVXLC\d]|\bRegel\s+[A-Z\d]|Unter
                 r'\bder Bestimmungen(?!\s+(?:des|der|dieses|dieser|nach|über|in|im|zu))|\bADR\b|\bRID\b')
 FREMDES_WERK_RE = re.compile(FREMDES_WERK)
 FREMDE_STELLE = re.compile(r'§\s*\d|\bArt(?:ikel[sn]?|\.)?\s*\d|' + FREMDES_WERK)
+# „Gemäß § 33 WindSeeG in der bis zum 31. Dezember 2022 geltenden Fassung …“: ein Satz, der eine datierte Fassung nennt
+DATIERT = re.compile(r'\bin der (?:bis|vor|am|zum|ab)\b[^;§\n]{0,120}?(?:geltenden|gültigen|anzuwendenden|maßgebenden|maßgeblichen|'
+                     r'bestehenden|gegoltenen|anwendbaren) Fassung|\bin der Fassung der Bekanntmachung vom\s+\d', re.I)
+# „1,25 v. H.“, „15 000 Euro“, „7 Cent“: eine Menge, kein Absatz
+MENGE_NACH = r'(?:,\d+)?\s*(?:(?:Prozent|vom Hundert|v\.\s?H\.|Euro|Cent)(?![\wäöü])|%)|\s\d{3}(?!\d)'
+MENGE = re.compile(MENGE_NACH)
 UEBERSICHT = re.compile(r'^(?:inhaltsuebersicht|inhaltsverzeichnis)')
 KEIN_INTERN = re.compile(r'^(?:inhaltsuebersicht|inhaltsverzeichnis|anlage|anhang|muster|tabelle|verzeichnis|schlussformel|schlussformel)')
 # Satzende ohne Zeilenwechsel: eine Aufzählung „1. … 2. …“ gehört zum Satz ihres Einleitungssatzes
@@ -194,6 +200,13 @@ def lies_kette(text, start):
                     ende = a + (vor.start() if vor else z.start())
                     vz = text[a:ende]
                     break
+        # „§ 16 Abs. 1a, 1,25 v. H.“, „Absatz 6 oder 7, 60 v. H.“: eine Menge beendet die Absatzliste
+        for z in list(re.finditer(r'\d+[a-z]?', vz))[1:]:
+            if MENGE.match(text, a + z.end()):
+                vor = re.search(r'\s*(?:,|und|oder|sowie)\s*$', vz[:z.start()])
+                ende = a + (vor.start() if vor else z.start())
+                vz = text[a:ende]
+                break
         # „Artikel 134 Abs. 4 und 135 Abs. 5“: eine Zahl, der selbst ein Absatz folgt, ist das nächste Glied
         for z in list(re.finditer(r'\d+[a-z]?', vz))[1:]:
             if re.match(r'\s*(?:Abs\.|Absatz|Absätze)', text[a + z.end():]):
@@ -206,7 +219,7 @@ def lies_kette(text, start):
     artikel = None   # „Artikel 248 §§ 8 und 15“: Paragrafen innerhalb eines Artikels
     while True:
         n = NUM.match(text, pos)
-        if not n:
+        if not n or MENGE.match(text, n.end()):   # „§ 16 Abs. 1a, 1,25 v. H.“: die Kette endet vor der Menge
             break
         nr = f'{int(n.group(1))}{n.group(2) or ""}'
         if artikel and kind == 'par':
@@ -502,7 +515,10 @@ class Leser:
             grund = None
             if in_anfuehrung(text, m.start()):
                 grund = 'zitat'
-            elif FASSUNG_ALT.match(nach2) or VORHER_ALT.search(text[max(0, m.start() - 90):m.start()]):
+            elif FASSUNG_ALT.match(nach2) or VORHER_ALT.search(text[max(0, m.start() - 90):m.start()]) or (
+                    # ein eigenes Vollzitat mit Datum prüft V05, eine Eingangsformel V06
+                    not datum and not norm_slug.startswith(('eingangsformel', 'praeambel')) and not ERMAECHTIGUNG.match(text)
+                    and self._satz_datiert(text, m.start())):
                 grund = 'fassung'
             else:
                 if aend is None:
@@ -726,6 +742,13 @@ class Leser:
                 out = r[0]
         return out
 
+    def _satz_datiert(self, text, pos):
+        """Nennt der Satz (in derselben Zeile) eine datierte Fassung? Fundstellen in Klammern enden keinen Satz."""
+        ok = re.sub(r'\([^()]*\)', lambda k: ' ' * len(k.group()), text)
+        a = max([text.rfind('\n', 0, pos)] + [s.end() - 1 for s in SATZ.finditer(ok, 0, pos)])
+        e = min([len(text)] + [i for i in (text.find('\n', pos),) if i >= 0] + [s.start() for s in [SATZ.search(ok, pos)] if s])
+        return bool(DATIERT.search(text, a + 1, e))
+
     def _satz_aendert(self, text, pos):
         a = max(text.rfind('\n', 0, pos), text.rfind('. ', 0, pos))
         b = text.find('\n', pos)
@@ -733,8 +756,8 @@ class Leser:
         return bool(AENDERUNG.search(text[a + 1:b]))
 
     # ---- „Absatz 3“ ohne Paragraf: zeigt in die eigene Norm
-    ABS_BLANK = re.compile(r'(?<![\w.§])(?:Absatz|Absätze|Absätzen|Absatzes|Abs\.)\s*(\d+[a-z]?)(?![\w.])(?!\s*(?:Prozent|%|vom Hundert|Euro))'
-                           r'((?:\s*(?:,|und|oder|bis|sowie)\s*(?:(?:Absatz|Abs\.)\s*)?\d+[a-z]?(?![\w.])(?!\s*(?:Prozent|%|vom Hundert|Euro)))*)')
+    ABS_BLANK = re.compile(r'(?<![\w.§])(?:Absatz|Absätze|Absätzen|Absatzes|Abs\.)\s*(\d+[a-z]?)(?![\w.])(?!' + MENGE_NACH + ')'
+                           r'((?:\s*(?:,|und|oder|bis|sowie)\s*(?:(?:Absatz|Abs\.)\s*)?\d+[a-z]?(?![\w.])(?!' + MENGE_NACH + '))*)')
     ABS_FREMD = re.compile(r'\s*(?:(?:Satz|Sätze|S\.|Nr\.|Nummer|Buchstabe)\s*\d*[a-z]?\s*)*(?:des|der|dieses|dieser|von|im|in|zu|zum|zur|nach|einer?|eines|gemäß)\b(?!\s+(?:Fall|Fällen|Satz|Sätze|Nummer|Nummern|Halbsatz|Buchstabe|Vorschrift|Regelung|Absatz))')
 
     def absatz_bezuege(self, N, A, text, belegt):

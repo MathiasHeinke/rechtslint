@@ -1,9 +1,9 @@
 seite	grund	quelle	ziel	ziel_absatz	text	ihr_law	ihr_site	ihr_ziel	ihr_urteil	unser_befund
-gemeinsam			bund/bsig-2025/66		§ 66 | § 66	bsig_2025		bsig_2025 para 66	real (drafting error; verify2 S141)	T03-000010
-gemeinsam			bund/btgo-2025/anlage-5		Anlage 5 | Anlage 5	btgo_2025		btgo_2025 anlage 5	artefact (one Anlage printed as two GII norms (two parts of the same Anlage); verify2 S142)	T03-000011
-gemeinsam			bund/euausk-bkg/11		§ 11 | § 11	euausk_bkg		euausk_bkg para 11	real (drafting error; verify2 S143)	T03-000016
-gemeinsam			bund/lmhfortbpr-fv/26		§ 26 | § 26	lmhfortbpr_fv		lmhfortbpr_fv para 26	real (drafting error; verify2 S145)	T03-000028
-gemeinsam			bund/r-ckabzinsv/8		§ 8 | § 8	r_ckabzinsv		r_ckabzinsv para 8	real (drafting error; verify2 S146)	T03-000040
-gemeinsam			bund/uerv/52		§ 52 | § 52	uerv		uerv para 52	real (drafting error; verify2 S147)	T03-000046
+gemeinsam			bund/bsig-2025/66		§ 66 | § 66	bsig_2025		bsig_2025 para 66	real (drafting error; verify2 S141)	T03-000009
+gemeinsam			bund/btgo-2025/anlage-5		Anlage 5 | Anlage 5	btgo_2025		btgo_2025 anlage 5	artefact (one Anlage printed as two GII norms (two parts of the same Anlage); verify2 S142)	T03-000010
+gemeinsam			bund/euausk-bkg/11		§ 11 | § 11	euausk_bkg		euausk_bkg para 11	real (drafting error; verify2 S143)	T03-000015
+gemeinsam			bund/lmhfortbpr-fv/26		§ 26 | § 26	lmhfortbpr_fv		lmhfortbpr_fv para 26	real (drafting error; verify2 S145)	T03-000027
+gemeinsam			bund/r-ckabzinsv/8		§ 8 | § 8	r_ckabzinsv		r_ckabzinsv para 8	real (drafting error; verify2 S146)	T03-000039
+gemeinsam			bund/uerv/52		§ 52 | § 52	uerv		uerv para 52	real (drafting error; verify2 S147)	T03-000045
 nur_sie	eine-fundstelle-nicht-geltend (wir zaehlen nur geltende Doppelungen): geltend		bund/kredwg/48a		(XXXX) §§ 48a bis 48s | § 48a	kredwg		kredwg para 48a	real (GII consolidation error; verify2 S144)	
 nur_sie	eine-fundstelle-nicht-geltend (wir zaehlen nur geltende Doppelungen): weggefallen,geltend		bund/zhg/12		§ 12 | § 12	zhg		zhg para 12	real (GII consolidation error; verify2 S148)	

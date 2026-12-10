@@ -395,6 +395,8 @@ def schreibe_befunde(gesetze, codes=('V01', 'V02', 'V05', 'V06', 'T01', 'T02', '
                 b['stufe'] = 'gelesen' if u['urteil'] == 'echt' else 'verworfen'
                 b['notiz'] = (u.get('notiz') or b['notiz']).strip()
                 b['urteil'] = u['urteil']
+                if u['urteil'] == 'gewollt historisch' and not grund:
+                    grund = 'gewollt-historisch-gelesen'   # gelesen: der Verweis meint bewusst altes Recht
             if ihre and ist_zweitfund(b, ihre):
                 b['zweitfund'] = 'lean-german-law'
             if b['ort'] in FINDER:
