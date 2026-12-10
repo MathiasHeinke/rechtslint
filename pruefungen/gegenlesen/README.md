@@ -211,3 +211,27 @@ Lesart:
   vollständig; die Stufe im Befund folgt seinem Urteil.
 - „Norm weggefallen“ trägt weiter (11 von 12).
 
+## 2026-12-11, sechstes Paket: der ungelesene Rest
+
+Alle Funde „Norm fehlt“ und „Absatz fehlt“, die nach den Korrekturen nur wir
+melden und die noch in keinem Lauf vorkamen
+(`verweispaket.py bauen-aus-abgleich <ordner> rest`): 48 Fälle und 8
+Vergleichsfälle, derselbe Leser. Damit hat jeder dieser Alleinfunde ein
+fremdes Urteil.
+
+| Gruppe (alle „nur wir“) | Fälle | toter Verweis | gewollt historisch | in Ordnung | kein solcher Verweis | unklar |
+| --- | --- | --- | --- | --- | --- | --- |
+| Norm fehlt | 5 | 1 | 2 | 0 | 2 | 0 |
+| Absatz fehlt | 43 | 17 | 16 | 0 | 10 | 0 |
+| Vergleichsfälle | 8 | 1 | 0 | 7 | 0 | 0 |
+
+Lesart:
+- Ein Viertel ist weiter Fehlauflösung (12 von 48), ein gutes Drittel ein
+  toter Verweis, ein gutes Drittel gewollt historisch (Verweise auf einen
+  früheren Stand, den das Gesetz selbst benennt).
+- Die Stufe im Befund folgt dem Urteil: toter Verweis wird `gelesen`,
+  Fehlauflösung `verworfen`, gewollt historisch wandert zu den gefilterten
+  Funden. `bestaetigt` ist nichts davon; es bleibt eine fremde Lesung.
+- Die acht Vergleichsfälle sind in allen Läufen dieselben (kleinster SHA-1);
+  der eine mit Mangel ist jedes Mal `bund/mschnausbv-2004/3`.
+

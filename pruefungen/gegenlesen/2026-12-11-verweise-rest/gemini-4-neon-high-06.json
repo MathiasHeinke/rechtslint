@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 41,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "Der Verweis steht wörtlich in § 7 Absatz 1 der Erneuerbare-Energien-Verordnung. § 79 Absatz 4 EEG 2014 existiert heute und regelt genau das vom Umweltbundesamt betriebene Herkunftsnachweisregister."
+  },
+  {
+    "fall": 42,
+    "urteil": "toter_verweis",
+    "stelle": "Den in § 79 Absatz 1 Nummer 3 und Absatz 4 bezeichneten Beteiligten",
+    "begruendung": "§ 84 Absatz 3 EnWG verweist wörtlich auch auf § 79 Absatz 4 EnWG. § 79 EnWG enthält heute jedoch nur die Absätze 1 bis 3 und keinen Absatz 4, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 43,
+    "urteil": "toter_verweis",
+    "stelle": "zu den Kosten nach § 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7",
+    "begruendung": "In § 11 Absatz 2 Nummer 6 ARegV steht dieser Verweis ohne Nennung eines anderen Gesetzes, da sich „des Windenergie-auf-See-Gesetzes“ grammatisch nur auf „§ 5“ beim Flächenentwicklungsplan bezieht. Dem Wortlaut nach zeigt der Verweis daher auf die ARegV selbst, in der es keinen § 17a gibt."
+  },
+  {
+    "fall": 44,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach § 23 Abs. 2 in Verbindung mit Anlage I der Straßenverkehrs-Zulassungs-Ordnung",
+    "begruendung": "Der Verweis in § 12 Absatz 2 RebPflV bezieht sich erkennbar auf § 23 Absatz 2 der Straßenverkehrs-Zulassungs-Ordnung und nicht auf § 23 der Rebenpflanzgutverordnung."
+  },
+  {
+    "fall": 45,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "der Ehegattenzuschlag nach § 33a",
+    "begruendung": "Der Verweis auf § 33a in § 144 Absatz 1 Satz 2 Nummer 7 und Absatz 3 Nummer 1 SGB XIV meint nicht das SGB XIV, sondern ausdrücklich das Bundesversorgungsgesetz in der am beziehungsweise bis zum 31. Dezember 2023 geltenden Fassung."
+  },
+  {
+    "fall": 46,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 142 Absatz 2 ersetzt werden",
+    "begruendung": "§ 81 Absatz 1 Nummer 3 SAG verweist wörtlich auf § 142 Absatz 2 SAG. § 142 SAG besitzt heute jedoch keine nummerierten Absätze und insbesondere keinen Absatz 2, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 47,
+    "urteil": "toter_verweis",
+    "stelle": "und die Gebühr nach § 7 Absatz 2 einbezogen sind",
+    "begruendung": "§ 9 DaTraGebV verweist wörtlich auf § 7 Absatz 2 DaTraGebV. § 7 DaTraGebV ist heute jedoch nicht in nummerierte Absätze gegliedert und hat keinen Absatz 2, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 48,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 52 Abs. 2 bis 5",
+    "begruendung": "§ 57 Absatz 1 Nummer 1 WeinG 1994 ordnet als Übergangsregelung ausdrücklich die Weiteranwendung der genannten Vorschriften des Weingesetzes in der Fassung der Bekanntmachung vom 27. August 1982 in der bis zum 15. Juli 1994 geltenden Fassung an. Gemeint ist erkennbar altes Recht und nicht § 52 des heutigen Weingesetzes."
+  }
+]

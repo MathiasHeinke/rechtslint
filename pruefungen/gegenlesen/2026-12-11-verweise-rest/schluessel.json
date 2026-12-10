@@ -1,0 +1,722 @@
+[
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 7 Abs. 13",
+  "schluessel": [
+   "natphharzv",
+   "6",
+   "natphharzv",
+   "7"
+  ],
+  "ziel_absatz": "13",
+  "fall": 1
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 6 Absatz 4 Satz 2",
+  "schluessel": [
+   "tpg-organv",
+   "11",
+   "tpg-organv",
+   "6"
+  ],
+  "ziel_absatz": "4",
+  "fall": 2
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "32"
+  ],
+  "ziel_absatz": "2",
+  "fall": 3
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "14"
+  ],
+  "ziel_absatz": "2",
+  "fall": 4
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 5
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 6
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 28b Absatz 1 und 5, § 28f Absatz 1, § 28o Absatz 1 und 2, § 28p Absatz 1 und 5, der §§ 28q, 29, 30 Absatz 2 und 3, 35h Absatz 2, 4 und 7, der §§ 41c, 57 Absatz 2 Satz 2 und 4 sowie der §§ 57b, 65, 110 Absatz 2 und 4",
+  "schluessel": [
+   "enwg-2005",
+   "91",
+   "enwg-2005",
+   "35h"
+  ],
+  "ziel_absatz": "4",
+  "fall": 7
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 7 Abs. 6 des Designgesetzes",
+  "schluessel": [
+   "dpmav-2004",
+   "22",
+   "geschmmg-2004",
+   "7"
+  ],
+  "ziel_absatz": "6",
+  "fall": 8
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 1 Abs. 2 des Berufsbildungsgesetzes",
+  "ziel_absatz": "2",
+  "schluessel": [
+   "mschnausbv-2004",
+   "3",
+   "bbig-2005",
+   "1"
+  ],
+  "fall": 9
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 28 Absatz 1 und den Absätzen 2 bis 4",
+  "schluessel": [
+   "ifsg",
+   "28b",
+   "ifsg",
+   "28"
+  ],
+  "ziel_absatz": "4",
+  "fall": 10
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§§ 175 und 175a Nummer 3 und 4 des Strafgesetzbuches",
+  "schluessel": [
+   "strrehahomg",
+   "1",
+   "stgb",
+   "175a"
+  ],
+  "ziel_absatz": null,
+  "fall": 11
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 41 Abs. 4 und § 62a Satz 1 in Verbindung mit Satz 2 Nr. 4",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "41"
+  ],
+  "ziel_absatz": "4",
+  "fall": 12
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§ 7 Abs. 4 des Arzneimittelgesetzes",
+  "schluessel": [
+   "einigvtrvbg",
+   "art-5",
+   "amg-1976",
+   "7"
+  ],
+  "ziel_absatz": "4",
+  "fall": 13
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 1 in Verbindung mit Abschnitt 5",
+  "schluessel": [
+   "ptag",
+   "56",
+   "ptag",
+   "1"
+  ],
+  "ziel_absatz": "5",
+  "fall": 14
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 52l Absatz 4",
+  "schluessel": [
+   "patanwo",
+   "52h",
+   "patanwo",
+   "52l"
+  ],
+  "ziel_absatz": "4",
+  "fall": 15
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 57 Absatz 3 WindSeeG",
+  "schluessel": [
+   "bmvi-ws-bgebv",
+   "anlage",
+   "windseeg",
+   "57"
+  ],
+  "ziel_absatz": "3",
+  "fall": 16
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "30"
+  ],
+  "ziel_absatz": "3",
+  "fall": 17
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 21 Absatz 8",
+  "schluessel": [
+   "tabstv-2010",
+   "28",
+   "tabstv-2010",
+   "21"
+  ],
+  "ziel_absatz": "8",
+  "fall": 18
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 84 Absatz 9",
+  "schluessel": [
+   "sgb-11",
+   "113c",
+   "sgb-11",
+   "84"
+  ],
+  "ziel_absatz": "9",
+  "fall": 19
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "15"
+  ],
+  "ziel_absatz": "3",
+  "fall": 20
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 2 Abs. 2a",
+  "schluessel": [
+   "preisg",
+   "3",
+   "preisg",
+   "2"
+  ],
+  "ziel_absatz": "2a",
+  "fall": 21
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 12 Absatz 2",
+  "schluessel": [
+   "bseeschg",
+   "7",
+   "bseeschg",
+   "12"
+  ],
+  "ziel_absatz": "2",
+  "fall": 22
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 12 Absatz 2 Satz 1",
+  "schluessel": [
+   "tier-lmhv",
+   "24",
+   "tier-lmhv",
+   "12"
+  ],
+  "ziel_absatz": "2",
+  "fall": 23
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 4 Abs. 3",
+  "schluessel": [
+   "ausglleistg",
+   "6",
+   "ausglleistg",
+   "4"
+  ],
+  "ziel_absatz": "3",
+  "fall": 24
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 2 Abs. 2",
+  "schluessel": [
+   "eigzulg",
+   "19",
+   "eigzulg",
+   "2"
+  ],
+  "ziel_absatz": "2",
+  "fall": 25
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 3, 44 Absatz 2 und 3, § 46 Absatz 1, 2 und 4, § 48 Absatz 1 und 2, § 48a Absatz 2 Nummer 1, Absatz 3 und 4, § 50 Absatz 1 und 2 sowie § 51",
+  "schluessel": [
+   "pflbg",
+   "48b",
+   "pflbg",
+   "46"
+  ],
+  "ziel_absatz": "4",
+  "fall": 26
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 253 Absatz 6 Satz 2 und 268 Absatz 8",
+  "schluessel": [
+   "hgb",
+   "172",
+   "hgb",
+   "253"
+  ],
+  "ziel_absatz": "8",
+  "fall": 27
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 5 Absatz 4",
+  "schluessel": [
+   "spfv",
+   "3",
+   "spfv",
+   "5"
+  ],
+  "ziel_absatz": "4",
+  "fall": 28
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "20"
+  ],
+  "ziel_absatz": "7",
+  "fall": 29
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 2 Absatz 1 Satz 2, Absatz 2 und 3, die §§ 3 und 4 Absatz 1 Nummer 1, Absatz 2, 4 bis 6, 8 bis 10, die §§ 6 bis 8, Abschnitt 4, § 31 Absatz 2 Nummer 1 bis 12, Absatz 3 und 4 und § 33 sowie die §§ 9 bis 15",
+  "schluessel": [
+   "kagb",
+   "95",
+   "kagb",
+   "8"
+  ],
+  "ziel_absatz": "4",
+  "fall": 30
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 Satz 1, auch in Verbindung mit Absatz 5",
+  "schluessel": [
+   "ewivag",
+   "13",
+   "ewivag",
+   "3"
+  ],
+  "ziel_absatz": "5",
+  "fall": 31
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§ 20b Abs. 3 des Parteiengesetzes",
+  "schluessel": [
+   "invorg",
+   "25",
+   "partg",
+   "20b"
+  ],
+  "ziel_absatz": "3",
+  "fall": 32
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "10"
+  ],
+  "ziel_absatz": "7",
+  "fall": 33
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§§ 275a und 275d",
+  "schluessel": [
+   "sgb-5",
+   "275a",
+   "sgb-5",
+   "275d"
+  ],
+  "ziel_absatz": null,
+  "fall": 34
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 4",
+  "schluessel": [
+   "svsaaranglg",
+   "20",
+   "svsaaranglg",
+   "3"
+  ],
+  "ziel_absatz": "4",
+  "fall": 35
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "3",
+  "schluessel": [
+   "ausglmechv-2015",
+   "14",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 36
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§ 56 Absatz 5 WindSeeG",
+  "schluessel": [
+   "bmvi-ws-bgebv",
+   "anlage",
+   "windseeg",
+   "56"
+  ],
+  "ziel_absatz": "5",
+  "fall": 37
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 6, 6a, 8, 9, 9a, 9b, 9e, 13, 15 und 16 sowie des Absatzes 3",
+  "schluessel": [
+   "mog",
+   "9c",
+   "mog",
+   "16"
+  ],
+  "ziel_absatz": "3",
+  "fall": 38
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 85 Absatz 9 bis 11",
+  "schluessel": [
+   "sgb-11",
+   "113c",
+   "sgb-11",
+   "85"
+  ],
+  "ziel_absatz": "9",
+  "fall": 39
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)",
+  "roh": "§ 70 Absatz 4 WindSeeG",
+  "schluessel": [
+   "bmvi-ws-bgebv",
+   "anlage",
+   "windseeg",
+   "70"
+  ],
+  "ziel_absatz": "4",
+  "fall": 40
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "4",
+  "schluessel": [
+   "ausglmechv-2015",
+   "7",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 41
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 79 Absatz 1 Nummer 3 und Absatz 4",
+  "schluessel": [
+   "enwg-2005",
+   "84",
+   "enwg-2005",
+   "79"
+  ],
+  "ziel_absatz": "4",
+  "fall": 42
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7",
+  "schluessel": [
+   "aregv",
+   "11",
+   "aregv",
+   "17a"
+  ],
+  "ziel_absatz": null,
+  "fall": 43
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 23 Abs. 2",
+  "schluessel": [
+   "rebpflv-1986",
+   "12",
+   "rebpflv-1986",
+   "23"
+  ],
+  "ziel_absatz": "2",
+  "fall": 44
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 33a",
+  "schluessel": [
+   "sgb-14",
+   "144",
+   "sgb-14",
+   "33a"
+  ],
+  "ziel_absatz": null,
+  "fall": 45
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 142 Absatz 2",
+  "schluessel": [
+   "sag",
+   "81",
+   "sag",
+   "142"
+  ],
+  "ziel_absatz": "2",
+  "fall": 46
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 7 Absatz 2",
+  "schluessel": [
+   "datragebv",
+   "9",
+   "datragebv",
+   "7"
+  ],
+  "ziel_absatz": "2",
+  "fall": 47
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "52"
+  ],
+  "ziel_absatz": "2",
+  "fall": 48
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 39 Absatz 4 Satz 6 und 39a Absatz 6 Satz 6 der Werkstätten-Mitwirkungsverordnung",
+  "schluessel": [
+   "sgb92018-160abs3ua-wmvo-39abs4s6uabek",
+   "text",
+   "wmvo",
+   "39"
+  ],
+  "ziel_absatz": "6",
+  "fall": 49
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 2 und 3 sowie der Absätze 1 bis 3",
+  "schluessel": [
+   "altschg",
+   "4",
+   "altschg",
+   "3"
+  ],
+  "ziel_absatz": "3",
+  "fall": 50
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 45 des Bundesbeamtengesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "postbatzv",
+   "2",
+   "bbg-2009",
+   "45"
+  ],
+  "fall": 51
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "Artikel 20 Absatz 4, 33, 38, 101, 103 und 104",
+  "schluessel": [
+   "gg",
+   "art-94",
+   "gg",
+   "art-20"
+  ],
+  "ziel_absatz": "33",
+  "fall": 52
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 55 Absatz 1 oder 3",
+  "schluessel": [
+   "geflpestschv",
+   "30",
+   "geflpestschv",
+   "55"
+  ],
+  "ziel_absatz": "3",
+  "fall": 53
+ },
+ {
+  "gruppe": "path-missing | nur_wir | ",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 15 Absatz 7",
+  "schluessel": [
+   "bwbbg-2026",
+   "16",
+   "bwbbg-2026",
+   "15"
+  ],
+  "ziel_absatz": "7",
+  "fall": 54
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 23 des Energiesteuergesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "ebev-2030",
+   "anlage-1",
+   "energiestg",
+   "23"
+  ],
+  "fall": 55
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 32 Absatz 1 des Kreditwesengesetzes",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "wphg",
+   "3",
+   "kredwg",
+   "32"
+  ],
+  "fall": 56
+ }
+]

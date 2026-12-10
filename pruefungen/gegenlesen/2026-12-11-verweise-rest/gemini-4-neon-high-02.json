@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "toter_verweis",
+    "stelle": "zur Ausübung einer qualifizierten beruflichen Tätigkeit im Sinne von § 1 Abs. 2 des Berufsbildungsgesetzes",
+    "begruendung": "§ 1 Abs. 2 BBiG 2005 existiert zwar als Absatz, regelt aber heute die Berufsausbildungsvorbereitung („an eine Berufsausbildung … heranzuführen“) und nicht das Ziel der Berufsausbildung („Ausübung einer qualifizierten beruflichen Tätigkeit“). Der Verweis aus der MSchnAusbV 2004 trifft die heutige Vorschrift daher nicht, ohne dass im Text eine frühere Gesetzesfassung genannt wird."
+  },
+  {
+    "fall": 10,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach § 32 in Verbindung mit § 28 Absatz 1 und den Absätzen 2 bis 4",
+    "begruendung": "Die Angabe „den Absätzen 2 bis 4“ bezieht sich erkennbar auf die Absätze 2 bis 4 des § 28b selbst und nicht auf Absätze des § 28 IfSG. Das bestätigen Satz 2 („nach den Absätzen 2 bis 4 in Verbindung mit § 28 Absatz 1“) und Absatz 6 desselben Paragrafen."
+  },
+  {
+    "fall": 11,
+    "urteil": "gewollt_historisch",
+    "stelle": "der §§ 175 und 175a Nummer 3 und 4 des Strafgesetzbuches in der Fassung, die in der Bundesrepublik Deutschland bis einschließlich 31. August 1969",
+    "begruendung": "§ 1 Absatz 1 Nummer 1 und 2 StrRehaHomG verweist ausdrücklich auf historische Fassungen des StGB (bis 31. August 1969 in der Bundesrepublik bzw. bis 30. Juni 1968 in der DDR), um darauf beruhende frühere Strafurteile aufzuheben."
+  },
+  {
+    "fall": 12,
+    "urteil": "gewollt_historisch",
+    "stelle": "mit Ausnahme der Verweisung auf § 41 Abs. 4 und § 62a Satz 1 in Verbindung mit Satz 2 Nr. 4",
+    "begruendung": "Die Übergangsvorschrift des § 57 Absatz 1 Nummer 1 ordnet ausdrücklich die Weiteranwendung bestimmter Vorschriften des Weingesetzes in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung an. Gemeint ist daher nicht § 41 des heutigen Weingesetzes 1994, sondern das frühere Gesetz."
+  },
+  {
+    "fall": 13,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 7 Abs. 4 des Arzneimittelgesetzes vom 27. November 1986 (GBl. I Nr. 37 S. 473)",
+    "begruendung": "Artikel 5 Nummer 3 nennt ausdrücklich ein früheres Gesetz mit Datum und Fundstelle, nämlich das DDR-Arzneimittelgesetz vom 27. November 1986 (GBl. I Nr. 37 S. 473) für danach zugelassene Altfälle, nicht das bundesdeutsche AMG 1976."
+  },
+  {
+    "fall": 14,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach § 1 in Verbindung mit Abschnitt 5",
+    "begruendung": "Der Text verweist auf § 1 in Verbindung mit Abschnitt 5 des Gesetzes (parallel zu „Abschnitt 6“ im selben Satz), nicht auf einen Absatz 5 des § 1. Die geprüfte Gliederungsstelle (§ 1 Absatz 5) ist im Text nicht gemeint."
+  },
+  {
+    "fall": 15,
+    "urteil": "toter_verweis",
+    "stelle": "nachdem sie nach § 52l Absatz 4 in Verbindung mit § 27 Absatz 2 von der Pflicht, eine Kanzlei zu unterhalten, befreit worden ist",
+    "begruendung": "§ 52h Absatz 4 Nummer 2 verweist ausdrücklich auf § 52l Absatz 4 PatAnwO, doch § 52l hat heute nur die Absätze 1 bis 3 (die entsprechende Anwendung des § 27 findet sich in Absatz 2). Nichts im Text erklärt diesen Verweis als historisch oder als Bezug auf ein anderes Gesetz."
+  },
+  {
+    "fall": 16,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 48 Absatz 5 Nummer 1 und 2, Absatz 3 Wind SeeG i. V. m. § 77 VwVfG § 57 Absatz 3 WindSeeG",
+    "begruendung": "Nummer 110 des Gebührenverzeichnisses bezieht sich ausdrücklich auf das „WindSeeG in der bis zum 31.12.2022 geltenden Fassung“. Der zugehörige Verweis auf § 57 Absatz 3 WindSeeG meint daher erkennbar diese frühere Fassung und nicht den heutigen § 57 WindSeeG."
+  }
+]

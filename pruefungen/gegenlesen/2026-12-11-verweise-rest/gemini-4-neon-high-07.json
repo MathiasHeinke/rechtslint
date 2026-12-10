@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 49,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Gemäß den §§ 39 Absatz 4 Satz 6 und 39a Absatz 6 Satz 6 der Werkstätten-Mitwirkungsverordnung",
+    "begruendung": "Der Verweis auf „Absatz 6“ bezieht sich im Text erkennbar auf § 39a WMVO, nicht auf § 39 WMVO. Für § 39 WMVO wird Absatz 4 zitiert, der in der Quelle vorhanden ist."
+  },
+  {
+    "fall": 50,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "neben den Voraussetzungen der §§ 2 und 3 sowie der Absätze 1 bis 3",
+    "begruendung": "Die Wendung „sowie der Absätze 1 bis 3“ in § 4 Absatz 5 AltSchG bezieht sich erkennbar auf die Absätze 1 bis 3 des § 4 selbst und nicht auf einen Absatz 3 des § 3 AltSchG. Der unterstellte Verweis auf § 3 Absatz 3 liegt nicht vor."
+  },
+  {
+    "fall": 51,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Beamtinnen und Beamten mit begrenzter Dienstfähigkeit (§ 45 des Bundesbeamtengesetzes)",
+    "begruendung": "§ 45 des Bundesbeamtengesetzes ist im heutigen Recht vorhanden und regelt genau die begrenzte Dienstfähigkeit. Der Verweis trifft die gemeinte Vorschrift."
+  },
+  {
+    "fall": 52,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",
+    "begruendung": "Die Zahl „33“ bezeichnet in der Aufzählung erkennbar Artikel 33 GG (wie auch die folgenden Artikel 38, 101, 103 und 104 GG) und keinen Absatz 33 des Artikels 20 GG. Artikel 20 Absatz 4 GG ist laut Quellenangabe vorhanden."
+  },
+  {
+    "fall": 53,
+    "urteil": "toter_verweis",
+    "stelle": "in einem Sperrbezirk oder einem Beobachtungsgebiet nach § 55 Absatz 1 oder 3",
+    "begruendung": "§ 30 Absatz 4 GeflPestSchV verweist ausdrücklich auch auf § 55 Absatz 3, obwohl § 55 heute nur die Absätze 1 und 2 führt. Ein Absatz 3 fehlt, und nichts im Text erklärt dies."
+  },
+  {
+    "fall": 54,
+    "urteil": "toter_verweis",
+    "stelle": "Für das Beschwerdegericht gilt § 15 Absatz 7 entsprechend.",
+    "begruendung": "§ 16 Absatz 4 BwBBG verweist ausdrücklich auf § 15 Absatz 7, doch § 15 umfasst heute nur die Absätze 1 bis 6. Der Verweis geht damit ins Leere, ohne dass der Text eine Erklärung dafür liefert."
+  },
+  {
+    "fall": 55,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "aufgrund des Entstehens der Energiesteuer nach § 23 des Energiesteuergesetzes",
+    "begruendung": "§ 23 des Energiesteuergesetzes existiert heute und regelt inhaltlich genau die Entstehung der Steuer für sonstige Energieerzeugnisse. Der Verweis ist in Ordnung."
+  },
+  {
+    "fall": 56,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes",
+    "begruendung": "§ 32 Absatz 1 KWG besteht heute und regelt die Erlaubnis für das Betreiben von Bankgeschäften und das Erbringen von Finanzdienstleistungen. Der Verweis trifft die gemeinte Vorschrift."
+  }
+]

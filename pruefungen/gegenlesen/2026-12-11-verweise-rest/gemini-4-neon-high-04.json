@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 25,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 2 Abs. 2",
+    "begruendung": "§ 19 Abs. 4 EigZulG ist eine Anwendungs- und Übergangsvorschrift für Altfälle mit Herstellungsbeginn nach dem 31. Dezember 1996. Wie § 19 Abs. 8 zeigt, wurde § 2 durch das Gesetz vom 29. Dezember 2003 neu gefasst, sodass der Verweis auf § 2 Abs. 2 erkennbar altes Recht betrifft."
+  },
+  {
+    "fall": 26,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 3, 44 Absatz 2 und 3, § 46 Absatz 1, 2 und 4, § 48 Absatz 1 und 2, § 48a Absatz 2 Nummer 1, Absatz 3 und 4, § 50 Absatz 1 und 2 sowie § 51",
+    "begruendung": "§ 48b Abs. 3 PflBG ordnet für geltendes Recht die entsprechende Anwendung von § 46 Absatz 1, 2 und 4 PflBG an. § 46 PflBG weist jedoch nur die Absätze 1 bis 3 auf, ohne dass der Text das Fehlen eines Absatzes 4 erklärt."
+  },
+  {
+    "fall": 27,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§§ 253 Absatz 6 Satz 2 und 268 Absatz 8",
+    "begruendung": "§ 172 Abs. 4 Satz 3 HGB verweist auf § 253 Absatz 6 Satz 2 und auf § 268 Absatz 8 HGB, nicht auf einen Absatz 8 des § 253 HGB. Die geprüfte Stelle (§ 253 Abs. 8 HGB) ist im Text so nicht in Bezug genommen."
+  },
+  {
+    "fall": 28,
+    "urteil": "toter_verweis",
+    "stelle": "§ 5 Absatz 4",
+    "begruendung": "§ 3 Abs. 8 SpFV verweist im geltenden Verfahrensrecht ausdrücklich auf Anträge nach § 5 Absatz 4 SpFV. § 5 SpFV enthält jedoch nur die Absätze 1 bis 3, und nichts im Text deutet auf Übergangs- oder Altrecht hin."
+  },
+  {
+    "fall": 29,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 20 Abs. 1 bis 5 und 7",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 WeinG 1994 ordnet als Übergangsvorschrift die Weiteranwendung bestimmter Vorschriften des Weingesetzes in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung an. Der Verweis auf § 20 Abs. 7 meint daher erkennbar altes Recht und nicht den heutigen § 20 WeinG 1994."
+  },
+  {
+    "fall": 30,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "die §§ 6 bis 8, Abschnitt 4",
+    "begruendung": "Die Verweiskette in § 95 Abs. 3 KAGB bezieht sich auf das Gesetz über elektronische Wertpapiere und nicht auf das KAGB. Zudem nennt der Text „die §§ 6 bis 8, Abschnitt 4“ und nicht einen Absatz 4 des § 8."
+  },
+  {
+    "fall": 31,
+    "urteil": "toter_verweis",
+    "stelle": "§ 3 Abs. 3 Satz 1, auch in Verbindung mit Absatz 5",
+    "begruendung": "§ 13 EWIVAG verweist im geltenden Strafrecht auf die nach § 3 Abs. 3 Satz 1, auch in Verbindung mit Absatz 5, abzugebende Versicherung und meint damit § 3 Abs. 5 EWIVAG. § 3 EWIVAG hat jedoch nur die Absätze 1 bis 4, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 32,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 20b Abs. 3 des Parteiengesetzes vom 21. Februar 1990 (GBl. I Nr. 9 S. 66)",
+    "begruendung": "§ 25 Abs. 3 InVorG verweist nicht auf das bundesdeutsche Parteiengesetz (PartG), sondern ausdrücklich auf das Parteiengesetz vom 21. Februar 1990 (GBl. I Nr. 9 S. 66), zuletzt geändert am 19. Dezember 2006 (BGBl. I S. 3230). Der Verweis meint damit erkennbar ein anderes Gesetz als das geprüfte PartG."
+  }
+]

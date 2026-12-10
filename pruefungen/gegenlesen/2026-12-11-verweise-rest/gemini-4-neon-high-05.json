@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 33,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 ordnet als Übergangsregelung die weitere Anwendung einzelner Vorschriften des Weingesetzes in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung an. Der Verweis meint daher ausdrücklich historisches Recht und nicht § 10 des heutigen Weingesetzes von 1994."
+  },
+  {
+    "fall": 34,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach den §§ 275a und 275d in den bis zum 11. Dezember 2024 geltenden Fassungen",
+    "begruendung": "Der Text verweist ausdrücklich auf Prüfungen nach den §§ 275a und 275d „in den bis zum 11. Dezember 2024 geltenden Fassungen“, um dort gewonnene Nachweise und Erkenntnisse weiterzuverwenden. Es handelt sich eindeutig um einen gewollten Verweis auf frühere Gesetzesfassungen."
+  },
+  {
+    "fall": 35,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "in § 3 Abs. 4 die Worte \"31. Dezember 1961\" durch die Worte \"31. Dezember 1963\" ersetzt werden",
+    "begruendung": "Die Angabe „§ 3 Abs. 4“ in § 20 Nr. 5 bezieht sich erkennbar auf § 3 Abs. 4 der dort im Saarland eingeführten Verordnung vom 27. Juli 1961 (BGBl. I S. 1111) und nicht auf § 3 SVSaarAnglG. Ein Verweis auf § 3 Abs. 4 SVSaarAnglG steht nicht im Text."
+  },
+  {
+    "fall": 36,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 14 Abs. 1 Nr. 2 Buchst. b verweist auf die Anerkennung ausländischer Herkunftsnachweise nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes. Diese Gliederungsstelle besteht im heutigen Stand und regelt genau die Anerkennung ausländischer Herkunftsnachweise durch das Umweltbundesamt."
+  },
+  {
+    "fall": 37,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 56 Absatz 5 WindSeeG",
+    "begruendung": "In Gebührennummer 131 bezieht sich die Fundstelle „§ 56 Absatz 5 WindSeeG“ unmittelbar auf den in derselben Zeile genannten Tatbestand „nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung“. Der Verweis meint daher erkennbar die ausdrücklich bezeichnete frühere Gesetzesfassung."
+  },
+  {
+    "fall": 38,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "auf Grund der §§ 6, 6a, 8, 9, 9a, 9b, 9e, 13, 15 und 16 sowie des Absatzes 3",
+    "begruendung": "Der Zusatz „sowie des Absatzes 3“ in § 9c Abs. 4 bezieht sich auf Absatz 3 des § 9c selbst, nicht auf einen Absatz 3 des § 16 MOG. Ein Verweis auf § 16 Abs. 3 MOG liegt nicht vor."
+  },
+  {
+    "fall": 39,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach § 84 Absatz 9 in Verbindung mit § 85 Absatz 9 bis 11",
+    "begruendung": "§ 113c Abs. 6 ist eine Übergangs- und Altfallregelung, nach der Anträge nach § 84 Abs. 9 i. V. m. § 85 Abs. 9 bis 11 ab dem 1. Juli 2023 nicht mehr gestellt werden können und zuvor vereinbarte oder beschiedene Vergütungszuschläge bis spätestens 31. Dezember 2025 übergeleitet werden. Auch ohne Fassungsdatum meint der Verweis erkennbar auslaufendes Altrecht."
+  },
+  {
+    "fall": 40,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung | § 70 Absatz 4 WindSeeG",
+    "begruendung": "In Gebührennummer 115 steht der Verweis „§ 70 Absatz 4 WindSeeG“ unmittelbar zu dem Tatbestand „nach dem WindSeeG in der bis zum 31.12.2022 geltenden Fassung“. Der Verweis bezieht sich damit erkennbar auf die ausdrücklich genannte frühere Fassung des WindSeeG."
+  }
+]

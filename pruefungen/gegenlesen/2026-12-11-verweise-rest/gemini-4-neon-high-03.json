@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 ist eine Übergangsvorschrift und verweist ausdrücklich auf das Weingesetz in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung. Gemeint ist daher erkennbar altes Recht und nicht der heutige § 30 WeinG 1994."
+  },
+  {
+    "fall": 18,
+    "urteil": "toter_verweis",
+    "stelle": "eine Meldung nach § 21 Absatz 8",
+    "begruendung": "§ 28 Abs. 5 Satz 1 verweist im laufenden Ausfallverfahren ohne historischen Vorbehalt auf § 21 Abs. 8 derselben Verordnung. § 21 TabStV enthält heute jedoch nur die Absätze 1 bis 6."
+  },
+  {
+    "fall": 19,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach § 84 Absatz 9 in Verbindung mit § 85 Absatz 9 bis 11",
+    "begruendung": "§ 113c Abs. 6 ist eine Auslauf- und Übergangsregelung, die klarstellt, dass Anträge auf Zuschläge nach § 84 Abs. 9 ab dem 1. Juli 2023 nicht mehr gestellt werden können und Altfälle bis Ende 2025 überführt werden. Der Verweis meint damit erkennbar ausgelaufenes Recht für Altfälle."
+  },
+  {
+    "fall": 20,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 15 Abs. 1 bis 3 und 5",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 ordnet als Übergangsvorschrift ausdrücklich die Weiteranwendung bestimmter Vorschriften des Weingesetzes in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) bis zum 15. Juli 1994 an. Der Verweis zielt daher erkennbar auf diese frühere Fassung und nicht auf den heutigen § 15 WeinG 1994."
+  },
+  {
+    "fall": 21,
+    "urteil": "toter_verweis",
+    "stelle": "Anordnungen nach § 2 Abs. 2a",
+    "begruendung": "§ 3 Abs. 1 Satz 1 knüpft die Zuständigkeit an Anordnungen nach § 2 Abs. 2a, ohne dass im Text ein Hinweis auf altes Recht oder Übergangsrecht steht. § 2 PreisG weist heute jedoch nur die Absätze 1 und 2 auf."
+  },
+  {
+    "fall": 22,
+    "urteil": "toter_verweis",
+    "stelle": "der auf Grund des § 12 Absatz 2 erlassenen Verordnung",
+    "begruendung": "§ 7 Abs. 1 Satz 1 verweist als geltende Übertragungsermächtigung auf eine auf Grund des § 12 Abs. 2 erlassene Verordnung, ohne dass der Text eine historische Fassung nennt. § 12 BSeeSchG hat heute keine nummerierten Absätze."
+  },
+  {
+    "fall": 23,
+    "urteil": "toter_verweis",
+    "stelle": "entgegen § 12 Absatz 2 Satz 1 Fleisch von Huftieren in den Verkehr bringt",
+    "begruendung": "§ 24 Abs. 3 Nr. 2 verweist in einem geltenden Bußgeldtatbestand ohne jede Übergangs- oder Fassungsangabe auf § 12 Abs. 2 Satz 1. § 12 Tier-LMHV enthält heute jedoch keine nummerierten Absätze."
+  },
+  {
+    "fall": 24,
+    "urteil": "toter_verweis",
+    "stelle": "der auf Grund von § 4 Abs. 3 ergangenen Verordnung",
+    "begruendung": "§ 6 Abs. 3 verweist für die Gerichtszuständigkeit ohne Hinweis auf eine frühere Fassung auf eine auf Grund von § 4 Abs. 3 ergangene Verordnung. § 4 AusglLeistG besitzt heute jedoch keine nummerierten Absätze."
+  }
+]

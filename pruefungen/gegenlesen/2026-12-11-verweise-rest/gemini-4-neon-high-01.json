@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "toter_verweis",
+    "stelle": "(vergl. § 7 Abs. 13)",
+    "begruendung": "§ 6 Nr. 26 NatPHHarzV verweist ausdrücklich auf § 7 Abs. 13, ohne dass ein historischer Bezug oder ein anderes Gesetz erkennbar ist. § 7 NatPHHarzV hat im heutigen Stand jedoch nur die nummerierten Absätze 1 und 2, keinen Absatz 13."
+  },
+  {
+    "fall": 2,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 6 Absatz 4 Satz 2",
+    "begruendung": "§ 11 TPG-OrganV verweist ohne Angabe eines anderen Gesetzes auf § 6 Absatz 4 Satz 2 der Verordnung, ohne dies durch eine historische Fassung zu erklären. § 6 TPG-OrganV enthält heute jedoch nur die nummerierten Absätze 1 und 2 und keinen Absatz 4."
+  },
+  {
+    "fall": 3,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 32 Abs. 2 Nr. 2",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 WeinG 1994 ordnet als Übergangsregelung die Weiteranwendung der aufgezählten Vorschriften ausdrücklich für das Weingesetz in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung an. Der Verweis meint daher gewollt altes Recht und nicht den heutigen § 32 WeinG 1994."
+  },
+  {
+    "fall": 4,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 14 Abs. 1, 2 und 4",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 WeinG 1994 verweist als Übergangsvorschrift ausdrücklich auf das Weingesetz in der Fassung der Bekanntmachung vom 27. August 1982 (BGBl. I S. 1196) in der bis zum 15. Juli 1994 geltenden Fassung. Gemeint ist erkennbar diese historische Fassung und nicht der heutige § 14 WeinG 1994."
+  },
+  {
+    "fall": 5,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes als erfüllt",
+    "begruendung": "§ 63 WpHG verweist auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes wegen des individuellen Produktinformationsblattes. § 7 AltZertG existiert im heutigen Stand und regelt genau diese Informationspflichten im Produktinformationsblatt."
+  },
+  {
+    "fall": 6,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes ausdrücklich",
+    "begruendung": "§ 63 WpHG verweist auch an dieser Stelle auf das individuelle Produktinformationsblatt nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes. § 7 AltZertG ist im heutigen Stand vorhanden und trifft inhaltlich genau diese Regelung."
+  },
+  {
+    "fall": 7,
+    "urteil": "toter_verweis",
+    "stelle": "der §§ 28q, 29, 30 Absatz 2 und 3, 35h Absatz 2, 4 und 7",
+    "begruendung": "§ 91 Abs. 1 Nr. 4 EnWG 2005 verweist für aktuelle Amtshandlungen auf § 35h Absatz 2, 4 und 7, wobei die späteren historischen Datumsangaben sich nur auf die §§ 21a und 24 beziehen. Im heutigen Stand besitzt § 35h EnWG jedoch nur die nummerierten Absätze 1 bis 3, sodass insbesondere Absatz 4 nicht existiert."
+  },
+  {
+    "fall": 8,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach § 7 Abs. 6 des Designgesetzes in seiner bis zum 1. Juni 2004 geltenden Fassung",
+    "begruendung": "§ 22 Abs. 4 Satz 2 DPMAV 2004 verweist für früher eingereichte Modelle ausdrücklich auf § 7 Abs. 6 des Designgesetzes in seiner bis zum 1. Juni 2004 geltenden Fassung. Es handelt sich daher erkennbar um einen gewollt historischen Verweis auf altes Recht."
+  }
+]
