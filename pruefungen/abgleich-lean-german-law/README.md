@@ -64,3 +64,48 @@ Für „nur wir“:
 - `blosser-absatzverweis`: Ein relativer Verweis wie „Absatz 3“.
 - `nicht-in-ihren-listen`: In keiner ihrer Listen. Diese Fälle sind für
   eine Lesung offen.
+
+## Drei weitere Klassen: V06, T04, T05
+
+Diese drei Klassen haben wir zuerst aus unseren eigenen Daten gebaut
+(`rechtslint/struktur.py`). Erst danach haben wir sie mit den Listen des
+Nachbarprojekts verglichen. Alle Befunde haben die Stufe `kandidat`.
+
+| Datei | Klasse | ihre Listen |
+| --- | --- | --- |
+| `V06.tsv` | Die Eingangsformel nennt eine Ermächtigungsgrundlage, die heute weggefallen ist oder fehlt | `enabling-lean.csv`, nur Zeilen mit `lean` ungleich `ok` |
+| `T04.tsv` | Inhaltsübersicht und Gesetz passen nicht zusammen | `structure-toc-*.csv` |
+| `T05.tsv` | Ein Vermerk nennt einen Änderungsbefehl, der nicht ausführbar war, oder eine Konsolidierung, die noch nicht abgeschlossen ist | `structure-amendment-not-executable.csv`, `structure-consolidation-incomplete.csv` |
+| `neue-klassen.json` | Zählung je Seite und Grund | |
+
+Die Schlüssel des Abgleichs:
+
+- V06: Verordnung und Zielnorm.
+- T04: Gesetz und Norm.
+- T05: Gesetz und Wortlaut des Vermerks.
+
+Ein V06-Befund ist ein loses Ende, keine Unwirksamkeit. Eine Verordnung
+bleibt gültig, wenn ihre Grundlage später entfällt.
+
+Die Gründe für „nur sie“:
+
+- V06, `unser-parser-sieht-verweis-nicht`: Unsere Verweiserkennung löst
+  diese Nennung in der Eingangsformel nicht auf.
+- V06, `unser-parser: ok`: Bei uns gibt es das Ziel, meist mit Absatz.
+  Bei ihnen fehlt der Absatz (`pathMissing`).
+- T04, `nicht-abgedruckt`: Der Artikel ist im Text nicht abgedruckt, etwa
+  der Artikel eines Änderungsgesetzes. Das werten wir nicht als
+  Widerspruch.
+- T04, `weggefallene norm, ohne eintrag`: Eine weggefallene Norm fehlt in
+  der Übersicht. Das ist bei uns kein Befund.
+- T04, `wir vergleichen keine praefixe`: Der eine Titel ist der Anfang des
+  anderen. Diesen Fall werten wir nicht.
+- T05, `vermerk-an-der-norm`: Der Vermerk steht an einer einzelnen Norm.
+  Wir lesen bisher nur die Vermerke im Kopf eines Gesetzes.
+
+Zwei Einschränkungen gelten für T04:
+
+- Eine Übersicht werten wir nur aus, wenn mindestens die Hälfte ihrer
+  Einträge eine Norm im Text trifft.
+- Steht in einer Zeile auch eine Gliederungsangabe, vergleichen wir den
+  Titel nicht.

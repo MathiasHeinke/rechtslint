@@ -1,0 +1,53 @@
+{
+ "V06": {
+  "seiten": {
+   "gemeinsam": 282,
+   "nur_wir": 198,
+   "nur_sie": 147
+  },
+  "gruende_nur_sie": {
+   "unser-parser-sieht-verweis-nicht": 103,
+   "unser-parser: ok": 37,
+   "verweis-ausserhalb-der-eingangsformel": 5,
+   "unser-parser: unpruefbar": 2
+  },
+  "gruende_nur_wir": {
+   "nicht-in-ihren-listen": 198
+  }
+ },
+ "T04": {
+  "seiten": {
+   "nur_sie": 637,
+   "gemeinsam": 90,
+   "gemeinsam-andere-art": 104,
+   "nur_wir": 84
+  },
+  "gruende_nur_sie": {
+   "nicht-abgedruckt (kein widerspruch bei uns)": 271,
+   "weggefallene norm, ohne eintrag (bei uns kein befund)": 139,
+   "wir vergleichen keine praefixe": 125,
+   "unser-leser-findet-es-nicht": 102
+  },
+  "gruende_nur_wir": {
+   "norm-fehlt-in-uebersicht": 48,
+   "titel-weicht-ab": 27,
+   "titel-weicht-leicht-ab": 6,
+   "geltend-als-weggefallen": 2,
+   "eintrag-ohne-norm": 1
+  }
+ },
+ "T05": {
+  "seiten": {
+   "gemeinsam": 95,
+   "nur_sie": 66,
+   "nur_wir": 8
+  },
+  "gruende_nur_sie": {
+   "vermerk-an-der-norm, wir lesen nur kopfvermerke": 63,
+   "vermerk-wortlaut": 3
+  },
+  "gruende_nur_wir": {
+   "nicht-in-ihren-listen": 8
+  }
+ }
+}

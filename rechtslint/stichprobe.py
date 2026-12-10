@@ -88,7 +88,10 @@ def ziehen(code, n=50, seed=2026):
     from .befunde import lies_urteile
     frueher = lies_urteile(code)
     kand = list(rows)
-    random.Random(seed).shuffle(kand)
+    if seed == 'sha1':   # stabile Auswahl: kleinster SHA-1 des Befundschlüssels, unabhängig von Reihenfolge und Laufnummer
+        kand.sort(key=lambda b: hashlib.sha1(b['schluessel'].encode()).hexdigest())
+    else:
+        random.Random(seed).shuffle(kand)
     wahl = [b for b in kand if b['schluessel'] in alt]
     for b in kand:
         if len(wahl) >= max(n, len(wahl)):
@@ -100,8 +103,15 @@ def ziehen(code, n=50, seed=2026):
         r = alt.get(b['schluessel']) or frueher.get(b['schluessel'], {})
         h = hole(b['beleg'])
         t = seitentext(h)
-        kern = b.get('treffer') or b.get('roh') or b['zitat']
+        if b['code'] in ('V06', 'T04', 'T05'):   # treffer ist dort eine Fehlerart, kein Textstück
+            kern = b.get('roh') or re.sub(r'^(?:Sonst|Hinweis):\s*', '', b['zitat']).split(' | ')[0]
+        else:
+            kern = b.get('treffer') or b.get('roh') or b['zitat']
         steht = norm(kern[:60]) in norm(t) if kern else False
+        if not steht and kern and b['beleg'].endswith('/index.html'):   # Eingangsformel, Kopfvermerk: auf der Gesamtseite
+            m = re.search(r'href="\.?/?(BJNR\w+\.html)"', h)
+            if m:
+                steht = norm(kern[:60]) in norm(seitentext(hole(b['beleg'].rsplit('/', 1)[0] + '/' + m.group(1))))
         zl = ''
         if b.get('ziel') and b['ziel'].startswith('bund/'):
             u = ziel_url(b['ziel'], ix)
@@ -130,4 +140,4 @@ def quote(code):
 
 
 if __name__ == '__main__':
-    ziehen(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 50)
+    ziehen(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 50, sys.argv[3] if len(sys.argv) > 3 else 2026)

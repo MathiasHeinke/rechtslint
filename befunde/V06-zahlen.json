@@ -1,0 +1,17 @@
+{
+ "code": "V06",
+ "vor_filter": 524,
+ "nach_filter": 483,
+ "gefiltert_nach_grund": {
+  "neufassung-gleichen-namens": 41
+ },
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "kandidat": 483
+ },
+ "ebenen": {
+  "absatz": 138,
+  "norm": 345
+ }
+}

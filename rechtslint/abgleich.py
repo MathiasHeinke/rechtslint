@@ -387,3 +387,115 @@ def abgleich(gesetze=None):
     with open(os.path.join(ZIEL, 'zusammenfassung.json'), 'w', encoding='utf-8') as f:
         json.dump(zusammen, f, ensure_ascii=False, indent=1)
     return zusammen
+
+
+# ---------------------------------------------------------------- neue Klassen V06, T04, T05
+
+T04_KLASSE = {'title-mismatch': 'titel-weicht-ab', 'title-minor': 'titel-weicht-leicht-ab', 'title-prefix': 'titel-prefix',
+              'repealed-titled': 'weggefallen-noch-betitelt', 'live-marked-repealed': 'geltend-als-weggefallen',
+              'unit-unlisted': 'norm-fehlt-in-uebersicht', 'unit-unlisted-inactive': 'norm-fehlt-in-uebersicht (weggefallen)',
+              'entry-no-unit': 'eintrag-ohne-norm', 'entry-no-unit-placeholder': 'eintrag-ohne-norm (weggefallen)',
+              'entry-not-reproduced': 'eintrag-norm-nicht-abgedruckt', 'duplicate': 'zwei-uebersichten'}
+
+
+def _bez_slug(d):
+    d = re.sub(r'^\(X+\)\s*', '', d or '')
+    m = re.match(r'(§§?|Art|Anlage)\s*(\S+)', d)
+    return norm_slug(f'{m.group(1)} {m.group(2)}') if m else None
+
+
+def abgleich_neu(gesetze=None):
+    """V06, T04, T05 gegen ihre Listen. Schreibt neue-klassen.json und <code>.tsv in diesem Ordner."""
+    G_all = gesetze or lade_gesetze()
+    nach_gii = {G['gii']: G['id'] for G in G_all.values()}
+    unsere = {}
+    for code in ('V06', 'T04', 'T05'):
+        with open(os.path.join(BEFUNDE, f'{code}.jsonl'), encoding='utf-8') as f:
+            unsere[code] = [json.loads(z) for z in f]
+    erg = {}
+    # V06: ihre bewiesenen Fehler je (Verordnung, Zielnorm); Absatz nur bei path-missing
+    ihre = {}
+    for r in csv.DictReader(open(os.path.join(NACHBAR, 'enabling-lean.csv'), encoding='utf-8')):
+        if r['lean'] == 'ok':
+            continue
+        gid, zid = nach_gii.get(r['reg']), nach_gii.get(r['tslug'])
+        zs = ihr_slug(r['kind'], r['label'], r['ctx'])
+        if gid and zid and zs:
+            ihre.setdefault((gid, f'{zid}/{zs}'), []).append(r)
+    wir = {}
+    for b in unsere['V06']:
+        wir.setdefault((b['ort'].rsplit('/', 1)[0], basis(b['ziel'])), []).append(b)
+    zeilen = []
+    for k in sorted(set(ihre) | set(wir)):
+        seite = 'gemeinsam' if k in ihre and k in wir else 'nur_sie' if k in ihre else 'nur_wir'
+        grund = ''
+        if seite == 'nur_sie':
+            G = G_all.get(k[0])
+            vs = [v for N in (G or {}).get('normen', []) for v in N['verweise'] if basis(v.get('ziel')) == k[1]]
+            ef = [v for v in vs if v.get('grund') == 'eingangsformel']
+            grund = ('unser-parser: ' + ef[0]['ergebnis']) if ef else ('verweis-ausserhalb-der-eingangsformel' if vs else 'unser-parser-sieht-verweis-nicht')
+        elif seite == 'nur_wir':
+            grund = 'nicht-in-ihren-listen'
+        zeilen.append({'seite': seite, 'grund': grund, 'ort': k[0], 'ziel': k[1],
+                       'ihr_ergebnis': ','.join(sorted({r['lean'] for r in ihre.get(k, [])})),
+                       'unser_befund': ','.join(b['id'] for b in wir.get(k, []))})
+    erg['V06'] = zeilen
+    # T04: (Gesetz, Norm) je Art des Fehlers
+    ihre = []
+    for p in sorted(glob.glob(os.path.join(NACHBAR, 'structure-toc-*.csv'))):
+        kl = os.path.basename(p)[len('structure-toc-'):-4]
+        for r in csv.DictReader(open(p, encoding='utf-8')):
+            gid = nach_gii.get(r['slug'])
+            s = _bez_slug(r['designation'])
+            ihre.append((gid, f'{gid}/{s}' if gid and s else None, T04_KLASSE.get(kl, kl), r['designation'], r['detail']))
+    wir = {}
+    for b in unsere['T04']:
+        art = b['treffer'].split(':')[0]
+        wir[(b['ort'].rsplit('/', 1)[0], basis(b['ziel']) if b['ziel'] else None)] = (art, b)
+    zeilen, gesehen = [], set()
+    for gid, ziel, kl, bez, detail in ihre:
+        w = wir.get((gid, ziel))
+        if w:
+            gesehen.add((gid, ziel))
+            zeilen.append({'seite': 'gemeinsam' if w[0].split(' ')[0] == kl.split(' ')[0] else 'gemeinsam-andere-art',
+                           'grund': '' if w[0] == kl else f'wir: {w[0]}', 'ort': gid or '', 'ziel': ziel or bez,
+                           'ihr_ergebnis': f'{kl}: {detail[:120]}', 'unser_befund': w[1]['id']})
+        else:
+            g = 'wir vergleichen keine praefixe' if kl == 'titel-prefix' else \
+                'nicht-abgedruckt (kein widerspruch bei uns)' if kl.startswith('eintrag-norm-nicht') else \
+                'weggefallene norm, ohne eintrag (bei uns kein befund)' if kl.endswith('(weggefallen)') else \
+                'unser-leser-findet-es-nicht'
+            zeilen.append({'seite': 'nur_sie', 'grund': g, 'ort': gid or '', 'ziel': ziel or bez,
+                           'ihr_ergebnis': f'{kl}: {detail[:120]}', 'unser_befund': ''})
+    for k, (art, b) in sorted(wir.items(), key=lambda x: x[1][1]['id']):
+        if k not in gesehen:
+            zeilen.append({'seite': 'nur_wir', 'grund': art, 'ort': k[0], 'ziel': k[1] or '',
+                           'ihr_ergebnis': '', 'unser_befund': b['id']})
+    erg['T04'] = zeilen
+    # T05: (Gesetz, Vermerktext)
+    ihre = {}
+    for name, art in (('structure-amendment-not-executable', 'nicht-ausfuehrbar'), ('structure-consolidation-incomplete', 'unvollstaendig')):
+        for r in csv.DictReader(open(os.path.join(NACHBAR, name + '.csv'), encoding='utf-8')):
+            kopf = r['designation'] == '(head)'
+            ihre[(nach_gii.get(r['slug']), re.sub(r'^\w+:\s*', '', r['detail']).strip())] = art + ('' if kopf else f" ({r['designation']})")
+    wir = {(b['ort'], b['zitat'].split(': ', 1)[1].strip()): b for b in unsere['T05']}
+    zeilen = []
+    for k in sorted(set(ihre) | set(wir), key=lambda x: (x[0] or '', x[1])):
+        seite = 'gemeinsam' if k in ihre and k in wir else 'nur_sie' if k in ihre else 'nur_wir'
+        zeilen.append({'seite': seite, 'grund': '' if seite == 'gemeinsam' else (('vermerk-an-der-norm, wir lesen nur kopfvermerke' if '(' in ihre[k] else 'vermerk-wortlaut') if seite == 'nur_sie' else 'nicht-in-ihren-listen'),
+                       'ort': k[0] or '', 'ziel': '', 'ihr_ergebnis': ihre.get(k, ''), 'unser_befund': wir[k]['id'] if k in wir else '',
+                       'vermerk': k[1][:200]})
+    erg['T05'] = zeilen
+    zusammen = {}
+    for code, zs in erg.items():
+        felder = ['seite', 'grund', 'ort', 'ziel', 'ihr_ergebnis', 'unser_befund'] + (['vermerk'] if code == 'T05' else [])
+        with open(os.path.join(ZIEL, f'{code}.tsv'), 'w', encoding='utf-8', newline='') as f:
+            w = csv.DictWriter(f, fieldnames=felder, delimiter='\t')
+            w.writeheader()
+            w.writerows(zs)
+        zusammen[code] = {'seiten': dict(collections.Counter(z['seite'] for z in zs)),
+                          'gruende_nur_sie': dict(collections.Counter(z['grund'] for z in zs if z['seite'] == 'nur_sie').most_common()),
+                          'gruende_nur_wir': dict(collections.Counter(z['grund'] for z in zs if z['seite'] == 'nur_wir').most_common())}
+    with open(os.path.join(ZIEL, 'neue-klassen.json'), 'w', encoding='utf-8') as f:
+        json.dump(zusammen, f, ensure_ascii=False, indent=1)
+    return zusammen

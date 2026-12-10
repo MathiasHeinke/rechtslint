@@ -1,0 +1,14 @@
+{
+ "code": "T04",
+ "vor_filter": 280,
+ "nach_filter": 280,
+ "gefiltert_nach_grund": {},
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "kandidat": 280
+ },
+ "ebenen": {
+  "norm": 280
+ }
+}

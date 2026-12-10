@@ -1,0 +1,14 @@
+{
+ "code": "T05",
+ "vor_filter": 103,
+ "nach_filter": 103,
+ "gefiltert_nach_grund": {},
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "kandidat": 103
+ },
+ "ebenen": {
+  "gesetz": 103
+ }
+}

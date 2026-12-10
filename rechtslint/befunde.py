@@ -1,4 +1,4 @@
-"""Befunde der Klassen V01, V02, V05, T01, T02, T03 aus den gebauten Daten.
+"""Befunde der Klassen V01, V02, V05, V06, T01 bis T05 aus den gebauten Daten (V06, T04, T05 in struktur.py).
 
 Je Klasse:
   befunde/<code>.jsonl            Kandidaten (Maschine) und gelesene Fälle
@@ -14,10 +14,11 @@ import json
 import os
 import re
 
+from . import struktur
 from .korpus import absatz_nummern
 
 # Prüfstufe je Code (PLAN.md, Fehlercodes): Verweise L1, Daten L2, Zählung und Grammatik L1
-PRUEFSTUFE = {'V01': 'L1', 'V02': 'L1', 'V05': 'L1', 'T01': 'L2', 'T02': 'L1', 'T03': 'L1'}
+PRUEFSTUFE = {'V01': 'L1', 'V02': 'L1', 'V05': 'L1', 'V06': 'L1', 'T01': 'L2', 'T02': 'L1', 'T03': 'L1', 'T04': 'L1', 'T05': 'L0'}
 WEG_TITEL = re.compile(r'weggefallen|aufgehoben')
 
 from .namen import MONATE
@@ -132,6 +133,7 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
         tarif = bool(TARIF.search(N['titel'] or ''))   # Anlage „Auszug aus dem Tarifvertrag …“: Zählung des Tarifvertrags
         bel = beleg(G, N)
         gesehen = {}
+        out['V06'].extend(struktur.v06(G, N, bel))
         # ---- Verweise
         for v in N['verweise']:
             code = None
@@ -313,6 +315,9 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
                  'ziel': None, 'stufe': 'kandidat', 'beleg': G['quelle'], 'notiz': f'{bez} fehlt in der Zählung, ohne Platzhalter „(weggefallen)“',
                  'vorschlag': '', 'ebene': 'norm', 'treffer': f'luecke {p} {von}'}
             out['T03'].append((b, None))
+    # ---- T04 Inhaltsübersicht, T05 Vermerke der Konsolidierung
+    out['T04'].extend(struktur.t04(G, beleg))
+    out['T05'].extend(struktur.t05(G))
     return out
 
 
@@ -361,7 +366,7 @@ def passt(b, u):
     return bool(a and z and (z in a or a[:25] in re.sub(r'[^0-9a-zäöüß]+', '', b['zitat'].lower())))
 
 
-def schreibe_befunde(gesetze, codes=('V01', 'V02', 'V05', 'T01', 'T02', 'T03')):
+def schreibe_befunde(gesetze, codes=('V01', 'V02', 'V05', 'V06', 'T01', 'T02', 'T03', 'T04', 'T05')):
     alle = collections.defaultdict(list)
     alle_gii = frozenset(G['gii'] for G in gesetze.values())
     for gid in sorted(gesetze):
