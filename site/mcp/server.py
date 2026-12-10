@@ -225,7 +225,7 @@ def list_findings(code=None, ort=None, stufe=None, limit=50, offset=0):
             bs = [b for b in bs if (A.norm(b['ort'])[1] and ST.stelle_fuer_absatz(A.norm(b['ort'])[1], b.get('absatz')) == st)]
     if stufe:
         bs = [b for b in bs if b['stufe'] == stufe]
-    felder = ('id', 'code', 'ort', 'absatz', 'stufe', 'pruefstufe', 'herkunft', 'zitat', 'ziel', 'notiz')
+    felder = ('id', 'code', 'ort', 'absatz', 'stufe', 'pruefstufe', 'herkunft', 'zweitfund', 'zitat', 'ziel', 'notiz')
     return {'gesamt': len(bs), 'offset': offset, 'befunde': [{k: b.get(k) for k in felder if b.get(k) not in (None, '')} for b in bs[offset:offset + limit]],
             'hinweis': 'Als Fehler gilt nur stufe=bestaetigt. F- und O-Codes sind Messgrößen, keine Fehler.'}
 

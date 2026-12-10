@@ -57,9 +57,12 @@ CODES = collections.OrderedDict([
     ('V03', ('Verweis auf aufgehobenes Gesetz', 'Die Vorschrift nennt ein Gesetz, das nicht mehr gilt.')),
     ('V04', ('Verweis auf aufgehobenes EU-Recht', 'Die Vorschrift verweist auf einen EU-Rechtsakt, der aufgehoben oder ersetzt ist.')),
     ('V05', ('Verweis trifft Neufassung gleichen Namens', 'Der Verweis zielt auf ein Gesetz, das unter gleichem Namen neu gefasst wurde und anderen Inhalt hat.')),
+    ('V06', ('Ermächtigungsgrundlage fehlt', 'Die Verordnung nennt eine Ermächtigungsgrundlage, die heute fehlt oder weggefallen ist. Ein loses Ende im Text, keine Aussage über die Wirksamkeit der Verordnung.')),
     ('T01', ('Unmögliches Datum', 'Der Text nennt einen Kalendertag, den es nicht gibt.')),
     ('T02', ('Doppeltes Wort, Tippfehler', 'Ein Wort steht doppelt oder ist offensichtlich verschrieben.')),
     ('T03', ('Doppelte oder lückenhafte Zählung', 'Nummern, Absätze oder Paragrafen sind doppelt vergeben oder übersprungen.')),
+    ('T04', ('Inhaltsübersicht passt nicht', 'Die Inhaltsübersicht nennt Vorschriften anders, als sie im Gesetz stehen, oder fehlt für vorhandene.')),
+    ('T05', ('Amtlicher Vermerk zur Konsolidierung', 'Ein amtlicher Vermerk sagt, dass ein Änderungsbefehl nicht ausführbar oder die Konsolidierung nicht abgeschlossen ist.')),
     ('A01', ('Abgelaufene Frist, erledigte Übergangsvorschrift', 'Eine Frist oder Übergangsregel ist abgelaufen und hat keinen Anwendungsfall mehr.')),
     ('A02', ('Alte Währung', 'Der Text nennt Beträge in Deutscher Mark oder Reichsmark.')),
     ('A03', ('Alte Behörde, alter Staat', 'Der Text nennt eine Behörde oder einen Staat, den es nicht mehr gibt.')),
@@ -82,6 +85,14 @@ INLINE = ('V', 'T', 'A', 'Q')
 HERKUNFT = {'ungeprueft': 'ungeprüft', 'gesetzblatt': 'steht so im verkündeten Text (Bundesgesetzblatt)', 'konsolidierung': 'nur in der nichtamtlichen Konsolidierung'}
 LEAN_STATUS = {'modeled': 'modelliert', 'premise': 'Prämisse', 'open': 'offen'}
 ART_NAME = {'aenderung': 'Änderung', 'streichung': 'Streichung', 'kommentar': 'Kommentar'}
+ZWEITFUND = {'lean-german-law': ('Kevin Gruetters, lean-german-law', 'https://github.com/0hEve/lean-german-law')}
+
+
+def zweitfund_html(b):
+    z = ZWEITFUND.get(b.get('zweitfund'))
+    return f'Unabhängig ebenso gefunden von <a href="{z[1]}" rel="noopener">{E(z[0])}</a>' if z else ''
+
+
 HERKUNFT_K = ('Quelle: <a href="https://github.com/lukaskawerau/lean4germanlaw" rel="noopener">Lukas Kawerau, lean4germanlaw</a>'
               ' · <a href="/lean">Law as Code</a>')
 
@@ -719,7 +730,7 @@ def baue_gesetz(gid):
                'quelle': amtlich, 'stellen': api_st, 'verweise_ohne_absatz': [{'roh': v.get('roh'), 'ziel': v.get('ziel'), 'art': v.get('art'), 'ergebnis': v.get('ergebnis')}
                                                                              for vi, v in enumerate(n.get('verweise', [])) if zuordnung.get(vi) is None],
                'verweise_ein_norm': norm_ein,
-               'befunde': [{k: b.get(k) for k in ('id', 'code', 'stufe', 'absatz', 'zitat', 'ziel', 'herkunft')} | {'stelle': b['_stelle'], 'pruefstufe': pruefstufe(b), 'url': burl(b)} for b in befs],
+               'befunde': [{k: b.get(k) for k in ('id', 'code', 'stufe', 'absatz', 'zitat', 'ziel', 'herkunft', 'zweitfund')} | {'stelle': b['_stelle'], 'pruefstufe': pruefstufe(b), 'url': burl(b)} for b in befs],
                'beitraege': [p['id'] for p in beis]}
         if lean:
             api['lean'] = {'quelle': {'name': K['name'], 'projekt': K['projekt'], 'repo': K['repo'], 'commit': K['commit']}, 'stand': lean['stand'], 'stand_text': lean['stand_text'],
@@ -1154,6 +1165,7 @@ for b in befunde:
 {f'<dt>Notiz</dt><dd>{E(b["notiz"])}</dd>' if b.get("notiz") else ""}
 <dt>Prüfstufe</dt><dd><a href="/methode#stufen"><span class="mono">{E(lst)}</span></a> {E(LSTUFEN.get(lst, ""))}</dd>
 <dt>Herkunft</dt><dd>{E(HERKUNFT.get(herk, herk))}</dd>
+{f'<dt>Zweitfund</dt><dd>{zweitfund_html(b)}</dd>' if zweitfund_html(b) else ""}
 {f'<dt>Stellen</dt><dd>{anz(b)} in dieser Norm</dd>' if anz(b) > 1 else ""}
 {f'<dt>Zusammenhang</dt><dd>steht in einer Übergangsvorschrift</dd>' if b.get("uebergang") else ""}
 {f'<dt>Werte</dt><dd class="mono" style="font-size:13px">{E(", ".join(f"{k}: {v}" for k, v in b["werte"].items()))}</dd>' if isinstance(b.get("werte"), dict) else ""}
@@ -1165,7 +1177,7 @@ for b in befunde:
 <section><a class="knopf" href="{E(burl(b))}.md">{ICON_MD}Als Markdown</a></section></aside>
 </div>'''
     schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber))
-    schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nstelle: {b["ort"] + "/" + bst if bst else b["ort"]}\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\nbeleg: {b.get("beleg", "")}\n---\n\n'
+    schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nstelle: {b["ort"] + "/" + bst if bst else b["ort"]}\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\n{'zweitfund: ' + b['zweitfund'] + chr(10) if b.get('zweitfund') else ''}beleg: {b.get("beleg", "")}\n---\n\n'
              f'# {b["id"]} {CODES.get(c, (c,))[0]}\n\nOrt: [{ortl}]({relpfad(f"{ber}/" + b["id"], b["ort"])})\n\n> {b.get("zitat", "")}\n\n'
              + (f'Notiz: {b["notiz"]}\n\n' if b.get('notiz') else '') + (f'## Vorschlag (kein Befund)\n\n{b["vorschlag"]}\n' if b.get('vorschlag') else ''))
 
@@ -1569,7 +1581,7 @@ api_gesetze = [{'id': gid, 'ebene': L['_ebene'], 'abk': L['abk'], 'titel': L['ti
 schreibe('api/v1/gesetze.json', json.dumps({'gesetze': api_gesetze}, ensure_ascii=False, separators=(',', ':')))
 for c in sorted({b['code'] for b in befunde}):
     schreibe(f'api/v1/befunde/{c}.json', json.dumps({'code': c, 'titel': CODES.get(c, (c,))[0], 'messgroesse': c in MESSGROESSE or c.startswith('F'), 'befunde': [
-        {k: b.get(k) for k in ('id', 'ort', 'absatz', 'stufe', 'zitat', 'ziel', 'herkunft')} | {'stelle': (b['ort'] + '/' + st) if (st := stelle_fuer_absatz(normen[b['ort']][1], b.get('absatz')) if b['ort'] in normen else None) else b['ort'], 'pruefstufe': pruefstufe(b)}
+        {k: b.get(k) for k in ('id', 'ort', 'absatz', 'stufe', 'zitat', 'ziel', 'herkunft', 'zweitfund') if b.get(k) is not None or k != 'zweitfund'} | {'stelle': (b['ort'] + '/' + st) if (st := stelle_fuer_absatz(normen[b['ort']][1], b.get('absatz')) if b['ort'] in normen else None) else b['ort'], 'pruefstufe': pruefstufe(b)}
         for b in befunde if b['code'] == c]}, ensure_ascii=False, separators=(',', ':')))
 code_liste = {c: {'titel': CODES.get(c, (c,))[0], 'anzahl': sum(code_stufe[c].values()), 'stufen': dict(code_stufe[c]), 'api': f'{API}/befunde/{c}.json'} for c in sorted(code_stufe)}
 schreibe('api/v1/befunde/index.json', json.dumps({'codes': code_liste, 'zurueckgezogen': zurueckgezogen}, ensure_ascii=False, separators=(',', ':')))
