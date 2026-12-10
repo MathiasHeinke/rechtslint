@@ -2,7 +2,7 @@
 
   python3 -I site/dienen.py [port]
 """
-import http.server, os, sys, urllib.parse
+import re, http.server, os, sys, urllib.parse
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 TYPEN = {'.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json',
@@ -12,6 +12,17 @@ TYPEN = {'.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf
 class H(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *a, **k):
         super().__init__(*a, directory=OUT, **k)
+
+    STELLE = re.compile(r'^(/[a-z]+/[^/]+/[^/]+)/((?:abs|t)[0-9][0-9a-z-]*)/?$')
+
+    def do_GET(self):
+        m = self.STELLE.match(urllib.parse.urlsplit(self.path).path)
+        if m:  # wie vercel.json: /bund/bgb/823/abs1 -> /bund/bgb/823#abs1
+            self.send_response(307)
+            self.send_header('Location', f'{m.group(1)}#{m.group(2)}')
+            self.end_headers()
+            return
+        super().do_GET()
 
     def translate_path(self, path):
         p = urllib.parse.unquote(urllib.parse.urlsplit(path).path).rstrip('/') or '/'

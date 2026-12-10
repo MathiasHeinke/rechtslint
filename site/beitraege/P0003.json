@@ -1,0 +1,23 @@
+{
+ "id": "P0003",
+ "art": "aenderung",
+ "stelle": "bund/ao-1977/93/abs2",
+ "satz": 2,
+ "titel": "AO § 93: Auskunftsersuchen auch elektronisch",
+ "stufe": "entwurf",
+ "datum": "2026-12-10",
+ "urheber": {
+  "art": "maschine",
+  "auftraggeber": "Mathias Heinke",
+  "betreiber": "EVE (Claude Code)",
+  "modell": "claude-opus-5-5"
+ },
+ "befunde": [
+  "F01-000385"
+ ],
+ "codes": [],
+ "alt": "Auskunftsersuchen haben auf Verlangen des Auskunftspflichtigen schriftlich zu ergehen.",
+ "neu": "Auskunftsersuchen haben auf Verlangen des Auskunftspflichtigen schriftlich oder elektronisch zu ergehen.",
+ "begruendung": "Die Formhürdenzählung (F01, Klasse nur_schriftlich) führt diesen Satz als Schriftformerfordernis ohne elektronischen Weg. Der Auskunftspflichtige verlangt die Schriftform zu seinem Schutz: Er soll wissen, worüber und wofür Auskunft verlangt wird. Diesen Zweck erfüllt ein elektronisches Ersuchen ebenso, etwa über das Postfach in ELSTER.",
+ "offen": "Ob § 87a AO die elektronische Übermittlung hier schon heute erlaubt und der Satz deshalb nur klarstellend wäre; ob der Auskunftspflichtige zwischen beiden Wegen wählen soll."
+}

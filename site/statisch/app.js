@@ -56,7 +56,10 @@
     }
     scored.sort((p, q2) => q2[0] - p[0] || q2[1][4] - p[1][4]);
     for (const [, x] of scored.slice(0, 40)) out.push({ href: '/' + x[0], abk: x[1], t: x[2], art: x[3] || '' });
-    if (/^[vtakVTAK]\d{2}(-\d+)?$/.test(q)) out.unshift({ href: '/fehler/' + q.toUpperCase(), abk: q.toUpperCase(), t: 'Fehlercode', art: 'Befund' });
+    const st = q.match(/^\/?([a-z]+\/[\w.~-]+\/[\w.~-]+)(?:\/|#)((?:abs|t)\d[\w-]*)$/i);
+    if (st) out.unshift({ href: '/' + st[1] + '#' + st[2], abk: st[1] + '/' + st[2], t: 'Stelle', art: 'Stelle' });
+    if (/^lk\d{2}$/i.test(q)) out.unshift({ href: '/lean/' + q.toUpperCase(), abk: q.toUpperCase(), t: 'Auffälligkeit (Lukas Kawerau)', art: 'Law as Code' });
+    if (/^[vtakqfoVTAKQFO]\d{2}(-\d+)?$/.test(q)) out.unshift({ href: '/fehler/' + q.toUpperCase(), abk: q.toUpperCase(), t: 'Fehlercode', art: 'Befund' });
     return out;
   }
 
@@ -87,6 +90,25 @@
     });
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   }
+
+  // Stellen: Adresse kopieren (volle URL mit Anker)
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.stelle-kopie');
+    if (!b) return;
+    const st = b.dataset.stelle, i = st.lastIndexOf('/');
+    const url = location.origin + '/' + st.slice(0, i) + '#' + st.slice(i + 1);
+    const fertig = () => { b.dataset.ok = ''; b.textContent = 'kopiert'; setTimeout(() => { delete b.dataset.ok; b.textContent = 'kopieren'; }, 1600); };
+    // synchron im Klick kopieren (geht auch dort, wo die Zwischenablage-API blockiert), sonst API, sonst anzeigen
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+    document.body.appendChild(t); t.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (_) { ok = false; }
+    t.remove();
+    if (ok) fertig();
+    else if (navigator.clipboard) navigator.clipboard.writeText(url).then(fertig, () => prompt('Adresse', url));
+    else prompt('Adresse', url);
+  });
 
   // Gesetzesliste einer Ebene
   const tab = $('#gesetze');

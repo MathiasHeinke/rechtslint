@@ -14,14 +14,18 @@ import argparse, collections, hashlib, html, json, os, re, shutil, sys, time
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(HIER)
 OUT = os.path.join(HIER, 'out')
-VERSION = '2026-12-10.1'  # erhöhen, wenn sich Vorlagen ändern: dann wird alles neu gebaut
+VERSION = '2026-12-10.2'  # erhöhen, wenn sich Vorlagen ändern: dann wird alles neu gebaut
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--alles', action='store_true')
 ap.add_argument('--nur', default='')
 ap.add_argument('--daten', default='')
 ap.add_argument('--befunde', default='')
+ap.add_argument('--ohne-nachbar', action='store_true', help='ohne Inhalte aus nachbar/lean4germanlaw bauen')
+ap.add_argument('--aus', default='', help='anderer Ausgabeordner statt site/out')
 args = ap.parse_args()
+if args.aus:
+    OUT = os.path.abspath(args.aus)
 T0 = time.time()
 
 
@@ -33,7 +37,12 @@ def quelle(name, fixture):
 DATEN = args.daten or quelle('daten', 'daten')
 BEFUNDE_ORDNER = [args.befunde] if args.befunde else [os.path.join(WURZEL, 'befunde'), os.path.join(HIER, 'fixtures', 'befunde')]
 MD_A = os.path.join(WURZEL, 'md')  # Strang A: fertige Markdown-Zwillinge, falls vorhanden
-PATCHES = os.path.join(HIER, 'patches')
+BEITRAEGE = os.path.join(HIER, 'beitraege')
+NACHBAR = os.path.join(WURZEL, 'nachbar', 'lean4germanlaw')
+KONFIG = json.load(open(os.path.join(HIER, 'konfig.json'), encoding='utf-8'))
+NAME = KONFIG['name']  # der einzige Ort für den Namen der Seite
+sys.path.insert(0, HIER)
+import kawerau  # noqa: E402
 KARTE = json.load(open(os.path.join(HIER, 'vorlagen', 'karte.json')))
 
 E = html.escape
@@ -61,19 +70,39 @@ CODES = collections.OrderedDict([
     ('Q02', ('Wechselndes Vergleichszeichen', 'Derselbe Schwellenwert steht im selben Gesetz einmal mit „mehr als“, einmal mit „mindestens“.')),
     ('O01', ('Unbestimmter Rechtsbegriff', 'Messgröße, kein Fehler: Die Norm überlässt die Bedeutung eines Begriffs der Auslegung.')),
     ('O02', ('Ermessen', 'Messgröße, kein Fehler: Die Norm räumt mit „kann“, „soll“ oder „in der Regel“ Ermessen ein.')),
+    ('F01', ('Schriftform', 'Messgröße, kein Fehler: Die Norm verlangt Schriftform ohne elektronischen Weg.')),
+    ('F02', ('Persönliches Erscheinen', 'Messgröße, kein Fehler: Die Norm verlangt persönliches Erscheinen oder eine Erklärung zur Niederschrift.')),
+    ('F03', ('Beglaubigung, Urschrift', 'Messgröße, kein Fehler: Die Norm verlangt Beurkundung, Beglaubigung, das Original oder mehrere Ausfertigungen.')),
+    ('F04', ('Eigenhändige Unterschrift', 'Messgröße, kein Fehler: Die Norm verlangt eine Unterschrift.')),
+    ('F05', ('Amtlicher Vordruck', 'Messgröße, kein Fehler: Die Norm verlangt einen Vordruck oder ein Formblatt.')),
 ])
-MESSGROESSE = {'O01', 'O02'}
+MESSGROESSE = {'O01', 'O02', 'F01', 'F02', 'F03', 'F04', 'F05'}
 INLINE = ('V', 'T', 'A', 'Q')
 HERKUNFT = {'ungeprueft': 'ungeprüft', 'gesetzblatt': 'steht so im verkündeten Text (Bundesgesetzblatt)', 'konsolidierung': 'nur in der nichtamtlichen Konsolidierung'}
+LEAN_STATUS = {'modeled': 'modelliert', 'premise': 'Prämisse', 'open': 'offen'}
+ART_NAME = {'aenderung': 'Änderung', 'streichung': 'Streichung', 'kommentar': 'Kommentar'}
+HERKUNFT_K = ('Quelle: <a href="https://github.com/lukaskawerau/lean4germanlaw" rel="noopener">Lukas Kawerau, lean4germanlaw</a>'
+              ' · <a href="/lean">Law as Code</a>')
+
+
+def lean_status_html(a):
+    return '' if a['status'] == 'modeled' else f' <span class="leise">({E(LEAN_STATUS.get(a["status"], a["status"] or ""))})</span>'
+
+
 LSTUFEN = collections.OrderedDict([
     ('L0', 'Quelltext und Herkunft'), ('L1', 'Gliederung und Verweise'), ('L2', 'Beträge, Daten, Grenzen, Definitionen'),
     ('L3', 'ausführbare Regeln'), ('L4', 'Tatsachen und Wertung')])
-CODE_L = {'V': 'L1', 'K': 'L1', 'T01': 'L2', 'T02': 'L0', 'T03': 'L1', 'A': 'L2', 'Q': 'L2', 'O': 'L4'}
+CODE_L = {'V': 'L1', 'K': 'L1', 'T01': 'L2', 'T02': 'L0', 'T03': 'L1', 'A': 'L2', 'Q': 'L2', 'O': 'L4', 'F': 'L2'}
 
 
 def pruefstufe(b):
     e = str(b.get('pruefstufe') or '')
     return e if re.fullmatch(r'L[0-4]', e) else CODE_L.get(b['code']) or CODE_L.get(b['code'][:1], 'L1')
+
+
+def anz(b):
+    a = b.get('anzahl')
+    return a if isinstance(a, int) and a > 0 else 1
 
 
 def burl(b):
@@ -143,8 +172,9 @@ ICON_EXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 
 
 def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True):
-    nav = [('/bund', 'Bund', 'bund'), ('/fehler', 'Fehler', 'fehler'), ('/verflechtung', 'Verflechtung', 'verflechtung'), ('/auslegung', 'Auslegung', 'auslegung'),
-           ('/patches', 'Vorschläge', 'patches'), ('/methode', 'Methode', 'methode')]
+    nav = [('/bund', 'Bund', 'bund')] + ([('/lean', 'Law as Code', 'lean')] if K else []) + [
+        ('/fehler', 'Fehler', 'fehler'), ('/auslegung', 'Auslegung', 'auslegung'), ('/beitraege', 'Beiträge', 'beitraege'),
+        ('/api', 'API', 'api'), ('/methode', 'Methode', 'methode')]
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if aktiv == k else ""}>{n}</a>' for h, n, k in nav)
     alt = f'<link rel="alternate" type="text/markdown" href="{E(md)}">' if md else ''
     return f'''<!doctype html>
@@ -153,7 +183,7 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True)
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>{E(titel)} · rechtslint</title>
+<title>{E(titel)} · {E(NAME)}</title>
 <meta name="description" content="{E(beschreibung or titel)}">
 <link rel="stylesheet" href="/statisch/app.css">
 {alt}
@@ -163,7 +193,7 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True)
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
 <header class="kopf"><div class="kopf-innen">
-<a class="marke" href="/"><span class="marke-zeichen">§</span>rechtslint</a>
+<a class="marke" href="/"><span class="marke-zeichen">§</span>{E(NAME)}</a>
 <nav class="nav" aria-label="Hauptbereiche">{navh}</nav>
 <div class="kopf-rechts">
 <button class="suchknopf" type="button" data-suche aria-label="Suchen">{ICON_SUCHE}<span class="lbl">Gesetz oder Paragraf</span><kbd>/</kbd></button>
@@ -241,30 +271,68 @@ befunde_ort = collections.defaultdict(list)
 for b in befunde:
     befunde_ort[b['ort']].append(b)
 
-patches = []
-if os.path.isdir(PATCHES):
-    for fn in sorted(os.listdir(PATCHES)):
+patches = []  # Beiträge (Kommentar, Änderung, Streichung), Format in site/README.md
+if os.path.isdir(BEITRAEGE):
+    for fn in sorted(os.listdir(BEITRAEGE)):
         if fn.endswith('.json'):
-            patches.append(json.load(open(os.path.join(PATCHES, fn), encoding='utf-8')))
+            p = json.load(open(os.path.join(BEITRAEGE, fn), encoding='utf-8'))
+            p['ort'], _, p['schluessel'] = p['stelle'].rpartition('/') if re.search(r'/(abs|t)\d[\w-]*$', p['stelle']) else (p['stelle'], '', '')
+            p['absatz'] = p['schluessel'][3:] if p['schluessel'].startswith('abs') else ''
+            patches.append(p)
 patch_by_befund = {}
 for p in patches:
     for bid in p.get('befunde', []):
         patch_by_befund[bid] = p
+beitraege_ort = collections.defaultdict(list)
+for p in patches:
+    beitraege_ort[p['ort']].append(p)
+for p in patches:  # Befunde gleichen Codes an derselben Norm
+    for b in befunde_ort.get(p['ort'], []):
+        if b['code'] in p.get('codes', []):
+            patch_by_befund.setdefault(b['id'], p)
 
-# Rückverweise: Ziel-Norm -> [Quell-Norm]
+# Lukas Kawerau, lean4germanlaw: Abdeckung je Norm und Auffälligkeiten (nicht mit --ohne-nachbar)
+K = None if args.ohne_nachbar else kawerau.lade(NACHBAR, {L['gii']: gid for gid, L in gesetze.items() if L.get('gii')})
+LEAN = K['normen'] if K else {}
+LK_ORT = collections.defaultdict(list)
+for lk in (K['befunde'] if K else []):
+    for nid in lk['normen']:
+        LK_ORT[nid].append(lk)
+lean_zahlen = {'normen': 0, 'aussagen': 0, 'modelliert': 0, 'vollstaendig': 0}
+if K:
+    lean_zahlen['normen'] = sum(1 for nid, v in LEAN.items() if v['stand'] != 'ohne' and nid in normen)
+    lean_zahlen['aussagen'] = sum(len(v['aussagen']) for v in LEAN.values())
+    lean_zahlen['modelliert'] = sum(1 for v in LEAN.values() for a in v['aussagen'] if a['status'] == 'modeled')
+    lean_zahlen['vollstaendig'] = sum(1 for v in LEAN.values() if v['stand'] == 'vollstaendig')
+print('Nachbar', 'aus' if not K else f'{len(LEAN)} Normen, {len(K["befunde"])} Auffälligkeiten, Commit {K["commit"][:7]}', file=sys.stderr)
+
+from stellen import verweis_absaetze, absatz_schluessel, nummern_schluessel, stellen_von, stelle_fuer_absatz, MARKE_L  # noqa: E402
+
+
+# Rückverweise: Ziel-Norm -> [Quell-Norm]; je Stelle: (Ziel, Zielstelle) -> [(Quelle, Quellstelle)]
 zitiert = collections.defaultdict(set)
+ein_stelle = collections.defaultdict(list)
 verweise_gesamt = 0
+stellen_gesamt = collections.Counter()
 woerter_gesamt = collections.Counter()
 for gid, L in gesetze.items():
     w = 0
     for n in L['normen']:
-        for a in n['absaetze']:
+        st = stellen_von(n)
+        stellen_gesamt['absatz'] += len(st)
+        for ai, a in enumerate(n['absaetze']):
             w += len(a['text'].split())
-        for v in n.get('verweise', []):
+            stellen_gesamt['nummer'] += len(nummern_schluessel(st[ai], a['text']))
+        zuo = None
+        for vi, v in enumerate(n.get('verweise', [])):
             verweise_gesamt += 1
             z = v.get('ziel')
             if z and z in normen and z != n['id']:
                 zitiert[z].add(n['id'])
+                if zuo is None:
+                    zuo = verweis_absaetze(n)
+                ai = zuo.get(vi)
+                ein_stelle[z].append((n['id'], st[ai] if ai is not None else None, stelle_fuer_absatz(normen[z][1], v.get('ziel_absatz')) if v.get('ziel_absatz') else None))
     L['_woerter'] = w
     woerter_gesamt[L['_ebene']] += w
 print('indiziert', round(time.time() - T0, 1), 's', file=sys.stderr)
@@ -285,27 +353,6 @@ def norm_label(nid, mit_gesetz=True):
 
 # ============================================================ Norm-Text rendern
 DATUM = re.compile(r'\b\d{1,2}\.\s*(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+\d{4}\b')
-
-
-def verweis_absaetze(n):
-    """Verweis-Index -> Absatz-Index. Mehrere Absätze ohne Nummer: der, dessen Text an der Stelle zum Rohtext passt."""
-    aus = {}
-    abs_ = n['absaetze']
-    for vi, v in enumerate(n.get('verweise', [])):
-        if v.get('i') is not None:
-            aus[vi] = v['i']
-            continue
-        nr = v.get('absatz') or None
-        kand = [i for i, a in enumerate(abs_) if (a.get('nr') or None) == nr]
-        if len(kand) == 1:
-            aus[vi] = kand[0]
-            continue
-        for i in kand:
-            seg = abs_[i]['text'][v['von']:v['bis']]
-            if seg and seg.strip() and seg in (v.get('roh') or ''):
-                aus[vi] = i
-                break
-    return aus
 
 
 def spannen_fuer(n, ai, ab, bef_zu_verweis, zuordnung):
@@ -345,7 +392,9 @@ def text_befund_spannen(n, ai, ab, befs):
 MARKE = re.compile(r'^\((\d+[a-z]?)\)\s*')
 
 
-def absatz_html(n, ai, ab, spans):
+def absatz_html(n, ai, ab, spans, marken=()):
+    key = stellen_von(n)[ai]
+    nkeys = nummern_schluessel(key, ab['text'])
     t = ab['text']
     nr = ab.get('nr') or ''
     m = MARKE.match(t)
@@ -375,7 +424,8 @@ def absatz_html(n, ai, ab, spans):
             erg = v.get('ergebnis')
             if z and z == n['id'] and erg == 'ok':
                 za = v.get('ziel_absatz')
-                s = f'<a class="v" href="#abs-{E(za)}">{seg}</a>' if za else seg
+                zk = stelle_fuer_absatz(n, za) if za else None
+                s = f'<a class="v" href="#{E(zk)}">{seg}</a>' if zk else seg
             elif z and z in normen and erg in ('ok', 'weggefallen', 'unpruefbar', 'zukuenftig'):
                 kue = normen[z][1].get('status') == 'zukuenftig'
                 cls = 'v tot' if erg == 'weggefallen' else ('v kuenftig' if kue else 'v')
@@ -396,7 +446,7 @@ def absatz_html(n, ai, ab, spans):
     s = ''.join(buf)
     zeilen = s.split('\n')
     teile = [zeilen[0]]
-    for z in zeilen[1:]:
+    for zi, z in enumerate(zeilen[1:], 1):
         tief = (len(z) - len(z.lstrip(' '))) // 2
         z = z.strip()
         if not z:
@@ -406,11 +456,14 @@ def absatz_html(n, ai, ab, spans):
             if any(zellen):
                 teile.append('<span class="tz">' + ''.join(f'<span>{c}</span>' for c in zellen) + '</span>')
         else:
-            teile.append(f'<span class="z t{min(max(tief, 1), 3)}">{z}</span>')
-    anker = f'abs-{nr}' if nr else f'abs-{ai + 1}'
-    nrh = f'<span class="nr"><a href="#{anker}" aria-label="Absatz {E(nr)}">({E(nr)})</a></span>' if nr else ''
+            idh = f' id="{nkeys[zi]}"' if zi in nkeys else ''
+            teile.append(f'<span class="z t{min(max(tief, 1), 3)}"{idh}>{z}</span>')
+    nrh = f'<span class="nr"><a href="#{key}" aria-label="Absatz {E(nr)}">({E(nr)})</a></span>' if nr else ''
     weg = ' weg' if ab.get('weggefallen') else ''
-    return f'<p class="abs{weg}" id="{anker}">{nrh}{"".join(teile)}</p>'
+    mh = ''.join(f'<a class="stelle-marke m-{k}" href="{E(h)}" title="{E(ti)}">{E(tx)}</a>' for k, h, ti, tx in marken)
+    leiste = (f'<span class="stelle"><a class="stelle-adr mono" href="#{key}" title="Adresse dieser Stelle">{E(n["id"])}/{key}</a>'
+              f'<button class="stelle-kopie" type="button" data-stelle="{E(n["id"])}/{key}" aria-label="Adresse {E(n["id"])}/{key} kopieren">kopieren</button>{mh}</span>')
+    return f'<p class="abs{weg}" id="{key}">{nrh}{"".join(teile)}{leiste}</p>'
 
 
 def norm_md_text(n, ab, von_id, zuordnung):
@@ -468,7 +521,7 @@ def baue_gesetz(gid):
         befs = [dict(b) for b in befunde_ort.get(nid, [])]
         # Befunde an Verweise binden (gleiches Ziel und Absatz, der Reihe nach)
         bef_zu_verweis = {}
-        rest = {id(b): int(b.get('anzahl') or 1) for b in befs}
+        rest = {id(b): anz(b) for b in befs}
         for vi, v in enumerate(n.get('verweise', [])):
             for b in befs:
                 if rest[id(b)] > 0 and b.get('ziel') and b['ziel'] == v.get('ziel') and (b.get('absatz') or '') == (v.get('absatz') or ''):
@@ -483,9 +536,28 @@ def baue_gesetz(gid):
             ab_d = kuenftig_ab(n)
             text.append(f'<p class="kuenftig-hinweis">Tritt künftig in Kraft{" am " + E(ab_d) if ab_d else ""}. Der Wortlaut steht noch nicht in der Konsolidierung.</p>')
         zuordnung = verweis_absaetze(n)
+        st_keys = stellen_von(n)
+        for b in befs:
+            b['_stelle'] = stelle_fuer_absatz(n, b.get('absatz'))
+        lean = LEAN.get(nid)
+        lks = LK_ORT.get(nid, [])
+        beis = beitraege_ort.get(nid, [])
+        for a in (lean or {}).get('aussagen', []):
+            a['_stelle'] = stelle_fuer_absatz(n, a['absatz']) if a['absatz'] else None
         for ai, ab in enumerate(n['absaetze']):
+            key = st_keys[ai]
+            mk = []
+            nb = sum(1 for b in befs if b['_stelle'] == key and b['code'] not in MESSGROESSE)
+            if nb:
+                mk.append(('b', '#befunde', 'Befunde an dieser Stelle', f'{nb} Befund{"e" if nb > 1 else ""}'))
+            nl = sum(1 for a in (lean or {}).get('aussagen', []) if a['_stelle'] == key)
+            if nl:
+                mk.append(('lean', '#lean', 'Aussagen dieser Stelle in Lean (Lukas Kawerau, lean4germanlaw)', f'Lean · {nl}'))
+            for p in beis:
+                if p['schluessel'] == key:
+                    mk.append(('beitrag', f'/beitraege/{p["id"]}', p['titel'], f'{ART_NAME.get(p.get("art"), "Beitrag")} {p["id"]}'))
             sp = spannen_fuer(n, ai, ab, bef_zu_verweis, zuordnung) + text_befund_spannen(n, ai, ab, befs)
-            text.append(absatz_html(n, ai, ab, sp))
+            text.append(absatz_html(n, ai, ab, sp, mk))
         # Randspalte
         rand = []
         mess = [b for b in befs if b['code'] in MESSGROESSE]
@@ -494,8 +566,26 @@ def baue_gesetz(gid):
             karten = []
             for b in befs_f:
                 kurz = CODES.get(b['code'], (b['code'],))[0]
-                karten.append(f'<a class="befundkarte" href="{E(burl(b))}"><span class="kopfzeile"><span><span class="code k-{b["code"][0]}">{E(b["code"])}</span> <span class="mono leise" style="font-size:12px">{E(b["id"].split("-")[1])}</span></span><span class="stufe stufe-{E(b["stufe"])}">{STUFE_NAME.get(b["stufe"], b["stufe"])}</span></span><p>{E(kurz)}{(" → " + E(norm_label(b["ziel"]))) if b.get("ziel") else ""}</p></a>')
+                karten.append(f'<a class="befundkarte" href="{E(burl(b))}"><span class="kopfzeile"><span><span class="code k-{b["code"][0]}">{E(b["code"])}</span> <span class="mono leise" style="font-size:12px">{E(b["id"].split("-")[1])}</span></span><span class="stufe stufe-{E(b["stufe"])}">{STUFE_NAME.get(b["stufe"], b["stufe"])}</span></span><p>{E(kurz)}{(" → " + E(norm_label(b["ziel"]))) if b.get("ziel") else ""}{f' <span class="mono leise">· {E(b["_stelle"])}</span>' if b.get("_stelle") else ""}</p></a>')
             rand.append(f'<section id="befunde"><h2>Befunde</h2>{"".join(karten)}</section>')
+        if lks:
+            rand.append('<section id="kawerau"><h2>Auffälligkeit · Law as Code</h2>' + ''.join(
+                f'<a class="befundkarte lk" href="/lean/{lk["id"]}"><span class="kopfzeile"><span><span class="code k-L">{lk["id"]}</span></span><span class="leise" style="font-size:12px">Kawerau</span></span><p>{E(lk["titel"])}</p></a>' for lk in lks)
+                + f'<p class="herkunft">{HERKUNFT_K}</p></section>')
+        if beis:
+            rand.append('<section id="beitraege"><h2>Beiträge</h2><ul>' + ''.join(
+                f'<li><a href="/beitraege/{E(p["id"])}">{E(p["titel"])}</a> <span class="leise">{ART_NAME.get(p.get("art"), "")} · {E(p["schluessel"] or "ganze Norm")}</span></li>' for p in beis) + '</ul></section>')
+        if lean:
+            aus = lean['aussagen']
+            stc = collections.Counter(a['status'] for a in aus)
+            li = ''.join(f'<li><a href="{E(a["url"])}" rel="noopener" title="{E(a["regel"])}"><span class="mono">{E(a["stelle"] or "Norm")}</span></a> {E(a["auszug"][:110])}{"…" if len(a["auszug"]) > 110 else ""}'
+                         f'{lean_status_html(a)}</li>' for a in aus[:25])
+            mehr = f'<p class="leise">und {len(aus) - 25} weitere Aussagen</p>' if len(aus) > 25 else ''
+            paket = ' · '.join(f'<a href="{E(pk["url"])}" rel="noopener" class="mono">{E(pk["modul"].rsplit(".", 1)[-1])}</a>' for pk in lean['pakete'][:4])
+            zahlen = (f'{len(aus)} Aussagen, ' + ', '.join(f'{k} {LEAN_STATUS.get(s_, s_)}' for s_, k in stc.items())) if aus else (f'{lean.get("regeln")} Regeln' if lean.get('regeln') else '')
+            rand.append(f'<section id="lean"><h2>Law as Code · Lean</h2><p style="margin:0 0 6px"><span class="lean-stand ls-{lean["stand"]}">{E(lean["stand_text"])}</span></p>'
+                        f'{f"<p class=leise style=margin:0>{E(zahlen)}</p>" if zahlen else ""}{f"<ul>{li}</ul>" if li else ""}{mehr}'
+                        f'{f"<p class=leise style=margin:6px 0 0>Lean-Quelle: {paket}</p>" if paket else ""}<p class="herkunft">{HERKUNFT_K}</p></section>')
         if mess:
             mz = collections.Counter(b['code'] for b in mess)
             rand.append('<section><h2>Messgrößen</h2><ul>' + ''.join(f'<li><a href="{curl(c)}">{c}</a> {E(CODES[c][0])} · {k}</li>' for c, k in sorted(mz.items())) + '</ul></section>')
@@ -516,6 +606,9 @@ def baue_gesetz(gid):
                     cls = ' class="tot-text"' if erg == 'weggefallen' else ''
                     li.append(f'<li><a href="/{E(z)}"{cls}>{E(zn["bez"])}</a> <span class="ziel-titel">{E(zn.get("titel") or "")}</span></li>')
             rand.append(f'<section><h2>Verweist auf · {len(ziele)}</h2><ul>{"".join(li)}</ul></section>')
+        ein_nid = collections.defaultdict(list)
+        for e in ein_stelle.get(nid, ()):
+            ein_nid[e[0]].append(e)
         zz = sorted(zitiert.get(nid, ()), key=lambda x: (gesetz_von(x) != gid, gesetze[gesetz_von(x)]['abk'], normen[x][1]['_i']))
         if zz:
             grp = collections.OrderedDict()
@@ -528,7 +621,8 @@ def baue_gesetz(gid):
                     break
                 li.append(f'<li class="gruppe">{E(gesetze[g]["abk"])}{" · " + str(len(zs)) if len(zs) > 3 else ""}</li>')
                 for z in zs[:40]:
-                    li.append(f'<li><a href="/{E(z)}">{E(normen[z][1]["bez"])}</a> <span class="ziel-titel">{E(normen[z][1].get("titel") or "")}</span></li>')
+                    zs_ = sorted({e[2] for e in ein_nid.get(z, ()) if e[2]})
+                    li.append(f'<li><a href="/{E(z)}">{E(normen[z][1]["bez"])}</a>{"".join(f" <a class=ziel-stelle href=#{k}>→ {k}</a>" for k in zs_)} <span class="ziel-titel">{E(normen[z][1].get("titel") or "")}</span></li>')
                     gezeigt += 1
                 if len(zs) > 40:
                     li.append(f'<li class="leise">und {len(zs) - 40} weitere</li>')
@@ -585,9 +679,54 @@ def baue_gesetz(gid):
                 md.append('## Befunde\n')
                 for b in befs:
                     md.append(f'- [{b["id"]}]({relpfad(nid, burl(b)[1:])}) {b["code"]} {CODES.get(b["code"], ("",))[0]} · Stufe: {b["stufe"]}'
+                              + (f' · Stelle: {b["_stelle"]}' if b.get('_stelle') else '')
                               + (f' · Ziel: {b["ziel"]}' if b.get("ziel") else '') + f'\n  > {b.get("zitat", "")}')
                 md.append('')
-            schreibe(nid + '.md', '\n'.join(md))
+            if lks:
+                md.append('## Auffälligkeit (Lukas Kawerau, lean4germanlaw)\n')
+                md += [f'- [{lk["id"]}]({relpfad(nid, "lean/" + lk["id"])}) {lk["titel"]}' for lk in lks]
+                md.append('')
+            if lean:
+                md.append(f'## Law as Code (Lukas Kawerau, lean4germanlaw, {K["repo"]})\n\nStand: {lean["stand_text"]}\n')
+                md += [f'- {a["stelle"] or "Norm"}: {a["auszug"]} ({LEAN_STATUS.get(a["status"], a["status"])}) – [Lean]({a["url"]})' for a in lean['aussagen']]
+                md.append('')
+            if beis:
+                md.append('## Beiträge\n')
+                md += [f'- [{p["id"]}]({relpfad(nid, "beitraege/" + p["id"])}) {ART_NAME.get(p.get("art"), "")}: {p["titel"]}' for p in beis]
+                md.append('')
+            md.append('## Stellen\n')
+            md += [f'- `{nid}/{k}`' for k in st_keys]
+            schreibe(nid + '.md', '\n'.join(md) + '\n')
+        # Lese-API: Norm mit Stellen, Verweisen je Stelle, Befunden, Lean-Stand, Beiträgen
+        st_ein = collections.defaultdict(list)
+        norm_ein = []
+        for q, qs, zst in ein_stelle.get(nid, ()):
+            (st_ein[zst] if zst else norm_ein).append({'von': q, 'von_stelle': qs})
+        api_st = []
+        for ai, ab in enumerate(n['absaetze']):
+            key = st_keys[ai]
+            api_st.append({
+                'schluessel': key, 'adresse': f'{nid}/{key}', 'url': f'/{nid}#{key}', 'nr': ab.get('nr'), 'text': ab['text'],
+                'nummern': list(nummern_schluessel(key, ab['text']).values()),
+                'verweise_aus': [{'roh': v.get('roh'), 'ziel': v.get('ziel'), 'ziel_stelle': stelle_fuer_absatz(normen[v['ziel']][1], v.get('ziel_absatz')) if v.get('ziel') in normen and v.get('ziel_absatz') else None,
+                                  'art': v.get('art'), 'ergebnis': v.get('ergebnis')} for vi, v in enumerate(n.get('verweise', [])) if zuordnung.get(vi) == ai],
+                'verweise_ein': st_ein.get(key, []),
+                'befunde': [b['id'] for b in befs if b['_stelle'] == key],
+                'lean': [a['id'] for a in (lean or {}).get('aussagen', []) if a['_stelle'] == key],
+                'beitraege': [p['id'] for p in beis if p['schluessel'] == key]})
+        api = {'id': nid, 'gesetz': gid, 'bez': n['bez'], 'titel': n.get('titel'), 'status': n.get('status', 'geltend'), 'url': '/' + nid, 'md': '/' + nid + '.md',
+               'quelle': amtlich, 'stellen': api_st, 'verweise_ohne_absatz': [{'roh': v.get('roh'), 'ziel': v.get('ziel'), 'art': v.get('art'), 'ergebnis': v.get('ergebnis')}
+                                                                             for vi, v in enumerate(n.get('verweise', [])) if zuordnung.get(vi) is None],
+               'verweise_ein_norm': norm_ein,
+               'befunde': [{k: b.get(k) for k in ('id', 'code', 'stufe', 'absatz', 'zitat', 'ziel', 'herkunft')} | {'stelle': b['_stelle'], 'pruefstufe': pruefstufe(b), 'url': burl(b)} for b in befs],
+               'beitraege': [p['id'] for p in beis]}
+        if lean:
+            api['lean'] = {'quelle': {'name': K['name'], 'projekt': K['projekt'], 'repo': K['repo'], 'commit': K['commit']}, 'stand': lean['stand'], 'stand_text': lean['stand_text'],
+                           'pakete': lean['pakete'], 'aussagen': [{k: v for k, v in a.items() if not k.startswith('_')} | {'stelle_schluessel': a['_stelle']} for a in lean['aussagen']],
+                           **({'regeln': lean['regeln'], 'regeln_je_absatz': lean.get('absaetze')} if lean.get('regeln') else {})}
+        if lks:
+            api['kawerau_befunde'] = [{'id': lk['id'], 'titel': lk['titel'], 'url': '/lean/' + lk['id'], 'quelle': lk['url']} for lk in lks]
+        schreibe(f'api/v1/{nid}.json', json.dumps(api, ensure_ascii=False, separators=(',', ':')))
 
     # --- Gesetzseite
     kinder = collections.defaultdict(list)  # gliederung-id -> normen
@@ -666,6 +805,12 @@ def baue_gesetz(gid):
             for n in kinder.get(g['id'], []):
                 md.append(f'- [{n["bez"]} {n.get("titel") or ""}]({relpfad(gid, n["id"])}){" (weggefallen)" if n.get("status") == "weggefallen" else (" (tritt künftig in Kraft)" if n.get("status") == "zukuenftig" else "")}')
         schreibe(gid + '.md', '\n'.join(md) + '\n')
+    schreibe(f'api/v1/{gid}.json', json.dumps({
+        'id': gid, 'abk': L['abk'], 'titel': L['titel'], 'langtitel': L.get('langtitel'), 'ausfertigung': L.get('ausfertigung'), 'stand': L.get('stand'), 'quelle': L['quelle'],
+        'url': '/' + gid, 'gliederung': [{'id': g['id'], 'bez': g['bez'], 'titel': g.get('titel'), 'ebene': g.get('ebene')} for g in gl],
+        'normen': [{'id': n['id'], 'bez': n['bez'], 'titel': n.get('titel'), 'status': n.get('status'), 'gliederung': n.get('gliederung'), 'api': f'/api/v1/{n["id"]}.json',
+                    'stellen': stellen_von(n), 'befunde': len(befunde_ort.get(n['id'], [])), 'lean': (LEAN.get(n['id']) or {}).get('stand')} for n in nn]},
+        ensure_ascii=False, separators=(',', ':')))
     schreibe(gid + '/index.json', json.dumps({'id': gid, 'abk': L['abk'], 'titel': L['titel'], 'ausfertigung': L.get('ausfertigung'), 'stand': L.get('stand'),
                                               'quelle': L['quelle'], 'normen': [{'id': n['id'], 'bez': n['bez'], 'titel': n.get('titel'), 'status': n.get('status'),
                                                                                   'md': '/' + n['id'] + '.md'} for n in nn]}, ensure_ascii=False))
@@ -692,10 +837,9 @@ def fmt_datum(s):
 def kopiere_md(kennung):
     """Liefert Strang A fertige md/<kennung>.md, wird diese ausgeliefert."""
     p = os.path.join(MD_A, kennung + '.md')
-    if os.path.isfile(p):
-        z = os.path.join(OUT, kennung + '.md')
-        os.makedirs(os.path.dirname(z), exist_ok=True)
-        shutil.copyfile(p, z)
+    if os.path.isfile(p):  # über schreibe(), sonst hält das Aufräumen die Kopie für veraltet
+        with open(p, encoding='utf-8') as f:
+            schreibe(kennung + '.md', f.read())
         return True
     return False
 
@@ -723,8 +867,17 @@ def eingabe_hash(gid):
             if z in normen:
                 zn = normen[z][1]
                 h.update((zn['bez'] + (zn.get('titel') or '') + str(zn.get('status'))).encode())
+        for e in ein_stelle.get(n['id'], ()):
+            h.update(repr(e).encode())
+        if n['id'] in LEAN:
+            h.update(json.dumps(LEAN[n['id']], sort_keys=True).encode())
+        for lk in LK_ORT.get(n['id'], ()):
+            h.update(lk['id'].encode() + lk['titel'].encode())
+        for p in beitraege_ort.get(n['id'], ()):
+            h.update(json.dumps(p, sort_keys=True).encode())
     if os.path.isdir(MD_A):
         h.update(str(os.path.getmtime(MD_A)).encode())
+    h.update(f'{NAME}|{bool(K)}|{K["commit"] if K else ""}'.encode())
     return h.hexdigest()
 
 
@@ -827,6 +980,7 @@ karte = (f'<svg class="karte" viewBox="-6 -6 {KARTE["w"] + 12} {KARTE["h"] + 12}
          f'{st_pfad}</svg>')
 n_bef = sum(1 for b in befunde if b['code'] not in MESSGROESSE)
 n_mess = len(befunde) - n_bef
+n_ausl = sum(1 for b in befunde if b['code'].startswith('O'))
 st_bef = collections.Counter(b['stufe'] for b in befunde if b['code'] not in MESSGROESSE)
 weitere = ' · '.join(E(LAENDER[k]) for k in sorted(LAENDER, key=lambda k: LAENDER[k]) if k != 'st')
 code_zeilen = ''.join(
@@ -837,7 +991,7 @@ code_zeilen = ''.join(
 inhalt = f'''<div class="start">
 <div>
 <h1>Das geltende Recht, gelesen wie Quellcode.</h1>
-<p class="lead">Jedes Gesetz im Wortlaut, jeder Verweis ein Link, jede Fehlerstelle mit Code und Reparaturvorschlag. Bund und Länder, Ebene für Ebene.</p>
+<p class="lead">Jedes Gesetz im Wortlaut, jede Stelle mit fester Adresse, jeder Verweis ein Link, jede Fehlerstelle mit Code. Daneben die Normen, die schon als ausführbare Regeln vorliegen, und Vorschläge, wie der Text besser würde.</p>
 <ul class="ebenen">
 <li><a href="/bund"><span class="ebene-name">Bund</span><span class="ebene-info zahl">{zahl(bund["gesetze"])} Gesetze · {zahl(bund["normen"])} Normen</span><span class="ebene-pfeil" aria-hidden="true">→</span></a></li>
 <li><a href="/st"><span class="ebene-name">Sachsen-Anhalt</span><span class="ebene-info">erstes Land</span><span class="ebene-pfeil" aria-hidden="true">→</span></a></li>
@@ -849,32 +1003,41 @@ inhalt = f'''<div class="start">
 {karte}
 </div>
 </div>
-<h2>Das System in Zahlen</h2>
-<div class="kennzahlen">
-<div class="kennzahl"><b>{zahl(bund["gesetze"])}</b><span>Gesetze und Verordnungen</span></div>
-<div class="kennzahl"><b>{zahl(bund["normen"])}</b><span>Normen</span></div>
-<div class="kennzahl"><b>{mio(bund["woerter"])}</b><span>Wörter</span></div>
-<div class="kennzahl"><b>{zahl(verweise_gesamt)}</b><span>erkannte Verweise</span></div>
-<div class="kennzahl"><b>{zahl(n_bef)}</b><span>Befunde, davon {zahl(st_bef["bestaetigt"])} bestätigt</span></div>
+<div class="bereiche">
+<a class="bereich" href="/bund"><span class="bereich-kopf">Geltendes Recht</span>
+<span class="bereich-zahl">{zahl(bund["normen"])}</span><span class="bereich-was">Normen in {zahl(bund["gesetze"])} Gesetzen und Verordnungen</span>
+<span class="bereich-zeile"><b>{zahl(stellen_gesamt["absatz"] + stellen_gesamt["nummer"])}</b> Stellen mit fester Adresse</span>
+<span class="bereich-zeile"><b>{zahl(verweise_gesamt)}</b> erkannte Verweise · {mio(bund["woerter"])} Wörter</span></a>
+{f"""<a class="bereich" href="/lean"><span class="bereich-kopf">Law as Code</span>
+<span class="bereich-zahl">{zahl(lean_zahlen["normen"])}</span><span class="bereich-was">Normen mit ausführbaren Regeln in Lean</span>
+<span class="bereich-zeile"><b>{zahl(lean_zahlen["aussagen"])}</b> Aussagen, {zahl(lean_zahlen["modelliert"])} modelliert</span>
+<span class="bereich-zeile"><b>{len(K["befunde"])}</b> Auffälligkeiten · Lukas Kawerau, lean4germanlaw</span></a>""" if K else ""}
+<a class="bereich" href="/fehler"><span class="bereich-kopf">Befunde und Vorschläge</span>
+<span class="bereich-zahl">{zahl(n_bef)}</span><span class="bereich-was">Befunde nach Fehlercode, {zahl(st_bef["bestaetigt"])} bestätigt, {zahl(st_bef["gelesen"])} gelesen</span>
+<span class="bereich-zeile"><b>{zahl(len(patches))}</b> Beiträge: Kommentar, Änderung, Streichung</span>
+<span class="bereich-zeile"><b>{zahl(n_ausl)}</b> Stellen mit Ermessen oder unbestimmtem Begriff · <b>{zahl(n_mess - n_ausl)}</b> Formhürden</span></a>
 </div>
-<div class="tab-huelle" style="margin-top:16px"><table class="tabelle"><thead><tr><th>Code</th><th>Befund</th><th class="r">Kandidat</th><th class="r">gelesen</th><th class="r">bestätigt</th></tr></thead><tbody>{code_zeilen}</tbody></table></div>
+<h2>Befunde nach Code</h2>
+<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Befund</th><th class="r">Kandidat</th><th class="r">gelesen</th><th class="r">bestätigt</th></tr></thead><tbody>{code_zeilen}</tbody></table></div>
 <div class="einstiege">
-<a class="einstieg" href="/bund"><span class="mono">/bund</span><h3>Lesen</h3><p>Alle Gesetze des Bundes mit Gliederung, Absätzen und verlinkten Verweisen.</p></a>
-<a class="einstieg" href="/fehler"><span class="mono">/fehler</span><h3>Fehler</h3><p>Tote Verweise, unmögliche Daten, Altlasten. Jeder Befund mit Fundstelle und Stufe.</p></a>
+<a class="einstieg" href="/beitraege"><span class="mono">/beitraege</span><h3>Beiträge</h3><p>Kommentare, Änderungen und Streichungen je Stelle, mit Wortvergleich und Änderungsbefehl.</p></a>
 <a class="einstieg" href="/verflechtung"><span class="mono">/verflechtung</span><h3>Verflechtung</h3><p>Welche Normen am meisten zitiert werden und wo das Recht sich selbst verknotet.</p></a>
-<a class="einstieg" href="/auslegung"><span class="mono">/auslegung</span><h3>Auslegung</h3><p>Wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt: {zahl(n_mess)} Stellen mit Ermessen oder unbestimmtem Begriff.</p></a>
+<a class="einstieg" href="/auslegung"><span class="mono">/auslegung</span><h3>Auslegung</h3><p>Wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt.</p></a>
+<a class="einstieg" href="/api"><span class="mono">/api</span><h3>API und MCP</h3><p>Jedes Gesetz, jede Norm und jede Stelle als JSON; ein MCP-Server für Agenten.</p></a>
 </div>'''
 schreibe('index.html', seite('Das geltende Recht, gelesen wie Quellcode', inhalt, url='/', md='/index.md',
                              beschreibung='Lesearchiv des deutschen Rechts mit verlinkten Verweisen und Befunden nach Fehlercode.'))
-schreibe('index.md', f'''# rechtslint
+schreibe('index.md', f'''# {NAME}
 
 Lesearchiv des geltenden deutschen Rechts. Jede Seite gibt es als Markdown unter derselben Adresse mit `.md`.
 
 - [Bund](bund.md): {bund["gesetze"]} Gesetze, {bund["normen"]} Normen, {bund["woerter"]} Wörter, {verweise_gesamt} erkannte Verweise
 - [Sachsen-Anhalt](st.md)
-- [Fehler](fehler.md): {n_bef} Befunde
+- Stellen mit fester Adresse: {stellen_gesamt["absatz"] + stellen_gesamt["nummer"]} ({stellen_gesamt["absatz"]} Absätze, {stellen_gesamt["nummer"]} Nummern und Buchstaben)
+{f'- [Law as Code](lean.md): {lean_zahlen["normen"]} Normen mit Lean-Regeln, {len(K["befunde"])} Auffälligkeiten (Lukas Kawerau, lean4germanlaw)' + chr(10) if K else ''}- [Fehler](fehler.md): {n_bef} Befunde
+- [Beiträge](beitraege.md): {len(patches)}
 - [Verflechtung](verflechtung.md)
-- [Vorschläge](patches.md)
+- [API](api.md)
 - [Methode und Grenzen](methode.md)
 ''')
 
@@ -922,14 +1085,14 @@ schreibe('fehler/zurueckgezogen.md', '# Zurückgezogene Befunde\n\n' + ('\n'.joi
 mess_ges = collections.Counter()
 for b in befunde:
     if b['code'] in MESSGROESSE and b['ort'] in normen:
-        mess_ges[normen[b['ort']][0]] += int(b.get('anzahl') or 1)
+        mess_ges[normen[b['ort']][0]] += anz(b)
 a_zeilen = ''.join(
     f'<tr><td><a class="code k-O" href="/auslegung/{c}">{c}</a></td><td><a href="/auslegung/{c}">{E(CODES[c][0])}</a><div class="leise" style="font-size:13.5px">{E(CODES[c][1])}</div></td><td class="r">{zahl(sum(code_stufe[c].values()))}</td></tr>'
     for c in sorted(MESSGROESSE))
 g_zeilen = ''.join(f'<tr><td><a href="/{E(g)}">{E(gesetze[g]["abk"])}</a></td><td class="opt">{E(gesetze[g]["titel"][:90])}</td><td class="r">{zahl(k)}</td></tr>' for g, k in mess_ges.most_common(25))
 inhalt = f'''{pfad_html([("/", "de"), (None, "auslegung")])}
 <h1>Auslegung</h1>
-<p class="untertitel">Wo das Gesetz die Entscheidung nicht selbst trifft, sondern sie an Behörden und Gerichte weitergibt: unbestimmte Rechtsbegriffe und Ermessen. Das sind Messgrößen, keine Fehler. Sie zeigen, wo eine Maschine aufhören muss (Stufe L4).</p>
+<p class="untertitel">Wo das Gesetz die Entscheidung nicht selbst trifft, sondern sie an Behörden und Gerichte weitergibt: unbestimmte Rechtsbegriffe und Ermessen (Stufe L4). Dazu die Formhürden F01 bis F05: wo das Recht Papier, Unterschrift oder Erscheinen verlangt. Das sind Messgrößen, keine Fehler.</p>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Bedeutung</th><th class="r">Normen</th></tr></thead><tbody>{a_zeilen}</tbody></table></div>
 <h2>Gesetze mit den meisten Stellen</h2>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Gesetz</th><th class="opt">Titel</th><th class="r">Stellen</th></tr></thead><tbody>{g_zeilen}</tbody></table></div>'''
@@ -967,9 +1130,10 @@ for b in befunde:
         else:
             ziel = f'<span class="mono">{E(b["ziel"])}</span> · im Zielgesetz nicht vorhanden'
     akt = b['stufe']
+    bst = stelle_fuer_absatz(ort[1], b.get('absatz')) if ort else None
     stufen = ''.join(f'<li class="{"aktuell" if s == akt else ("erreicht" if s in STUFEN[:STUFEN.index(akt) + 1] and akt != "verworfen" else "")}{" verworfen" if s == "verworfen" else ""}">{STUFE_NAME[s]}</li>' for s in STUFEN) if akt in STUFEN else ''
     p = patch_by_befund.get(b['id'])
-    pl = f'<p><a class="knopf" href="/patches/{E(p["id"])}">Änderungsvorschlag {E(p["id"])} ansehen →</a></p>' if p else ''
+    pl = f'<p><a class="knopf" href="/beitraege/{E(p["id"])}">Beitrag {E(p["id"])} ansehen →</a></p>' if p else ''
     vorschlag = f'<section class="vorschlag"><span class="etikett">Vorschlag · kein Befund</span><p>{E(b["vorschlag"])}</p>{pl}</section>' if b.get('vorschlag') or p else ''
     ber = 'auslegung' if c in MESSGROESSE else 'fehler'
     lst = pruefstufe(b)
@@ -983,13 +1147,13 @@ for b in befunde:
 <h2>Befund</h2>
 <blockquote class="zitat">{zitat_html(b)}</blockquote>
 <dl class="feldliste">
-<dt>Ort</dt><dd><a href="/{E(b["ort"])}">{E(b["ort"])}</a></dd>
+<dt>Stelle</dt><dd><a class="mono" href="/{E(b["ort"])}{"#" + E(bst) if bst else ""}">{E(b["ort"])}{"/" + E(bst) if bst else ""}</a></dd>
 {f"<dt>Ziel</dt><dd>{ziel}</dd>" if ziel else ""}
 <dt>Beleg</dt><dd><a href="{E(b.get("beleg", ""))}" rel="noopener">{E(b.get("beleg", ""))}</a></dd>
 {f'<dt>Notiz</dt><dd>{E(b["notiz"])}</dd>' if b.get("notiz") else ""}
 <dt>Prüfstufe</dt><dd><a href="/methode#stufen"><span class="mono">{E(lst)}</span></a> {E(LSTUFEN.get(lst, ""))}</dd>
 <dt>Herkunft</dt><dd>{E(HERKUNFT.get(herk, herk))}</dd>
-{f'<dt>Stellen</dt><dd>{E(str(b["anzahl"]))} in dieser Norm</dd>' if (b.get("anzahl") or 1) > 1 else ""}
+{f'<dt>Stellen</dt><dd>{anz(b)} in dieser Norm</dd>' if anz(b) > 1 else ""}
 {f'<dt>Zusammenhang</dt><dd>steht in einer Übergangsvorschrift</dd>' if b.get("uebergang") else ""}
 {f'<dt>Werte</dt><dd class="mono" style="font-size:13px">{E(", ".join(f"{k}: {v}" for k, v in b["werte"].items()))}</dd>' if isinstance(b.get("werte"), dict) else ""}
 </dl>
@@ -1000,11 +1164,11 @@ for b in befunde:
 <section><a class="knopf" href="{E(burl(b))}.md">{ICON_MD}Als Markdown</a></section></aside>
 </div>'''
     schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber))
-    schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\nbeleg: {b.get("beleg", "")}\n---\n\n'
+    schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nstelle: {b["ort"] + "/" + bst if bst else b["ort"]}\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\nbeleg: {b.get("beleg", "")}\n---\n\n'
              f'# {b["id"]} {CODES.get(c, (c,))[0]}\n\nOrt: [{ortl}]({relpfad(f"{ber}/" + b["id"], b["ort"])})\n\n> {b.get("zitat", "")}\n\n'
              + (f'Notiz: {b["notiz"]}\n\n' if b.get('notiz') else '') + (f'## Vorschlag (kein Befund)\n\n{b["vorschlag"]}\n' if b.get('vorschlag') else ''))
 
-# ------------------------------------------------------------ Vorschläge (Patches)
+# ------------------------------------------------------------ Beiträge (Kommentar, Änderung, Streichung)
 def wortdiff(alt, neu):
     ta, tn = re.findall(r'\S+|\s+', alt), re.findall(r'\S+|\s+', neu)
     sm = difflib.SequenceMatcher(a=ta, b=tn, autojunk=False)
@@ -1021,56 +1185,272 @@ def wortdiff(alt, neu):
 
 def diff_html(p):
     zeilen = []
-    za, zn = p['alt'].split('\n'), p['neu'].split('\n')
-    for a, n in zip(za, zn):
-        if a == n:
-            zeilen.append(f'<div class="diff-zeile"><span> </span><span>{E(a)}</span></div>')
-        else:
-            da, dn = wortdiff(a, n)
-            zeilen.append(f'<div class="diff-zeile weg"><span>−</span><span>{da}</span></div><div class="diff-zeile neu"><span>+</span><span>{dn}</span></div>')
+    za, zn = p['alt'].split('\n'), (p.get('neu') or '').split('\n')
+    if p.get('art') == 'streichung':
+        zeilen = [f'<div class="diff-zeile weg"><span>−</span><span><del>{E(a)}</del></span></div>' for a in za]
+    elif p.get('art') == 'kommentar':
+        zeilen = [f'<div class="diff-zeile"><span> </span><span>{E(a)}</span></div>' for a in za]
+    else:
+        for a, n in zip(za, zn):
+            if a == n:
+                zeilen.append(f'<div class="diff-zeile"><span> </span><span>{E(a)}</span></div>')
+            else:
+                da, dn = wortdiff(a, n)
+                zeilen.append(f'<div class="diff-zeile weg"><span>−</span><span>{da}</span></div><div class="diff-zeile neu"><span>+</span><span>{dn}</span></div>')
     ort = normen.get(p['ort'])
     kopf = f'{gesetze[ort[0]]["abk"]} {ort[1]["bez"]}' if ort else p['ort']
-    return f'<div class="diff"><div class="diff-kopf"><span class="mono">{E(p["ort"])}{(" · Abs. " + E(p["absatz"])) if p.get("absatz") else ""}</span><span>{E(kopf)}</span></div>{"".join(zeilen)}</div>'
+    return f'<div class="diff"><div class="diff-kopf"><a class="mono" href="/{E(p["ort"])}{"#" + E(p["schluessel"]) if p["schluessel"] else ""}">{E(p["stelle"])}</a><span>{E(kopf)}</span></div>{"".join(zeilen)}</div>'
+
+
+# Änderungsbefehl nach dem Muster des Handbuchs der Rechtsförmlichkeit (Entwurf, maschinell erzeugt)
+MONATE = {'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'}
+VOR_ZAHL = {'§', '§§', 'Absatz', 'Absätze', 'Abs.', 'Nummer', 'Nr.', 'Satz', 'Sätze', 'Artikel', 'Art.', 'Buchstabe'}
+SATZZEICHEN = '.,;:)'
+
+
+def _angabe(toks):
+    return all(re.fullmatch(r'[\d.,§/a-z]*\d[\d.,§/a-z]*|§§?|' + '|'.join(re.escape(m) for m in MONATE | VOR_ZAHL), t.strip(SATZZEICHEN)) for t in toks)
+
+
+def _bereiche(alt, neu):
+    """Je Zeile ein geänderter Bereich: gemeinsamer Anfang und gemeinsames Ende auf Wortebene abgeschnitten."""
+    aus = []
+    za, zn = alt.split('\n'), neu.split('\n')
+    if len(za) != len(zn):
+        za, zn = [' '.join(za)], [' '.join(zn)]
+    for la, ln in zip(za, zn):
+        a, n = la.split(), ln.split()
+        if a == n:
+            continue
+        i1 = 0
+        while i1 < min(len(a), len(n)) and a[i1] == n[i1]:
+            i1 += 1
+        e = 0
+        while e < min(len(a), len(n)) - i1 and a[-1 - e] == n[-1 - e]:
+            e += 1
+        i2, j1, j2 = len(a) - e, i1, len(n) - e
+        # Einheiten nicht zerschneiden: „§ 790“, „31. Juni 2025“
+        while i1 > 0 and a[i1 - 1] in VOR_ZAHL:
+            i1 -= 1; j1 -= 1
+        while i2 < len(a) and (a[i2].strip(SATZZEICHEN) in MONATE or re.fullmatch(r'\d{4}[.,;:]?', a[i2]) and a[i2 - 1].strip(SATZZEICHEN) in MONATE):
+            i2 += 1; j2 += 1
+        x, y = ' '.join(a[i1:i2]), ' '.join(n[j1:j2])
+        while x and y and x[-1] == y[-1] and x[-1] in SATZZEICHEN:
+            x, y = x[:-1], y[:-1]
+        vor = a[i1 - 1].strip(SATZZEICHEN) if i1 > 0 else None
+        aus.append((x, y, vor, a[i1:i2] or n[j1:j2]))
+    return aus
+
+
+def _obj(x, toks, akk=True):
+    if _angabe(toks):
+        return f'die Angabe „{x}“'
+    return f'das Wort „{x}“' if len(x.split()) == 1 else f'die Wörter „{x}“'
+
+
+def _satz(x, y, vor, jeweils, liste=False):
+    """Satzteil nach „In § 13 Absatz 3“ oder, in einer Liste, ganzer Satz."""
+    j = ' jeweils' if jeweils else ''
+    o = _obj(x or y, (x or y).split())
+    verb = 'werden' if o.startswith('die Wörter') else 'wird'
+    if x and y:
+        o2 = _obj(y, y.split())
+        return f'{o[0].upper() + o[1:]} {verb}{j} durch {o2} ersetzt' if liste else f'{verb} {o}{j} durch {o2} ersetzt'
+    if x:
+        return f'{o[0].upper() + o[1:]} {verb}{j} gestrichen' if liste else f'{verb} {o}{j} gestrichen'
+    if vor:
+        return f'Nach dem Wort „{vor}“ {verb}{j} {o} eingefügt' if liste else f'{verb}{j} nach dem Wort „{vor}“ {o} eingefügt'
+    return f'{o[0].upper() + o[1:]} {verb} vorangestellt' if liste else f'{verb} {o} vorangestellt'
+
+
+def aenderungsbefehl(p):
+    """Gibt den Befehl als Text zurück oder '' (Kommentar, unklare Lage)."""
+    if p.get('art') == 'kommentar' or p['ort'] not in normen:
+        return ''
+    n = normen[p['ort']][1]
+    bez = re.sub(r'^Art\.?\s*', 'Artikel ', n['bez'])
+    ort = [bez]
+    if p['schluessel'].startswith('abs'):
+        ort.append(f'Absatz {p["schluessel"][3:]}')
+    if p.get('art') == 'streichung':
+        if p.get('satz'):
+            return f'In {" ".join(ort)} wird Satz {p["satz"]} aufgehoben.'
+        return f'{" ".join(ort)} wird aufgehoben.'
+    if p.get('satz'):
+        ort.append(f'Satz {p["satz"]}')
+    if p.get('nummer'):
+        ort.append(f'Nummer {p["nummer"]}')
+    br = _bereiche(p['alt'], p.get('neu') or '')
+    if not br:
+        return ''
+    zusammen = collections.OrderedDict()
+    for x, y, vor, toks in br:
+        zusammen.setdefault((x, y, vor), [toks, 0])[1] += 1
+    st_text = ' '.join(ab['text'] for ai, ab in enumerate(n['absaetze']) if not p['schluessel'] or stellen_von(n)[ai] == p['schluessel'])
+    mehrdeutig = any(st_text.count(x or vor or '') > k for (x, y, vor), (toks, k) in zusammen.items() if (x or vor))
+    zusatz = '\n[Prüfen: Das Bezugswort steht in der Stelle öfter als geändert; Satz oder Nummer genauer angeben.]' if mehrdeutig else ''
+    if len(zusammen) == 1:
+        (x, y, vor), (toks, k) = next(iter(zusammen.items()))
+        return f'In {" ".join(ort)} {_satz(x, y, vor, k > 1)}.' + zusatz
+    return f'{" ".join(ort)} wird wie folgt geändert:\n' + '\n'.join(
+        f'{"abcdefghijklmnopqrstuvwxyz"[i]}) {_satz(x, y, vor, k > 1, liste=True)}.' for i, ((x, y, vor), (toks, k)) in enumerate(zusammen.items())) + zusatz
+
+
+def urheber_html(u):
+    if not u:
+        return ''
+    if u.get('art') == 'maschine':
+        return ('maschinell erstellt' + (f' · Auftraggeber: {E(u["auftraggeber"])}' if u.get('auftraggeber') else '')
+                + (f' · Betreiber: {E(u["betreiber"])}' if u.get('betreiber') else '') + (f' · Modell: <span class="mono">{E(u["modell"])}</span>' if u.get('modell') else ''))
+    return E(u.get('name') or '')
 
 
 def patch_befunde(p):
     return [b for b in befunde_ort.get(p['ort'], []) if b['code'] in p.get('codes', [])] + [befund_by_id[i] for i in p.get('befunde', []) if i in befund_by_id]
 
 
-for p in patches:
-    for b in patch_befunde(p):
-        patch_by_befund.setdefault(b['id'], p)
-
+ART_ETIKETT = {'aenderung': 'Änderung', 'streichung': 'Streichung', 'kommentar': 'Kommentar'}
 karten = []
 for p in patches:
     bs = patch_befunde(p)
-    karten.append(f'<section style="margin-bottom:36px"><h2 style="margin-top:0"><a href="/patches/{E(p["id"])}" style="color:inherit;text-decoration:none">{E(p["titel"])}</a></h2>'
-                  f'<p class="leise" style="margin:-4px 0 8px;font-size:13.5px"><span class="mono">{E(p["id"])}</span> · Vorschlag · stützt sich auf {", ".join(f"<a href={E(burl(b))}>{E(b["id"])}</a>" for b in bs) or "–"}</p>'
+    karten.append(f'<section style="margin-bottom:36px"><h2 style="margin-top:0"><a href="/beitraege/{E(p["id"])}" style="color:inherit;text-decoration:none">{E(p["titel"])}</a></h2>'
+                  f'<p class="leise" style="margin:-4px 0 8px;font-size:13.5px"><span class="art art-{E(p.get("art", ""))}">{ART_ETIKETT.get(p.get("art"), "Beitrag")}</span> <span class="mono">{E(p["id"])}</span> · {urheber_html(p.get("urheber"))}'
+                  f'{" · stützt sich auf " + ", ".join(f'<a href="{E(burl(b))}">{E(b["id"])}</a>' for b in bs) if bs else ""}</p>'
                   f'{diff_html(p)}</section>')
-inhalt = f'''{pfad_html([("/", "de"), (None, "patches")])}
-<h1>Vorschläge</h1>
-<p class="untertitel">Änderungsvorschläge als Patch: alter Wortlaut, neuer Wortlaut, und die Befunde, auf die sie sich stützen. Ein Vorschlag ist ein Urteil, kein Befund.</p>
+inhalt = f'''{pfad_html([("/", "de"), (None, "beitraege")])}
+<h1>Beiträge</h1>
+<p class="untertitel">Kommentare, Änderungen und Streichungen, jeweils an einer Stelle mit fester Adresse: Ausgangswortlaut, neuer Wortlaut, Begründung und Urheber. Ein Beitrag ist ein Urteil, kein Befund. Maschinelle Beiträge nennen Auftraggeber, Betreiber und Modell.</p>
 {"".join(karten)}'''
-schreibe('patches/index.html', seite('Vorschläge', inhalt, url='/patches', md='/patches.md', aktiv='patches'))
-schreibe('patches.md', '# Vorschläge\n\nÄnderungsvorschläge, an Befunde gehängt. Ein Vorschlag ist ein Urteil, kein Befund.\n\n'
-         + '\n'.join(f'- [{p["id"]}](patches/{p["id"]}.md) {p["titel"]} ({p["ort"]})' for p in patches) + '\n')
+schreibe('beitraege/index.html', seite('Beiträge', inhalt, url='/beitraege', md='/beitraege.md', aktiv='beitraege'))
+schreibe('beitraege.md', '# Beiträge\n\nKommentare, Änderungen und Streichungen je Stelle. Ein Beitrag ist ein Urteil, kein Befund.\n\n'
+         + '\n'.join(f'- [{p["id"]}](beitraege/{p["id"]}.md) {ART_ETIKETT.get(p.get("art"), "")}: {p["titel"]} (`{p["stelle"]}`)' for p in patches) + '\n')
 for p in patches:
     bs = patch_befunde(p)
     bl = ''.join(f'<li><a href="{E(burl(b))}" class="mono">{E(b["id"])}</a> <span class="stufe stufe-{E(b["stufe"])}">{STUFE_NAME.get(b["stufe"], b["stufe"])}</span></li>' for b in bs)
-    inhalt = f'''{pfad_html([("/", "de"), ("/patches", "patches"), (None, p["id"])])}
-<div class="band"><span class="etikett" style="color:inherit">Vorschlag</span> Kein Befund und keine amtliche Fassung. Begründung und offene Fragen stehen darunter.</div>
+    befehl = aenderungsbefehl(p)
+    p['_befehl'] = befehl
+    ort = normen.get(p['ort'])
+    gtitel = f'{gesetze[ort[0]]["titel"]} ({gesetze[ort[0]]["abk"]})' if ort else ''
+    inhalt = f'''{pfad_html([("/", "de"), ("/beitraege", "beitraege"), (None, p["id"])])}
+<div class="band"><span class="etikett" style="color:inherit">{ART_ETIKETT.get(p.get("art"), "Beitrag")}</span> Ein Vorschlag, kein Befund und keine amtliche Fassung.</div>
 <h1>{E(p["titel"])}</h1>
-<p class="untertitel"><a href="/{E(p["ort"])}">{E(norm_label(p["ort"]))}</a> · Stand: {E(p.get("stufe", "entwurf"))}</p>
+<p class="untertitel"><a href="/{E(p["ort"])}{"#" + E(p["schluessel"]) if p["schluessel"] else ""}">{E(norm_label(p["ort"]))}{(" · " + E(p["schluessel"])) if p["schluessel"] else ""}</a>{f' · Satz {E(str(p["satz"]))}' if p.get("satz") else ""} · Stand: {E(p.get("stufe", "entwurf"))}{" · " + E(fmt_datum(p["datum"])) if p.get("datum") else ""}</p>
 {diff_html(p)}
+{f'<section class="befehl"><h2>Änderungsbefehl</h2><p class="leise" style="margin:0 0 8px;font-size:13.5px">Entwurf, maschinell aus dem Wortvergleich erzeugt. Gesetz: {E(gtitel)}</p><pre>{E(befehl)}</pre></section>' if befehl else ''}
 <div class="befund-raster" style="margin-top:24px"><div class="prosa">
 <h2>Begründung</h2><p>{E(p.get("begruendung", ""))}</p>
 {f'<h2>Offen</h2><p>{E(p["offen"])}</p>' if p.get("offen") else ""}
-</div><aside class="rand" style="position:static"><section><h2>Gestützt auf</h2><ul>{bl}</ul></section>
-<section><a class="knopf" href="/patches/{E(p["id"])}.md">{ICON_MD}Als Markdown</a></section></aside></div>'''
-    schreibe(f'patches/{p["id"]}.html', seite(p['titel'], inhalt, url=f'/patches/{p["id"]}', md=f'/patches/{p["id"]}.md', aktiv='patches'))
-    dl = '\n'.join(f'- {a}\n+ {n}' if a != n else f'  {a}' for a, n in zip(p['alt'].split('\n'), p['neu'].split('\n')))
-    schreibe(f'patches/{p["id"]}.md', f'---\nid: {p["id"]}\nort: {p["ort"]}\nart: vorschlag\nbefunde: [{", ".join(b["id"] for b in bs)}]\n---\n\n# {p["titel"]}\n\n'
-             f'Vorschlag, kein Befund.\n\n```diff\n{dl}\n```\n\n## Begründung\n\n{p.get("begruendung", "")}\n\n## Offen\n\n{p.get("offen", "")}\n')
+</div><aside class="rand" style="position:static"><section><h2>Urheber</h2><p style="margin:0;font-size:14px">{urheber_html(p.get("urheber"))}</p></section>
+{f"<section><h2>Gestützt auf</h2><ul>{bl}</ul></section>" if bl else ""}
+<section><h2>Stelle</h2><p class="mono" style="margin:0;font-size:13px">{E(p["stelle"])}</p></section>
+<section><a class="knopf" href="/beitraege/{E(p["id"])}.md">{ICON_MD}Als Markdown</a></section></aside></div>'''
+    schreibe(f'beitraege/{p["id"]}.html', seite(p['titel'], inhalt, url=f'/beitraege/{p["id"]}', md=f'/beitraege/{p["id"]}.md', aktiv='beitraege'))
+    if p.get('art') == 'aenderung':
+        dl = '\n'.join(f'- {a}\n+ {n}' if a != n else f'  {a}' for a, n in zip(p['alt'].split('\n'), p['neu'].split('\n')))
+    elif p.get('art') == 'streichung':
+        dl = '\n'.join(f'- {a}' for a in p['alt'].split('\n'))
+    else:
+        dl = '\n'.join(f'  {a}' for a in p['alt'].split('\n'))
+    u = p.get('urheber') or {}
+    schreibe(f'beitraege/{p["id"]}.md', f'---\nid: {p["id"]}\nart: {p.get("art", "")}\nstelle: {p["stelle"]}\nsatz: {p.get("satz") or ""}\nstufe: {p.get("stufe", "")}\ndatum: {p.get("datum", "")}\n'
+             f'urheber: {json.dumps(u, ensure_ascii=False)}\nbefunde: [{", ".join(b["id"] for b in bs)}]\n---\n\n# {p["titel"]}\n\nVorschlag, kein Befund.\n\n```diff\n{dl}\n```\n\n'
+             + (f'## Änderungsbefehl (Entwurf)\n\n{befehl}\n\n' if befehl else '') + f'## Begründung\n\n{p.get("begruendung", "")}\n\n## Offen\n\n{p.get("offen", "")}\n')
+
+# ------------------------------------------------------------ Law as Code (Lukas Kawerau, lean4germanlaw)
+GII_LINK = {L['gii']: gid for gid, L in gesetze.items() if L.get('gii')}
+
+
+def k_link(url):
+    """Link aus Kaweraus Markdown: gesetze-im-internet -> eigene Norm, relative Pfade -> GitHub am Commit"""
+    nid = kawerau.gii_norm(url, GII_LINK)
+    if nid and nid in normen:
+        return '/' + nid, False
+    if url.startswith('../'):
+        return K['blob'] + url[3:], True
+    return url, url.startswith('http')
+
+
+def k_md_html(md):
+    def inline(t):
+        t = E(t, quote=False)
+        t = re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lambda m: (lambda u, ext: f'<a href="{E(u)}"{" rel=noopener" if ext else ""}>{m.group(1)}</a>')(*k_link(html.unescape(m.group(2)))), t)
+        t = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', t)
+        return re.sub(r'(?<![*\w])\*([^*]+)\*(?![*\w])', r'<em>\1</em>', t)
+    out = []
+    for blk in re.split(r'\n\s*\n', md.strip()):
+        blk = blk.strip()
+        if blk.startswith('### '):
+            out.append(f'<h3>{inline(blk[4:])}</h3>')
+        else:
+            out.append(f'<p>{inline(blk)}</p>')
+    return '\n'.join(out)
+
+
+def k_md_text(md):
+    return re.sub(r'\]\((https?://www\.gesetze-im-internet\.de/[^)]+|\.\./[^)]+)\)', lambda m: f']({k_link(m.group(1))[0]})', md)
+
+
+if K:
+    quelle_h = (f'<p class="herkunft-band">Alles auf dieser Seite stammt aus <a href="{E(K["repo"])}" rel="noopener">Lukas Kawerau, lean4germanlaw</a>, '
+                f'Stand Commit <a class="mono" href="{E(K["repo"])}/tree/{E(K["commit"])}" rel="noopener">{E(K["commit"][:7])}</a>. Die Lean-Quellen liegen dort; hier stehen nur Abdeckung, Aussagen und Links.</p>')
+    zeilen = []
+    for g in K['gesetze']:
+        L = gesetze.get(g['id'])
+        if not L:
+            continue
+        stand = g['stand']
+        zeilen.append(f'<tr><td><a href="/{E(g["id"])}">{E(L["abk"])}</a></td><td class="r">{zahl(g["mit_text"])}</td><td class="r">{zahl(g["mit_regeln"])}</td>'
+                      f'<td class="r">{zahl(g["vollstaendig"]) if g["vollstaendig"] is not None else "–"}</td>'
+                      f'<td class="r opt">{zahl(sum(v for k_, v in g["aussagen"].items()))}</td>'
+                      f'<td class="opt"><a href="{E(g["bericht"])}" rel="noopener">Bericht</a> · <a href="{E(g["inventur"])}" rel="noopener">Inventur</a></td></tr>')
+    lk_zeilen = ''.join(f'<tr><td><a class="code k-L" href="/lean/{lk["id"]}">{lk["id"]}</a></td><td><a href="/lean/{lk["id"]}">{E(lk["titel"])}</a></td>'
+                        f'<td>{", ".join(f"<a href=/{E(x)}>{E(norm_label(x))}</a>" for x in lk["normen"] if x in normen)}</td></tr>' for lk in K['befunde'])
+    beispiele = [x for x in ('bund/stgb/242', 'bund/bgb/823', 'bund/bgb/1517', 'bund/hgb/1', 'bund/estg/1') if x in LEAN and x in normen]
+    inhalt = f'''{pfad_html([("/", "de"), (None, "lean")])}
+<h1>Law as Code</h1>
+<p class="untertitel">Gesetze als ausführbare Regeln in Lean: Jede erfasste Aussage einer Norm hat eine Regel, die an Fällen geprüft wird. Das ist Stufe L3, die das Archiv selbst nicht baut. Hier zeigt es den Stand des Nachbarprojekts an jeder Norm.</p>
+{quelle_h}
+<div class="kennzahlen">
+<div class="kennzahl"><b>{zahl(lean_zahlen["normen"])}</b><span>Normen mit Lean-Regeln</span></div>
+<div class="kennzahl"><b>{zahl(lean_zahlen["vollstaendig"])}</b><span>davon vollständig erfasst</span></div>
+<div class="kennzahl"><b>{zahl(lean_zahlen["aussagen"])}</b><span>Aussagen, {zahl(lean_zahlen["modelliert"])} modelliert</span></div>
+<div class="kennzahl"><b>{len(K["befunde"])}</b><span>Auffälligkeiten</span></div>
+</div>
+<h2>Abdeckung je Gesetz</h2>
+<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Gesetz</th><th class="r">mit Text</th><th class="r">mit Regeln</th><th class="r">vollständig</th><th class="r opt">Aussagen</th><th class="opt">bei Kawerau</th></tr></thead><tbody>{"".join(zeilen)}</tbody></table></div>
+<p class="leise" style="font-size:13.5px">„Vollständig“ heißt: Jede Aussage der Norm ist inventarisiert und modelliert. Beim Steuerrecht zählt Kawerau Regeln je Absatz, nicht Aussagen.</p>
+<h2 id="auffaelligkeiten">Auffälligkeiten</h2>
+<p class="untertitel" style="margin-top:-6px">Stellen, an denen die Formalisierung auf Widersprüche, falsche Verweise oder Lücken gestoßen ist. Eine eigene Befundart neben den Fehlercodes des Archivs.</p>
+<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Nr.</th><th>Auffälligkeit</th><th>Norm</th></tr></thead><tbody>{lk_zeilen}</tbody></table></div>
+<h2>Beispiele</h2>
+<p>{" · ".join(f'<a href="/{E(x)}#lean">{E(norm_label(x))}</a>' for x in beispiele)}</p>'''
+    schreibe('lean/index.html', seite('Law as Code', inhalt, url='/lean', md='/lean.md', aktiv='lean', beschreibung='Gesetze als ausführbare Regeln in Lean: Abdeckung je Norm und Auffälligkeiten aus lean4germanlaw von Lukas Kawerau'))
+    schreibe('lean.md', f'''# Law as Code
+
+Quelle: Lukas Kawerau, lean4germanlaw ({K["repo"]}), Commit {K["commit"]}. Lean-Quellen liegen dort, hier nur Abdeckung, Aussagen und Links.
+
+{lean_zahlen["normen"]} Normen mit Lean-Regeln, davon {lean_zahlen["vollstaendig"]} vollständig erfasst; {lean_zahlen["aussagen"]} Aussagen, {lean_zahlen["modelliert"]} modelliert.
+
+## Abdeckung je Gesetz
+
+''' + '\n'.join(f'- [{gesetze[g["id"]]["abk"]}]({g["id"]}.md): {g["mit_text"]} mit Text, {g["mit_regeln"]} mit Regeln, vollständig {g["vollstaendig"] if g["vollstaendig"] is not None else "–"} ({g["bericht"]})' for g in K['gesetze'] if g['id'] in gesetze)
+        + '\n\n## Auffälligkeiten\n\n' + '\n'.join(f'- [{lk["id"]}](lean/{lk["id"]}.md) {lk["titel"]} ({", ".join(lk["normen"])})' for lk in K['befunde']) + '\n')
+    for lk in K['befunde']:
+        nl = ''.join(f'<li><a href="/{E(x)}">{E(norm_label(x))}</a> <span class="ziel-titel">{E(normen[x][1].get("titel") or "")}</span></li>' for x in lk['normen'] if x in normen)
+        el = ''.join(f'<li><a href="/{E(x)}">{E(norm_label(x))}</a></li>' for x in lk['erwaehnt'] if x in normen and x not in lk['normen'])
+        inhalt = f'''{pfad_html([("/", "de"), ("/lean", "lean"), (None, lk["id"])])}
+<div class="befund-raster"><div>
+<h1><span class="code k-L" style="font-size:.55em;vertical-align:.3em">{lk["id"]}</span> {E(lk["titel"])}</h1>
+<p class="untertitel">Auffälligkeit aus der Formalisierung · <a href="{E(lk["url"])}" rel="noopener">Lukas Kawerau, lean4germanlaw</a></p>
+<div class="prosa kawerau-text">{k_md_html(lk["markdown"])}</div>
+</div>
+<aside class="rand"><section><h2>Betroffene Norm</h2><ul>{nl}</ul></section>
+{f"<section><h2>Ebenfalls genannt</h2><ul>{el}</ul></section>" if el else ""}
+<section><h2>Herkunft</h2><p class="leise" style="margin:0;font-size:13.5px">Text von Lukas Kawerau aus <a href="{E(lk["url"])}" rel="noopener">docs/rechtsbefunde.md</a>, Commit <span class="mono">{E(K["commit"][:7])}</span>. Links auf gesetze-im-internet.de führen hier auf die Normseiten des Archivs, Links auf Quellen und Lean-Dateien in sein Repo.</p></section>
+<section><a class="knopf" href="/lean/{lk["id"]}.md">{ICON_MD}Als Markdown</a></section></aside>
+</div>'''
+        schreibe(f'lean/{lk["id"]}.html', seite(f'{lk["id"]} {lk["titel"]}', inhalt, url=f'/lean/{lk["id"]}', md=f'/lean/{lk["id"]}.md', aktiv='lean'))
+        schreibe(f'lean/{lk["id"]}.md', f'---\nid: {lk["id"]}\nart: auffaelligkeit\nnormen: [{", ".join(lk["normen"])}]\nquelle: {lk["url"]}\nurheber: Lukas Kawerau, lean4germanlaw\n---\n\n# {lk["titel"]}\n\n{k_md_text(lk["markdown"])}\n')
 
 # ------------------------------------------------------------ Verflechtung
 top_zit = sorted(zitiert.items(), key=lambda x: -len(x[1]))[:25]
@@ -1124,15 +1504,17 @@ methode = f'''<h1>Methode und Grenzen</h1>
 <li>Größen und Grenzen: leere Intervalle, wechselnde Vergleichszeichen beim selben Schwellenwert.</li>
 </ul>
 <h2 id="stufen">Prüfstufen L0 bis L4</h2>
-<p>rechtslint ist ein Linker und Lint für Gesetze: Er löst Verweise auf und prüft den Text auf maschinell erkennbare Fehler. Er formalisiert das Recht nicht. Jeder Befund nennt seine Stufe.</p>
+<p>Das Archiv ist ein Linker und Lint für Gesetze: Es löst Verweise auf und prüft den Text auf maschinell erkennbare Fehler. Es formalisiert das Recht nicht selbst. Jeder Befund nennt seine Stufe.</p>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Stufe</th><th>Was geprüft wird</th><th>Hier</th></tr></thead><tbody>
 <tr><td class="mono">L0</td><td>Quelltext und Herkunft</td><td>Konsolidierung von gesetze-im-internet.de; bei bestätigten Funden Abgleich mit dem Bundesgesetzblatt</td></tr>
 <tr><td class="mono">L1</td><td>Gliederung und Verweise: Das Ziel existiert und gilt</td><td>ja</td></tr>
 <tr><td class="mono">L2</td><td>Beträge, Daten, Vergleichszeichen, Definitionen</td><td>ja</td></tr>
-<tr><td class="mono">L3</td><td>ausführbare Regeln</td><td>nicht in dieser Fassung</td></tr>
+<tr><td class="mono">L3</td><td>ausführbare Regeln</td><td>{'nicht hier; angezeigt werden die Lean-Regeln von Lukas Kawerau (<a href="/lean">Law as Code</a>)' if K else 'nicht in dieser Fassung'}</td></tr>
 <tr><td class="mono">L4</td><td>Tatsachen, Wertung, rechtliches Gewicht</td><td>nie Maschine; vermessen wird nur, wo das Recht dorthin delegiert (<a href="/auslegung">Auslegung</a>)</td></tr>
 </tbody></table></div>
 <p>Gearbeitet wird auf L0 bis L2. Jeder Befund nennt außerdem seine Herkunft: ungeprüft, steht so im Bundesgesetzblatt, oder nur in der Konsolidierung.</p>
+<h2 id="stellen">Stellen</h2>
+<p>Jeder Absatz hat einen festen Schlüssel und damit eine eigene Adresse: <code>bund/bgb/823/abs1</code> für Absatz 1, <code>t1</code> für einen Absatz ohne Nummer, <code>abs1-nr2</code> und <code>abs1-nr2-a</code> für Nummern und Buchstaben einer Aufzählung. Befunde, Verweise, Lean-Aussagen und Beiträge hängen an der Stelle. Sätze werden noch nicht adressiert, weil die Quelle sie nicht auszeichnet. Der Schlüssel folgt der amtlichen Zählung; ändert ein Gesetz die Zählung, ändert sich die Adresse mit.</p>
 <h2>Stufen eines Befunds</h2>
 <ul>
 <li><span class="stufe stufe-kandidat">Kandidat</span> maschinell gefunden, nicht gelesen. Viele Kandidaten sind Lesefehler des Parsers oder gewollt historische Verweise.</li>
@@ -1142,7 +1524,7 @@ methode = f'''<h1>Methode und Grenzen</h1>
 </ul>
 <h2>Was nicht geprüft wird</h2>
 <ul>
-<li>Ob eine Norm nötig, gerecht oder zeitgemäß ist. Solche Urteile stehen nur unter <a href="/patches">Vorschläge</a>, getrennt von den Befunden.</li>
+<li>Ob eine Norm nötig, gerecht oder zeitgemäß ist. Solche Urteile stehen nur unter <a href="/beitraege">Beiträge</a>, getrennt von den Befunden.</li>
 <li>Widersprüche zwischen Normen. Sie lassen sich nicht maschinell beweisen.</li>
 <li>Wie ein unbestimmter Rechtsbegriff auszulegen oder ein Ermessen auszuüben ist. Das bleibt Behörden und Gerichten; das Archiv zählt nur, wo es vorkommt.</li>
 <li>Ob ein toter Verweis ein Rechtsfehler ist. Übergangsrecht verweist oft absichtlich auf altes Recht, Überleitungsklauseln retten viele Verweise.</li>
@@ -1158,15 +1540,91 @@ schreibe('methode.html', seite('Methode und Grenzen', pfad_html([("/", "de"), (N
 schreibe('methode.md', re.sub(r'<[^>]+>', '', methode.replace('<h1>', '# ').replace('<h2>', '\n## ').replace('<li>', '- ').replace('</p>', '\n').replace('&lt;', '<').replace('&gt;', '>')))
 imp = '''<h1>Impressum</h1>
 <div class="prosa">
-<p>Angaben nach § 5 DDG:</p>
-<p><span class="luecke">Anbieter: Name, Anschrift</span></p>
-<p><span class="luecke">Kontakt: E-Mail</span></p>
-<p>Diese Seite ist eine nicht öffentliche Vorschau. Sie setzt keine Cookies und lädt nichts von fremden Servern.</p>
+<h2>Angaben nach § 5 DDG</h2>
+<p>FYN Labs LLC<br>1209 Mountain Road Pl NE, Ste N<br>Albuquerque, NM 87110<br>Vereinigte Staaten von Amerika</p>
+<h2>Vertreten durch</h2>
+<p>Mathias Heinke, Managing Member</p>
+<h2>Kontakt</h2>
+<p>E-Mail: <a href="mailto:kontakt@offenesrecht.de">kontakt@offenesrecht.de</a></p>
+<h2>Registereintrag</h2>
+<p>Eingetragen als Domestic Limited Liability Company im Bundesstaat New Mexico, USA.<br>New Mexico Entity ID: 0008081975<br>Register: New Mexico Secretary of State</p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+<p>Mathias Heinke, Anschrift wie oben.</p>
+<h2>Gesetzestexte</h2>
+<p>Die Gesetzestexte stammen aus der nichtamtlichen Konsolidierung von gesetze-im-internet.de. Amtlich ist allein die Verkündung im Bundesgesetzblatt. Befunde und Beiträge sind maschinell erzeugt oder geprüft und ersetzen keine rechtliche Beratung. Law as Code stammt aus <a href="https://github.com/lukaskawerau/lean4germanlaw">lean4germanlaw</a> von Lukas Kawerau.</p>
+<h2 id="datenschutz">Datenschutz</h2>
+<p>Verantwortlich ist die FYN Labs LLC (Anschrift oben, <a href="mailto:kontakt@offenesrecht.de">kontakt@offenesrecht.de</a>).</p>
+<p>Diese Seite setzt keine Cookies, nutzt keine Analyse- oder Trackingdienste und lädt keine Schriften oder Skripte von fremden Servern. Es gibt keine Konten und keine Formulare.</p>
+<p>Die Seite liegt bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. Beim Aufruf verarbeitet Vercel technisch nötige Daten wie IP-Adresse, Zeitpunkt, aufgerufene Adresse und Browserkennung, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt im sicheren Betrieb der Seite. Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework, dem Vercel beigetreten ist, und auf Standardvertragsklauseln.</p>
+<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>
 </div>'''
 schreibe('impressum.html', seite('Impressum', pfad_html([("/", "de"), (None, "impressum")]) + imp, url='/impressum', breit=False))
 
+# ------------------------------------------------------------ Lese-API /api/v1 (statische JSON-Dateien)
+API = '/api/v1'
+api_gesetze = [{'id': gid, 'ebene': L['_ebene'], 'abk': L['abk'], 'titel': L['titel'], 'normen': len(L['normen']), 'befunde': bef_gesetz_n.get(gid, 0),
+                'lean': sum(1 for n in L['normen'] if (LEAN.get(n['id']) or {}).get('stand') not in (None, 'ohne')), 'api': f'{API}/{gid}.json'}
+               for gid, L in sorted(gesetze.items())]
+schreibe('api/v1/gesetze.json', json.dumps({'gesetze': api_gesetze}, ensure_ascii=False, separators=(',', ':')))
+for c in sorted({b['code'] for b in befunde}):
+    schreibe(f'api/v1/befunde/{c}.json', json.dumps({'code': c, 'titel': CODES.get(c, (c,))[0], 'messgroesse': c in MESSGROESSE or c.startswith('F'), 'befunde': [
+        {k: b.get(k) for k in ('id', 'ort', 'absatz', 'stufe', 'zitat', 'ziel', 'herkunft')} | {'stelle': (b['ort'] + '/' + st) if (st := stelle_fuer_absatz(normen[b['ort']][1], b.get('absatz')) if b['ort'] in normen else None) else b['ort'], 'pruefstufe': pruefstufe(b)}
+        for b in befunde if b['code'] == c]}, ensure_ascii=False, separators=(',', ':')))
+code_liste = {c: {'titel': CODES.get(c, (c,))[0], 'anzahl': sum(code_stufe[c].values()), 'stufen': dict(code_stufe[c]), 'api': f'{API}/befunde/{c}.json'} for c in sorted(code_stufe)}
+schreibe('api/v1/befunde/index.json', json.dumps({'codes': code_liste, 'zurueckgezogen': zurueckgezogen}, ensure_ascii=False, separators=(',', ':')))
+if K:
+    schreibe('api/v1/lean.json', json.dumps({
+        'quelle': {'name': K['name'], 'projekt': K['projekt'], 'repo': K['repo'], 'commit': K['commit']},
+        'gesetze': K['gesetze'], 'zahlen': lean_zahlen,
+        'normen': {nid: {'stand': v['stand'], 'aussagen': len(v['aussagen']), 'regeln': v.get('regeln'), 'api': f'{API}/{nid}.json'} for nid, v in sorted(LEAN.items()) if nid in normen},
+        'befunde': [{'id': lk['id'], 'titel': lk['titel'], 'normen': lk['normen'], 'erwaehnt': lk['erwaehnt'], 'url': f'/lean/{lk["id"]}', 'quelle': lk['url'], 'markdown': k_md_text(lk['markdown'])} for lk in K['befunde']]},
+        ensure_ascii=False, separators=(',', ':')))
+schreibe('api/v1/beitraege.json', json.dumps({'beitraege': [{k: v for k, v in p.items() if not k.startswith('_') and k not in ('ort', 'schluessel')}
+                                                            | {'norm': p['ort'], 'schluessel': p['schluessel'] or None, 'aenderungsbefehl': p.get('_befehl') or None, 'url': f'/beitraege/{p["id"]}'} for p in patches]},
+                                              ensure_ascii=False, indent=1))
+api_index = {
+    'name': NAME, 'version': 'v1', 'stand': time.strftime('%Y-%m-%d'),
+    'hinweis': 'Text: nichtamtliche Konsolidierung von gesetze-im-internet.de; amtlich ist das Bundesgesetzblatt. Kein Rechtsrat.',
+    'endpunkte': {
+        'gesetze': f'{API}/gesetze.json', 'gesetz': f'{API}/<ebene>/<gesetz>.json', 'norm': f'{API}/<ebene>/<gesetz>/<norm>.json',
+        'befunde': f'{API}/befunde/index.json', 'befunde_je_code': f'{API}/befunde/<code>.json', 'beitraege': f'{API}/beitraege.json',
+        **({'lean': f'{API}/lean.json'} if K else {})},
+    'beispiele': [f'{API}/bund/bgb.json', f'{API}/bund/bgb/823.json', f'{API}/bund/stgb/242.json', f'{API}/befunde/T01.json'],
+    'stellen': 'Jeder Absatz hat einen festen Schlüssel: abs<nr> bei nummerierten Absätzen, t<n> sonst; Aufzählungen darin <absatz>-nr<n>, Buchstaben <absatz>-nr<n>-<b>. Adresse: <norm>/<schluessel>, im Browser /<norm>#<schluessel>.',
+    'mcp': 'Lokaler MCP-Server (stdio, nur lesend): python3 -I site/mcp/server.py, Werkzeuge search_laws, get_law, get_norm, list_findings, find_references, lean_get, lean_coverage.',
+}
+schreibe('api/v1/index.json', json.dumps(api_index, ensure_ascii=False, indent=1))
+
+api_html = f'''<h1>API</h1>
+<p class="untertitel">Alles, was die Seiten zeigen, gibt es als statische JSON-Dateien. Nur lesend, ohne Schlüssel und ohne Anmeldung. Dazu ein MCP-Server für Agenten.</p>
+<div class="prosa">
+<h2>Einstieg</h2>
+<p><a href="{API}/index.json"><code>{API}/index.json</code></a> listet alle Endpunkte. Jede Datei ist eine einfache Datei; es gibt keine Abfrageparameter.</p>
+<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Datei</th><th>Inhalt</th></tr></thead><tbody>
+<tr><td class="mono"><a href="{API}/gesetze.json">{API}/gesetze.json</a></td><td>alle Gesetze und Verordnungen mit Normenzahl, Befunden und Lean-Stand</td></tr>
+<tr><td class="mono"><a href="{API}/bund/bgb.json">{API}/bund/bgb.json</a></td><td>ein Gesetz: Gliederung und alle Normen mit ihren Stellenschlüsseln</td></tr>
+<tr><td class="mono"><a href="{API}/bund/bgb/823.json">{API}/bund/bgb/823.json</a></td><td>eine Norm: Stellen mit Text, aus- und eingehenden Verweisen je Stelle, Befunden, Lean-Aussagen und Beiträgen</td></tr>
+<tr><td class="mono"><a href="{API}/befunde/index.json">{API}/befunde/index.json</a></td><td>Befunde nach Code und Stufe; je Code <code>{API}/befunde/&lt;code&gt;.json</code></td></tr>
+<tr><td class="mono"><a href="{API}/beitraege.json">{API}/beitraege.json</a></td><td>Beiträge mit Stelle, Wortlaut alt und neu, Begründung, Urheber und Änderungsbefehl</td></tr>
+{f'<tr><td class="mono"><a href="{API}/lean.json">{API}/lean.json</a></td><td>Law as Code: Abdeckung je Gesetz und Norm, Auffälligkeiten (Lukas Kawerau, lean4germanlaw)</td></tr>' if K else ''}
+</tbody></table></div>
+<h2 id="stellen">Stellen</h2>
+<p>Jeder Absatz hat einen festen Schlüssel: <code>abs1</code>, <code>abs2a</code> bei nummerierten Absätzen, <code>t1</code> bei Absätzen ohne Nummer. Aufzählungen darin heißen <code>abs1-nr2</code>, Buchstaben <code>abs1-nr2-a</code>. Die Adresse einer Stelle ist Norm und Schlüssel, etwa <code>bund/bgb/823/abs1</code>; im Browser führt <a href="/bund/bgb/823#abs1"><code>/bund/bgb/823#abs1</code></a> dorthin. Sätze trägt der Datenvertrag noch nicht.</p>
+<p>In der Normdatei steht je Stelle: <code>text</code>, <code>nummern</code>, <code>verweise_aus</code> (mit Ziel und Zielstelle, wo der Verweis einen Absatz nennt), <code>verweise_ein</code> (Verweise, die genau diese Stelle treffen), <code>befunde</code>, <code>lean</code> und <code>beitraege</code>. Verweise auf die Norm ohne Absatzangabe stehen in <code>verweise_ein_norm</code>.</p>
+<h2>Beispiel</h2>
+<pre>curl -s https://&lt;adresse&gt;{API}/bund/stgb/242.json | python3 -m json.tool</pre>
+<h2 id="mcp">MCP-Server</h2>
+<p>Ein lokaler MCP-Server für Agenten liest dieselben Daten direkt aus dem Projekt (stdio, nur Python-Standardbibliothek, nur lesend):</p>
+<pre>python3 -I site/mcp/server.py</pre>
+<p>Werkzeuge: <code>search_laws</code>, <code>get_law</code>, <code>get_norm</code>, <code>list_findings</code>, <code>find_references</code>, <code>lean_get</code>, <code>lean_coverage</code>. Eine öffentliche HTTP-Fassung folgt mit der eigenen Adresse.</p>
+<h2>Grenzen</h2>
+<p>Die API liest nur. Kommentieren, Ändern und Bewerten mit Konto kommen in der nächsten Stufe. Der Text ist die nichtamtliche Konsolidierung; amtlich ist das Bundesgesetzblatt.</p>
+</div>'''
+schreibe('api.html', seite('API', pfad_html([("/", "de"), (None, "api")]) + api_html, url='/api', md='/api.md', aktiv='api', breit=False))
+schreibe('api.md', html.unescape(re.sub(r'<[^>]+>', '', api_html.replace('<h1>', '# ').replace('<h2', '\n## <h2').replace('<tr>', '\n- ').replace('</td><td>', ': ').replace('</p>', '\n').replace('<pre>', '\n```\n').replace('</pre>', '\n```\n'))))
+
 # ------------------------------------------------------------ Agenten, Auslieferung
-schreibe('llms.txt', f'''# rechtslint
+schreibe('llms.txt', f'''# {NAME}
 
 > Lesearchiv des geltenden deutschen Rechts. Jede Norm mit Text, verlinkten Verweisen und Befunden nach Fehlercode. Text: nichtamtliche Konsolidierung von gesetze-im-internet.de; amtlich ist das Bundesgesetzblatt. Kein Rechtsrat.
 
@@ -1179,7 +1637,9 @@ schreibe('llms.txt', f'''# rechtslint
 - Messgrößen (keine Fehler): `/auslegung/<code>`, `/auslegung/<id>`. Codes: {", ".join(sorted(MESSGROESSE))}.
 - Jeder Befund nennt Prüfstufe (L0 Quelltext, L1 Verweise, L2 Beträge und Daten, L4 Wertung) und Herkunft (ungeprueft, gesetzblatt, konsolidierung).
 - Stufen: kandidat (maschinell), gelesen, bestaetigt (zwei Lesungen, zweite aus anderer Modellfamilie), verworfen. Als Fehler gilt nur bestaetigt.
-- Vorschläge (Urteile, keine Befunde): `/patches`, `/patches/<id>`.
+- Stellen: jeder Absatz hat einen Schlüssel (`abs1`, `abs2a`, `t1` ohne Nummer; Aufzählung `abs1-nr2`, `abs1-nr2-a`). Adresse `<kennung>/<schluessel>`, im Browser `/<kennung>#<schluessel>`.
+- Beiträge (Kommentar, Änderung, Streichung; Urteile, keine Befunde): `/beitraege`, `/beitraege/<id>`, mit Wortvergleich und Änderungsbefehl.
+{'- Law as Code: `/lean` (Abdeckung in Lean je Norm und Auffälligkeiten aus lean4germanlaw von Lukas Kawerau), `/lean/LK01` … `/lean/LK13`.' + chr(10) if K else ''}- Lese-API als statisches JSON: `/api/v1/index.json`, Norm: `/api/v1/<kennung>.json` mit Stellen, Verweisen je Stelle, Befunden, Lean-Stand. Beschreibung: `/api`.
 
 ## Einstiege
 
@@ -1188,7 +1648,8 @@ schreibe('llms.txt', f'''# rechtslint
 - [Fehler](/fehler.md)
 - [Verflechtung](/verflechtung.md)
 - [Auslegung](/auslegung.md)
-- [Vorschläge](/patches.md)
+- [Beiträge](/beitraege.md)
+{'- [Law as Code](/lean.md)' + chr(10) if K else ''}- [API](/api.md)
 - [Methode und Grenzen](/methode.md)
 ''')
 schreibe('.vercelignore', '.bau.json\n.inhalte.json\n.env*\n.gitignore\n')
@@ -1202,6 +1663,12 @@ schreibe('vercel.json', json.dumps({
         {'source': '/(.*)\\.md', 'headers': [{'key': 'Content-Type', 'value': 'text/markdown; charset=utf-8'}]},
         {'source': '/llms.txt', 'headers': [{'key': 'Content-Type', 'value': 'text/plain; charset=utf-8'}]},
         {'source': '/statisch/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=600, stale-while-revalidate=86400'}]},
+        {'source': '/api/(.*)', 'headers': [{'key': 'Access-Control-Allow-Origin', 'value': '*'}]},
+    ],
+    'redirects': [
+        {'source': '/patches', 'destination': '/beitraege', 'permanent': False},
+        {'source': '/patches/:id', 'destination': '/beitraege/:id', 'permanent': False},
+        {'source': '/:e/:g/:n/:s(abs[0-9][0-9a-z-]*|t[0-9][0-9a-z-]*)', 'destination': '/:e/:g/:n#:s', 'permanent': False},
     ]}, indent=1))
 os.makedirs(os.path.join(OUT, 'statisch'), exist_ok=True)
 for n in os.listdir(os.path.join(HIER, 'statisch')):
@@ -1211,7 +1678,8 @@ for n in os.listdir(os.path.join(HIER, 'statisch')):
 if not nur:
     for rel in INHALTE:
         teile = rel.split('/')
-        if len(teile) >= 2 and '/'.join(teile[:2]).removesuffix('.md') in unveraendert:
+        kand = '/'.join(teile[2:4]).removesuffix('.json') if teile[:2] == ['api', 'v1'] else '/'.join(teile[:2]).removesuffix('.md')
+        if len(teile) >= 2 and kand in unveraendert:
             AKTUELL.add(rel)
     fest = {'vercel.json', '.bau.json', '.inhalte.json', '.vercelignore', '.env.local', '.gitignore'}
     veraltet = 0

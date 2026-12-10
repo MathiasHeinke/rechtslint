@@ -1,0 +1,22 @@
+{
+ "id": "P0004",
+ "art": "kommentar",
+ "stelle": "bund/pauswg/9/abs1",
+ "satz": 6,
+ "titel": "PAuswG § 9: persönliches Erscheinen ist hier gewollt",
+ "stufe": "entwurf",
+ "datum": "2026-12-10",
+ "urheber": {
+  "art": "maschine",
+  "auftraggeber": "Mathias Heinke",
+  "betreiber": "EVE (Claude Code)",
+  "modell": "claude-opus-5-5"
+ },
+ "befunde": [
+  "F02-000401"
+ ],
+ "codes": [],
+ "alt": "Die antragstellende Person und ihr gesetzlicher oder bevollmächtigter Vertreter sollen persönlich erscheinen.",
+ "begruendung": "Die Formhürdenzählung führt den Satz als Hürde (F02, persönliches Erscheinen). Beim Personalausweis dient das Erscheinen der Identitätsprüfung, dem Lichtbildabgleich und der Abnahme der Fingerabdrücke. Eine Streichung wäre hier kein Abbau von Bürokratie, sondern ein Sicherheitsverlust. Der Kommentar hält fest, dass diese Hürde zu Recht besteht.",
+ "offen": "Ob die Ausnahme für Nachreichungen (Satz 3) erweitert werden kann, ohne die Identitätsprüfung zu berühren."
+}

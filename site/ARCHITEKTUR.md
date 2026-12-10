@@ -1,7 +1,7 @@
 # Architektur der Website
 
 **Entscheidung:** Ein eigener Generator in Python (nur Standardbibliothek, `site/bau.py`)
-erzeugt aus `daten/`, `befunde/` und `site/patches/` eine vollständig statische Seite in
+erzeugt aus `daten/`, `befunde/`, `site/beitraege/` und lean4germanlaw eine vollständig statische Seite in
 `site/out/`. Die Seite wird als Ordner auf Vercel hochgeladen. Es gibt keinen Server, keine
 Datenbank und kein Framework.
 
@@ -34,9 +34,25 @@ Datenbank und kein Framework.
 ## Grenzen bei Vercel (FACT aus der Vercel-Dokumentation, Stand Dezember 2026)
 
 - Die CLI lädt höchstens 15.000 Einzeldateien hoch; darüber hinaus ist `--archive=tgz` nötig.
-- Statische Uploads: 100 MB im Hobby-Tarif, 1 GB im Pro-Tarif. Das Team `fyn-labs-projects`
-  ist Pro; 176 MB passen.
+- Statische Uploads: 100 MB im Hobby-Tarif, 1 GB im Pro-Tarif. Das Team des Projekts ist Pro.
 - Für Ausgabedateien nennt Vercel keine Obergrenze; Bauzeit höchstens 45 min.
+
+## Stufe 1: Stellen, Law as Code, Beiträge, API, MCP
+
+- **Stellen** sind keine eigenen Seiten, sondern Anker in der Normseite (`#abs1`); `vercel.json`
+  leitet `/<kennung>/abs1` dorthin um. Das hält die Dateizahl klein. FACT(file:site/bau.py)
+- **Lese-API** ist dieselbe Abbildung wie die Seiten, nur nach JSON: je Norm und Gesetz eine Datei
+  unter `api/v1/`. Sie wird im selben inkrementellen Lauf geschrieben und vom Aufräumen geschützt,
+  wenn das Gesetz unverändert ist. FACT(file:site/bau.py)
+- **Law as Code** wird beim Bau aus dem lokalen Klon gelesen und ist mit `--ohne-nachbar` ganz
+  abschaltbar. Sein Commit geht in den Hash jedes Gesetzes ein. FACT(file:site/kawerau.py)
+- **MCP lokal** liest die Rohdaten selbst statt der API, damit er ohne Bau und ohne Netz läuft.
+  FACT(file:site/mcp/server.py)
+- **MCP über HTTP** ist nicht gebaut. Eine Vercel-Funktion, die die statische API desselben
+  Deployments abfragt, scheitert an der Vorschau-Sperre; der Weg darum herum wäre ein
+  Bypass-Geheimnis in den Projekteinstellungen. Die Daten in die Funktion zu bündeln sprengt die
+  Grenze von 250 MB. INFERENCE(file:site/ARCHITEKTUR.md) Sobald die Seite öffentlich ist, genügt
+  eine Funktion von rund 100 Zeilen, die dieselben Werkzeuge über `fetch` auf `/api/v1/` abbildet.
 
 ## Wenn die Länder dazukommen
 

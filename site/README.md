@@ -1,6 +1,6 @@
 # site — Website und Archiv
 
-Statische Website aus `daten/`, `befunde/` und `site/patches/`. Begründung und Messwerte:
+Statische Website aus `daten/`, `befunde/`, `site/beitraege/` und, falls vorhanden, `nachbar/lean4germanlaw/`. Begründung und Messwerte:
 `ARCHITEKTUR.md`. Alle Befehle aus dem Projektordner `rechtslint/`.
 
 ## Bauen
@@ -15,6 +15,9 @@ Ergebnis in `site/out/`. Optionen:
 - `--alles` rendert alles neu (rund 140 s für den Bund).
 - `--nur bgb,stgb,gg` rendert nur diese Gesetze (zum Ausprobieren).
 - `--daten <ordner>`, `--befunde <ordner>` lesen andere Quellen.
+- `--ohne-nachbar` baut ohne Law as Code (ohne alles aus lean4germanlaw von Lukas Kawerau).
+
+Der Name der Seite steht an genau einer Stelle: `site/konfig.json` (`name`).
 
 Ohne Daten von Strang A (leeres `daten/`) erzeugt erst dieses Skript Testdaten aus dem
 XML-Korpus:
@@ -36,11 +39,11 @@ Dann `http://localhost:4321`. Der Server bildet `cleanUrls` von Vercel nach.
 
 ## Vorschau auf Vercel
 
-Nur Vorschau, nie `--prod`. `site/out/` ist mit dem Projekt `rechtslint` im Team
-`fyn-labs-projects` verknüpft (`site/out/.vercel/`).
+Nur Vorschau, nie `--prod`. `site/out/` ist mit dem Vercel-Projekt verknüpft (`site/out/.vercel/`,
+nicht im Repo).
 
 ```bash
-cd site/out && npx -y vercel@latest deploy --archive=tgz --scope fyn-labs-projects --yes
+cd site/out && npx -y vercel@latest deploy --archive=tgz --yes
 ```
 
 `--archive=tgz` ist nötig, weil die CLI sonst höchstens 15.000 Dateien annimmt. `.vercelignore`
@@ -56,12 +59,66 @@ python3 -I site/werkzeug/karte.py <de.json>
 
 `de.json` enthält nur die deutschen Features aus `ne_10m_admin_1_states_provinces.geojson`.
 
-## Vorschläge (Patches)
+## Stellen
 
-Eine JSON-Datei je Vorschlag in `site/patches/` (`id`, `titel`, `ort`, `absatz`, `codes`, `stufe`, `alt`, `neu`,
-`begruendung`, `offen`). Die Seite verknüpft den Vorschlag mit den Befunden am selben Ort.
+Jeder Absatz einer Norm hat einen festen Schlüssel: `abs1`, `abs2a` für nummerierte Absätze, `t1`, `t2`
+für Absätze ohne Nummer, `abs1-nr2` und `abs1-nr2-a` für Nummern und Buchstaben einer Aufzählung. Die
+Adresse ist `<kennung>/<schluessel>` (`bund/bgb/823/abs1`), im Browser `/bund/bgb/823#abs1`; der Pfad
+`/bund/bgb/823/abs1` leitet dorthin um. Sätze trägt der Datenvertrag nicht, sie haben noch keinen
+Schlüssel. Regeln in `site/stellen.py`, genutzt von Bau und MCP-Server.
+
+## Beiträge
+
+Eine JSON-Datei je Beitrag in `site/beitraege/`. Drei Arten: `kommentar`, `aenderung`, `streichung`.
+
+| Feld | Inhalt |
+| --- | --- |
+| `id` | `P0001` … |
+| `art` | `kommentar`, `aenderung` oder `streichung` |
+| `stelle` | Stellenadresse, etwa `bund/ao-1977/93/abs2` (oder nur die Norm) |
+| `satz`, `nummer` | optional, genauer als die Stelle |
+| `titel`, `datum`, `stufe` | Kurztitel, Datum, `entwurf` oder `geprueft` |
+| `urheber` | Mensch: `{art: mensch, name}`; Maschine: `{art: maschine, auftraggeber, betreiber, modell}` |
+| `alt`, `neu` | Ausgangswortlaut und neuer Wortlaut (bei Streichung kein `neu`, bei Kommentar keines von beiden) |
+| `begruendung`, `offen` | Begründung; offene Fragen |
+| `befunde`, `codes` | gestützt auf diese Befund-IDs; oder auf alle Befunde dieser Codes an der Norm |
+
+Die Seite zeigt den Wortvergleich und erzeugt den Änderungsbefehl nach dem Muster des Handbuchs der
+Rechtsförmlichkeit („In § 13 Absatz 3 wird die Angabe „31. Juni 2025“ durch die Angabe „30. Juni
+2025“ ersetzt.“). Kommt das Bezugswort in der Stelle öfter vor, als geändert wird, steht ein
+Prüfhinweis darunter.
+
+## Law as Code
+
+Aus `nachbar/lean4germanlaw/` (Lukas Kawerau, nicht im Repo, Lade-Code `site/kawerau.py`): Abdeckung
+je Norm aus `reports/*-pakete.json` und `reports/steuerrecht-inventar.json`, Links auf die Lean-Quelle
+am festen Commit, die Auffälligkeiten aus `docs/rechtsbefunde.md` als Befundart `LK`. Alles davon
+trägt Namen und Link. Lean-Quelltext wird nicht kopiert, nur verlinkt.
+
+## Lese-API
+
+Statisches JSON unter `/api/v1/`, beschrieben auf `/api`: `index.json`, `gesetze.json`, je Gesetz
+`<kennung>.json`, je Norm `<kennung>.json` mit Stellen, Verweisen aus und ein je Stelle, Befunden,
+Lean-Stand und Beiträgen; dazu `befunde/<code>.json`, `lean.json`, `beitraege.json`.
+
+## MCP-Server
+
+Nur lesend, stdio, nur Standardbibliothek, liest direkt aus `daten/`, `befunde/`, `site/beitraege/`
+und `nachbar/`. Werkzeuge: `search_laws`, `get_law`, `get_norm`, `list_findings`, `find_references`,
+`lean_get`, `lean_coverage`.
+
+```bash
+claude mcp add recht -- python3 -I /pfad/zu/rechtslint/site/mcp/server.py
+```
+
+```bash
+python3 -I site/mcp/test_server.py
+```
+
+Der Test ruft jedes Werkzeug über echtes JSON-RPC auf. Die eingehenden Verweise rechnet der Server
+beim ersten Aufruf einmal aus (rund 4 s) und legt sie in `site/.cache/` ab.
 
 ## Vor einer Veröffentlichung
 
 Alle Seiten tragen `noindex`, der Header `X-Robots-Tag` steht in `vercel.json`. `/impressum` hat
-Lücken für Anbieter und Kontakt. Beides ändert sich erst nach Mathias' Freigabe.
+Lücken für Anbieter und Kontakt. Beides bleibt, bis die Seite unter eigener Adresse freigegeben ist.

@@ -304,3 +304,53 @@ dialog.suche::backdrop { background: rgb(10 10 14 / .35); backdrop-filter: blur(
 .gesetzestext a.v.kuenftig { text-decoration-style: dashed; }
 .kuenftig-hinweis { font-size: .95rem; color: var(--ink-2); border-inline-start: 3px solid var(--line-2); padding: 4px 12px; margin: 0 0 1em; }
 .toc a.n.kuenftig .bez::after { content: " künftig"; font-size: 11px; color: var(--ink-3); }
+
+/* Stellen: feste Adresse je Absatz, sichtbar beim Zeigen und Fokus, auf Touch immer */
+.gesetzestext .abs:target, .gesetzestext .z:target { background: var(--accent-soft); border-radius: 6px; box-shadow: 0 0 0 6px var(--accent-soft); }
+.stelle { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; font-size: 12px; line-height: 1.4; opacity: 0; transition: opacity .12s; text-indent: 0; }
+.gesetzestext .abs:hover .stelle, .gesetzestext .abs:focus-within .stelle, .gesetzestext .abs:target .stelle, .stelle:has(.stelle-marke) { opacity: 1; }
+@media (hover: none) { .stelle { opacity: 1; } }
+.stelle-adr { color: var(--ink-3); text-decoration: none; font-size: 11.5px; }
+.stelle-adr:hover { color: var(--accent); text-decoration: underline; }
+.stelle-kopie { font: inherit; font-size: 11.5px; color: var(--ink-2); background: var(--surface); border: 1px solid var(--line-2); border-radius: 5px; padding: 0 6px; cursor: pointer; line-height: 1.6; }
+.stelle-kopie:hover { border-color: var(--ink-3); color: var(--ink); }
+.stelle-kopie[data-ok] { color: var(--ok); border-color: var(--ok); }
+.stelle-marke { font-size: 11.5px; padding: 0 6px; border-radius: 5px; text-decoration: none; line-height: 1.6; background: var(--sunk); color: var(--ink-2); }
+.stelle-marke.m-b { background: var(--err-soft); color: var(--err); }
+.stelle-marke.m-lean { background: var(--ok-soft); color: var(--ok); }
+.stelle-marke.m-beitrag { background: var(--accent-soft); color: var(--accent-ink); }
+.ziel-stelle { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); text-decoration: none; }
+
+/* Law as Code */
+.code.k-L { background: var(--ok-soft); color: var(--ok); }
+.befundkarte.lk { border-inline-start-color: var(--ok); }
+.befundkarte.lk:hover { border-inline-start-color: var(--ok); }
+.lean-stand { display: inline-block; font-size: 12.5px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--sunk); color: var(--ink-2); }
+.lean-stand.ls-vollstaendig { background: var(--ok-soft); color: var(--ok); }
+.lean-stand.ls-teilweise, .lean-stand.ls-regeln { background: var(--warn-soft); color: var(--warn); }
+.herkunft { margin: 8px 0 0; font-size: 12px; color: var(--ink-3); }
+.herkunft a { color: inherit; }
+.herkunft-band { padding: 10px 14px; border-radius: 10px; background: var(--ok-soft); color: var(--ink-2); font-size: 14px; margin: 0 0 18px; }
+.kawerau-text h3 { font-size: 1rem; margin-top: 1.6rem; }
+#lean ul li { margin-bottom: 4px; font-size: 13px; }
+
+/* Beiträge */
+.art { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 1px 7px; border-radius: 5px; background: var(--accent-soft); color: var(--accent-ink); }
+.art-kommentar { background: var(--sunk); color: var(--ink-2); }
+.art-streichung { background: var(--err-soft); color: var(--err); }
+.befehl { margin-top: 24px; }
+.befehl pre { white-space: pre-wrap; font-family: var(--serif); font-size: 16px; line-height: 1.6; background: var(--surface); border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: 8px; padding: 14px 16px; margin: 0; }
+
+/* Start: drei Bereiche */
+.bereiche { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 28px 0 8px; }
+.bereich { display: flex; flex-direction: column; gap: 4px; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); text-decoration: none; transition: border-color .15s; }
+.bereich:hover { border-color: var(--ink-3); color: var(--ink); }
+.bereich-kopf { font-size: 13px; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); }
+.bereich-zahl { font-size: 2rem; font-weight: 650; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin-top: 4px; }
+.bereich-was { font-size: 14.5px; color: var(--ink-2); margin-bottom: 8px; }
+.bereich-zeile { font-size: 13.5px; color: var(--ink-3); border-top: 1px solid var(--line); padding-top: 6px; }
+.bereich-zeile b { color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 600; }
+.einstiege { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+@media (max-width: 1080px) { .nav a { padding: 6px 7px; } }
+.code.k-F { background: var(--sunk); color: var(--ink-2); }
+.nav a { white-space: nowrap; }
