@@ -41,6 +41,7 @@ BEITRAEGE = os.path.join(HIER, 'beitraege')
 NACHBAR = os.path.join(WURZEL, 'nachbar', 'lean4germanlaw')
 KONFIG = json.load(open(os.path.join(HIER, 'konfig.json'), encoding='utf-8'))
 NAME = KONFIG['name']  # der einzige Ort für den Namen der Seite
+MCP_URL = KONFIG.get('mcp_url')  # öffentlicher MCP-Server über HTTP (site/mcp/http), falls betrieben
 sys.path.insert(0, HIER)
 import kawerau  # noqa: E402
 KARTE = json.load(open(os.path.join(HIER, 'vorlagen', 'karte.json')))
@@ -1591,7 +1592,7 @@ api_index = {
         **({'lean': f'{API}/lean.json'} if K else {})},
     'beispiele': [f'{API}/bund/bgb.json', f'{API}/bund/bgb/823.json', f'{API}/bund/stgb/242.json', f'{API}/befunde/T01.json'],
     'stellen': 'Jeder Absatz hat einen festen Schlüssel: abs<nr> bei nummerierten Absätzen, t<n> sonst; Aufzählungen darin <absatz>-nr<n>, Buchstaben <absatz>-nr<n>-<b>. Adresse: <norm>/<schluessel>, im Browser /<norm>#<schluessel>.',
-    'mcp': 'Lokaler MCP-Server (stdio, nur lesend): python3 -I site/mcp/server.py, Werkzeuge search_laws, get_law, get_norm, list_findings, find_references, lean_get, lean_coverage.',
+    'mcp': {'http': MCP_URL, 'lokal': 'python3 -I site/mcp/server.py (stdio)', 'werkzeuge': ['search_laws', 'get_law', 'get_norm', 'list_findings', 'find_references', 'lean_get', 'lean_coverage']},
 }
 schreibe('api/v1/index.json', json.dumps(api_index, ensure_ascii=False, indent=1))
 
@@ -1614,9 +1615,12 @@ api_html = f'''<h1>API</h1>
 <h2>Beispiel</h2>
 <pre>curl -s https://&lt;adresse&gt;{API}/bund/stgb/242.json | python3 -m json.tool</pre>
 <h2 id="mcp">MCP-Server</h2>
+{f'''<p>Öffentlich über HTTP, ohne Anmeldung, nur lesend (Streamable HTTP):</p>
+<pre>{E(MCP_URL)}</pre>
+<p>In Claude Code etwa: <code>claude mcp add --transport http offenes-recht {E(MCP_URL)}</code>. Er liest nur die Dateien unter <code>/api/v1/</code>.</p>''' if MCP_URL else ''}
 <p>Ein lokaler MCP-Server für Agenten liest dieselben Daten direkt aus dem Projekt (stdio, nur Python-Standardbibliothek, nur lesend):</p>
 <pre>python3 -I site/mcp/server.py</pre>
-<p>Werkzeuge: <code>search_laws</code>, <code>get_law</code>, <code>get_norm</code>, <code>list_findings</code>, <code>find_references</code>, <code>lean_get</code>, <code>lean_coverage</code>. Eine öffentliche HTTP-Fassung folgt mit der eigenen Adresse.</p>
+<p>Werkzeuge: <code>search_laws</code>, <code>get_law</code>, <code>get_norm</code>, <code>list_findings</code>, <code>find_references</code>, <code>lean_get</code>, <code>lean_coverage</code>.</p>
 <h2>Grenzen</h2>
 <p>Die API liest nur. Kommentieren, Ändern und Bewerten mit Konto kommen in der nächsten Stufe. Der Text ist die nichtamtliche Konsolidierung; amtlich ist das Bundesgesetzblatt.</p>
 </div>'''
@@ -1639,7 +1643,7 @@ schreibe('llms.txt', f'''# {NAME}
 - Stufen: kandidat (maschinell), gelesen, bestaetigt (zwei Lesungen, zweite aus anderer Modellfamilie), verworfen. Als Fehler gilt nur bestaetigt.
 - Stellen: jeder Absatz hat einen Schlüssel (`abs1`, `abs2a`, `t1` ohne Nummer; Aufzählung `abs1-nr2`, `abs1-nr2-a`). Adresse `<kennung>/<schluessel>`, im Browser `/<kennung>#<schluessel>`.
 - Beiträge (Kommentar, Änderung, Streichung; Urteile, keine Befunde): `/beitraege`, `/beitraege/<id>`, mit Wortvergleich und Änderungsbefehl.
-{'- Law as Code: `/lean` (Abdeckung in Lean je Norm und Auffälligkeiten aus lean4germanlaw von Lukas Kawerau), `/lean/LK01` … `/lean/LK13`.' + chr(10) if K else ''}- Lese-API als statisches JSON: `/api/v1/index.json`, Norm: `/api/v1/<kennung>.json` mit Stellen, Verweisen je Stelle, Befunden, Lean-Stand. Beschreibung: `/api`.
+{'- Law as Code: `/lean` (Abdeckung in Lean je Norm und Auffälligkeiten aus lean4germanlaw von Lukas Kawerau), `/lean/LK01` … `/lean/LK13`.' + chr(10) if K else ''}{f'- MCP-Server über HTTP (nur lesend): `{MCP_URL}`, Werkzeuge search_laws, get_law, get_norm, list_findings, find_references, lean_get, lean_coverage.' + chr(10) if MCP_URL else ''}- Lese-API als statisches JSON: `/api/v1/index.json`, Norm: `/api/v1/<kennung>.json` mit Stellen, Verweisen je Stelle, Befunden, Lean-Stand. Beschreibung: `/api`.
 
 ## Einstiege
 
@@ -1666,6 +1670,7 @@ schreibe('vercel.json', json.dumps({
         {'source': '/api/(.*)', 'headers': [{'key': 'Access-Control-Allow-Origin', 'value': '*'}]},
     ],
     'redirects': [
+        {'source': '/(.*)', 'has': [{'type': 'host', 'value': 'www.offenesrecht.de'}], 'destination': 'https://offenesrecht.de/$1', 'permanent': True},
         {'source': '/patches', 'destination': '/beitraege', 'permanent': False},
         {'source': '/patches/:id', 'destination': '/beitraege/:id', 'permanent': False},
         {'source': '/:e/:g/:n/:s(abs[0-9][0-9a-z-]*|t[0-9][0-9a-z-]*)', 'destination': '/:e/:g/:n#:s', 'permanent': False},

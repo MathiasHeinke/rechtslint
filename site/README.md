@@ -39,7 +39,7 @@ Dann `http://localhost:4321`. Der Server bildet `cleanUrls` von Vercel nach.
 
 ## Vorschau auf Vercel
 
-Nur Vorschau, nie `--prod`. `site/out/` ist mit dem Vercel-Projekt verknüpft (`site/out/.vercel/`,
+Die Produktionsfassung läuft unter offenesrecht.de (`--prod`); Vorschauen ohne `--prod`. `site/out/` ist mit dem Vercel-Projekt verknüpft (`site/out/.vercel/`,
 nicht im Repo).
 
 ```bash
@@ -113,6 +113,13 @@ claude mcp add recht -- python3 -I /pfad/zu/rechtslint/site/mcp/server.py
 
 ```bash
 python3 -I site/mcp/test_server.py
+```
+
+Öffentlich gibt es denselben Server über HTTP: `site/mcp/http/` ist ein eigenes Vercel-Projekt, das nur
+die Lese-API der Seite abfragt. Adresse in `site/konfig.json` (`mcp_url`). Hochladen aus dem Ordner:
+
+```bash
+cd site/mcp/http && npx -y vercel@latest deploy --prod --yes
 ```
 
 Der Test ruft jedes Werkzeug über echtes JSON-RPC auf. Die eingehenden Verweise rechnet der Server

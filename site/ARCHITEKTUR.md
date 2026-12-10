@@ -48,11 +48,10 @@ Datenbank und kein Framework.
   abschaltbar. Sein Commit geht in den Hash jedes Gesetzes ein. FACT(file:site/kawerau.py)
 - **MCP lokal** liest die Rohdaten selbst statt der API, damit er ohne Bau und ohne Netz läuft.
   FACT(file:site/mcp/server.py)
-- **MCP über HTTP** ist nicht gebaut. Eine Vercel-Funktion, die die statische API desselben
-  Deployments abfragt, scheitert an der Vorschau-Sperre; der Weg darum herum wäre ein
-  Bypass-Geheimnis in den Projekteinstellungen. Die Daten in die Funktion zu bündeln sprengt die
-  Grenze von 250 MB. INFERENCE(file:site/ARCHITEKTUR.md) Sobald die Seite öffentlich ist, genügt
-  eine Funktion von rund 100 Zeilen, die dieselben Werkzeuge über `fetch` auf `/api/v1/` abbildet.
+- **MCP über HTTP** ist ein eigenes kleines Vercel-Projekt (`site/mcp/http/`, eine Node-Funktion
+  ohne Abhängigkeiten). Sie bildet dieselben sieben Werkzeuge auf `fetch` gegen die öffentliche
+  Lese-API ab und bündelt keine Daten; ihre Adresse steht in `site/konfig.json` (`mcp_url`).
+  FACT(file:site/mcp/http/api/mcp.js)
 
 ## Wenn die Länder dazukommen
 
