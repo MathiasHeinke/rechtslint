@@ -32,6 +32,14 @@ FAELLE = [
      [('bund/kwkg-2016/33a', 'ok'), ('bund/kwkg-2016/33b', 'ok')]),
     # Absatzbereich „(3) und (4) (weggefallen)“: Absatz 4 gibt es, er ist weggefallen
     ('bund/ao-1977', 'nach § 44b Absatz 4 des Einkommensteuergesetzes', [('bund/estg/44b', 'weggefallen')]),
+    # Ziel ohne Absatzzählung: „Absatz 2“ gibt es nicht mehr (SGB IV § 18), „Absatz 1“ ist sein Text
+    ('bund/frg', 'nach § 18 Abs. 3 Viertes Buch Sozialgesetzbuch', [('bund/sgb-4/18', 'fehlt')]),
+    ('bund/svbezgrv-2022', 'nach § 18 Absatz 1 des Vierten Buches Sozialgesetzbuch', [('bund/sgb-4/18', 'ok')]),
+    # Ziel mit nur noch „(1)“ (LAnpG § 24); ungedruckte „(1)“ vor „(2)“ (KredAnstWiAG § 12)
+    ('bund/lanpg', 'nach § 24 Abs. 2 bleibt', [('bund/lanpg/24', 'fehlt')]),
+    ('bund/kredanstwiag', 'nach § 12 Abs. 1 Satz 1 bleibt', [('bund/kredanstwiag/12', 'ok')]),
+    # Untitelte Norm mit Text „-“ ist aufgehoben (HdlKlG § 6)
+    ('bund/hdlklg', 'die §§ 5 und 6 gelten', [('bund/hdlklg/5', 'ok'), ('bund/hdlklg/6', 'weggefallen')]),
     # 1-3 Grundfall, alte Schreibweise, Abkürzung
     ('bund/sgb-8', 'Das Gleiche gilt für die Bezifferung einer Verpflichtungserklärung nach § 790 der Zivilprozessordnung.',
      [('bund/zpo/790', 'weggefallen')]),

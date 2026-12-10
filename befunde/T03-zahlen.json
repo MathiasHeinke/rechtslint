@@ -1,17 +1,17 @@
 {
  "code": "T03",
- "vor_filter": 50,
- "nach_filter": 50,
+ "vor_filter": 51,
+ "nach_filter": 51,
  "gefiltert_nach_grund": {},
  "kandidaten_in_uebergangsvorschriften": 0,
  "kandidaten_an_bereichsgrenzen": 0,
  "stufen": {
   "gelesen": 41,
-  "kandidat": 1,
+  "kandidat": 2,
   "verworfen": 8
  },
  "ebenen": {
   "absatz": 37,
-  "norm": 13
+  "norm": 14
  }
 }

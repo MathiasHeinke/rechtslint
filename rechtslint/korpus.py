@@ -10,6 +10,7 @@ from .kennung import gesetz_kennung, norm_slug
 
 GII = 'https://www.gesetze-im-internet.de/'
 
+STRICH = re.compile(r'[\s\-–—.]+')
 WEG = re.compile(r'^\s*[\(\[]?\s*(?:weggefallen|aufgehoben|gestrichen|entfallen|nicht mehr anzuwenden)\s*[\)\]]?\s*\.?\s*$', re.I)
 KUENFTIG = re.compile(r'künftig in Kraft|noch nicht in Kraft', re.I)
 KUENFTIG_FN = re.compile(r'\+\+\+[^+]*Tr(?:itt|eten)\s+gem\.[^+]*in Kraft\s*\+\+\+')
@@ -246,7 +247,10 @@ def lese_gesetz(pfad, gii_slug):
         # „(XXXX)“ ist bei GII nur ein Platzhalter; was er bedeutet, sagt der Titel:
         # „(weggefallen)“, „(zukünftig in Kraft)“, „Änderungsvorschriften“ …
         weg = bool(WEG.match(titel)) or bool(WEG.match(body)) or (
-            not body and bool(re.search(r'weggefallen|aufgehoben', titel, re.I)))
+            not body and bool(re.search(r'weggefallen|aufgehoben', titel, re.I))) or (
+            # ohne Titel steht „-“ (GII-Seite „----“) für eine aufgehobene Vorschrift: HdlKlG § 6, 3. ÜberlG §§ 1 bis 15;
+            # mit Titel heißt ein bloßer Strich nur „Text nicht abgedruckt“
+            not titel and (bool(STRICH.fullmatch(body)) if body else bez.startswith('(XXXX)')))
         fn_text = render(n.find('textdaten/fussnoten/Content'))[0]
         kuenftig = not weg and (bool(KUENFTIG.search(titel)) or (not body and bool(KUENFTIG_FN.search(fn_text))))
         slug = norm_slug(bez)

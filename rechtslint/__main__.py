@@ -4,6 +4,7 @@ bauen      Korpus lesen, Verweise erkennen, daten/bund/ und befunde/ schreiben
 nurtext    nur daten/bund/ ohne Verweise (schnell)
 md         md/<kennung>.md aus daten/bund/ schreiben
 stichprobe <code> [n]  Stichprobe am amtlichen Text ziehen
+abgleich   Befunde mit den Listen von lean-german-law vergleichen (braucht nachbar/lean-german-law/)
 neuris     gelesene echte Befunde gegen NeuRIS abgleichen (Zweitquelle)
 test       Tests der Verweiserkennung
 """
@@ -15,8 +16,13 @@ def main(argv):
     if cmd == 'bauen':
         from .bauen import bauen
         from .befunde import schreibe_befunde
+        from . import abgleich
         gesetze = bauen()
+        if abgleich.nachbar_da():
+            abgleich.zuordnung(gesetze)
         schreibe_befunde(gesetze)
+        if abgleich.nachbar_da():
+            abgleich.abgleich(gesetze)
     elif cmd == 'nurtext':
         from .bauen import bauen
         bauen(mit_verweisen=False)
@@ -26,6 +32,10 @@ def main(argv):
     elif cmd == 'stichprobe':
         from .stichprobe import ziehen
         ziehen(argv[2], int(argv[3]) if len(argv) > 3 else 50)
+    elif cmd == 'abgleich':
+        from . import abgleich
+        abgleich.zuordnung()
+        abgleich.abgleich()
     elif cmd == 'neuris':
         from .neuris import abgleich
         abgleich(tuple(argv[2:]) or ('V01', 'V02', 'V05', 'T03'))

@@ -357,7 +357,10 @@ class Leser:
             if a in abs_nr:
                 if abs_nr[a]:
                     return 'weggefallen', a
-            elif len(abs_nr) >= 2:
+            elif abs_nr:   # auch eine Norm, die nur noch „(1)“ hat (LAnpG § 24): „Abs. 2“ fehlt
+                return 'fehlt', a
+            elif not abs_nr and a != '1' and re.fullmatch(r'\d+', a):
+                # Norm ohne Absatzzählung: „Absatz 1“ ist ihr Text, „Absatz 2“ gibt es nicht (SGB IV § 18)
                 return 'fehlt', a
         return 'ok', None
 
@@ -434,6 +437,8 @@ class Leser:
                         v['ergebnis'] = erg
                         if abs_:
                             v['ziel_absatz'] = abs_
+                        if erg in ('fehlt', 'weggefallen'):
+                            v['fehlt_ebene'] = 'absatz' if abs_ else 'norm'   # was fehlt: die Norm oder nur ihr Absatz
                         # Grenze eines Bereichs („§§ 4 bis 7k“, „Absatz 2 bis 5“): der Bereich deckt, was noch da ist
                         if erg == 'weggefallen' and (
                                 (abs_ and any(abs_ in q[2] for q in g['quals'] if q[0] == 'abs')) or
@@ -519,6 +524,8 @@ class Leser:
 
     def absatz_bezuege(self, N, A, text, belegt):
         abs_nr = {nr: bool(a.get('weggefallen')) for a in N['absaetze'] for nr in absatz_nummern(a)}
+        if len(N['absaetze']) > 1 and not N['absaetze'][0].get('nr') and N['absaetze'][1].get('nr') == '2':
+            abs_nr['1'] = False   # GII druckt die „(1)“ nicht immer mit (KredAnstWiAG § 12)
         out = []
         for m in self.ABS_BLANK.finditer(text):
             if any(a <= m.start() < b for a, b in belegt):

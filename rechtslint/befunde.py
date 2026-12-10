@@ -154,7 +154,7 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
                  'roh': v['roh'], 'art': v['art'], 'anzahl': 1}
             if v.get('nur_absatz'):
                 b['ebene'] = 'absatz-intern'
-            elif v['ziel_absatz']:
+            elif v['ziel_absatz'] and v.get('fehlt_ebene', 'absatz') == 'absatz':
                 b['ebene'] = 'absatz'
             else:
                 b['ebene'] = 'norm'
@@ -242,20 +242,26 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
     # ---- T03 Normzählung im Gesetz: doppelte Bezeichnungen und Lücken
     basis = collections.Counter()
     status = collections.defaultdict(list)
+    anhang = 0   # Anlagen zählen unter jedem „Anhang“ neu (LwAltschV)
     for N in G['normen']:
         s = N['id'].rsplit('/', 1)[1].split('~')[0]
-        if re.fullmatch(r'\d+[a-z]*|art-\d+[a-z]*(?:-\d+[a-z]*)?', s) and re.match(r'(?:§|Art)', N['bez']):
+        if N['bez'].startswith('Anhang'):
+            anhang += 1
+        if s.startswith('anlage-') and N['bez'].startswith('Anlage'):
+            s = f'{s}#{anhang}'
+        if re.fullmatch(r'\d+[a-z]*|art-\d+[a-z]*(?:-\d+[a-z]*)?|anlage-[a-z0-9-]+#\d+', s) and re.match(r'(?:§|Art|Anlage)', N['bez']):
             basis[s] += 1
             status[s].append(N['status'])
     # Mantelgesetze zählen je Abschnitt neu (VerkFinG: Abschnitt II bis VI je mit Art 1 ff.).
     # Eine Doppelung zählt nicht, wenn jede Fundstelle in einem eigenen Abschnitt liegt, der mit § 1 oder Art 1 beginnt.
     erste = {N.get('gliederung') for N in G['normen']
              if N['id'].rsplit('/', 1)[1].split('~')[0] in ('1', 'art-1') or (N.get('bereich') or {}).get('von') in ('1', 'art-1')}
-    for s, n in basis.items():
+    for k, n in basis.items():
+        s = k.split('#')[0]
         orte = [N.get('gliederung') for N in G['normen'] if N['id'].rsplit('/', 1)[1].split('~')[0] == s]
         if len(set(orte)) == len(orte) and all(o and o in erste for o in orte):
             continue
-        if n > 1 and status[s].count('geltend') > 1:
+        if n > 1 and status[k].count('geltend') > 1:
             N = next(N for N in G['normen'] if N['id'].rsplit('/', 1)[1].split('~')[0] == s)
             b = {'code': 'T03', 'ort': N['id'], 'absatz': None, 'zitat': f'{N["bez"]} kommt {n}-mal vor',
                  'ziel': None, 'stufe': 'kandidat', 'beleg': beleg(G, N), 'notiz': f'{N["bez"]} {n}-mal geltend im selben Gesetz',
@@ -341,8 +347,15 @@ def zweite_lesungen():
     return out
 
 
+ART_DER_LESUNG = {'V': ('toter_verweis',), 'T': ('redaktionsfehler',)}
+
+
 def passt(b, u):
-    """Gehört die zweite Lesung zu diesem Befund? Die zitierte Stelle muss sich mit dem Befundzitat decken."""
+    """Gehört die zweite Lesung zu diesem Befund? Art des Mangels und zitierte Stelle müssen passen
+    (das bestätigte Datum in LNGG § 13 ist ein T01, nicht der Verweis „§§ 3 bis 10“ daneben)."""
+    art = (u.get('zweite_lesung') or {}).get('art')
+    if art and art not in ART_DER_LESUNG.get(b['code'][0], ()):
+        return False
     a = re.sub(r'[^0-9a-zäöüß]+', '', (u.get('zweite_lesung') or {}).get('stelle', '').lower())
     z = re.sub(r'[^0-9a-zäöüß]+', '', b.get('treffer', '').lower()) or re.sub(r'[^0-9a-zäöüß]+', '', b['zitat'].lower())
     return bool(a and z and (z in a or a[:25] in re.sub(r'[^0-9a-zäöüß]+', '', b['zitat'].lower())))
@@ -357,6 +370,8 @@ def schreibe_befunde(gesetze, codes=('V01', 'V02', 'V05', 'T01', 'T02', 'T03')):
     os.makedirs(BEFUNDE, exist_ok=True)
     zusammen = {}
     zweite = zweite_lesungen()
+    from .abgleich import zweitfund_schluessel, ist_zweitfund
+    ihre = zweitfund_schluessel()   # abgeleitete Zuordnung zu lean-german-law, leer ohne pruefungen/abgleich-…/zuordnung.tsv
     for code in codes:
         lst = sorted(alle.get(code, []), key=lambda x: schluessel(x[0]))
         urteile = lies_urteile(code)
@@ -370,6 +385,8 @@ def schreibe_befunde(gesetze, codes=('V01', 'V02', 'V05', 'T01', 'T02', 'T03')):
                 b['stufe'] = 'gelesen' if u['urteil'] == 'echt' else 'verworfen'
                 b['notiz'] = (u.get('notiz') or b['notiz']).strip()
                 b['urteil'] = u['urteil']
+            if ihre and ist_zweitfund(b, ihre):
+                b['zweitfund'] = 'lean-german-law'
             if b['ort'] in FINDER:
                 b['finder'] = FINDER[b['ort']]
             for z in zweite.get(b['ort'], []):

@@ -111,6 +111,8 @@ class Bestand:
                     self.hat_par = True
                 continue
             abs_nr = {nr: bool(a.get('weggefallen')) for a in N['absaetze'] for nr in absatz_nummern(a)}
+            if len(N['absaetze']) > 1 and not N['absaetze'][0].get('nr') and N['absaetze'][1].get('nr') == '2':
+                abs_nr['1'] = False   # GII druckt die „(1)“ nicht immer mit (KredAnstWiAG § 12)
             eintrag = (N['status'], abs_nr)
             if basis in self.normen:
                 self.doppelt.add(basis)
