@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 49,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Arbeiten im Sinne der Absätze 5 bis 7",
+    "begruendung": "Innerhalb von § 1 Abs. 2 bezeichnet der Tarifvertrag die durchnummerierten Ziffern 1 bis 7 durchgängig als „Absatz“ bzw. „Absätze“ (vgl. auch Nr. 2, 3 und 6 zu „Absatz 1“). Der Verweis in Nr. 4 auf die „Absätze 5 bis 7“ trifft daher eindeutig die unmittelbar folgenden bestehenden Regelungen der Ziffern 5 bis 7 des Absatzes 2."
+  },
+  {
+    "fall": 50,
+    "urteil": "toter_verweis",
+    "stelle": "§ 23 Absatz 6 Satz 1 und Absatz 6a Satz 1 des Infektionsschutzgesetzes",
+    "begruendung": "§ 132l Abs. 7 SGB V verweist für die laufende Informationspflicht der Krankenkassen ausdrücklich auch auf § 23 Absatz 6a Satz 1 IfSG. Absatz 6a des § 23 IfSG ist heute jedoch weggefallen, ohne dass der Text eine Übergangs- oder historische Bezugnahme erkennen lässt."
+  },
+  {
+    "fall": 51,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach den Absätzen 1 bis 4, jeweils auch in Verbindung mit § 96, oder Absatz 5",
+    "begruendung": "Der in Kommas gesetzte Einschub „jeweils auch in Verbindung mit § 96“ bezieht sich nur auf die Absätze 1 bis 4 des § 87 WpHG. Das nachfolgende „oder Absatz 5“ meint erkennbar § 87 Absatz 5 WpHG und nicht einen Absatz 5 des § 96 WpHG."
+  },
+  {
+    "fall": 52,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "die Anforderungen nach den Absätzen 1 und 2",
+    "begruendung": "Teil E des Anhangs 29 der AbwV enthält unmittelbar vor Absatz (3) die nummerierten Absätze (1) und (2). Der interne Verweis in Teil E Absatz 3 auf die Absätze 1 und 2 trifft genau diese geltenden Bestimmungen."
+  },
+  {
+    "fall": 53,
+    "urteil": "toter_verweis",
+    "stelle": "Kaufanträge nach § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes",
+    "begruendung": "§ 8 Satz 1 FlErwV verweist auf § 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes, dessen Absatz 4 heute weggefallen ist. Trotz der abgelaufenen Ausschlussfrist zum 31. August 2001 enthält der Text keinen Hinweis auf eine frühere Fassung oder gewolltes Übergangsrecht, der den Wegfall von Absatz 4 erklären würde."
+  },
+  {
+    "fall": 54,
+    "urteil": "toter_verweis",
+    "stelle": "§ 17 Absatz 1, 3 und 4",
+    "begruendung": "§ 18 Abs. 5 FKAG verweist zweimal ausdrücklich auf „§ 17 Absatz 1, 3 und 4“. § 17 FKAG enthält heute jedoch nur die nummerierten Absätze 1 und 2, sodass der Verweis auf die Absätze 3 und 4 ins Leere geht."
+  },
+  {
+    "fall": 55,
+    "urteil": "unklar",
+    "stelle": "Widerruf der Approbation nach § 6 Abs. 2",
+    "begruendung": "Die Quelle meldet für § 6 BApO zwar das Fehlen nummerierter Absätze, bricht den Text von § 6 jedoch bereits inmitten von Nummer 3 ab. Ob § 6 BApO nur aus einem Absatz besteht oder weitere unnummerierte Absätze einschließlich eines Absatzes 2 zum Widerruf enthält, lässt sich aus dem gezeigten Auszug nicht sicher entscheiden."
+  },
+  {
+    "fall": 56,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 45 des Bundesbeamtengesetzes",
+    "begruendung": "§ 2 Abs. 2 Satz 1 PostBATZV verweist zur begrenzten Dienstfähigkeit auf § 45 des Bundesbeamtengesetzes. § 45 BBG regelt heute genau die begrenzte Dienstfähigkeit, sodass der Verweis zutrifft."
+  }
+]

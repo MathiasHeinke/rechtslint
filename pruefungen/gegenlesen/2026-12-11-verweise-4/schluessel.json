@@ -1,0 +1,813 @@
+[
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 338ff",
+  "schluessel": [
+   "lag",
+   "347",
+   "lag",
+   "338ff"
+  ],
+  "ziel_absatz": null,
+  "fall": 1
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 1 Absatz 3a des Kreditwesengesetzes",
+  "schluessel": [
+   "inso",
+   "13a",
+   "kredwg",
+   "1"
+  ],
+  "ziel_absatz": "3a",
+  "fall": 2
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 17",
+  "schluessel": [
+   "btgo-2025",
+   "16",
+   "btgo2025anl-1",
+   "17"
+  ],
+  "ziel_absatz": null,
+  "fall": 3
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 20 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch",
+  "schluessel": [
+   "rbbek-2016",
+   "text",
+   "sgb-2",
+   "20"
+  ],
+  "ziel_absatz": "5",
+  "fall": 4
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1",
+  "schluessel": [
+   "weing-1994",
+   "57",
+   "weing-1994",
+   "11"
+  ],
+  "ziel_absatz": "5",
+  "fall": 5
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 16 Abs. 1a, 1,25",
+  "schluessel": [
+   "pkdbsa",
+   "16",
+   "pkdbsa",
+   "16"
+  ],
+  "ziel_absatz": "25",
+  "fall": 6
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 44a und 44b",
+  "schluessel": [
+   "hrg",
+   "50",
+   "hrg",
+   "44b"
+  ],
+  "ziel_absatz": null,
+  "fall": 7
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absatzes 1 sowie 15",
+  "schluessel": [
+   "ao-1977",
+   "89a",
+   "ao-1977",
+   "89a"
+  ],
+  "ziel_absatz": "15",
+  "fall": 8
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 9
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 10
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 92 Abs. 2 Satz 2 des Aktiengesetzes",
+  "schluessel": [
+   "dmbilg",
+   "56d",
+   "aktg",
+   "92"
+  ],
+  "ziel_absatz": "2",
+  "fall": 11
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 1 Abs. 2 des Berufsbildungsgesetzes",
+  "ziel_absatz": "2",
+  "schluessel": [
+   "mschnausbv-2004",
+   "3",
+   "bbig-2005",
+   "1"
+  ],
+  "fall": 12
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 47 Absatz 4 oder Absatz 9 Satz 1, § 51 Absatz 1 Satz 1 oder § 59 Absatz 2",
+  "schluessel": [
+   "krwg",
+   "69",
+   "krwg",
+   "47"
+  ],
+  "ziel_absatz": "9",
+  "fall": 13
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 802g bis 802i, 802j Abs. 1 und 2, 793 der Zivilprozeßordnung",
+  "schluessel": [
+   "d-kvag",
+   "15",
+   "zpo",
+   "802j"
+  ],
+  "ziel_absatz": "793",
+  "fall": 14
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes",
+  "schluessel": [
+   "stikovetv",
+   "1",
+   "tiergesg",
+   "11"
+  ],
+  "ziel_absatz": "1",
+  "fall": 15
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "Artikel 6 Abs. 2 und Artikel 3 Abs. 1 dieses Abkommens",
+  "schluessel": [
+   "ccdsekrsitzabkg",
+   "art-2",
+   "ccdsekrsitzabkg",
+   "art-6"
+  ],
+  "ziel_absatz": "2",
+  "fall": 16
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 42 Absatz 4",
+  "schluessel": [
+   "sgb-11",
+   "149",
+   "sgb-11",
+   "42"
+  ],
+  "ziel_absatz": "4",
+  "fall": 17
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 2a",
+  "schluessel": [
+   "weinalkoabsv",
+   "4",
+   "weinalkoabsv",
+   "2a"
+  ],
+  "ziel_absatz": null,
+  "fall": 18
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 17d Absatz 2 Satz 8",
+  "schluessel": [
+   "windseeg",
+   "81",
+   "windseeg",
+   "17d"
+  ],
+  "ziel_absatz": "2",
+  "fall": 19
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 Satz 2 und § 84 Satz 2 des Bundesdisziplinargesetzes",
+  "schluessel": [
+   "bminuzustano",
+   "i",
+   "bdg",
+   "33"
+  ],
+  "ziel_absatz": "5",
+  "fall": 20
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 91 und 93 sowie Abschnitt 7 des Energiewirtschaftsgesetzes",
+  "schluessel": [
+   "stromvkg",
+   "83",
+   "enwg-2005",
+   "93"
+  ],
+  "ziel_absatz": "7",
+  "fall": 21
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 1 Abs. 1 Satz 2, Abs. 2 und 3, §§ 2, 4, 5 Abs. 2 bis 5 und § 7 sowie die Absätze 2 bis 5",
+  "schluessel": [
+   "unterlagenbergv",
+   "8",
+   "unterlagenbergv",
+   "7"
+  ],
+  "ziel_absatz": "2",
+  "fall": 22
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 35 Absatz 7",
+  "schluessel": [
+   "tierschnutztv",
+   "44",
+   "tierschnutztv",
+   "35"
+  ],
+  "ziel_absatz": "7",
+  "fall": 23
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 33 Absatz 1 Satz 1 Nummer 1 bis 8, Absatz 1a oder Absatz 2 Nummer 1 bis 3",
+  "schluessel": [
+   "kredwg",
+   "35",
+   "kredwg",
+   "33"
+  ],
+  "ziel_absatz": "1a",
+  "fall": 24
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 15a des Gesetzes",
+  "schluessel": [
+   "finausglg2004dv-1",
+   "1",
+   "finausglg-2005",
+   "15a"
+  ],
+  "ziel_absatz": null,
+  "fall": 25
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 114 bis 127a",
+  "schluessel": [
+   "zpo",
+   "1076",
+   "zpo",
+   "127a"
+  ],
+  "ziel_absatz": null,
+  "fall": 26
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 41a Absatz 1 Satz 1 und 2",
+  "schluessel": [
+   "bnatschg-2009",
+   "54",
+   "bnatschg-2009",
+   "41a"
+  ],
+  "ziel_absatz": "1",
+  "fall": 27
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 7c Absatz 1",
+  "schluessel": [
+   "weinv-1995",
+   "5",
+   "weinv-1995",
+   "7c"
+  ],
+  "ziel_absatz": "1",
+  "fall": 28
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 5 Abs. 3",
+  "schluessel": [
+   "euzblg",
+   "16",
+   "euzblg",
+   "5"
+  ],
+  "ziel_absatz": "3",
+  "fall": 29
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "3",
+  "schluessel": [
+   "ausglmechv-2015",
+   "14",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 30
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 59l Absatz 4",
+  "schluessel": [
+   "patanwo",
+   "52h",
+   "patanwo",
+   "59l"
+  ],
+  "ziel_absatz": "4",
+  "fall": 31
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 14 Absatz 5",
+  "schluessel": [
+   "tspv-2013",
+   "24",
+   "tspv-2013",
+   "14"
+  ],
+  "ziel_absatz": "5",
+  "fall": 32
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 1836e BGB",
+  "schluessel": [
+   "jaktav",
+   "anlage",
+   "bgb",
+   "1836e"
+  ],
+  "ziel_absatz": null,
+  "fall": 33
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "4",
+  "schluessel": [
+   "ausglmechv-2015",
+   "7",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 34
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absatz 6 oder 7, 60",
+  "schluessel": [
+   "pkdbsa",
+   "29c",
+   "pkdbsa",
+   "29c"
+  ],
+  "ziel_absatz": "60",
+  "fall": 35
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 14 Absatz 3",
+  "schluessel": [
+   "findag",
+   "15",
+   "findag",
+   "14"
+  ],
+  "ziel_absatz": "3",
+  "fall": 36
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 24 Absatz 3c und § 24a Absatz 4a des Kreditwesengesetzes",
+  "schluessel": [
+   "anzv-2006",
+   "1",
+   "kredwg",
+   "24a"
+  ],
+  "ziel_absatz": "4a",
+  "fall": 37
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 26 Absatz 4, 28a, 28f Absatz 3 Satz 1, 28p Absatz 6a, §§ 106 bis 106c und 108 des Vierten Buches Sozialgesetzbuch",
+  "schluessel": [
+   "de-v",
+   "36",
+   "sgb-4",
+   "28f"
+  ],
+  "ziel_absatz": "6a",
+  "fall": 38
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 6 Absatz 6 Buchstabe c), die",
+  "schluessel": [
+   "sprengv-1",
+   "1",
+   "sprengv-1",
+   "6"
+  ],
+  "ziel_absatz": "6",
+  "fall": 39
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 42 Absatz 1, 5 und 6",
+  "schluessel": [
+   "waffgbundfreistv",
+   "2",
+   "waffg-2002",
+   "42"
+  ],
+  "ziel_absatz": "6",
+  "fall": 40
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absätzen 1 bis 3",
+  "schluessel": [
+   "natpjasmundv",
+   "5",
+   "natpjasmundv",
+   "5"
+  ],
+  "ziel_absatz": "3",
+  "fall": 41
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 152l",
+  "schluessel": [
+   "sag",
+   "152j",
+   "sag",
+   "152l"
+  ],
+  "ziel_absatz": null,
+  "fall": 42
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 6 Absatz 3 Nummer 5",
+  "schluessel": [
+   "coronatestv-2021-10",
+   "7",
+   "coronatestv-2021-10",
+   "6"
+  ],
+  "ziel_absatz": "3",
+  "fall": 43
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 44 Abs. 3 bis 5 und § 46a Satz 2 und 3 des Einkommensteuergesetzes",
+  "schluessel": [
+   "invhsg",
+   "7",
+   "estg",
+   "46a"
+  ],
+  "ziel_absatz": null,
+  "fall": 44
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§§ 44a und 44b",
+  "schluessel": [
+   "hrg",
+   "50",
+   "hrg",
+   "44a"
+  ],
+  "ziel_absatz": null,
+  "fall": 45
+ },
+ {
+  "gruppe": "unit-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 22a Absatz 3",
+  "schluessel": [
+   "transprldv",
+   "3",
+   "transprldv",
+   "22a"
+  ],
+  "ziel_absatz": "3",
+  "fall": 46
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 8 und der Absätze 1 bis 4",
+  "schluessel": [
+   "beitrvv",
+   "9",
+   "beitrvv",
+   "8"
+  ],
+  "ziel_absatz": "4",
+  "fall": 47
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "Artikel 2 des Schriftzeichengesetzes",
+  "schluessel": [
+   "geschmmg-2004",
+   "61",
+   "schrzabkg",
+   "art-2"
+  ],
+  "ziel_absatz": null,
+  "fall": 48
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absätze 5 bis 7",
+  "schluessel": [
+   "tvmindestlohn-maler-12",
+   "1",
+   "tvmindestlohn-maler-12",
+   "1"
+  ],
+  "ziel_absatz": "5",
+  "fall": 49
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 23 Absatz 6 Satz 1 und Absatz 6a Satz 1 des Infektionsschutzgesetzes",
+  "schluessel": [
+   "sgb-5",
+   "132l",
+   "ifsg",
+   "23"
+  ],
+  "ziel_absatz": "6a",
+  "fall": 50
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 96, oder Absatz 5",
+  "schluessel": [
+   "wphg",
+   "87",
+   "wphg",
+   "96"
+  ],
+  "ziel_absatz": "5",
+  "fall": 51
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absätzen 1 und 2",
+  "schluessel": [
+   "abwv",
+   "anhang-29",
+   "abwv",
+   "anhang-29"
+  ],
+  "ziel_absatz": "1",
+  "fall": 52
+ },
+ {
+  "gruppe": "repealed-target | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 3 Abs. 1 bis 4 des Ausgleichsleistungsgesetzes",
+  "schluessel": [
+   "flerwv",
+   "8",
+   "ausglleistg",
+   "3"
+  ],
+  "ziel_absatz": "4",
+  "fall": 53
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 17 Absatz 1, 3 und 4",
+  "schluessel": [
+   "fkag",
+   "18",
+   "fkag",
+   "17"
+  ],
+  "ziel_absatz": "3",
+  "fall": 54
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 6 Abs. 2",
+  "schluessel": [
+   "bapo",
+   "8",
+   "bapo",
+   "6"
+  ],
+  "ziel_absatz": "2",
+  "fall": 55
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 45 des Bundesbeamtengesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "postbatzv",
+   "2",
+   "bbg-2009",
+   "45"
+  ],
+  "fall": 56
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absätze 7",
+  "schluessel": [
+   "eeg-2014",
+   "48",
+   "eeg-2014",
+   "48"
+  ],
+  "ziel_absatz": "7",
+  "fall": 57
+ },
+ {
+  "gruppe": "path-missing | nur_wir | blosser-absatzverweis",
+  "grund": "blosser-absatzverweis (relativ)",
+  "roh": "Absatz 1a",
+  "schluessel": [
+   "strompbg",
+   "12",
+   "strompbg",
+   "12"
+  ],
+  "ziel_absatz": "1a",
+  "fall": 58
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 21 Abs. 4",
+  "schluessel": [
+   "lpartg",
+   "20",
+   "lpartg",
+   "21"
+  ],
+  "ziel_absatz": "4",
+  "fall": 59
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 2 Abs. 2",
+  "schluessel": [
+   "vwgmbhvtr",
+   "3",
+   "vwgmbhvtr",
+   "2"
+  ],
+  "ziel_absatz": "2",
+  "fall": 60
+ },
+ {
+  "gruppe": "path-missing | nur_wir | nicht-in-ihren-listen",
+  "grund": "nicht-in-ihren-listen",
+  "roh": "§ 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 und § 84 Satz 2 des Bundesdisziplinargesetzes",
+  "schluessel": [
+   "bdgbibbbminbfano",
+   "text",
+   "bdg",
+   "33"
+  ],
+  "ziel_absatz": "5",
+  "fall": 61
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 23 des Energiesteuergesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "ebev-2030",
+   "anlage-1",
+   "energiestg",
+   "23"
+  ],
+  "fall": 62
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 32 Absatz 1 des Kreditwesengesetzes",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "wphg",
+   "3",
+   "kredwg",
+   "32"
+  ],
+  "fall": 63
+ }
+]

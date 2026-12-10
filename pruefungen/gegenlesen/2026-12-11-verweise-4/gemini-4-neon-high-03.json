@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "gewollt_historisch",
+    "stelle": "abweichend von § 42 Absatz 4",
+    "begruendung": "§ 149 Absatz 1 SGB XI ist eine ausdrücklich bis einschließlich 30. September 2020 befristete Pandemie-Sonderregelung und betrifft daher nur noch Altfälle aus diesem Zeitraum. Der Verweis auf § 42 Absatz 4 meint erkennbar die damals geltende Fassung, auch wenn § 42 heute nur noch die Absätze 1 bis 3 enthält."
+  },
+  {
+    "fall": 18,
+    "urteil": "toter_verweis",
+    "stelle": "Soweit es sich um ein nach § 2a zugelassenes Unternehmen handelt",
+    "begruendung": "§ 4 Absatz 2 Satz 4 WeinAlkoAbsV verweist ohne Nennung eines anderen Gesetzes auf einen § 2a derselben Verordnung. Eine solche Vorschrift existiert in der WeinAlkoAbsV nicht, und nichts im Text erklärt dies als historischen Verweis."
+  },
+  {
+    "fall": 19,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nachdem der Fertigstellungstermin nach § 17d Absatz 2 Satz 8 verbindlich geworden ist",
+    "begruendung": "Der Verweis in § 81 Absatz 2 Nummer 2 WindSeeG knüpft erkennbar an Absatz 1 Satz 2 an, wonach sich die Fertigstellungstermine nach § 17d Absatz 2 des Energiewirtschaftsgesetzes bestimmen. Gemeint ist daher das Energiewirtschaftsgesetz und nicht ein § 17d des WindSeeG."
+  },
+  {
+    "fall": 20,
+    "urteil": "gewollt_historisch",
+    "stelle": "Nach § 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 Satz 2 und § 84 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510)",
+    "begruendung": "Abschnitt I nennt die Ermächtigungsgrundlage für den Erlass der Übertragungsanordnung ausdrücklich mit Ausfertigungsdatum und Fundstelle des Bundesdisziplinargesetzes vom 9. Juli 2001. Der Verweis auf § 33 Abs. 5 BDG bezieht sich daher erkennbar auf die historische Rechtsgrundlage bei Erlass der Anordnung, auch wenn § 33 BDG heute keinen Absatz 5 mehr hat."
+  },
+  {
+    "fall": 21,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Teil 8 Abschnitt 2 und 3 sowie Abschnitt 4 mit Ausnahme der §§ 91 und 93 sowie Abschnitt 7 des Energiewirtschaftsgesetzes",
+    "begruendung": "§ 83 Absatz 1 Satz 1 StromVKG verweist neben den §§ 91 und 93 auf „Abschnitt 7“ (des Teils 8 des Energiewirtschaftsgesetzes) und nicht auf einen „Absatz 7“ des § 93 EnWG. Die geprüfte Gliederungsstelle (§ 93 Absatz 7 EnWG) wird im Text gar nicht in Bezug genommen."
+  },
+  {
+    "fall": 22,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "gelten § 1 Abs. 1 Satz 2, Abs. 2 und 3, §§ 2, 4, 5 Abs. 2 bis 5 und § 7 sowie die Absätze 2 bis 5.",
+    "begruendung": "Mit „sowie die Absätze 2 bis 5“ sind erkennbar die unmittelbar folgenden Absätze 2 bis 5 desselben § 8 UnterlagenBergV gemeint, während § 7 als Ganzes in Bezug genommen wird. Ein Verweis auf § 7 Absatz 2 UnterlagenBergV steht so nicht im Text."
+  },
+  {
+    "fall": 23,
+    "urteil": "toter_verweis",
+    "stelle": "44b. entgegen § 35 Absatz 7 nicht sicherstellt",
+    "begruendung": "§ 44 Absatz 1 Nummer 44b TierSchNutztV knüpft die Ordnungswidrigkeit ausdrücklich an § 35 Absatz 7 derselben Verordnung. § 35 TierSchNutztV hat heute jedoch nur die Absätze 1 bis 5, und nichts im Text erklärt das als Altrechts- oder Fremdverweis."
+  },
+  {
+    "fall": 24,
+    "urteil": "toter_verweis",
+    "stelle": "welche die Versagung der Erlaubnis nach § 33 Absatz 1 Satz 1 Nummer 1 bis 8, Absatz 1a oder Absatz 2 Nummer 1 bis 3 rechtfertigen würden",
+    "begruendung": "§ 35 Absatz 2 Nummer 3 KredWG verweist als geltender Erlaubnisaufhebungsgrund ausdrücklich auch auf § 33 Absatz 1a KredWG. Dieser Absatz 1a ist heute jedoch weggefallen, ohne dass der Text dies als historischen Verweis oder Übergangsrecht erklärt."
+  }
+]

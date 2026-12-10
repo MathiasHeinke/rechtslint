@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 25,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach Maßgabe von § 15a des Gesetzes",
+    "begruendung": "Die Verordnung regelt ausdrücklich nur den Vollzug der Umsatzsteuerverteilung und des Finanzausgleichs im Ausgleichsjahr 2004. Der Verweis auf „§ 15a des Gesetzes“ meint daher erkennbar das damals für 2004 geltende Finanzausgleichsgesetz (Altfall) und nicht das spätere FinAusglG 2005."
+  },
+  {
+    "fall": 26,
+    "urteil": "toter_verweis",
+    "stelle": "gelten die §§ 114 bis 127a",
+    "begruendung": "§ 1076 ZPO verweist für die grenzüberschreitende Prozesskostenhilfe auf die Spanne „§§ 114 bis 127a“ der ZPO. Die ausdrücklich genannte Endvorschrift § 127a ist in der ZPO jedoch nicht vorhanden, ohne dass der Text dies als historischen Verweis erklärt."
+  },
+  {
+    "fall": 27,
+    "urteil": "toter_verweis",
+    "stelle": "Beleuchtungen im Sinne von § 41a Absatz 1 Satz 1 und 2",
+    "begruendung": "§ 54 Absatz 4d BNatSchG verweist in Nummer 1 und 2 ohne Angabe eines anderen Gesetzes auf „§ 41a Absatz 1 Satz 1 und 2“. Eine Einheit § 41a existiert im BNatSchG 2009 jedoch nicht, und nichts im Text erklärt das Fehlen."
+  },
+  {
+    "fall": 28,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "die in der Genehmigung nach § 7c Absatz 1 bezeichnete Fläche",
+    "begruendung": "Aus der Überschrift „(zu § 7c Absatz 3 des Weingesetzes)“ und Absatz 1 Satz 1 („Genehmigung nach § 7c Absatz 1 Satz 1 des Weingesetzes“) ergibt sich eindeutig, dass auch die verkürzten Verweise auf „§ 7c Absatz 1“ in Absatz 1 Nummer 2 und Absatz 2 das Weingesetz meinen. Der Verweis zeigt also erkennbar nicht auf die geprüfte WeinV 1995."
+  },
+  {
+    "fall": 29,
+    "urteil": "gewollt_historisch",
+    "stelle": "Abweichend von Satz 1 tritt § 5 Abs. 3 am 1. Januar 1993 in Kraft.",
+    "begruendung": "§ 16 Satz 3 EUZBLG ist eine historische Inkrafttretensregelung, die das einmalige Inkrafttreten des ursprünglichen § 5 Abs. 3 am 1. Januar 1993 festlegt. Dass § 5 Abs. 3 später weggefallen ist, macht diesen auf den damaligen Rechtszustand bezogenen Verweis nicht fehlerhaft."
+  },
+  {
+    "fall": 30,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 14 Absatz 1 Nummer 2 Buchstabe b der Erneuerbare-Energien-Verordnung verweist auf § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes. Diese Vorschrift existiert im EEG 2014 und regelt genau die Anerkennung ausländischer Herkunftsnachweise durch das Umweltbundesamt nach Maßgabe der Erneuerbare-Energien-Verordnung."
+  },
+  {
+    "fall": 31,
+    "urteil": "toter_verweis",
+    "stelle": "sie nach § 59l Absatz 4 in Verbindung mit § 27 Absatz 2",
+    "begruendung": "§ 52h Absatz 4 Nummer 3 Buchstabe a PatAnwO verweist ohne Nennung eines anderen Gesetzes auf „§ 59l Absatz 4“ (während die übrigen Nummern § 52l nennen). Eine Vorschrift § 59l ist in der PatAnwO nicht vorhanden, und nichts im Text erklärt dies."
+  },
+  {
+    "fall": 32,
+    "urteil": "toter_verweis",
+    "stelle": "11. entgegen § 14 Absatz 5 das Verbot des Kitesurfens nicht beachtet oder",
+    "begruendung": "Die geltende Bußgeldvorschrift des § 24 Absatz 3 Nummer 11 TspV 2013 verweist auf „§ 14 Absatz 5“ derselben Verordnung. § 14 TspV 2013 enthält jedoch nur die nummerierten Absätze 1 bis 4 und keinen Absatz 5, ohne dass der Text dies erklärt."
+  }
+]

@@ -184,3 +184,30 @@ Lesart:
   einem EU-Anhang; „Absatz 2 und 50 Prozent“ wird als Absatz 50 gelesen.
 - Der Vergleichsfall mit Mangel ist erneut `bund/mschnausbv-2004/3`.
 
+## 2026-12-11, fünftes Paket: frische Fälle nach der zweiten Korrektur
+
+Nach Commit `2831319` (sieben Muster behoben) neu gezogen, diesmal nur Fälle,
+die in keinem früheren Lauf vorkamen (`verweispaket.py` schließt die
+Schlüssel der Nachbarordner aus). 63 Fälle in 8 Paketen, derselbe Leser.
+
+| Gruppe (alle „nur wir“) | Fälle | toter Verweis | gewollt historisch | in Ordnung | kein solcher Verweis | unklar |
+| --- | --- | --- | --- | --- | --- | --- |
+| Norm weggefallen | 12 | 7 | 4 | 0 | 1 | 0 |
+| Norm fehlt | 16 | 7 | 2 | 1 | 6 | 0 |
+| Absatz fehlt | 20 | 7 | 4 | 1 | 7 | 1 |
+| Absatz fehlt, bloßer Absatzverweis | 7 | 2 | 0 | 2 | 3 | 0 |
+| Vergleichsfälle | 8 | 1 | 0 | 7 | 0 | 0 |
+
+Lesart:
+- An frischen Fällen ist der Anteil der Fehlauflösungen bei „Norm fehlt“ und
+  „Absatz fehlt“ nicht gesunken (13 von 36, mit „in Ordnung“ 15 von 36). Die
+  Korrekturen haben die gelesenen Muster entfernt, der Rest ist ein langer
+  Schwanz einzelner Formen: Zahlen als Absatz („1,25 v. H.“, „15 000 Euro“,
+  „7 Cent“, „60 v. H.“), „Abschnitt 7“ als Absatz 7, Aufzählungen wie
+  „§§ 802g bis 802i, 802j Abs. 1 und 2, 793“, verkürzte Verweise auf ein im
+  Absatz davor genanntes Gesetz, Abkommen im Zustimmungsgesetz, „§§ 338ff“.
+- Folgerung: Was in V02 nur wir melden, wird nicht durch weitere Muster
+  belastbar, sondern durch Lesen. Diese Fälle bekommt der fremde Leser
+  vollständig; die Stufe im Befund folgt seinem Urteil.
+- „Norm weggefallen“ trägt weiter (11 von 12).
+

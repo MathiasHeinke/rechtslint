@@ -6,7 +6,7 @@ Stichprobe und schreibt Lesepakete für ein Modell einer anderen Familie.
 Der Leser erfährt nicht, wer den Fund hat.
 
   python3 -I pruefungen/gegenlesen/verweispaket.py bauen  <zielordner>
-  python3 -I pruefungen/gegenlesen/verweispaket.py bauen-aus-abgleich <zielordner> [nur-wir]
+  python3 -I pruefungen/gegenlesen/verweispaket.py bauen-aus-abgleich <zielordner> [nur-wir|rest]
   python3 -I pruefungen/gegenlesen/verweispaket.py lesen  <zielordner> [--parallel 3]
   python3 -I pruefungen/gegenlesen/verweispaket.py werten <zielordner>
 """
@@ -241,10 +241,28 @@ AUSWAHL_NUR_WIR = [
 ]
 
 
+# Alles, was nach den Stichproben in V02 noch nur wir melden und nie gelesen wurde
+AUSWAHL_REST = [
+    ('unit-missing', 'nur_wir', '', 999),
+    ('path-missing', 'nur_wir', '', 999),
+]
+
+
+def schon_gelesen(ziel):
+    """Schlüssel aller Fälle aus früheren Läufen in den Nachbarordnern."""
+    oben, eigen, s = os.path.dirname(os.path.abspath(ziel)), os.path.basename(os.path.abspath(ziel)), set()
+    for ordner in os.listdir(oben):
+        pfad = os.path.join(oben, ordner, 'schluessel.json')
+        if ordner != eigen and os.path.exists(pfad):
+            s |= {tuple(f['schluessel']) for f in json.load(open(pfad, encoding='utf-8')) if 'schluessel' in f}
+    return s
+
+
 def bauen_aus_abgleich(ziel, auswahl=None):
     """Stichproben aus den Tabellen des Abgleichs (Strang A), je Seite und Grund."""
     os.makedirs(ziel, exist_ok=True)
     faelle = []
+    gelesen = schon_gelesen(ziel)
     for datei, seite, grund, anzahl in auswahl or AUSWAHL:
         zeilen = [r for r in csv.DictReader(open(os.path.join(ABGLEICH, datei + '.tsv'), encoding='utf-8'), delimiter='\t')
                   if r['seite'] == seite and r['grund'].startswith(grund)]
@@ -252,6 +270,8 @@ def bauen_aus_abgleich(ziel, auswahl=None):
         for r in sorted(zeilen, key=lambda r: sha((r['quelle'], r['ziel'], r['ziel_absatz'], r['text']))):
             q, z = r['quelle'].split('/'), r['ziel'].split('/')
             if len(q) < 3 or len(z) < 3 or norm(q[1], lab(q[2]))[1] is None:
+                continue
+            if (q[1], lab(q[2]), z[1], lab(z[2])) in gelesen:   # eine Nachlesung nimmt nur frische Fälle
                 continue
             faelle.append({'gruppe': f'{datei} | {seite} | {grund}', 'grund': r['grund'], 'roh': r['text'],
                            'schluessel': [q[1], lab(q[2]), z[1], lab(z[2])], 'ziel_absatz': r['ziel_absatz'] or None})
@@ -311,7 +331,7 @@ if __name__ == '__main__':
     if befehl == 'bauen':
         bauen(ziel)
     elif befehl == 'bauen-aus-abgleich':
-        bauen_aus_abgleich(ziel, AUSWAHL_NUR_WIR if 'nur-wir' in sys.argv else None)
+        bauen_aus_abgleich(ziel, AUSWAHL_REST if 'rest' in sys.argv else AUSWAHL_NUR_WIR if 'nur-wir' in sys.argv else None)
     elif befehl == 'lesen':
         lesen(ziel, int(sys.argv[sys.argv.index('--parallel') + 1]) if '--parallel' in sys.argv else 3)
     else:

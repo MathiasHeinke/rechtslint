@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 33,
+    "urteil": "toter_verweis",
+    "stelle": "soweit § 1836e BGB Anwendung findet",
+    "begruendung": "Nr. 1114.39 Buchstabe b verweist gegenwärtig und ohne historischen Zusatz wie „a. F.“ oder eine Fassungsangabe (anders als Nr. 1114.37 und 1114.38) auf § 1836e BGB. Diese Vorschrift existiert im BGB heute nicht mehr."
+  },
+  {
+    "fall": 34,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "das Herkunftsnachweisregister nach § 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 7 Absatz 1 verweist zutreffend auf § 79 Absatz 4 EEG, der heute vorhanden ist und genau das vom Umweltbundesamt betriebene Herkunftsnachweisregister regelt."
+  },
+  {
+    "fall": 35,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "vorbehaltlich einer Kürzung nach Absatz 6 oder 7, 60 v. H.",
+    "begruendung": "Im Text steht kein Verweis auf einen „Absatz 60“; die Zahl „60“ gehört nach dem eingeschobenen Nebensatz zur Prozentangabe „60 v. H.“. Der eigentliche Verweis bezieht sich nur auf die vorhandenen Absätze 6 und 7."
+  },
+  {
+    "fall": 36,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "aufgrund des § 14 Absatz 3 auch in Verbindung mit Maßnahmen nach § 14 Absatz 4 des Kapitalanlagengesetzbuches",
+    "begruendung": "Der Verweis auf § 14 Absatz 3 in Nummer 7 Buchstabe e bezieht sich erkennbar auf das Kapitalanlage(n)gesetzbuch und nicht auf den als weggefallen geprüften § 14 FinDAG."
+  },
+  {
+    "fall": 37,
+    "urteil": "toter_verweis",
+    "stelle": "sind § 24 Absatz 3c und § 24a Absatz 4a des Kreditwesengesetzes zu beachten.",
+    "begruendung": "§ 1 Absatz 3 verweist ohne Hinweis auf früheres Recht auf § 24a Absatz 4a des Kreditwesengesetzes. Dieser Absatz ist im KWG heute als weggefallen geführt."
+  },
+  {
+    "fall": 38,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach den §§ 26 Absatz 4, 28a, 28f Absatz 3 Satz 1, 28p Absatz 6a, §§ 106 bis 106c und 108 des Vierten Buches Sozialgesetzbuch",
+    "begruendung": "Der Text verweist auf § 28f Absatz 3 Satz 1 (Absatz 3 existiert) und auf § 28p Absatz 6a SGB IV, nicht auf einen „Absatz 6a“ des § 28f SGB IV. Die geprüfte Stelle (§ 28f Absatz 6a) ist im Text so nicht gemeint."
+  },
+  {
+    "fall": 39,
+    "urteil": "toter_verweis",
+    "stelle": "pyrotechnischen Gegenständen der Kategorie P2 (§ 6 Absatz 6 Buchstabe c)",
+    "begruendung": "Der geklammerte Verweis auf § 6 Absatz 6 Buchstabe c steht ohne Gesetzeszusatz im Text und verweist damit auf § 6 der SprengV 1 selbst (während Verweise auf das Sprengstoffgesetz dort ausdrücklich gekennzeichnet werden). § 6 SprengV 1 hat jedoch nur die Absätze 1 bis 4 und keinen Absatz 6."
+  },
+  {
+    "fall": 40,
+    "urteil": "toter_verweis",
+    "stelle": "§ 42 Absatz 1, 5 und 6 über das Verbot des Führens von Waffen bei öffentlichen Veranstaltungen und Verordnungsermächtigungen für Verbotszonen",
+    "begruendung": "§ 2 Nummer 1 Buchstabe k verweist ausdrücklich auch auf Absatz 6 des § 42 WaffG, ohne dass der Text dies als früheres Recht erklärt. Im heutigen § 42 WaffG existiert kein Absatz 6."
+  }
+]

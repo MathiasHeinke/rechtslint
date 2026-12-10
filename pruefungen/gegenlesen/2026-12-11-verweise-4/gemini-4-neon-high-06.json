@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 41,
+    "urteil": "toter_verweis",
+    "stelle": "Zur Umsetzung der in den Absätzen 1 bis 3 genannten Gebote",
+    "begruendung": "§ 5 Absatz 2 verweist auf die in den Absätzen 1 bis 3 genannten Gebote, doch § 5 enthält heute nur die nummerierten Absätze 1 und 2. Für das Fehlen eines Absatzes 3 gibt der Text keine Erklärung."
+  },
+  {
+    "fall": 42,
+    "urteil": "toter_verweis",
+    "stelle": "die nach Absatz 1 Satz 2 und 3 sowie nach § 152l erlassen wurden",
+    "begruendung": "§ 152j Absatz 2 verweist ohne Nennung eines anderen Gesetzes auf § 152l, der im Sanierungs- und Abwicklungsgesetz nicht vorhanden ist. Nichts im Text erklärt diesen Verweis oder deutet auf früheres Recht hin."
+  },
+  {
+    "fall": 43,
+    "urteil": "gewollt_historisch",
+    "stelle": "für jede durchgeführte Testung die Selbstauskunft nach § 6 Absatz 3 Nummer 5.",
+    "begruendung": "Nummer 9 regelt ausdrücklich nur die Abrechnung von Altfällen, nämlich bis zum 24. November 2022 erbrachte Leistungen nach der bis dahin geltenden Fassung der Coronavirus-Testverordnung. Die dafür geforderte Selbstauskunft nach § 6 Absatz 3 Nummer 5 meint daher erkennbar das für diese Altfälle maßgebliche frühere Recht."
+  },
+  {
+    "fall": 44,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 44 Abs. 3 bis 5 und § 46a Satz 2 und 3 des Einkommensteuergesetzes",
+    "begruendung": "Satz 1 des § 7 führt das Einkommensteuergesetz ausdrücklich in der historischen Fassung vom 15. September 1953 (BGBl. I S. 1355) ein. Der Verweis in Satz 4 auf § 44 Abs. 3 bis 5 und § 46a Satz 2 und 3 des Einkommensteuergesetzes knüpft im Rahmen dieser historischen Investitionshilfe-Regelung erkennbar an jene frühere Fassung an."
+  },
+  {
+    "fall": 45,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Die Vorschriften des Beamtenrechtsrahmengesetzes über die Arbeitszeit mit Ausnahme der §§ 44a und 44b",
+    "begruendung": "Der Verweis auf die §§ 44a und 44b bezieht sich sprachlich eindeutig auf das unmittelbar zuvor genannte Beamtenrechtsrahmengesetz, nicht auf das Hochschulrahmengesetz. Es ist daher erkennbar ein anderes Gesetz gemeint als geprüft."
+  },
+  {
+    "fall": 46,
+    "urteil": "toter_verweis",
+    "stelle": "Für Verwaltungsgesellschaften und Mutterunternehmen im Sinne von § 22a Absatz 3 gelten die Absätze 1 bis 3 entsprechend.",
+    "begruendung": "Absatz 4 verweist auf § 22a Absatz 3 ohne Nennung eines anderen Gesetzes, während das Wertpapierhandelsgesetz in den Absätzen 1 und 2 jeweils ausdrücklich bezeichnet wird. Damit verweist der Wortlaut auf § 22a der Transparenzrichtlinie-Durchführungsverordnung, der dort nicht existiert, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 47,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Die Daten der Entgeltunterlagen nach § 8 und der Absätze 1 bis 4",
+    "begruendung": "Der genitivische Zusatz „und der Absätze 1 bis 4“ in § 9 Absatz 5 bezieht sich neben den Entgeltunterlagen nach § 8 erkennbar auf die Absätze 1 bis 4 des § 9 selbst, nicht auf einen Absatz 4 des § 8. Der Verweis meint also eine andere Stelle als die bei § 8 geprüfte."
+  },
+  {
+    "fall": 48,
+    "urteil": "gewollt_historisch",
+    "stelle": "nach Artikel 2 des Schriftzeichengesetzes in der bis zum Ablauf des 1. Juni 2004 geltenden Fassung",
+    "begruendung": "§ 61 ist eine Übergangsregelung für typografische Schriftzeichen, die vor dem 1. Juni 2004 nach Artikel 2 des Schriftzeichengesetzes in der bis dahin geltenden Fassung angemeldet wurden. Sowohl Absatz 1 als auch Absatz 2 nehmen erkennbar auf dieses frühere Recht für Altfälle Bezug."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "so gelten die §§ 338ff entsprechend.",
+    "begruendung": "„§§ 338ff“ ist keine eigenständige Paragraphenbezeichnung, sondern verweist auf § 338 und die folgenden Vorschriften des LAG. Diese Paragraphen (§ 338, § 339, § 340, § 341) sind im heutigen Stand vorhanden."
+  },
+  {
+    "fall": 2,
+    "urteil": "toter_verweis",
+    "stelle": "Finanzholding-Gesellschaften im Sinne des § 1 Absatz 3a des Kreditwesengesetzes",
+    "begruendung": "§ 13a Abs. 1 Nr. 4 InsO verweist ohne historischen oder übergangsrechtlichen Bezug auf § 1 Abs. 3a KWG. Laut heutigem Stand ist Absatz 3a des § 1 KWG jedoch weggefallen."
+  },
+  {
+    "fall": 3,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "die Bestimmungen der Geheimschutzordnung des Deutschen Bundestages (§ 17).",
+    "begruendung": "Der Klammerzusatz „(§ 17)“ in § 16 Abs. 3 BTGO verweist erkennbar auf § 17 der Geschäftsordnung des Deutschen Bundestages selbst und nicht auf einen § 17 innerhalb von BTGO2025Anl 1. Die geprüfte Zielstelle ist daher nicht die im Text gemeinte."
+  },
+  {
+    "fall": 4,
+    "urteil": "gewollt_historisch",
+    "stelle": "Nach § 20 Absatz 5 Satz 3 des Zweiten Buches Sozialgesetzbuch – Grundsicherung für Arbeitsuchende – in der Fassung der Bekanntmachung vom 13. Mai 2011",
+    "begruendung": "Die Regelbedarfsbekanntmachung für die Zeit ab 1. Januar 2016 nennt ausdrücklich die frühere Fassung des SGB II vom 13. Mai 2011 mit Fundstelle als ihre Rechtsgrundlage. Dass § 20 Abs. 5 SGB II heute weggefallen ist, macht diesen statischen historischen Verweis nicht fehlerhaft."
+  },
+  {
+    "fall": 5,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 11 Abs. 2 und 5",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 WeinG 1994 ordnet als Übergangsvorschrift die Weiteranwendung ausdrücklich benannter Vorschriften des Weingesetzes in der Fassung vom 27. August 1982 (zuletzt geändert 1994) in der bis zum 15. Juli 1994 geltenden Fassung an. Gemeint ist daher historisches Altrecht und nicht der heutige § 11 WeinG 1994."
+  },
+  {
+    "fall": 6,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "vorbehaltlich eines Rentenabschlags nach § 16 Abs. 1a, 1,25 v. H.",
+    "begruendung": "Im Text wird lediglich auf § 16 Abs. 1a verwiesen; das Komma danach schließt den Einschub ab, und „1,25 v. H.“ ist eine Prozentangabe für die Monatsrente. Einen Verweis auf einen Absatz 25 enthält die Vorschrift nicht."
+  },
+  {
+    "fall": 7,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Die Vorschriften des Beamtenrechtsrahmengesetzes über die Arbeitszeit mit Ausnahme der §§ 44a und 44b",
+    "begruendung": "Die genannten „§§ 44a und 44b“ beziehen sich eindeutig auf das Beamtenrechtsrahmengesetz, nicht auf das Hochschulrahmengesetz. Der angegebene Abgleich gegen das HRG prüft daher das falsche Gesetz."
+  },
+  {
+    "fall": 8,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "für jeden Antrag im Sinne des Absatzes 1 sowie 15 000 Euro für jeden Verlängerungsantrag",
+    "begruendung": "Die Zahl „15“ gehört zur Gebührenangabe „15 000 Euro“ und bezeichnet keinen Absatz 15 des § 89a AO. Der Text verweist an dieser Stelle nur auf Absatz 1."
+  }
+]

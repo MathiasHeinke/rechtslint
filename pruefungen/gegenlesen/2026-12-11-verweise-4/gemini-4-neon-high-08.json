@@ -1,0 +1,44 @@
+[
+  {
+    "fall": 57,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "",
+    "begruendung": "Im Text steht kein Verweis auf „Absätze 7“, sondern die Wendung „vorbehaltlich der nachfolgenden Absätze 7 Cent pro Kilowattstunde“. Die Zahl 7 bezeichnet den Betrag in Cent und keine Absatznummer."
+  },
+  {
+    "fall": 58,
+    "urteil": "toter_verweis",
+    "stelle": "Soweit ein Rückforderungsanspruch des Elektrizitätsversorgungsunternehmens nach Absatz 1a",
+    "begruendung": "§ 12 Absatz 5 verweist auf einen „Absatz 1a“ derselben Vorschrift, den § 12 jedoch nicht enthält (vorhanden sind nur die Absätze 1, 2, 2a, 3, 4 und 5). Nichts im Text erklärt diesen fehlenden Absatz oder deutet auf historisches Recht hin."
+  },
+  {
+    "fall": 59,
+    "urteil": "toter_verweis",
+    "stelle": "eine Erklärung nach § 21 Abs. 4 nicht abgegeben haben",
+    "begruendung": "§ 20 Abs. 4 verweist ohne Fassungsangabe auf „§ 21 Abs. 4“, doch § 21 enthält heute keinen Absatz 4 und regelt in einem einzigen Absatz etwas völlig anderes. Auch wenn Absatz 4 vor dem 1. Januar 2005 begründete Lebenspartnerschaften betrifft, kennzeichnet der Text den Verweis nicht als altes Recht, sodass er im geltenden § 21 ins Leere geht."
+  },
+  {
+    "fall": 60,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "die auf die vom Bund gemäß § 2 Abs. 2 zu verwaltenden Aktien entfallen",
+    "begruendung": "§ 2 führt zwar keine nummerierten Absätze, ist aber in unnummerierte Absätze gegliedert, deren zweiter Absatz vorhanden ist („Die restlichen 60 vom Hundert des Grundkapitals ...“). Der Verweis auf § 2 Abs. 2 trifft diesen zweiten unnummerierten Absatz."
+  },
+  {
+    "fall": 61,
+    "urteil": "gewollt_historisch",
+    "stelle": "Nach § 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 und § 84 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510)",
+    "begruendung": "Die Eingangsformel der am 1. Mai 2002 in Kraft getretenen Anordnung zitiert ausdrücklich das Bundesdisziplinargesetz mit Datum und Fundstelle als historische Ermächtigungsgrundlage. Dass § 33 BDG heute keinen Absatz 5 mehr hat, berührt dieses statische Erlasszitat nicht."
+  },
+  {
+    "fall": 62,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "aufgrund des Entstehens der Energiesteuer nach § 23 des Energiesteuergesetzes",
+    "begruendung": "§ 23 des Energiesteuergesetzes existiert heute und regelt genau das Entstehen der Steuer für sonstige Energieerzeugnisse. Der Verweis trifft die gemeinte Vorschrift."
+  },
+  {
+    "fall": 63,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes",
+    "begruendung": "§ 32 Absatz 1 des Kreditwesengesetzes existiert heute und regelt die Erlaubnispflicht für Bankgeschäfte und Finanzdienstleistungen. Der Verweis trifft die gemeinte Stelle."
+  }
+]

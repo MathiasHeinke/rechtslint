@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+    "begruendung": "Der Verweis auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes steht wörtlich im Text. Die Vorschrift existiert heute und regelt genau die Informationspflichten im individuellen Produktinformationsblatt."
+  },
+  {
+    "fall": 10,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "bei Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+    "begruendung": "Der Verweis auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes steht wörtlich im Text. Die Zielvorschrift besteht heute und betrifft genau das individuelle Produktinformationsblatt."
+  },
+  {
+    "fall": 11,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 92 Abs. 2 Satz 2 des Aktiengesetzes",
+    "begruendung": "Der Text verweist unqualifiziert auf § 92 Abs. 2 Satz 2 des Aktiengesetzes, doch ist Absatz 2 des § 92 AktG heute weggefallen. Auch wenn § 56d DMBilG Übergangssachverhalte der Eröffnungsbilanz und Kapitalneufestsetzung betrifft, nennt der Text keine frühere Fassung des Aktiengesetzes und erklärt den Wegfall nicht."
+  },
+  {
+    "fall": 12,
+    "urteil": "toter_verweis",
+    "stelle": "zur Ausübung einer qualifizierten beruflichen Tätigkeit im Sinne von § 1 Abs. 2 des Berufsbildungsgesetzes",
+    "begruendung": "Der Verweis aus der Verordnung von 2004 verweist für die Ausübung einer qualifizierten beruflichen Tätigkeit auf § 1 Abs. 2 des Berufsbildungsgesetzes, doch regelt § 1 Abs. 2 BBiG 2005 heute die Berufsausbildungsvorbereitung. Die gemeinte Vorschrift besteht an dieser Gliederungsstelle nicht mehr, und nichts im Text erklärt dies."
+  },
+  {
+    "fall": 13,
+    "urteil": "toter_verweis",
+    "stelle": "einer vollziehbaren Anordnung nach § 47 Absatz 4 oder Absatz 9 Satz 1, § 51 Absatz 1 Satz 1 oder § 59 Absatz 2 zuwiderhandelt",
+    "begruendung": "Die Bußgeldvorschrift verweist wörtlich auf eine Anordnung nach § 47 Absatz 9 Satz 1 KrWG. Laut heutigem Stand hat § 47 KrWG jedoch nur die Absätze 1 bis 6, sodass Absatz 9 nicht existiert und nichts im Text dies erklärt."
+  },
+  {
+    "fall": 14,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach den §§ 802g bis 802i, 802j Abs. 1 und 2, 793 der Zivilprozeßordnung",
+    "begruendung": "Der Text verweist nicht auf einen Absatz 793 des § 802j ZPO, sondern zählt die §§ 802g bis 802i, § 802j Abs. 1 und 2 sowie § 793 der Zivilprozessordnung auf. Die geprüfte Stelle (Absatz 793 von § 802j ZPO) ist erkennbar nicht gemeint."
+  },
+  {
+    "fall": 15,
+    "urteil": "toter_verweis",
+    "stelle": "mit immunologischen Tierarzneimitteln im Sinne des § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes",
+    "begruendung": "Die Vorschrift verweist mehrfach auf § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes. Absatz 1 des § 11 TierGesG ist jedoch heute weggefallen, ohne dass der Text dies erklärt oder erkennbar altes Recht meint."
+  },
+  {
+    "fall": 16,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach Artikel 6 Abs. 2 und Artikel 3 Abs. 1 dieses Abkommens",
+    "begruendung": "Der Verweis bezieht sich ausdrücklich auf Artikel 6 Abs. 2 und Artikel 3 Abs. 1 dieses Abkommens, also auf das völkerrechtliche Sitzabkommen vom 18. August 1998. Gemeint ist erkennbar nicht Artikel 6 des Zustimmungsgesetzes (CCDSekrSitzAbkG)."
+  }
+]
