@@ -267,7 +267,7 @@ for ordner in BEFUNDE_ORDNER:  # je Code gewinnt die erste Quelle (Wurzel vor Fi
         code = m.group(1)
         if m.group(2):  # aussortierte Kandidaten: nur zählen
             if ordner == BEFUNDE_ORDNER[0] or code not in bef_quelle:
-                aussortiert[code] = sum(1 for z in open(os.path.join(ordner, fn), encoding='utf-8') if z.strip())
+                aussortiert[code] = collections.Counter(json.loads(z).get('filter') or 'sonstiges' for z in open(os.path.join(ordner, fn), encoding='utf-8') if z.strip())
             continue
         if code in bef_quelle:
             continue
@@ -279,6 +279,23 @@ for b in befunde:
     b['absatz'] = b.get('absatz') or ''
 print('Befunde', len(befunde), {c: os.path.relpath(o, WURZEL) for c, o in sorted(bef_quelle.items())}, file=sys.stderr)
 befund_by_id = {b['id']: b for b in befunde}
+FILTERGRUND = {  # Filtergründe aus rechtslint/befunde.py, für Leser benannt
+    'erledigtes-gesetz': 'Gesetz verweist überwiegend auf erloschenes Recht', 'berlin-klausel': 'Berlin-Klausel',
+    'fassung': 'Verweis nennt eine bestimmte Fassung', 'eingangsformel': 'steht in der Eingangsformel',
+    'uebergangsvorschrift': 'steht in einer Übergangsvorschrift', 'abgeloeste-jahresfassung': 'abgelöste Jahresfassung',
+    'tarifvertrag': 'Tarifvertrag', 'zitat': 'Zitat', 'aenderung': 'Änderungsvorschrift',
+    'gewollt-historisch-gelesen': 'gelesen: meint bewusst altes Recht', 'nur-schreibweise': 'weicht nur in der Schreibweise ab',
+    'neufassung-gleichen-namens': 'Neufassung gleichen Namens', 'partizipialattribut': 'Partizipialattribut',
+}
+
+
+def aussortiert_text(c):
+    z = aussortiert.get(c)
+    if not z:
+        return ''
+    teile = ', '.join(f'{zahl(n)} {FILTERGRUND.get(g, g)}' for g, n in z.most_common())
+    return f' · {zahl(sum(z.values()))} weitere Treffer aussortiert ({teile})'
+
 befunde_ort = collections.defaultdict(list)  # an der Norm nur, was nicht verworfen ist
 for b in befunde:
     if b['stufe'] != 'verworfen':
@@ -1119,12 +1136,13 @@ schreibe('auslegung.md', '# Auslegung\n\nMessgrößen, keine Fehler: wo das Gese
 for c, (t, s) in CODES.items():
     bs = sorted((b for b in befunde if b['code'] == c), key=lambda b: (STUFEN.index(b['stufe']) if b['stufe'] in STUFEN else 9, b['id']))
     vorne = [b for b in bs if b['stufe'] != 'kandidat']
+    n_verw = sum(1 for b in bs if b['stufe'] == 'verworfen')
     leer = '<p class="leise">Noch keine Befunde mit diesem Code.</p>'
     ber = 'auslegung' if c in MESSGROESSE else 'fehler'
     inhalt = f'''{pfad_html([("/", "de"), ("/" + ber, ber), (None, c)])}
 <h1><span class="code k-{c[0]}" style="font-size:.55em;vertical-align:.3em">{c}</span> {E(t)}</h1>
 <p class="untertitel">{E(s)}</p>
-<p class="leise zahl">{zahl(len(bs))} {"Normen" if c in MESSGROESSE else "Befunde"} · {zahl(len(vorne))} davon gelesen oder bestätigt{f" · {zahl(aussortiert[c])} weitere Treffer maschinell aussortiert (historischer Zusammenhang, Zitat, Übergangsrecht)" if aussortiert.get(c) else ""}</p>
+<p class="leise zahl">{zahl(len(bs) - n_verw)} {"Normen" if c in MESSGROESSE else "Befunde"} · {zahl(len(vorne) - n_verw)} davon gelesen oder bestätigt{f" · {zahl(n_verw)} gelesen und verworfen" if n_verw else ""}{E(aussortiert_text(c))}</p>
 {f'<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Befund</th><th>Ort</th><th class="opt">Zitat</th><th>Stufe</th></tr></thead><tbody>{"".join(befund_zeile(b) for b in bs)}</tbody></table></div>' if bs else leer}'''
     schreibe(f'{ber}/{c}.html', seite(f'{c} {t}', inhalt, url=f'/{ber}/{c}', md=f'/{ber}/{c}.md', aktiv=ber))
     schreibe(f'{ber}/{c}.md', f'# {c} {t}\n\n{s}\n\n' + '\n'.join(f'- [{b["id"]}]({b["id"]}.md) {b["ort"]} · {b["stufe"]} · {b.get("zitat", "")}' for b in bs) + '\n')
