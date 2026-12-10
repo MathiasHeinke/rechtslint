@@ -134,7 +134,7 @@ def kuenftig_ab(n):
 
 
 STUFEN = ['kandidat', 'gelesen', 'bestaetigt', 'verworfen']
-STUFE_NAME = {'kandidat': 'Kandidat', 'gelesen': 'gelesen', 'bestaetigt': 'bestätigt', 'verworfen': 'verworfen'}
+STUFE_NAME = {'kandidat': 'ungeprüfter Kandidat', 'gelesen': 'gelesen', 'bestaetigt': 'bestätigt', 'verworfen': 'verworfen'}
 STUFE_LANG = {'kandidat': 'maschinell gefunden, noch nicht gelesen', 'gelesen': 'einmal am amtlichen Text gelesen',
               'bestaetigt': 'zweimal gelesen, zweite Lesung aus anderer Modellfamilie', 'verworfen': 'gelesen und verworfen'}
 GROSSE = ['bgb', 'stgb', 'gg', 'zpo', 'stpo', 'hgb', 'ao-1977', 'estg', 'baugb', 'vwvfg', 'famfg', 'gvg', 'aktg', 'gmbhg',
@@ -279,9 +279,10 @@ for b in befunde:
     b['absatz'] = b.get('absatz') or ''
 print('Befunde', len(befunde), {c: os.path.relpath(o, WURZEL) for c, o in sorted(bef_quelle.items())}, file=sys.stderr)
 befund_by_id = {b['id']: b for b in befunde}
-befunde_ort = collections.defaultdict(list)
+befunde_ort = collections.defaultdict(list)  # an der Norm nur, was nicht verworfen ist
 for b in befunde:
-    befunde_ort[b['ort']].append(b)
+    if b['stufe'] != 'verworfen':
+        befunde_ort[b['ort']].append(b)
 
 patches = []  # Beiträge (Kommentar, Änderung, Streichung), Format in site/README.md
 if os.path.isdir(BEITRAEGE):
@@ -918,7 +919,7 @@ ebenen_da = sorted({L['_ebene'] for L in gesetze.values()})
 code_stufe = collections.defaultdict(collections.Counter)
 for b in befunde:
     code_stufe[b['code']][b['stufe']] += 1
-bef_gesetz_n = collections.Counter(gesetz_von(b['ort']) for b in befunde)
+bef_gesetz_n = collections.Counter(gesetz_von(b['ort']) for b in befunde if b['stufe'] != 'verworfen')
 
 
 def ebene_stats(eb):
@@ -990,7 +991,7 @@ for l in KARTE['laender']:
 karte = (f'<svg class="karte" viewBox="-6 -6 {KARTE["w"] + 12} {KARTE["h"] + 12}" role="group" aria-label="Deutschlandkarte">'
          f'<a class="bund" href="/bund" aria-label="Bund: alle Gesetze des Bundes">{"".join(bund_pfade)}<text class="bund-text" x="{KARTE["w"] * 0.36:.0f}" y="{KARTE["h"] * 0.53:.0f}" text-anchor="middle">Bund</text></a>'
          f'{st_pfad}</svg>')
-n_bef = sum(1 for b in befunde if b['code'] not in MESSGROESSE)
+n_bef = sum(1 for b in befunde if b['code'] not in MESSGROESSE and b['stufe'] != 'verworfen')
 n_mess = len(befunde) - n_bef
 n_ausl = sum(1 for b in befunde if b['code'].startswith('O'))
 st_bef = collections.Counter(b['stufe'] for b in befunde if b['code'] not in MESSGROESSE)
@@ -1077,7 +1078,7 @@ zeilen = ''.join(
     for c, (t, s) in CODES.items() if c not in MESSGROESSE)
 inhalt = f'''{pfad_html([("/", "de"), (None, "fehler")])}
 <h1>Fehler</h1>
-<p class="untertitel">Befunde nach Fehlercode. Ein Befund durchläuft vier Stufen: <span class="stufe stufe-kandidat">Kandidat</span> <span class="stufe stufe-gelesen">gelesen</span> <span class="stufe stufe-bestaetigt">bestätigt</span> <span class="stufe stufe-verworfen">verworfen</span>. Als Fehler gilt nur, was bestätigt ist.</p>
+<p class="untertitel">Befunde nach Fehlercode. Ein Befund durchläuft vier Stufen: <span class="stufe stufe-kandidat">ungeprüfter Kandidat</span> <span class="stufe stufe-gelesen">gelesen</span> <span class="stufe stufe-bestaetigt">bestätigt</span> <span class="stufe stufe-verworfen">verworfen</span>. Als Fehler gilt nur, was bestätigt ist.</p>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Bedeutung</th><th class="r">Befunde</th><th class="r opt">bestätigt</th></tr></thead><tbody>{zeilen}</tbody></table></div>
 <p class="leise" style="margin-top:14px">Widerlegte Funde bleiben mit Grund und Datum sichtbar: <a href="/fehler/zurueckgezogen">Zurückgezogen · {zahl(len(zurueckgezogen))}</a>. Unbestimmte Rechtsbegriffe und Ermessen sind keine Fehler und stehen unter <a href="/auslegung">Auslegung</a>.</p>'''
 schreibe('fehler/index.html', seite('Fehler', inhalt, url='/fehler', md='/fehler.md', aktiv='fehler'))
