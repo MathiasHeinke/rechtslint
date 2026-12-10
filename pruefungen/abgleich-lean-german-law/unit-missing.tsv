@@ -1,108 +1,105 @@
 seite	grund	quelle	ziel	ziel_absatz	text	ihr_law	ihr_site	ihr_ziel	ihr_urteil	unser_befund
 gemeinsam		bund/a-g/14	bund/ebrg/112a		§ 112a, des Europäische Betriebsräte-Gesetzes	a_g	para:14/abs:2	ebrg para 112a		V02-000001
 gemeinsam		bund/a-g/17	bund/a-g/18a		§§ 17a bis 18a	a_g	para:17/abs:2	a_g para 18a		V02-000002
-gemeinsam		bund/abwassermeistprv/6	bund/abwassermeistprv/56		§ 56 Absatz 2	abwassermeistprv	para:6	abwassermeistprv para 56 abs:2		V02-000006
-gemeinsam		bund/alg/36	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch	alg	para:36/abs:1	sgb_5 para 44c abs:1		V02-000013
-gemeinsam		bund/atzv/2	bund/bbesg/72a		§ 72a des Bundesbesoldungsgesetzes	atzv	para:2/abs:1	bbesg para 72a		V02-000026
-gemeinsam		bund/aufag/1	bund/sgb-5/44c		§ 44c Absatz 4 des Fünften Buches Sozialgesetzbuch	aufag	para:1/abs:1	sgb_5 para 44c abs:4	real (dangling-unknown; verify2 S002)	V02-000027
-gemeinsam		bund/baunvo/14	bund/baunvo/249a		§ 249a Absatz 4	baunvo	para:14/abs:4	baunvo para 249a abs:4		V02-000059
-gemeinsam		bund/bbhv/38f	bund/sgb-11/38a		§ 38a Absatz 1 des Elften Buches Sozialgesetzbuch	bbhv	para:38f	sgb_11 para 38a abs:1		V02-000075
-gemeinsam		bund/bbhv/38f	bund/sgb-11/38a		§ 38a Absatz 1 des Elften Buches Sozialgesetzbuch	bbhv	para:38f	sgb_11 para 38a abs:1		V02-000075
-gemeinsam		bund/bmg/3	bund/stag/40b		§ 4 Absatz 3 oder § 40b des Staatsangehörigkeitsgesetzes	bmg	para:3/abs:2/nr:5	stag para 40b	real (stale-after-repeal; verify3 K17)	V02-000101
-gemeinsam		bund/bmibgebv/anlage	bund/bpolg/22a		§ 22a BPolG	bmibgebv	anlage	bpolg para 22a		V02-000106
-gemeinsam		bund/bmibgebv/anlage	bund/bpolg/22a		§ 22a Absatz 1 BPolG	bmibgebv	anlage	bpolg para 22a abs:1		V02-000106
-gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/seelotg/9a		§ 9a Absatz 4 Satz 1 SeeLG	bmvi-ws-bgebv	anlage	seelotg para 9a abs:4		V02-000111
-gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:1		V02-000112
-gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:4		V02-000112
-gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:1		V02-000112
-gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:4		V02-000112
-gemeinsam		bund/bstv/1	bund/aentg-2009/23a		§ 23a Absatz 1 des Arbeitnehmer-Entsendegesetzes	bstv	para:1/abs:2/nr:3	aentg_2009 para 23a abs:1		V02-000129
-gemeinsam		bund/delegationsano-bev/v	bund/brkg-2005/18		§ 18 des Bundesreisekostengesetzes	delegationsano_bev	other/nr:2	brkg_2005 para 18	real (stale-after-renumbering/repeal; verify2 S020)	V02-000152
-gemeinsam		bund/eeg-2014/70	bund/eeg-2014/74a		§§ 71 bis 74a	eeg_2014	para:70	eeg_2014 para 74a		V02-000170
-gemeinsam		bund/egv820-97g/2	bund/agrstatg/97a		§ 97a des Agrarstatistikgesetzes	egv820_97g	para:2/abs:5	agrstatg para 97a		V02-000175
-gemeinsam		bund/estg/3a	bund/estg/2b		§ 2b	estg	para:3a/abs:3/nr:11/bst:e	estg para 2b		V02-000202
-gemeinsam		bund/eupag/16	bund/patanwo/49a		§§ 39, 39a Absatz 1 bis 5, §§ 39b, 41 und 49a Absatz 1 der Patentanwaltsordnung	eupag	para:16	patanwo para 49a abs:1		V02-000204
-gemeinsam		bund/ewpbg/19	bund/ensig-1975/29a		§ 29a Absatz 1a des Energiesicherungsgesetzes	ewpbg	para:19/abs:6	ensig_1975 para 29a abs:1a		V02-000208
-gemeinsam		bund/ewpbg/29a	bund/sgb-9-2018/36a		§ 36a des Neunten Buches Sozialgesetzbuch	ewpbg	para:29a/abs:7	sgb_9_2018 para 36a	real (stale-after-repeal; verify3 K11)	V02-000209
-gemeinsam		bund/famfg/152	bund/famfg/1693		§§ 1693 und 1802 Absatz 2 Satz 3	famfg	para:152/abs:4	famfg para 1693		V02-000212
-gemeinsam		bund/famfg/152	bund/famfg/1802		§§ 1693 und 1802 Absatz 2 Satz 3	famfg	para:152/abs:4	famfg para 1802 abs:2		V02-000213
-gemeinsam		bund/famfg/152	bund/famfg/1867		§ 1867	famfg	para:152/abs:4	famfg para 1867		V02-000214
-gemeinsam		bund/feleg/15a	bund/alg/35b		§ 35b des Gesetzes über die Alterssicherung der Landwirte	feleg	para:15a/nr:3	alg para 35b		V02-000216
-gemeinsam		bund/feleg/18d	bund/sgb-6/228a		§ 228a des Sechsten Buches Sozialgesetzbuch und § 83 Abs. 3 des Gesetzes über die Alterssicherung der Landwirte	feleg	para:18d	sgb_6 para 228a		V02-000217
-gemeinsam		bund/fl-hg/12	bund/lag/270a		§§ 267 bis 270a, 275 und 277a des Lastenausgleichsgesetzes	fl_hg	para:12	lag para 270a		V02-000232
-gemeinsam		bund/geev-2017/38	bund/eeg-2014/104		§§ 19 bis 104 des Erneuerbare-Energien-Gesetzes	geev_2017	para:38/abs:2	eeg_2014 para 104		V02-000250
-gemeinsam		bund/geev-2017/39	bund/eeg-2014/27a		§ 27a des Erneuerbare-Energien-Gesetzes	geev_2017	para:39/abs:2/nr:30	eeg_2014 para 27a		V02-000251
-gemeinsam		bund/geldwnog/8	bund/dmbilg/73		§§ 40 bis 42, 48 bis 53, 55, 57 bis 59 und 73 Abs. 1 bis 3 des D-Markbilanzgesetzes	geldwnog	para:8/abs:2	dmbilg para 73 abs:1		V02-000254
-gemeinsam		bund/geldwnog/8	bund/dmbilg/73		§§ 40 bis 42, 48 bis 53, 55, 57 bis 59 und 73 Abs. 1 bis 3 des D-Markbilanzgesetzes	geldwnog	para:8/abs:2	dmbilg para 73 abs:3	artefact (wrong-law; verify3 K05)	V02-000254
-gemeinsam		bund/hkstg/4	bund/hkstg/46		§ 46 Abs. 2	hkstg	para:4/abs:1	hkstg para 46 abs:2		V02-000279
-gemeinsam		bund/hstruktg-2/art-1	bund/bbesg/41a		§ 41a des Bundesbesoldungsgesetzes	hstruktg_2	art:1/abs:2	bbesg para 41a		V02-000283
-gemeinsam		bund/indbkgdv-1/6	bund/indbkgdv-1/7		§ 7 Abs. 1 des Industriebankgesetzes	indbkgdv_1	para:6	indbkgdv_1 para 7 abs:1		V02-000289
-gemeinsam		bund/jaktav/anlage	bund/woeigg/50		§§ 43 bis 50 des Wohnungseigentumsgesetzes	jaktav	anlage	woeigg para 50		V02-000298
-gemeinsam		bund/kagb/45	bund/hgb/289g		§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs	kagb	para:45	hgb para 289g		V02-000300
-gemeinsam		bund/kagb/46	bund/hgb/289g		§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs	kagb	para:46	hgb para 289g		V02-000301
-gemeinsam		bund/kapr-fbv/23	bund/wphg/31a		§§ 31a und 33 des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:4	wphg para 31a		V02-000306
-gemeinsam		bund/kapr-fbv/23	bund/wphg/31d		§ 31d des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:3	wphg para 31d		V02-000307
-gemeinsam		bund/kapr-fbv/23	bund/wphg/33a		§ 33a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:6	wphg para 33a	real (stale-after-renumbering/repeal; verify2 S024)	V02-000308
-gemeinsam		bund/kapr-fbv/23	bund/wphg/33b		§ 33b des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:7	wphg para 33b		V02-000309
-gemeinsam		bund/kapr-fbv/23	bund/wphg/34a		§ 34a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:9	wphg para 34a		V02-000310
-gemeinsam		bund/kapr-fbv/23	bund/wphg/34a		§ 34a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:9/bst:b	wphg para 34a	real (stale-after-renumbering/repeal; verify2 S025)	V02-000310
-gemeinsam		bund/kartringfv-2001/13	bund/pflbeschv/14a		§ 14a der Pflanzenbeschauverordnung	kartringfv_2001	para:13/abs:3	pflbeschv para 14a		V02-000311
-gemeinsam		bund/kinvferrg/anlage~2	bund/begleitg/art-6		Artikel 6 des Begleitgesetzes	kinvferrg	anlage	begleitg art 6		V02-000316
-gemeinsam		bund/markeng/94	bund/patanwo/177		§ 177 der Patentanwaltsordnung	markeng	para:94/abs:1/nr:2	patanwo para 177		V02-000355
-gemeinsam		bund/orheinlotsoev/art-6	bund/stgb/366		§ 366 Nr. 10 des Strafgesetzbuchs	orheinlotsoev	art:6	stgb para 366 nr:10		V02-000380
-gemeinsam		bund/patg/127	bund/patanwo/177		§ 177 der Patentanwaltsordnung	patg	para:127/abs:1/nr:3	patanwo para 177		V02-000386
-gemeinsam		bund/pflegevg/art-22	bund/bbesg/3a		§ 3a des Bundesbesoldungsgesetzes	pflegevg	art:22	bbesg para 3a		V02-000390
-gemeinsam		bund/pkdbsa/20b	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	para:20b	bgb para 1587b abs:2		V02-000394
-gemeinsam		bund/pkdbsa/20b;bund/pkdbsa/29g;bund/pkdbsa/xiii	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	other	bgb para 1587b abs:2		V02-000403
-gemeinsam		bund/pkdbsa/29g	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	para:29g	bgb para 1587b abs:2		V02-000398
-gemeinsam		bund/postszv/1	bund/bbesg/72a		§ 6 Absatz 1 und § 72a Absatz 1 des Bundesbesoldungsgesetzes	postszv	para:1	bbesg para 72a abs:1		V02-000408
-gemeinsam		bund/rvwzpauschbeitrv/5	bund/sgb-6/228a		§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch	rvwzpauschbeitrv	para:5/abs:2	sgb_6 para 228a		V02-000431
-gemeinsam		bund/rvwzpauschbeitrv/5	bund/sgb-6/228b		§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch	rvwzpauschbeitrv	para:5/abs:2	sgb_6 para 228b	real (stale-historical; verify2 S031)	V02-000432
-gemeinsam		bund/sanoaausbgv-2013/4	bund/bbesg/3a		§ 3 Absatz 1 Satz 2 und 3, Absatz 3 bis 6, sowie die §§ 3a, 9, 9a, 10, 11, 12, 17a, 17b und 39 bis 41 des Bundesbesoldungsgesetzes	sanoaausbgv_2013	para:4	bbesg para 3a		V02-000437
-gemeinsam		bund/seelaufv-2023/11	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:11/abs:3	seelotg para 9a abs:1/nr:1		V02-000446
-gemeinsam		bund/seelaufv-2023/11	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:11/abs:3	seelotg para 9a abs:1/nr:4		V02-000446
-gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 3 des Seelotsgesetzes	seelaufv_2023	para:3/abs:3	seelotg para 9a abs:3		V02-000449
-gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 2 des Seelotsgesetzes	seelaufv_2023	para:3/abs:4	seelotg para 9a abs:2		V02-000449
-gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:3/abs:5	seelotg para 9a abs:1/nr:1		V02-000449
-gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:3/abs:5	seelotg para 9a abs:1/nr:4		V02-000449
-gemeinsam		bund/seelaufv-2023/8	bund/seelotg/9a		§ 9a Absatz 1 des Seelotsgesetzes	seelaufv_2023	para:8/nr:2	seelotg para 9a abs:1		V02-000450
-gemeinsam		bund/sgb-10/76	bund/sgb-5/275d		§ 275 Absatz 1 bis 3 und 3b, des § 275c Absatz 1 und des § 275d Absatz 1 des Fünften Buches	sgb_10	para:76/abs:3	sgb_5 para 275d abs:1		V02-000460
-gemeinsam		bund/sgb-14/89	bund/sgb-6/228b		§ 228b des Sechsten Buches	sgb_14	para:89/abs:3	sgb_6 para 228b		V02-000479
-gemeinsam		bund/sgb-3/150	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_3	para:150/abs:2/nr:1a	sgb_5 para 44c abs:1		V02-000484
-gemeinsam		bund/sgb-3/27	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_3	para:27/abs:2/nr:3	sgb_5 para 44c abs:1		V02-000485
-gemeinsam		bund/sgb-4/109	bund/sgb-5/44c		§ 44c des Fünften Buches	sgb_4	para:109/abs:2	sgb_5 para 44c		V02-000490
-gemeinsam		bund/sgb-6/137a	bund/rrg/art-1-4		Artikels 1 § 4 Nr. 2 des Rentenreformgesetzes	sgb_6	para:137a	rrg art 1§4 nr:2		V02-000498
-gemeinsam		bund/sgb-6/166	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:166/abs:1/nr:6	sgb_5 para 44c abs:1		V02-000499
-gemeinsam		bund/sgb-6/166	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:166/abs:1/nr:6	sgb_5 para 44c abs:1		V02-000499
-gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:3/nr:2	sgb_5 para 44c abs:1		V02-000511
-gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:3/nr:2	sgb_5 para 44c abs:1		V02-000511
-gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:4/nr:2	sgb_5 para 44c abs:1		V02-000511
-gemeinsam		bund/sgb-6/5	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:5/abs:2	sgb_5 para 44c abs:1		V02-000512
-gemeinsam		bund/sgb-6/6	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:6/abs:1b	sgb_5 para 44c abs:1		V02-000513
-gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/38a		§ 38a Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 38a abs:1		V02-000515
-gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/38a		§ 38a Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 38a abs:1		V02-000515
-gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/45th		§ 45th Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 45th abs:1	real (GII consolidation error; verify2 S032)	V02-000516
-gemeinsam		bund/sgb5-252pr-fv/11	bund/sgb-10/78a		§ 78a des Zehnten Buches Sozialgesetzbuch	sgb5_252pr_fv	para:11/abs:5	sgb_10 para 78a		V02-000517
-gemeinsam		bund/solzg/3	bund/estg/44d		§ 44d des Einkommensteuergesetzes	solzg	para:3/abs:1/nr:6	estg para 44d		V02-000522
-gemeinsam		bund/standregv/1	bund/standregv/38		§ 38 Abs. 1 Satz 1	standregv	para:1	standregv para 38 abs:1		V02-000526
-gemeinsam		bund/strabeg/1	bund/ao-1977/370a		§§ 370, 370a der Abgabenordnung oder § 26c des Umsatzsteuergesetzes	strabeg	para:1/abs:1	ao_1977 para 370a		V02-000532
-gemeinsam		bund/strabeg/5	bund/ao-1977/370a		§§ 370 und 370a der Abgabenordnung	strabeg	para:5	ao_1977 para 370a		V02-000533
-gemeinsam		bund/strabeg/5	bund/ao-1977/370a		§§ 370 und 370a der Abgabenordnung	strabeg	para:5	ao_1977 para 370a		V02-000533
-gemeinsam		bund/strompbg/12b	bund/ewpbg/35a		§ 35a des Erdgas-Wärme-Preisbremsengesetzes	strompbg	para:12b/abs:7	ewpbg para 35a		V02-000537
-gemeinsam		bund/strompbg/37a	bund/sgb-9-2018/36a		§ 36a des Neunten Buches Sozialgesetzbuch	strompbg	para:37a/abs:7	sgb_9_2018 para 36a	real (stale-after-renumbering/repeal; verify2 S036)	V02-000539
-gemeinsam		bund/svlf-g/10	bund/sgb-7/143e		§ 143e Absatz 4 Nummer 3 des Siebten Buches Sozialgesetzbuch	svlf_g	para:10/abs:2	sgb_7 para 143e abs:4/nr:3		V02-000556
-gemeinsam		bund/trd-v/4	bund/wphg/26a		§§ 26 und 26a des Wertpapierhandelsgesetzes	trd_v	para:4/abs:1/nr:5	wphg para 26a	real (stale-after-renumbering/repeal; verify2 S037)	V02-000568
-gemeinsam		bund/umstbausparkv/1	bund/dmbilg/75		§ 75 des D-Markbilanzgesetzes	umstbausparkv	para:1/abs:3	dmbilg para 75		V02-000578
-gemeinsam		bund/umstgeldinstv/1	bund/dmbilg/75		§ 75 des D-Markbilanzgesetzes	umstgeldinstv	para:1/abs:4	dmbilg para 75		V02-000579
-gemeinsam		bund/veppgewg/1	bund/svg-2025/55a		§§ 54 und 55 des Beamtenversorgungsgesetzes oder der §§ 55 und 55a des Soldatenversorgungsgesetzes	veppgewg	para:1/abs:1/nr:1	svg_2025 para 55a		V02-000590
-gemeinsam		bund/veppgewg/2	bund/svg-2025/55a		§ 55 Absatz 1 Satz 2 Nummer 1 oder Nummer 1a des Beamtenversorgungsgesetzes oder des § 55a Absatz 1 Satz 2 Nummer 1 des Soldatenversorgungsgesetzes	veppgewg	para:2/abs:2/nr:1	svg_2025 para 55a abs:1/nr:1		V02-000591
-gemeinsam		bund/vereinsgdv/1	bund/stgb/49b		§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches	vereinsgdv	para:1/abs:2/nr:2	stgb para 49b		V02-000593
-gemeinsam		bund/vereinsgdv/1	bund/stgb/96a		§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches	vereinsgdv	para:1/abs:2/nr:2	stgb para 96a	real (stale-after-renumbering; verify3 K09)	V02-000594
-gemeinsam		bund/verstromg-3/5	bund/verstromg-3/3b		§ 3b dieses Gesetzes	verstromg_3	para:5/abs:2	verstromg_3 para 3b		V02-000599
-gemeinsam		bund/verstromg-3/5	bund/verstromg-3/3b		§ 3b dieses Gesetzes	verstromg_3	para:5/abs:6/nr:2	verstromg_3 para 3b		V02-000599
-gemeinsam		bund/wdobezv-2020/1	bund/wehrpflg/6b		§ 6b des Wehrpflichtgesetzes	wdobezv_2020	para:1/abs:2/nr:2	wehrpflg para 6b		V02-000613
-gemeinsam		bund/weinasachv/2	bund/weing-1994/3c		§ 3c Absatz 3 des Weingesetzes	weinasachv	para:2/abs:1	weing_1994 para 3c abs:3		V02-000615
-gemeinsam		bund/weinv-1995/20a	bund/weing-1994/22g		§ 22g Absatz 1 des Weingesetzes	weinv_1995	para:20a/abs:2	weing_1994 para 22g abs:1		V02-000632
+gemeinsam		bund/alg/36	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch	alg	para:36/abs:1	sgb_5 para 44c abs:1		V02-000005
+gemeinsam		bund/atzv/2	bund/bbesg/72a		§ 72a des Bundesbesoldungsgesetzes	atzv	para:2/abs:1	bbesg para 72a		V02-000018
+gemeinsam		bund/aufag/1	bund/sgb-5/44c		§ 44c Absatz 4 des Fünften Buches Sozialgesetzbuch	aufag	para:1/abs:1	sgb_5 para 44c abs:4	real (dangling-unknown; verify2 S002)	V02-000019
+gemeinsam		bund/auslschuldabkag/99	bund/dmbilg/73		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:2	dmbilg para 73		V02-000031
+gemeinsam		bund/auslschuldabkag/99	bund/dmbilg/73		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:3	dmbilg para 73		V02-000031
+gemeinsam		bund/auslschuldabkag/99	bund/dmbilg/75		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:2	dmbilg para 75		V02-000032
+gemeinsam		bund/auslschuldabkag/99	bund/dmbilg/75		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:3	dmbilg para 75		V02-000032
+gemeinsam		bund/bbhv/38f	bund/sgb-11/38a		§ 38a Absatz 1 des Elften Buches Sozialgesetzbuch	bbhv	para:38f	sgb_11 para 38a abs:1		V02-000045
+gemeinsam		bund/bbhv/38f	bund/sgb-11/38a		§ 38a Absatz 1 des Elften Buches Sozialgesetzbuch	bbhv	para:38f	sgb_11 para 38a abs:1		V02-000045
+gemeinsam		bund/bmg/3	bund/stag/40b		§ 4 Absatz 3 oder § 40b des Staatsangehörigkeitsgesetzes	bmg	para:3/abs:2/nr:5	stag para 40b	real (stale-after-repeal; verify3 K17)	V02-000066
+gemeinsam		bund/bmibgebv/anlage	bund/bpolg/22a		§ 22a BPolG	bmibgebv	anlage	bpolg para 22a		V02-000071
+gemeinsam		bund/bmibgebv/anlage	bund/bpolg/22a		§ 22a Absatz 1 BPolG	bmibgebv	anlage	bpolg para 22a abs:1		V02-000071
+gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/seelotg/9a		§ 9a Absatz 4 Satz 1 SeeLG	bmvi-ws-bgebv	anlage	seelotg para 9a abs:4		V02-000076
+gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:1		V02-000077
+gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:4		V02-000077
+gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:1		V02-000077
+gemeinsam		bund/bmvi-ws-bgebv/anlage	bund/sug/50		§ 50 Absatz 1 bis 4 SUG	bmvi-ws-bgebv	anlage	sug para 50 abs:4		V02-000077
+gemeinsam		bund/bstv/1	bund/aentg-2009/23a		§ 23a Absatz 1 des Arbeitnehmer-Entsendegesetzes	bstv	para:1/abs:2/nr:3	aentg_2009 para 23a abs:1		V02-000092
+gemeinsam		bund/delegationsano-bev/v	bund/brkg-2005/18		§ 18 des Bundesreisekostengesetzes	delegationsano_bev	other/nr:2	brkg_2005 para 18	real (stale-after-renumbering/repeal; verify2 S020)	V02-000105
+gemeinsam		bund/eeg-2014/70	bund/eeg-2014/74a		§§ 71 bis 74a	eeg_2014	para:70	eeg_2014 para 74a		V02-000119
+gemeinsam		bund/egv820-97g/2	bund/agrstatg/97a		§ 97a des Agrarstatistikgesetzes	egv820_97g	para:2/abs:5	agrstatg para 97a		V02-000124
+gemeinsam		bund/ensig-1975/29	bund/fmstfg/31		§§ 29 bis 31 des Stabilisierungsfondsgesetzes	ensig_1975	para:29/abs:7	fmstfg para 31		V02-000134
+gemeinsam		bund/estg/3a	bund/estg/2b		§ 2b	estg	para:3a/abs:3/nr:11/bst:e	estg para 2b		V02-000149
+gemeinsam		bund/eupag/16	bund/patanwo/49a		§§ 39, 39a Absatz 1 bis 5, §§ 39b, 41 und 49a Absatz 1 der Patentanwaltsordnung	eupag	para:16	patanwo para 49a abs:1		V02-000151
+gemeinsam		bund/ewpbg/19	bund/ensig-1975/29a		§ 29a Absatz 1a des Energiesicherungsgesetzes	ewpbg	para:19/abs:6	ensig_1975 para 29a abs:1a		V02-000154
+gemeinsam		bund/ewpbg/29a	bund/sgb-9-2018/36a		§ 36a des Neunten Buches Sozialgesetzbuch	ewpbg	para:29a/abs:7	sgb_9_2018 para 36a	real (stale-after-repeal; verify3 K11)	V02-000155
+gemeinsam		bund/feleg/15a	bund/alg/35b		§ 35b des Gesetzes über die Alterssicherung der Landwirte	feleg	para:15a/nr:3	alg para 35b		V02-000157
+gemeinsam		bund/feleg/18d	bund/sgb-6/228a		§ 228a des Sechsten Buches Sozialgesetzbuch und § 83 Abs. 3 des Gesetzes über die Alterssicherung der Landwirte	feleg	para:18d	sgb_6 para 228a		V02-000158
+gemeinsam		bund/fl-hg/12	bund/lag/270a		§§ 267 bis 270a, 275 und 277a des Lastenausgleichsgesetzes	fl_hg	para:12	lag para 270a		V02-000167
+gemeinsam		bund/geev-2017/38	bund/eeg-2014/104		§§ 19 bis 104 des Erneuerbare-Energien-Gesetzes	geev_2017	para:38/abs:2	eeg_2014 para 104		V02-000180
+gemeinsam		bund/geev-2017/39	bund/eeg-2014/27a		§ 27a des Erneuerbare-Energien-Gesetzes	geev_2017	para:39/abs:2/nr:30	eeg_2014 para 27a		V02-000181
+gemeinsam		bund/geldwnog/8	bund/dmbilg/73		§§ 40 bis 42, 48 bis 53, 55, 57 bis 59 und 73 Abs. 1 bis 3 des D-Markbilanzgesetzes	geldwnog	para:8/abs:2	dmbilg para 73 abs:1		V02-000183
+gemeinsam		bund/geldwnog/8	bund/dmbilg/73		§§ 40 bis 42, 48 bis 53, 55, 57 bis 59 und 73 Abs. 1 bis 3 des D-Markbilanzgesetzes	geldwnog	para:8/abs:2	dmbilg para 73 abs:3	artefact (wrong-law; verify3 K05)	V02-000183
+gemeinsam		bund/hstruktg-2/art-1	bund/bbesg/41a		§ 41a des Bundesbesoldungsgesetzes	hstruktg_2	art:1/abs:2	bbesg para 41a		V02-000207
+gemeinsam		bund/indbkgdv-1/6	bund/indbkgdv-1/7		§ 7 Abs. 1 des Industriebankgesetzes	indbkgdv_1	para:6	indbkgdv_1 para 7 abs:1		V02-000211
+gemeinsam		bund/jaktav/anlage	bund/woeigg/50		§§ 43 bis 50 des Wohnungseigentumsgesetzes	jaktav	anlage	woeigg para 50		V02-000220
+gemeinsam		bund/kagb/45	bund/hgb/289g		§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs	kagb	para:45	hgb para 289g		V02-000221
+gemeinsam		bund/kagb/46	bund/hgb/289g		§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs	kagb	para:46	hgb para 289g		V02-000222
+gemeinsam		bund/kapr-fbv/23	bund/wphg/31a		§§ 31a und 33 des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:4	wphg para 31a		V02-000227
+gemeinsam		bund/kapr-fbv/23	bund/wphg/31d		§ 31d des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:3	wphg para 31d		V02-000228
+gemeinsam		bund/kapr-fbv/23	bund/wphg/33a		§ 33a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:6	wphg para 33a	real (stale-after-renumbering/repeal; verify2 S024)	V02-000229
+gemeinsam		bund/kapr-fbv/23	bund/wphg/33b		§ 33b des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:7	wphg para 33b		V02-000230
+gemeinsam		bund/kapr-fbv/23	bund/wphg/34a		§ 34a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:9	wphg para 34a		V02-000231
+gemeinsam		bund/kapr-fbv/23	bund/wphg/34a		§ 34a des Wertpapierhandelsgesetzes	kapr_fbv	para:23/abs:2/nr:9/bst:b	wphg para 34a	real (stale-after-renumbering/repeal; verify2 S025)	V02-000231
+gemeinsam		bund/kartringfv-2001/13	bund/pflbeschv/14a		§ 14a der Pflanzenbeschauverordnung	kartringfv_2001	para:13/abs:3	pflbeschv para 14a		V02-000232
+gemeinsam		bund/markeng/94	bund/patanwo/177		§ 177 der Patentanwaltsordnung	markeng	para:94/abs:1/nr:2	patanwo para 177		V02-000265
+gemeinsam		bund/orheinlotsoev/art-6	bund/stgb/366		§ 366 Nr. 10 des Strafgesetzbuchs	orheinlotsoev	art:6	stgb para 366 nr:10		V02-000288
+gemeinsam		bund/patg/127	bund/patanwo/177		§ 177 der Patentanwaltsordnung	patg	para:127/abs:1/nr:3	patanwo para 177		V02-000294
+gemeinsam		bund/pflegevg/art-22	bund/bbesg/3a		§ 3a des Bundesbesoldungsgesetzes	pflegevg	art:22	bbesg para 3a		V02-000298
+gemeinsam		bund/pkdbsa/20b	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	para:20b	bgb para 1587b abs:2		V02-000301
+gemeinsam		bund/pkdbsa/20b;bund/pkdbsa/29g;bund/pkdbsa/xiii	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	other	bgb para 1587b abs:2		V02-000306
+gemeinsam		bund/pkdbsa/29g	bund/bgb/1587b		§ 1587b Abs. 2 BGB	pkdbsa	para:29g	bgb para 1587b abs:2		V02-000305
+gemeinsam		bund/postszv/1	bund/bbesg/72a		§ 6 Absatz 1 und § 72a Absatz 1 des Bundesbesoldungsgesetzes	postszv	para:1	bbesg para 72a abs:1		V02-000309
+gemeinsam		bund/rvwzpauschbeitrv/5	bund/sgb-6/228a		§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch	rvwzpauschbeitrv	para:5/abs:2	sgb_6 para 228a		V02-000323
+gemeinsam		bund/rvwzpauschbeitrv/5	bund/sgb-6/228b		§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch	rvwzpauschbeitrv	para:5/abs:2	sgb_6 para 228b	real (stale-historical; verify2 S031)	V02-000324
+gemeinsam		bund/sanoaausbgv-2013/4	bund/bbesg/3a		§ 3 Absatz 1 Satz 2 und 3, Absatz 3 bis 6, sowie die §§ 3a, 9, 9a, 10, 11, 12, 17a, 17b und 39 bis 41 des Bundesbesoldungsgesetzes	sanoaausbgv_2013	para:4	bbesg para 3a		V02-000327
+gemeinsam		bund/seelaufv-2023/11	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:11/abs:3	seelotg para 9a abs:1/nr:1		V02-000333
+gemeinsam		bund/seelaufv-2023/11	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:11/abs:3	seelotg para 9a abs:1/nr:4		V02-000333
+gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 3 des Seelotsgesetzes	seelaufv_2023	para:3/abs:3	seelotg para 9a abs:3		V02-000336
+gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 2 des Seelotsgesetzes	seelaufv_2023	para:3/abs:4	seelotg para 9a abs:2		V02-000336
+gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:3/abs:5	seelotg para 9a abs:1/nr:1		V02-000336
+gemeinsam		bund/seelaufv-2023/3	bund/seelotg/9a		§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes	seelaufv_2023	para:3/abs:5	seelotg para 9a abs:1/nr:4		V02-000336
+gemeinsam		bund/seelaufv-2023/8	bund/seelotg/9a		§ 9a Absatz 1 des Seelotsgesetzes	seelaufv_2023	para:8/nr:2	seelotg para 9a abs:1		V02-000337
+gemeinsam		bund/sgb-10/76	bund/sgb-5/275d		§ 275 Absatz 1 bis 3 und 3b, des § 275c Absatz 1 und des § 275d Absatz 1 des Fünften Buches	sgb_10	para:76/abs:3	sgb_5 para 275d abs:1		V02-000340
+gemeinsam		bund/sgb-14/89	bund/sgb-6/228b		§ 228b des Sechsten Buches	sgb_14	para:89/abs:3	sgb_6 para 228b		V02-000350
+gemeinsam		bund/sgb-3/150	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_3	para:150/abs:2/nr:1a	sgb_5 para 44c abs:1		V02-000351
+gemeinsam		bund/sgb-3/27	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_3	para:27/abs:2/nr:3	sgb_5 para 44c abs:1		V02-000352
+gemeinsam		bund/sgb-4/109	bund/sgb-5/44c		§ 44c des Fünften Buches	sgb_4	para:109/abs:2	sgb_5 para 44c		V02-000357
+gemeinsam		bund/sgb-6/137a	bund/rrg/art-1-4		Artikels 1 § 4 Nr. 2 des Rentenreformgesetzes	sgb_6	para:137a	rrg art 1§4 nr:2		V02-000363
+gemeinsam		bund/sgb-6/166	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:166/abs:1/nr:6	sgb_5 para 44c abs:1		V02-000364
+gemeinsam		bund/sgb-6/166	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:166/abs:1/nr:6	sgb_5 para 44c abs:1		V02-000364
+gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:3/nr:2	sgb_5 para 44c abs:1		V02-000376
+gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:3/nr:2	sgb_5 para 44c abs:1		V02-000376
+gemeinsam		bund/sgb-6/4	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:4/abs:4/nr:2	sgb_5 para 44c abs:1		V02-000376
+gemeinsam		bund/sgb-6/5	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:5/abs:2	sgb_5 para 44c abs:1		V02-000377
+gemeinsam		bund/sgb-6/6	bund/sgb-5/44c		§ 44c Absatz 1 Satz 1 des Fünften Buches	sgb_6	para:6/abs:1b	sgb_5 para 44c abs:1		V02-000378
+gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/38a		§ 38a Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 38a abs:1		V02-000379
+gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/38a		§ 38a Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 38a abs:1		V02-000379
+gemeinsam		bund/sgb11-30bek-2025/text	bund/sgb-11/45th		§ 45th Absatz 1 Satz 1 SGB XI	sgb11_30bek_2025	other	sgb_11 para 45th abs:1	real (GII consolidation error; verify2 S032)	V02-000380
+gemeinsam		bund/sgb5-252pr-fv/11	bund/sgb-10/78a		§ 78a des Zehnten Buches Sozialgesetzbuch	sgb5_252pr_fv	para:11/abs:5	sgb_10 para 78a		V02-000381
+gemeinsam		bund/solzg/3	bund/estg/44d		§ 44d des Einkommensteuergesetzes	solzg	para:3/abs:1/nr:6	estg para 44d		V02-000386
+gemeinsam		bund/strabeg/1	bund/ao-1977/370a		§§ 370, 370a der Abgabenordnung oder § 26c des Umsatzsteuergesetzes	strabeg	para:1/abs:1	ao_1977 para 370a		V02-000393
+gemeinsam		bund/strabeg/5	bund/ao-1977/370a		§§ 370 und 370a der Abgabenordnung	strabeg	para:5	ao_1977 para 370a		V02-000394
+gemeinsam		bund/strabeg/5	bund/ao-1977/370a		§§ 370 und 370a der Abgabenordnung	strabeg	para:5	ao_1977 para 370a		V02-000394
+gemeinsam		bund/strompbg/12b	bund/ewpbg/35a		§ 35a des Erdgas-Wärme-Preisbremsengesetzes	strompbg	para:12b/abs:7	ewpbg para 35a		V02-000398
+gemeinsam		bund/strompbg/37a	bund/sgb-9-2018/36a		§ 36a des Neunten Buches Sozialgesetzbuch	strompbg	para:37a/abs:7	sgb_9_2018 para 36a	real (stale-after-renumbering/repeal; verify2 S036)	V02-000400
+gemeinsam		bund/svlf-g/10	bund/sgb-7/143e		§ 143e Absatz 4 Nummer 3 des Siebten Buches Sozialgesetzbuch	svlf_g	para:10/abs:2	sgb_7 para 143e abs:4/nr:3		V02-000407
+gemeinsam		bund/trd-v/4	bund/wphg/26a		§§ 26 und 26a des Wertpapierhandelsgesetzes	trd_v	para:4/abs:1/nr:5	wphg para 26a	real (stale-after-renumbering/repeal; verify2 S037)	V02-000420
+gemeinsam		bund/umstbausparkv/1	bund/dmbilg/75		§ 75 des D-Markbilanzgesetzes	umstbausparkv	para:1/abs:3	dmbilg para 75		V02-000428
+gemeinsam		bund/umstgeldinstv/1	bund/dmbilg/75		§ 75 des D-Markbilanzgesetzes	umstgeldinstv	para:1/abs:4	dmbilg para 75		V02-000429
+gemeinsam		bund/veppgewg/1	bund/svg-2025/55a		§§ 54 und 55 des Beamtenversorgungsgesetzes oder der §§ 55 und 55a des Soldatenversorgungsgesetzes	veppgewg	para:1/abs:1/nr:1	svg_2025 para 55a		V02-000437
+gemeinsam		bund/veppgewg/2	bund/svg-2025/55a		§ 55 Absatz 1 Satz 2 Nummer 1 oder Nummer 1a des Beamtenversorgungsgesetzes oder des § 55a Absatz 1 Satz 2 Nummer 1 des Soldatenversorgungsgesetzes	veppgewg	para:2/abs:2/nr:1	svg_2025 para 55a abs:1/nr:1		V02-000438
+gemeinsam		bund/vereinsgdv/1	bund/stgb/49b		§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches	vereinsgdv	para:1/abs:2/nr:2	stgb para 49b		V02-000440
+gemeinsam		bund/vereinsgdv/1	bund/stgb/96a		§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches	vereinsgdv	para:1/abs:2/nr:2	stgb para 96a	real (stale-after-renumbering; verify3 K09)	V02-000441
+gemeinsam		bund/verstromg-3/5	bund/verstromg-3/3b		§ 3b dieses Gesetzes	verstromg_3	para:5/abs:2	verstromg_3 para 3b		V02-000446
+gemeinsam		bund/verstromg-3/5	bund/verstromg-3/3b		§ 3b dieses Gesetzes	verstromg_3	para:5/abs:6/nr:2	verstromg_3 para 3b		V02-000446
+gemeinsam		bund/wdobezv-2020/1	bund/wehrpflg/6b		§ 6b des Wehrpflichtgesetzes	wdobezv_2020	para:1/abs:2/nr:2	wehrpflg para 6b		V02-000456
+gemeinsam		bund/weinasachv/2	bund/weing-1994/3c		§ 3c Absatz 3 des Weingesetzes	weinasachv	para:2/abs:1	weing_1994 para 3c abs:3		V02-000459
+gemeinsam		bund/weinv-1995/20a	bund/weing-1994/22g		§ 22g Absatz 1 des Weingesetzes	weinv_1995	para:20a/abs:2	weing_1994 para 22g abs:1		V02-000471
 nur_sie	andere-klasse-bei-uns: V05 absatz	bund/stvunfstatg-1990/4	bund/g-kg-1998/58		§ 58 Abs. 2 Satz 2 und 3 des Güterkraftverkehrsgesetzes	stvunfstatg_1990	para:4/abs:2	g_kg_1998 para 58 abs:2		
 nur_sie	andere-klasse-bei-uns: V05 absatz	bund/stvunfstatg-1990/4	bund/g-kg-1998/58		§ 58 Abs. 2 Satz 2 und 3 des Güterkraftverkehrsgesetzes	stvunfstatg_1990	para:4/abs:2	g_kg_1998 para 58 abs:2		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/ao-1977/31b	bund/gwg-2017/50c		§ 50c des Geldwäschegesetzes	ao_1977	para:31b/abs:3a	gwg_2017 para 50c		
@@ -153,6 +150,7 @@ nur_sie	andere-klasse-bei-uns: V05 norm	bund/ehv-2020/4	bund/biokraft-nachv-2021
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/emsschev/14	bund/schsv-1998/21		§ 21 Satz 1 der Schiffssicherheitsverordnung	emsschev	para:14/abs:2/nr:6	schsv_1998 para 21		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/emsschev/14	bund/schsv-1998/21		§ 21 Satz 1 der Schiffssicherheitsverordnung	emsschev	para:14/abs:2/nr:7	schsv_1998 para 21		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/ersdig/41a	bund/wsg-2020/8c		§ 8c Absatz 2 des Wehrsoldgesetzes	ersdig	para:41a/abs:5	wsg_2020 para 8c abs:2		
+nur_sie	andere-klasse-bei-uns: V05 norm	bund/ersdig/71	bund/vwzg-2005/15		§§ 2 bis 15 des Verwaltungszustellungsgesetzes, § 7 Abs. 1	ersdig	para:71/abs:3	vwzg_2005 para 15		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/fev-2010/43	bund/fahrlg-2018/47b		§ 47b Absatz 1 Satz 2 Nummer 1 des Fahrlehrergesetzes	fev_2010	para:43/abs:2/nr:2	fahrlg_2018 para 47b abs:1/nr:1		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/fkag/16	bund/vag-2016/104g		§ 104g des Versicherungsaufsichtsgesetzes oder § 10a des Kreditwesengesetzes	fkag	para:16/abs:2	vag_2016 para 104g		
 nur_sie	andere-klasse-bei-uns: V05 norm	bund/g10-2001/2	bund/madg-2026/4a		§ 8a Absatz 1 Satz 1 Nummer 4 des Bundesverfassungsschutzgesetzes, § 4a des MAD-Gesetzes und § 3 des BND-Gesetzes	g10_2001	para:2/abs:1a	madg_2026 para 4a		
@@ -306,7 +304,6 @@ nur_sie	unser-filter: erledigtes-gesetz	bund/hstruktg/art-7-2	bund/bpolbg/17		§
 nur_sie	unser-filter: erledigtes-gesetz	bund/hstruktg/art-7-2	bund/bpolbg/18		§§ 17 und 18 des Bundespolizeibeamtengesetzes	hstruktg	Art 7|para:2	bpolbg para 18		
 nur_sie	unser-filter: erledigtes-gesetz	bund/luftpersvdv-2/anlage-2b	bund/luftpersv/3a		§§ 3a und 40a LuftPersV	luftpersvdv_2	anlage:2B	luftpersv para 3a		
 nur_sie	unser-filter: erledigtes-gesetz	bund/luftpersvdv-2/anlage-3b	bund/luftpersv/3b		§ 3b LuftPersV	luftpersvdv_2	anlage:3B	luftpersv para 3b		
-nur_sie	unser-filter: erledigtes-gesetz	bund/sgbsvvs/anhang-ev	bund/svwo-1997/128		§ 128 der Wahlordnung für die Sozialversicherung und Buchstabe g	sgbsvvs	anhang/nr:1/bst:h	svwo_1997 para 128		
 nur_sie	unser-filter: erledigtes-gesetz	bund/strsaareg/57	bund/estdv-1955/63b		§ 63b der Einkommensteuer-Durchführungsverordnung	strsaareg	para:57	estdv_1955 para 63b		
 nur_sie	unser-filter: erledigtes-gesetz	bund/strsaareg/60	bund/lstdv/27		§ 27 Abs. 1 der Lohnsteuer-Durchführungsverordnung	strsaareg	para:60/abs:3	lstdv para 27 abs:1		
 nur_sie	unser-filter: erledigtes-gesetz	bund/strsaareg/60	bund/lstdv/32		§ 32 Abs. 3 der Lohnsteuer-Durchführungsverordnung	strsaareg	para:60/abs:4	lstdv para 32 abs:3	real (stale-historical; verify3 K10)	
@@ -406,6 +403,7 @@ nur_sie	unser-filter: uebergangsvorschrift	bund/pflnv/art-8-1;bund/pflnv/art-8-2
 nur_sie	unser-filter: uebergangsvorschrift	bund/sgb-4/anhang-ev	bund/svwo-1997/128		§ 128 der Wahlordnung für die Sozialversicherung und Buchstabe g	sgb_4	anhang/nr:1/bst:h	svwo_1997 para 128		
 nur_sie	unser-filter: uebergangsvorschrift	bund/sgb-5/anlage-2	bund/sgb-5/75b		§ 75b SGB V	sgb_5	anlage:2/nr:2.3	sgb_5 para 75b		
 nur_sie	unser-filter: uebergangsvorschrift	bund/sgb-5/anlage-2	bund/sgb-5/75b		§ 75b SGB V	sgb_5	anlage:2/nr:2.4	sgb_5 para 75b		
+nur_sie	unser-filter: uebergangsvorschrift	bund/sgbsvvs/anhang-ev	bund/svwo-1997/128		§ 128 der Wahlordnung für die Sozialversicherung und Buchstabe g	sgbsvvs	anhang/nr:1/bst:h	svwo_1997 para 128		
 nur_sie	unser-filter: uebergangsvorschrift	bund/sportseeschv/16	bund/sportseeschv/15a		§ 15a Abs. 1 Nr. 3	sportseeschv	para:16	sportseeschv para 15a abs:1/nr:3		
 nur_sie	unser-filter: uebergangsvorschrift	bund/svg-2025/anlage	bund/svg-2025/94c		§ 86 des Beamtenversorgungsgesetzes sowie der §§ 64, 67 bis 79, 91, 94 bis 94c und des § 97 des Soldatenversorgungsgesetzes	svg_2025	anlage/nr:5/bst:d	svg_2025 para 94c		
 nur_sie	unser-filter: uebergangsvorschrift	bund/tierseuchschbmv/anlage-8	bund/viehverkv-2007/24d		§ 24d Abs. 4 Satz 1 der Viehverkehrsverordnung	tierseuchschbmv	anlage:8	viehverkv_2007 para 24d abs:4		
@@ -423,9 +421,12 @@ nur_sie	unser-parser-sieht-verweis-nicht	bund/rheinschpersev/art-3	bund/binschuo
 nur_sie	unser-parser-sieht-verweis-nicht	bund/rheinschpersv/9-05	bund/binschuo-2018/2-19		§ 2.19 der Binnenschiffsuntersuchungsordnung	rheinschpersv	para:9.05	binschuo_2018 para 2.19		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/estg/10g	bund/berlinfg/10f		§ 10e Absatz 1 bis 5, den §§ 10f, 10h, 15b des Berlinförderungsgesetzes	estg	para:10g/abs:2	berlinfg para 10f		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/estg/10g	bund/berlinfg/10h		§ 10e Absatz 1 bis 5, den §§ 10f, 10h, 15b des Berlinförderungsgesetzes	estg	para:10g/abs:2	berlinfg para 10h		
+nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/kinvferrg/anlage~2	bund/begleitg/art-6		Artikel 6 des Begleitgesetzes	kinvferrg	anlage	begleitg art 6		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/pbeakk-verwaufwvo/1	bund/pbeakk-verwaufwvo/19		§ 19 Absatz 1	pbeakk-verwaufwvo	para:1	pbeakk-verwaufwvo para 19 abs:1		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/pbeakk-verwaufwvo/1	bund/pbeakk-verwaufwvo/26d		§ 26d Absatz 3	pbeakk-verwaufwvo	para:1	pbeakk-verwaufwvo para 26d abs:3		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (gesetz-nicht-im-bestand)	bund/wistrg-1954/16	bund/wistrg-1954/104		§ 104 Abs. 3 des Wirtschaftsstrafgesetzes	wistrg_1954	para:16	wistrg_1954 para 104 abs:3		
+nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/hkstg/4	bund/hkstg/46		§ 46 Abs. 2	hkstg	para:4/abs:1	hkstg para 46 abs:2		
+nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/svsaaranglg/19	bund/rvo/anlage-2a		Anlage 2a zu § 1255 der Reichsversicherungsordnung	svsaaranglg	para:19/nr:5/bst:b/dbst:aa	rvo anlage 2a		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/werkstoffprausbv/10	bund/werkstoffprausbv/38		§ 38	werkstoffprausbv	para:10	werkstoffprausbv para 38		
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/wettschverstv/4	bund/wettschverstv/22		§§ 10, 22	wettschverstv	para:4	wettschverstv para 22	artefact (wrong target law: the name was resolved to an unrelated law; verify2 S050)	
 nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/wettschverstv/8	bund/wettschverstv/23		§§ 23 bis 25	wettschverstv	para:8/abs:3	wettschverstv para 23		
@@ -433,7 +434,6 @@ nur_sie	unser-parser: anderes regelwerk oder nicht zuordenbar (unpruefbar)	bund/
 nur_sie	unser-parser: anderes ziel (bund/besvng-2/82)	bund/zv/4	bund/besvng-2/art-i-82		Artikel I § 82 des Zweiten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern	_zv	para:4	besvng_2 art I§82		
 nur_sie	unser-parser: anderes ziel (bund/binschuo-2018/7)	bund/binschuo-2018/inhaltsuebersicht	bund/binschuo-2018/7-01		§ 7.01 Nummer 4	binschuo_2018	anhang	binschuo_2018 para 7.01 nr:4	artefact (misparse-anhang; verify3 K12)	
 nur_sie	unser-parser: anderes ziel (bund/estg/10e)	bund/estg/10e	bund/berlinfg/7b		§ 7b Absatz 5 Satz 4 sowie des § 15 Absatz 1 und des § 15b Absatz 1 des Berlinförderungsgesetzes	estg	para:10e/abs:4	berlinfg para 7b abs:5		
-nur_sie	unser-parser: anderes ziel (bund/rvo/1255)	bund/svsaaranglg/19	bund/rvo/anlage-2a		Anlage 2a zu § 1255 der Reichsversicherungsordnung	svsaaranglg	para:19/nr:5/bst:b/dbst:aa	rvo anlage 2a		
 nur_sie	unser-parser: anderes ziel (bund/sokasig-2/1)	bund/sokasig-2/anlage-46	bund/ztv-1986/13		§ 13 Abs. 2 ZTV	sokasig_2	anlage:46/abs:1	ztv_1986 para 13 abs:2		
 nur_sie	unser-parser: anderes ziel (bund/sokasig-2/1)	bund/sokasig-2/anlage-46	bund/ztv-1986/13		§ 13 Abs. 3 ZTV	sokasig_2	anlage:46/abs:2	ztv_1986 para 13 abs:3		
 nur_sie	unser-parser: anlagen pruefen wir nicht	bund/aknv/4	bund/aknv/anlage-4		Anlage 4	aknv	para:4/abs:1	aknv anlage 4		
@@ -475,17 +475,16 @@ nur_sie	unser-parser: unpruefbar	bund/lag-ndg-14/12	bund/lag/55b		§§ 55a und 5
 nur_sie	unser-parser: unpruefbar	bund/lag-ndg-14/12	bund/lag/55b		§§ 55a und 55b des Lastenausgleichsgesetzes	lag_ndg_14	para:12	lag para 55b		
 nur_sie	unser-parser: unpruefbar	bund/rdfunkg-ndg-1/art-3	bund/rdfunkg-ndg-1/3		§ 3 Abs. 2 und § 7 Abs. 2 dieses Gesetzes	rdfunkg_ndg_1	art:3/abs:2	rdfunkg_ndg_1 para 3 abs:2		
 nur_sie	unser-parser: unpruefbar	bund/rdfunkg-ndg-1/art-3	bund/rdfunkg-ndg-1/7		§ 3 Abs. 2 und § 7 Abs. 2 dieses Gesetzes	rdfunkg_ndg_1	art:3/abs:2	rdfunkg_ndg_1 para 7 abs:2		
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/auslschuldabkag/99	bund/dmbilg/73		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:2	dmbilg para 73		
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/auslschuldabkag/99	bund/dmbilg/73		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:3	dmbilg para 73		
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/auslschuldabkag/99	bund/dmbilg/75		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:2	dmbilg para 75		
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/auslschuldabkag/99	bund/dmbilg/75		§§ 47, 73 bis 75 des D-Markbilanzgesetzes	auslschuldabkag	para:99/abs:3	dmbilg para 75		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/abwassermeistprv/6	bund/abwassermeistprv/56		§ 56 Absatz 2	abwassermeistprv	para:6	abwassermeistprv para 56 abs:2		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/baunvo/14	bund/baunvo/249a		§ 249a Absatz 4	baunvo	para:14/abs:4	baunvo para 249a abs:4		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/bt-o/16a	bund/bt-o/17		§ 17	bt_o	para:16a	bt_o para 17		
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/ensig-1975/29	bund/fmstfg/31		§§ 29 bis 31 des Stabilisierungsfondsgesetzes	ensig_1975	para:29/abs:7	fmstfg para 31		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/enwg-2005/23b	bund/kvbg/13b		§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes	enwg_2005	para:23b/abs:1/nr:12/bst:a	kvbg para 13b		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/enwg-2005/23b	bund/kvbg/13d		§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes	enwg_2005	para:23b/abs:1/nr:12/bst:a	kvbg para 13d		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/enwg-2005/23b	bund/kvbg/13e		§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes	enwg_2005	para:23b/abs:1/nr:12/bst:a	kvbg para 13e		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/enwg-2005/23b	bund/kvbg/13g		§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes	enwg_2005	para:23b/abs:1/nr:12/bst:a	kvbg para 13g	artefact (misresolved-internal; verify3 K15)	
-nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/ersdig/71	bund/vwzg-2005/15		§§ 2 bis 15 des Verwaltungszustellungsgesetzes, § 7 Abs. 1	ersdig	para:71/abs:3	vwzg_2005 para 15		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/famfg/152	bund/famfg/1693		§§ 1693 und 1802 Absatz 2 Satz 3	famfg	para:152/abs:4	famfg para 1693		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/famfg/152	bund/famfg/1802		§§ 1693 und 1802 Absatz 2 Satz 3	famfg	para:152/abs:4	famfg para 1802 abs:2		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/famfg/152	bund/famfg/1867		§ 1867	famfg	para:152/abs:4	famfg para 1867		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/freiz-gg-eu-2004/11	bund/aufenthg-2004/11a		§§ 11a und 99 Absatz 1 Nummer 13a Satz 1 des Aufenthaltsgesetzes	freiz_gg_eu_2004	para:11/abs:3	aufenthg_2004 para 11a		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/fstrg/17e	bund/vwvfg/17b		Absatz 4 und § 74 Absatz 7 des Verwaltungsverfahrensgesetzes	fstrg	para:17e/abs:1	vwvfg para 17b abs:4		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/gwb/187	bund/khentgg/32e		§§ 32e und 21 Absatz 3 Satz 8 des Krankenhausentgeltgesetzes	gwb	para:187/abs:9	khentgg para 32e		
@@ -493,182 +492,58 @@ nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/kredwg/64g	bund/vag-2016/10a	
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/kredwg/64g	bund/vag-2016/53c		§§ 10, 10a, 53c und 104g des Versicherungsaufsichtsgesetzes	kredwg	para:64g/abs:2/nr:3	vag_2016 para 53c		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/sgb-5/280	bund/svrv-1999/171e		§ 171e sowie § 12 Absatz 1 und 1a der Sozialversicherungs-Rechnungsverordnung	sgb_5	para:280/abs:3	svrv_1999 para 171e		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/sgb-5/281	bund/svrv-1999/171e		§ 171e sowie § 12 Absatz 1 und 1a der Sozialversicherungs-Rechnungsverordnung	sgb_5	para:281/abs:2	svrv_1999 para 171e		
+nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/standregv/1	bund/standregv/38		§ 38 Abs. 1 Satz 1	standregv	para:1	standregv para 38 abs:1		
 nur_sie	unser-parser: unpruefbar (mehrdeutig)	bund/strsaareg/60	bund/lstdv/18a		§ 39 Abs. 2 des Einkommensteuergesetzes sowie des § 7 Abs. 10 und des § 18a Abs. 1 der Lohnsteuer-Durchführungsverordnung	strsaareg	para:60/abs:2	lstdv para 18a abs:1		
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/elbvwhhmbv/1	bund/elbvwhhmbv/11		§§ 11 und 12					V02-000181
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/elbvwhhmbv/1	bund/elbvwhhmbv/12		§§ 11 und 12					V02-000182
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/invorg/25	bund/partg/20b	3	§ 20b Abs. 3 des Parteiengesetzes					V02-000293
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/kredaag/3	bund/kredaag/20		§ 20 dieser Verordnung					V02-000320
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/kredaag/5	bund/kredaag/15	2	§ 15 Abs. 2 dieser Verordnung					V02-000321
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/sgb-14/145	bund/sgb-14/26c		§ 26c					V02-000474
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/sgb-5/275a	bund/sgb-5/275d		§§ 275a und 275d					V02-000494
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/strrehahomg/1	bund/stgb/175a		§§ 175 und 175a Nummer 3 und 4 des Strafgesetzbuches					V02-000542
-nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/weser-jadelotsv-2003/1	bund/weser-jadelotsv-2003/30	1	§ 30 Absatz 1					V02-000635
-nur_wir	nicht-in-ihren-listen	bund/aa-gerstv/1	bund/aa-gerstv/11		§§ 9 und 11 dieses Gesetzes					V02-000004
-nur_wir	nicht-in-ihren-listen	bund/aa-gerstv/1	bund/aa-gerstv/9		§§ 9 und 11 dieses Gesetzes					V02-000005
-nur_wir	nicht-in-ihren-listen	bund/aregv/11	bund/aregv/17a		§ 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7					V02-000021
-nur_wir	nicht-in-ihren-listen	bund/aregv/11	bund/aregv/17b		§ 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7					V02-000022
-nur_wir	nicht-in-ihren-listen	bund/aufenthv/inhaltsuebersicht	bund/verpackdg/59b		§ 59b					V02-000034
-nur_wir	nicht-in-ihren-listen	bund/ausglleistg/3	bund/ausglleistg/8	1	§ 8 Abs. 1 dieser Verordnung					V02-000036
-nur_wir	nicht-in-ihren-listen	bund/auslschuldabkag/108a	bund/cscgkosto/26	3	§ 26 Abs. 3 der Kostenordnung					V02-000038
-nur_wir	nicht-in-ihren-listen	bund/auslschuldabkag/89	bund/cscgkosto/123		§ 123 der Kostenordnung					V02-000041
-nur_wir	nicht-in-ihren-listen	bund/auslschuldabkag/89	bund/cscgkosto/24	2	§ 24 Abs. 2 der Kostenordnung					V02-000039
-nur_wir	nicht-in-ihren-listen	bund/auslschuldabkag/89	bund/cscgkosto/26		§ 26 der Kostenordnung					V02-000040
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/18	bund/binschabf-bkag/99		§ 99 des Ausführungsgesetzes					V02-000044
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/34		§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000045
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/36	2	§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000046
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/37	2	§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000047
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/38		§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000048
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/40		§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000049
-nur_wir	nicht-in-ihren-listen	bund/auslwbentschg/8	bund/binschabf-bkag/47		§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes					V02-000050
-nur_wir	nicht-in-ihren-listen	bund/bafinbefugv/1	bund/bafinbefugv/143c	5	§ 143c Absatz 5 Satz 1 bis 3 und Absatz 6 Satz 1					V02-000054
-nur_wir	nicht-in-ihren-listen	bund/baiudbwowizustv/6	bund/baiudbwowizustv/94		§ 94					V02-000057
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/18	bund/baup-ano/78		§ 78					V02-000060
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/18	bund/baup-ano/79		§ 79					V02-000061
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/20	bund/baup-ano/74	7	§ 74 Abs. 7					V02-000062
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/20	bund/baup-ano/78		§§ 78, 79					V02-000063
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/20	bund/baup-ano/79		§§ 78, 79					V02-000064
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/4	bund/baup-ano/42	1	§ 42 Abs. 1 und 2					V02-000066
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/8	bund/baup-ano/73		§ 73					V02-000067
-nur_wir	nicht-in-ihren-listen	bund/baup-ano/9	bund/baup-ano/75		§ 75					V02-000068
-nur_wir	nicht-in-ihren-listen	bund/bbg-2009/132	bund/bbg-2009/48b		§§ 42 und 48b					V02-000073
-nur_wir	nicht-in-ihren-listen	bund/bbg-2009/132	bund/bbg-2009/48d		§§ 42 und 48d					V02-000074
-nur_wir	nicht-in-ihren-listen	bund/beamtvg/55	bund/bgb/1587b		§ 1587b des Bürgerlichen Gesetzbuchs					V02-000078
-nur_wir	nicht-in-ihren-listen	bund/bgruverkolympg/1	bund/bgruverkolympg/47		§ 47					V02-000087
-nur_wir	nicht-in-ihren-listen	bund/bimschg/inhaltsuebersicht	bund/verpackdg/31b		§ 31b					V02-000089
-nur_wir	nicht-in-ihren-listen	bund/bimschg/inhaltsuebersicht	bund/verpackdg/31c		§ 31c					V02-000090
-nur_wir	nicht-in-ihren-listen	bund/bkatv-2013/anlage	bund/sgb-8/69a	2	§ 69a Absatz 2 Nummer 14					V02-000097
-nur_wir	nicht-in-ihren-listen	bund/bkleingg/12	bund/bkleingg/563b	1	§ 563b Abs. 1 und 2					V02-000099
-nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/23	bund/bnatschg-2009/41a		§ 41a					V02-000117
-nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/54	bund/bnatschg-2009/41a	1	§ 41a Absatz 1 Satz 1 und 2					V02-000118
-nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/54	bund/bnatschg-2009/41a	3	§ 41a Absatz 3 Satz 1					V02-000119
-nur_wir	nicht-in-ihren-listen	bund/bodsch-tzg-2008/12	bund/bodsch-tzg-2008/368		§§ 347 bis 368					V02-000123
-nur_wir	nicht-in-ihren-listen	bund/bodsch-tzg-2008/17	bund/leistbeschv/6	3	§ 6 Abs. 3					V02-000124
-nur_wir	nicht-in-ihren-listen	bund/bpersvwo/6	bund/bpersvwo/19a		§ 19 oder § 19a					V02-000125
-nur_wir	nicht-in-ihren-listen	bund/btgo-2025/16	bund/btgo2025anl-1/17		§ 17					V02-000130
-nur_wir	nicht-in-ihren-listen	bund/bvo-2/4c	bund/aromendv/14	2	§ 14 Abs. 2 Satz 3 der Durchführungsverordnung					V02-000131
-nur_wir	nicht-in-ihren-listen	bund/ccdsekrsitzabkg/art-2	bund/ccdsekrsitzabkg/art-6	2	Artikel 6 Abs. 2 und Artikel 3 Abs. 1 dieses Abkommens					V02-000133
-nur_wir	nicht-in-ihren-listen	bund/ccdsekrsitzabkg/art-3	bund/ccdsekrsitzabkg/art-24	2	Artikels 24 Abs. 2					V02-000134
-nur_wir	nicht-in-ihren-listen	bund/d-kvag/3	bund/d-kvag/111	2	§ 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1					V02-000141
-nur_wir	nicht-in-ihren-listen	bund/d-kvag/3	bund/d-kvag/112		§ 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1					V02-000142
-nur_wir	nicht-in-ihren-listen	bund/d-kvag/3	bund/d-kvag/113		§ 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1					V02-000143
-nur_wir	nicht-in-ihren-listen	bund/d-kvag/3	bund/d-kvag/191	1	§ 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1					V02-000144
-nur_wir	nicht-in-ihren-listen	bund/d-kvag/3	bund/d-kvag/205	1	§ 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1					V02-000145
-nur_wir	nicht-in-ihren-listen	bund/defg/5	bund/defg/20	2	§ 20 Abs. 2					V02-000151
-nur_wir	nicht-in-ihren-listen	bund/digav/39	bund/digav/134	1	§ 134 Absatz 1					V02-000155
-nur_wir	nicht-in-ihren-listen	bund/digav/39	bund/digav/134	4	§ 134 Absatz 4 bis 7					V02-000156
-nur_wir	nicht-in-ihren-listen	bund/dmbilg/5	bund/dmbilg/247	3	§ 243 Abs. 3, § 247 Abs. 3, §§ 252, 253 Abs. 1 Satz 1, Abs. 4, § 255 Abs. 3, § 256 Satz 1					V02-000161
-nur_wir	nicht-in-ihren-listen	bund/emsdolkoopvtrnldg/art-1	bund/emsdolkoopvtrnldg/art-23		Artikel 23					V02-000183
-nur_wir	nicht-in-ihren-listen	bund/estfreigg/1	bund/estfreigg/9	2	§ 9 Abs. 2 dieses Gesetzes					V02-000201
-nur_wir	nicht-in-ihren-listen	bund/ezbpersabk-eibversorgabkv/art-3	bund/ezbpersabk-eibversorgabkv/art-5		Artikel 5					V02-000210
-nur_wir	nicht-in-ihren-listen	bund/ezbpersabk-eibversorgabkv/art-3	bund/ezbpersabk-eibversorgabkv/art-6		Artikel 6					V02-000211
-nur_wir	nicht-in-ihren-listen	bund/feuao/4	bund/feuao/31	1	§ 31 Abs. 1					V02-000218
-nur_wir	nicht-in-ihren-listen	bund/feuao/4	bund/feuao/31	4	§ 31 Abs. 4					V02-000219
-nur_wir	nicht-in-ihren-listen	bund/feuao/7	bund/feuao/39	4	§ 39 Abs. 4 Satz 2					V02-000220
-nur_wir	nicht-in-ihren-listen	bund/feuao/7	bund/feuao/39	4	§ 39 Abs. 4 Sätze 4 und 5					V02-000221
-nur_wir	nicht-in-ihren-listen	bund/finausglg2004dv-1/1	bund/finausglg-2005/15a		§ 15a des Gesetzes					V02-000222
-nur_wir	nicht-in-ihren-listen	bund/flurbg/86	bund/jubvano/61		§ 61					V02-000234
-nur_wir	nicht-in-ihren-listen	bund/gapkondv/inhaltsuebersicht	bund/gapausnv/14		§ 14					V02-000243
-nur_wir	nicht-in-ihren-listen	bund/geldwnobauspano/6	bund/geldwnobauspano/9	2	§ 9 Abs. 2					V02-000253
-nur_wir	nicht-in-ihren-listen	bund/ggkontrollv/1	bund/ggkontrollv/6		§§ 2 bis 6					V02-000258
-nur_wir	nicht-in-ihren-listen	bund/ggkontrollv/1	bund/ggkontrollv/6		§§ 2 bis 6					V02-000259
-nur_wir	nicht-in-ihren-listen	bund/gr-ndstvtr-he-nd/art-2	bund/gr-ndstvtr-he-nd/art-29	7	Artikel 29 Abs. 7					V02-000271
-nur_wir	nicht-in-ihren-listen	bund/gwg-2017/55	bund/gwg-2017/50c	2	§ 50c Absatz 2 Nummer 5					V02-000274
-nur_wir	nicht-in-ihren-listen	bund/hgb/340	bund/hgb/53c		§ 53c Nr. 1 dieses Gesetzes					V02-000278
-nur_wir	nicht-in-ihren-listen	bund/hrg/50	bund/hrg/44a		§§ 44a und 44b					V02-000281
-nur_wir	nicht-in-ihren-listen	bund/hrg/50	bund/hrg/44b		§§ 44a und 44b					V02-000282
-nur_wir	nicht-in-ihren-listen	bund/hypablv/6	bund/hypablv/18a		§ 18a dieses Gesetzes					V02-000285
-nur_wir	nicht-in-ihren-listen	bund/hypablv/8	bund/hypablv/18a		§ 18a dieses Gesetzes					V02-000286
-nur_wir	nicht-in-ihren-listen	bund/invhsg/7	bund/estg/46a		§ 44 Abs. 3 bis 5 und § 46a Satz 2 und 3 des Einkommensteuergesetzes					V02-000292
-nur_wir	nicht-in-ihren-listen	bund/iz-v/6	bund/iz-v/57	4	§§ 57 Absatz 4 Satz 2, § 60 Absatz 2 Satz 2					V02-000295
-nur_wir	nicht-in-ihren-listen	bund/jaktav/anlage	bund/bgb/1836e		§ 1836e BGB					V02-000297
-nur_wir	nicht-in-ihren-listen	bund/kaentwbk-bkg/art-5	bund/kaentwbk-bkg/art-63	2	Artikel 63 Absatz 2					V02-000299
-nur_wir	nicht-in-ihren-listen	bund/kathilabkcheg/art-2	bund/kathilabkcheg/art-10	3	Artikels 10 Abs. 3					V02-000312
-nur_wir	nicht-in-ihren-listen	bund/kathilabkpolg/art-2	bund/kathilabkpolg/art-9	3	Artikels 9 Abs. 3					V02-000313
-nur_wir	nicht-in-ihren-listen	bund/konshilfg/2	bund/konshilfg/2010		§ 1 Absatz 1, die 2010					V02-000319
-nur_wir	nicht-in-ihren-listen	bund/kredinstndlg/12	bund/cscgkosto/26	3	§ 26 Abs. 3, § 72 der Kostenordnung					V02-000324
-nur_wir	nicht-in-ihren-listen	bund/kredinstndlg/12	bund/cscgkosto/52		§§ 52, 53 der Kostenordnung					V02-000322
-nur_wir	nicht-in-ihren-listen	bund/kredinstndlg/12	bund/cscgkosto/53		§§ 52, 53 der Kostenordnung					V02-000323
-nur_wir	nicht-in-ihren-listen	bund/kredinstndlg/12	bund/cscgkosto/72		§ 26 Abs. 3, § 72 der Kostenordnung					V02-000325
-nur_wir	nicht-in-ihren-listen	bund/kunstschabkg/art-2	bund/kunstschabkg/art-16	1	Artikel 5 Abs. 3 und Artikel 16 Abs. 1 Buchstabe a					V02-000329
-nur_wir	nicht-in-ihren-listen	bund/kwkg-2016/33a	bund/kwkg-2016/8d		§ 8d					V02-000333
-nur_wir	nicht-in-ihren-listen	bund/kwkg-2016/33b	bund/kwkg-2016/8d		§ 8d					V02-000334
-nur_wir	nicht-in-ihren-listen	bund/lag/347	bund/lag/338ff		§§ 338ff					V02-000335
-nur_wir	nicht-in-ihren-listen	bund/lanpg/35	bund/lanpg/385		§ 385					V02-000339
-nur_wir	nicht-in-ihren-listen	bund/lanpg/55	bund/lanpg/103a		§§ 103a bis 103i					V02-000340
-nur_wir	nicht-in-ihren-listen	bund/lanpg/55	bund/lanpg/103i		§§ 103a bis 103i					V02-000341
-nur_wir	nicht-in-ihren-listen	bund/luftschlichtv/17a	bund/luftschlichtv/42	1	§ 42 Absatz 1 dieses Gesetzes					V02-000346
-nur_wir	nicht-in-ihren-listen	bund/nokbefabgv/3	bund/nokbefabgv/51	2	§ 51 Absatz 2					V02-000369
-nur_wir	nicht-in-ihren-listen	bund/patanwo/52h	bund/patanwo/59l	4	§ 59l Absatz 4					V02-000385
-nur_wir	nicht-in-ihren-listen	bund/pflschmanwluftfzgv/2	bund/pflschmanwluftfzgv/18	2	§ 18 Absatz 2 Satz 3					V02-000391
-nur_wir	nicht-in-ihren-listen	bund/pkdbsa/37	bund/pkdbsa/101		§ 82 Abs. 1, § 101 Nr. 4					V02-000399
-nur_wir	nicht-in-ihren-listen	bund/pkdbsa/37	bund/pkdbsa/108d		§ 95 Abs. 1, § 108d Nr. 4					V02-000400
-nur_wir	nicht-in-ihren-listen	bund/pkdbsa/37	bund/pkdbsa/82	1	§ 82 Abs. 1, § 101 Nr. 4					V02-000401
-nur_wir	nicht-in-ihren-listen	bund/pkdbsa/37	bund/pkdbsa/95	1	§ 95 Abs. 1, § 108d Nr. 4					V02-000402
-nur_wir	nicht-in-ihren-listen	bund/postumwg/10	bund/cscgkosto/144		§ 144 der Kostenordnung					V02-000409
-nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/19a	bund/eginso/art-102		Artikel 102 des Einführungsgesetzes zur Insolvenzordnung					V02-000418
-nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/19a	bund/eginso/art-102c		Artikel 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000419
-nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/3	bund/eginso/art-102		Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000421
-nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/3	bund/eginso/art-102c		Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000420
-nur_wir	nicht-in-ihren-listen	bund/rtrabwg-11abs3dv/1	bund/rtrabwg-11abs3dv/37b		§§ 37b, 37c, 37d					V02-000423
-nur_wir	nicht-in-ihren-listen	bund/rtrabwg-11abs3dv/1	bund/rtrabwg-11abs3dv/37c		§§ 37b, 37c, 37d					V02-000424
-nur_wir	nicht-in-ihren-listen	bund/rtrabwg-11abs3dv/1	bund/rtrabwg-11abs3dv/37d		§§ 37b, 37c, 37d					V02-000425
-nur_wir	nicht-in-ihren-listen	bund/rtrabwg/11	bund/rtrabwg/72		§ 72					V02-000426
-nur_wir	nicht-in-ihren-listen	bund/rtrabwg/11	bund/rtrabwg/77	1	§ 77 Abs. 1					V02-000427
-nur_wir	nicht-in-ihren-listen	bund/rvg/17	bund/eggmbhg/15a	3	§ 15a Absatz 3 des Einführungsgesetzes					V02-000430
-nur_wir	nicht-in-ihren-listen	bund/sag/152j	bund/sag/152l		§ 152l					V02-000435
-nur_wir	nicht-in-ihren-listen	bund/schaevzg/3	bund/schaevzg/338		§ 338					V02-000439
-nur_wir	nicht-in-ihren-listen	bund/schaevzg/4	bund/schaevzg/339		§ 339					V02-000440
-nur_wir	nicht-in-ihren-listen	bund/schaumwzwstv-2010/50	bund/schaumwzwstg-2009/46	3	§ 46 Absatz 3 des Gesetzes					V02-000441
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/33a		§ 33a					V02-000468
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/33a		§ 33a					V02-000473
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/33b		§ 33b					V02-000469
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/40a		§ 40a					V02-000471
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/40b		§ 40b					V02-000472
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/145	bund/sgb-14/26d		§ 26d					V02-000475
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/145	bund/sgb-14/27a		§ 27a					V02-000476
-nur_wir	nicht-in-ihren-listen	bund/sgb-14/145	bund/sgb-14/27d	1	§ 27d Absatz 1 Nummer 3					V02-000477
-nur_wir	nicht-in-ihren-listen	bund/sgb-2/16	bund/sgb-2/54a		§§ 48a und 54a					V02-000480
-nur_wir	nicht-in-ihren-listen	bund/sgb-2/40	bund/sgb-2/330	2	§ 330 Absatz 2, 3 Satz 1 und 4					V02-000481
-nur_wir	nicht-in-ihren-listen	bund/sgb-2/40	bund/sgb-2/331		§ 331					V02-000482
-nur_wir	nicht-in-ihren-listen	bund/sgb-2/40	bund/sgb-2/335	1	§ 335 Absatz 1, 2 und 5					V02-000483
-nur_wir	nicht-in-ihren-listen	bund/sgb-3/350	bund/sgb-3/28i		§ 28i					V02-000489
-nur_wir	nicht-in-ihren-listen	bund/sgb-4/18o	bund/sgb-4/136a	1	§ 136a Absatz 1 und 2					V02-000491
-nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28d		§§ 28d bis 28n und 28r					V02-000502
-nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28n		§§ 28d bis 28n und 28r					V02-000503
-nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28r		§§ 28d bis 28n und 28r					V02-000504
-nur_wir	nicht-in-ihren-listen	bund/stimm-bkg/art-2	bund/stimm-bkg/art-20		Artikel 20 oder Artikel 25					V02-000528
-nur_wir	nicht-in-ihren-listen	bund/stimm-bkg/art-2	bund/stimm-bkg/art-25		Artikel 20 oder Artikel 25					V02-000529
-nur_wir	nicht-in-ihren-listen	bund/stvg/30a	bund/leistbeschv/30c	1	§ 30c Absatz 1 Nummer 5					V02-000543
-nur_wir	nicht-in-ihren-listen	bund/stvg/30a	bund/leistbeschv/30c	1	§ 30c Absatz 1 Nummer 5					V02-000544
-nur_wir	nicht-in-ihren-listen	bund/stvg/33	bund/leistbeschv/47		§ 47 Nummer 1 und 1a					V02-000545
-nur_wir	nicht-in-ihren-listen	bund/stvg/34	bund/leistbeschv/47		§ 47 Nummer 1					V02-000546
-nur_wir	nicht-in-ihren-listen	bund/stvg/34	bund/leistbeschv/47		§ 47 Nummer 2					V02-000547
-nur_wir	nicht-in-ihren-listen	bund/stvg/35	bund/leistbeschv/47		§ 47 Nummer 3					V02-000548
-nur_wir	nicht-in-ihren-listen	bund/stvg/36	bund/leistbeschv/47		§ 47 Nummer 4					V02-000549
-nur_wir	nicht-in-ihren-listen	bund/stvg/36	bund/leistbeschv/47		§ 47 Nummer 5					V02-000550
-nur_wir	nicht-in-ihren-listen	bund/stvg/53	bund/leistbeschv/63		§ 63 Nummer 4					V02-000551
-nur_wir	nicht-in-ihren-listen	bund/stvg/63b	bund/leistbeschv/63a		§ 63a Rechtsverordnungen					V02-000552
-nur_wir	nicht-in-ihren-listen	bund/svg-2025/71	bund/bgb/1587b		§ 1587b des Bürgerlichen Gesetzbuchs					V02-000554
-nur_wir	nicht-in-ihren-listen	bund/transprldv/2	bund/transprldv/22a	3	§ 22a Absatz 3					V02-000566
-nur_wir	nicht-in-ihren-listen	bund/transprldv/3	bund/transprldv/22a	3	§ 22a Absatz 3					V02-000567
-nur_wir	nicht-in-ihren-listen	bund/tvmindestlohn-maler-12/3	bund/tvmindestlohn-maler-12/9		§ 9 Nr. 1					V02-000573
-nur_wir	nicht-in-ihren-listen	bund/tvmindestlohndachd-13/2	bund/tvmindestlohndachd-13/4		§ 4 Ziff. 3					V02-000574
-nur_wir	nicht-in-ihren-listen	bund/unfreiwprograbkgeltv/art-2	bund/unfreiwprograbkgeltv/art-24	2	Artikel 24 Abs. 2					V02-000580
-nur_wir	nicht-in-ihren-listen	bund/unsekrsitzabkg/art-2	bund/unsekrsitzabkg/art-6	2	Artikel 6 Abs. 2 in Verbindung mit Abschnitt 8					V02-000581
-nur_wir	nicht-in-ihren-listen	bund/unsekrsitzabkg/art-3	bund/unsekrsitzabkg/art-24	2	Artikel 24 Abs. 2					V02-000582
-nur_wir	nicht-in-ihren-listen	bund/vollstrabkcheav/art-1	bund/vollstrabkcheav/art-8		Artikel 8					V02-000602
-nur_wir	nicht-in-ihren-listen	bund/vollstrabkitaav/art-1	bund/vollstrabkitaav/art-9		Artikel 9					V02-000604
-nur_wir	nicht-in-ihren-listen	bund/vorsorg-rehasivbgverlv/1	bund/vorsorg-rehasivbgverlv/111	5	§ 111 Absatz 5 Satz 5					V02-000605
-nur_wir	nicht-in-ihren-listen	bund/weinalkoabsv/4	bund/weinalkoabsv/2a		§ 2a					V02-000614
-nur_wir	nicht-in-ihren-listen	bund/weing-1994/57	bund/weing-1994/62	1	§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1					V02-000628
-nur_wir	nicht-in-ihren-listen	bund/weing-1994/57	bund/weing-1994/62a		§ 38 Abs. 2 und 3 Satz 2, § 42 Abs. 3 und § 62a Satz 1 in Verbindung mit Satz 2 Nr. 3					V02-000627
-nur_wir	nicht-in-ihren-listen	bund/weing-1994/57	bund/weing-1994/67	1	§ 3 Abs. 3 und 4, § 4 Abs. 2, die §§ 5 bis 7, § 9 Abs. 5, § 10 Abs. 2 Satz 2, Abs. 3, 4 Satz 2 und 3, Abs. 7, 8 Satz 1, Abs. 11, 13 und 14, § 11 Abs. 2 und 5, § 14 Abs. 1, 2 und 4, § 15 Abs. 1 bis 3 und 5, § 17, § 20 Abs. 1 bis 5 und 7, § 22 Abs. 2 Nr. 2 bis 6 erster Halbsatz, § 23 Abs. 2 und 3, § 24 Abs. 2 und 3, § 27 Abs. 2 Nr. 2 bis 5, § 30 Abs. 1 bis 3 Satz 1 Nr. 8, Abs. 5 bis 7, § 31 Abs. 1 bis 4, § 32 Abs. 2 Nr. 2, § 33, § 34, § 51 Abs. 2, § 52 Abs. 2 bis 5, § 54, § 55, § 62 Abs. 1, § 67 Abs. 1					V02-000629
-nur_wir	nicht-in-ihren-listen	bund/weing-1994/57	bund/weing-1994/68	1	§ 68 Abs. 1 Nr. 2 und 3, Abs. 2 Nr. 1, 2					V02-000630
-nur_wir	nicht-in-ihren-listen	bund/weing-1994/57	bund/weing-1994/69	1	§ 69 Abs. 1, 2 Nr. 1, 2 und 7, Abs. 3					V02-000631
-nur_wir	nicht-in-ihren-listen	bund/weinv-1995/5	bund/weinv-1995/7c	1	§ 7c Absatz 1					V02-000634
-nur_wir	nicht-in-ihren-listen	bund/windseeg/81	bund/windseeg/17d	2	§ 17d Absatz 2 Satz 8					V02-000644
-nur_wir	nicht-in-ihren-listen	bund/windseev-2/22	bund/windseev-2/45	3	§ 45 Absatz 3					V02-000646
-nur_wir	nicht-in-ihren-listen	bund/wwsug/art-24-1	bund/wwsug/12	1	§ 12 Abs. 1					V02-000657
-nur_wir	nicht-in-ihren-listen	bund/wwsug/art-28	bund/wwsuvtr/art-8-5		Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik					V02-000658
-nur_wir	nicht-in-ihren-listen	bund/zirkregv/5	bund/zirkregv/11	1	§ 11 Absatz 1 Satz 1 Nummer 8 Buchstabe d					V02-000660
-nur_wir	nicht-in-ihren-listen	bund/zpo/1076	bund/zpo/127a		§§ 114 bis 127a					V02-000663
+nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/invorg/25	bund/partg/20b	3	§ 20b Abs. 3 des Parteiengesetzes					V02-000216
+nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/kredaag/3	bund/kredaag/20		§ 20 dieser Verordnung					V02-000237
+nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/kredaag/5	bund/kredaag/15	2	§ 15 Abs. 2 dieser Verordnung					V02-000238
+nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/sgb-5/275a	bund/sgb-5/275d		§§ 275a und 275d					V02-000360
+nur_wir	datierte-fassung-im-zitat (bei ihnen ausser Pruefbereich)	bund/strrehahomg/1	bund/stgb/175a		§§ 175 und 175a Nummer 3 und 4 des Strafgesetzbuches					V02-000403
+nur_wir	nicht-in-ihren-listen	bund/aregv/11	bund/aregv/17a		§ 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7					V02-000013
+nur_wir	nicht-in-ihren-listen	bund/aregv/11	bund/aregv/17b		§ 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7					V02-000014
+nur_wir	nicht-in-ihren-listen	bund/aufenthv/inhaltsuebersicht	bund/verpackdg/59b		§ 59b					V02-000024
+nur_wir	nicht-in-ihren-listen	bund/ausglleistg/3	bund/ausglleistg/8	1	§ 8 Abs. 1 dieser Verordnung					V02-000026
+nur_wir	nicht-in-ihren-listen	bund/bbg-2009/132	bund/bbg-2009/48b		§§ 42 und 48b					V02-000043
+nur_wir	nicht-in-ihren-listen	bund/bbg-2009/132	bund/bbg-2009/48d		§§ 42 und 48d					V02-000044
+nur_wir	nicht-in-ihren-listen	bund/beamtvg/55	bund/bgb/1587b		§ 1587b des Bürgerlichen Gesetzbuchs					V02-000048
+nur_wir	nicht-in-ihren-listen	bund/bimschg/inhaltsuebersicht	bund/verpackdg/31b		§ 31b					V02-000057
+nur_wir	nicht-in-ihren-listen	bund/bimschg/inhaltsuebersicht	bund/verpackdg/31c		§ 31c					V02-000058
+nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/23	bund/bnatschg-2009/41a		§ 41a					V02-000082
+nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/54	bund/bnatschg-2009/41a	1	§ 41a Absatz 1 Satz 1 und 2					V02-000083
+nur_wir	nicht-in-ihren-listen	bund/bnatschg-2009/54	bund/bnatschg-2009/41a	3	§ 41a Absatz 3 Satz 1					V02-000084
+nur_wir	nicht-in-ihren-listen	bund/bpersvwo/6	bund/bpersvwo/19a		§ 19 oder § 19a					V02-000088
+nur_wir	nicht-in-ihren-listen	bund/btgo-2025/16	bund/btgo2025anl-1/17		§ 17					V02-000093
+nur_wir	nicht-in-ihren-listen	bund/ccdsekrsitzabkg/art-2	bund/ccdsekrsitzabkg/art-6	2	Artikel 6 Abs. 2 und Artikel 3 Abs. 1 dieses Abkommens					V02-000095
+nur_wir	nicht-in-ihren-listen	bund/estfreigg/1	bund/estfreigg/9	2	§ 9 Abs. 2 dieses Gesetzes					V02-000148
+nur_wir	nicht-in-ihren-listen	bund/finausglg2004dv-1/1	bund/finausglg-2005/15a		§ 15a des Gesetzes					V02-000159
+nur_wir	nicht-in-ihren-listen	bund/gapkondv/inhaltsuebersicht	bund/gapausnv/14		§ 14					V02-000175
+nur_wir	nicht-in-ihren-listen	bund/gwg-2017/55	bund/gwg-2017/50c	2	§ 50c Absatz 2 Nummer 5					V02-000199
+nur_wir	nicht-in-ihren-listen	bund/hgb/340	bund/hgb/53c		§ 53c Nr. 1 dieses Gesetzes					V02-000203
+nur_wir	nicht-in-ihren-listen	bund/hrg/50	bund/hrg/44a		§§ 44a und 44b					V02-000205
+nur_wir	nicht-in-ihren-listen	bund/hrg/50	bund/hrg/44b		§§ 44a und 44b					V02-000206
+nur_wir	nicht-in-ihren-listen	bund/invhsg/7	bund/estg/46a		§ 44 Abs. 3 bis 5 und § 46a Satz 2 und 3 des Einkommensteuergesetzes					V02-000215
+nur_wir	nicht-in-ihren-listen	bund/jaktav/anlage	bund/bgb/1836e		§ 1836e BGB					V02-000219
+nur_wir	nicht-in-ihren-listen	bund/kwkg-2016/33a	bund/kwkg-2016/8d		§ 8d					V02-000245
+nur_wir	nicht-in-ihren-listen	bund/kwkg-2016/33b	bund/kwkg-2016/8d		§ 8d					V02-000246
+nur_wir	nicht-in-ihren-listen	bund/lag/347	bund/lag/338ff		§§ 338ff					V02-000247
+nur_wir	nicht-in-ihren-listen	bund/patanwo/52h	bund/patanwo/59l	4	§ 59l Absatz 4					V02-000293
+nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/19a	bund/eginso/art-102		Artikel 102 des Einführungsgesetzes zur Insolvenzordnung					V02-000318
+nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/19a	bund/eginso/art-102c		Artikel 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000319
+nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/3	bund/eginso/art-102		Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000321
+nur_wir	nicht-in-ihren-listen	bund/rpflg-1969/3	bund/eginso/art-102c		Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung					V02-000320
+nur_wir	nicht-in-ihren-listen	bund/sag/152j	bund/sag/152l		§ 152l					V02-000325
+nur_wir	nicht-in-ihren-listen	bund/schaumwzwstv-2010/50	bund/schaumwzwstg-2009/46	3	§ 46 Absatz 3 des Gesetzes					V02-000329
+nur_wir	nicht-in-ihren-listen	bund/sgb-14/144	bund/sgb-14/33a		§ 33a					V02-000348
+nur_wir	nicht-in-ihren-listen	bund/sgb-3/350	bund/sgb-3/28i		§ 28i					V02-000356
+nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28d		§§ 28d bis 28n und 28r					V02-000367
+nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28n		§§ 28d bis 28n und 28r					V02-000368
+nur_wir	nicht-in-ihren-listen	bund/sgb-6/174	bund/sgb-6/28r		§§ 28d bis 28n und 28r					V02-000369
+nur_wir	nicht-in-ihren-listen	bund/svg-2025/71	bund/bgb/1587b		§ 1587b des Bürgerlichen Gesetzbuchs					V02-000405
+nur_wir	nicht-in-ihren-listen	bund/svsaaranglg/19	bund/fang/art-6		Artikel 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes					V02-000408
+nur_wir	nicht-in-ihren-listen	bund/svsaaranglg/inhaltsuebersicht	bund/fang/art-6		Artikel 2 bis 6 des Fremdrenten- und Auslandsrenten-Neuregelungsgesetzes					V02-000410
+nur_wir	nicht-in-ihren-listen	bund/transprldv/2	bund/transprldv/22a	3	§ 22a Absatz 3					V02-000418
+nur_wir	nicht-in-ihren-listen	bund/transprldv/3	bund/transprldv/22a	3	§ 22a Absatz 3					V02-000419
+nur_wir	nicht-in-ihren-listen	bund/weinalkoabsv/4	bund/weinalkoabsv/2a		§ 2a					V02-000458
+nur_wir	nicht-in-ihren-listen	bund/weinv-1995/5	bund/weinv-1995/7c	1	§ 7c Absatz 1					V02-000473
+nur_wir	nicht-in-ihren-listen	bund/windseeg/81	bund/windseeg/17d	2	§ 17d Absatz 2 Satz 8					V02-000482
+nur_wir	nicht-in-ihren-listen	bund/zpo/1076	bund/zpo/127a		§§ 114 bis 127a					V02-000495

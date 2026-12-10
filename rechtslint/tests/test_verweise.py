@@ -118,6 +118,26 @@ FAELLE = [
     ('bund/bdsg-2018', 'nach Artikel 6 Absatz 1 der Datenschutz-Grundverordnung', ['eu/32016R0679/art-6']),
     # 40 Zitat-Ende mit Satzpunkt
     ('bund/bgb', 'Die Vorschriften des § 433 gelten entsprechend. Absatz 2 bleibt unberührt.', ['bund/bgb/433']),
+    # Gattungswort ist kein Kurzname: „Kostenordnung“ ist nicht die CSCGKostO
+    ('bund/kredinstndlg', 'Die Gebühren richten sich nach §§ 52, 53 der Kostenordnung.', [('?', 'unaufgeloest'), ('?', 'unaufgeloest')]),
+    # „dieses Gesetzes“ in einer Verordnung meint das zuvor genannte Gesetz (HypAblV § 6)
+    ('bund/hypablv', 'nach § 18 Abs. 1 des Vermögensgesetzes bei der Hinterlegungsstelle gemäß § 18a dieses Gesetzes',
+     [('bund/vermg/18', 'ok'), ('bund/vermg/18a', 'ok')]),
+    # in einem Gesetz bleibt „dieses Gesetzes“ intern, auch wenn es „…ordnung“ heißt
+    ('bund/stpo', 'eine Weisung nach § 153a Absatz 1 Satz 2 Nummer 8 dieses Gesetzes', [('bund/stpo/153a', 'ok')]),
+    # Absatzkette mit „auch in Verbindung mit“: der Name gilt für die ganze Kette
+    ('bund/afgbv', 'mit den Anforderungen des § 1e Absatz 2, auch in Verbindung mit Absatz 3 des Straßenverkehrsgesetzes',
+     [('bund/stvg/1e', 'ok')]),
+    # Bereich direkt vor dem Namen gehört ganz zu ihm
+    ('bund/ensig-1975', 'Die §§ 29 bis 31 des Stabilisierungsfondsgesetzes gelten entsprechend.',
+     [('bund/fmstfg/29', 'ok'), ('bund/fmstfg/31', 'fehlt')]),
+    # unbekannte Abkürzung nach der Kette: anderes Regelwerk
+    ('bund/garbbano', 'Auf Außenwände von offenen Kleingaragen findet § 6 Abs. 7 BauO keine Anwendung.', [('?', 'unaufgeloest')]),
+    # „das X-Gesetz mit Ausnahme des § 2“: die Kette gehört zum vorangestellten Gesetz
+    ('bund/absfondsforstauflg', 'ist das Holzabsatzfondsgesetz mit Ausnahme des § 2 Absatz 1 bis 3 weiter anzuwenden',
+     [('?', 'unaufgeloest')]),
+    # Neufassung ohne Absatzzählung: „§ 29 Abs. 1 BBiG“ einer Verordnung von 1996 meint das alte Gesetz (V05)
+    ('bund/physlabausbv', 'Abweichend von § 29 Abs. 1 des Berufsbildungsgesetzes', [('bund/bbig-2005/29', 'fehlt')]),
 ]
 
 HISTORISCH = [

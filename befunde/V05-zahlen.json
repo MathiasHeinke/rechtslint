@@ -1,12 +1,12 @@
 {
  "code": "V05",
- "vor_filter": 1177,
- "nach_filter": 358,
+ "vor_filter": 1198,
+ "nach_filter": 384,
  "gefiltert_nach_grund": {
-  "erledigtes-gesetz": 63,
-  "fassung": 83,
-  "eingangsformel": 463,
-  "uebergangsvorschrift": 160,
+  "erledigtes-gesetz": 47,
+  "fassung": 87,
+  "eingangsformel": 468,
+  "uebergangsvorschrift": 162,
   "berlin-klausel": 21,
   "abgeloeste-jahresfassung": 26,
   "aenderung": 3
@@ -14,12 +14,12 @@
  "kandidaten_in_uebergangsvorschriften": 0,
  "kandidaten_an_bereichsgrenzen": 2,
  "stufen": {
-  "kandidat": 323,
+  "kandidat": 350,
   "gelesen": 22,
-  "verworfen": 13
+  "verworfen": 12
  },
  "ebenen": {
-  "absatz": 192,
+  "absatz": 218,
   "norm": 166
  }
 }

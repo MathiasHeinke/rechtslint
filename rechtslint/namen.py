@@ -17,6 +17,13 @@ ALLGEMEIN = {'gesetz', 'verordnung', 'ordnung', 'bekanntmachung', 'anordnung', '
              'vertrag', 'grundgesetz_x', 'buch', 'richtlinie', 'beschluss', 'vereinbarung', 'protokoll',
              'uebereinkommen', 'übereinkomm', 'verfügung', 'bestimmung', 'erlaß'}
 
+# Gattungswörter: „Kostenordnung für Maßnahmen nach …“ heißt im Text nicht „die Kostenordnung“ (die meint die KostO),
+# „Rechtsverordnung (§ 30c)“ ist keine bestimmte Verordnung
+GATTUNG = re.compile(r'(?:Kosten|Gebühren|Rechts|Durchführungs|Ausführungs|Einführungs|Übergangs|Bereinigungs|Verfassungs|Rahmen|'
+                     r'Zustimmungs|Prüfungs|Vergütungs|Vergabe|Dach|Begleit|Kooperations|Landes|Bundes|Verwaltungs|Verfahrens|'
+                     r'Geschäfts|Wahl|Haus|Zulassungs|Berufszugangs|Berg|Betriebs|Geheimschutz|Änderungs|Ergänzungs|Vertrags)?'
+                     r'(?:[Gg]esetz|[Vv]erordnung|[Oo]rdnung|[Aa]nordnung)')
+
 ORDNUNG = ['Ersten', 'Zweiten', 'Dritten', 'Vierten', 'Fünften', 'Sechsten', 'Siebten', 'Achten', 'Neunten',
            'Zehnten', 'Elften', 'Zwölften', 'Dreizehnten', 'Vierzehnten']
 ORDNUNG_NOM = ['Erstes', 'Zweites', 'Drittes', 'Viertes', 'Fünftes', 'Sechstes', 'Siebtes', 'Achtes', 'Neuntes',
@@ -31,6 +38,7 @@ MONATE = {'januar': 1, 'jänner': 1, 'februar': 2, 'märz': 3, 'april': 4, 'mai'
 
 def stamm(w):
     w = w.lower().replace('ß', 'ss').replace('-', '')
+    w = re.sub(r'([a-z])\1\1', r'\1\1', w)   # „Schifffahrt“ (neu) und „Schiffahrt“ (alt) sind ein Wort
     for e in ENDUNGEN:
         if w.endswith(e) and len(w) - len(e) >= 3:
             return w[:-len(e)]
@@ -65,7 +73,7 @@ def namensformen(titel):
     # „Grundgesetz für die Bundesrepublik Deutschland“ heißt im Text „Grundgesetz“
     erstes = ohne.split()[0] if ohne.split() else ''
     if len(ohne.split()) > 1 and re.fullmatch(r'[A-ZÄÖÜ][\w\-äöüß]*(?:gesetz|gesetzbuch|ordnung)', erstes) \
-            and ohne.split()[1] in ('für', 'über', 'zur', 'zum', 'des', 'der', 'vom'):
+            and not GATTUNG.fullmatch(erstes) and ohne.split()[1] in ('für', 'über', 'zur', 'zum', 'des', 'der', 'vom'):
         namen.add(erstes)
     return namen, abk
 
@@ -240,6 +248,11 @@ class Index:
 
     def name_am_anfang(self, text):
         """Längster Gesetzesname am Anfang von text. -> (gid, Länge in Zeichen) oder None."""
+        r = self.name_mit_schluessel(text)
+        return r[:2] if r else None
+
+    def name_mit_schluessel(self, text):
+        """Wie name_am_anfang, dazu die Stammfolge des Namens. -> (gid, Länge, Stämme) oder None."""
         m = NAMENSGRENZE.search(text)
         if m:
             text = text[:m.start()]
@@ -248,13 +261,15 @@ class Index:
         for n in range(len(stems), 0, -1):
             gid = self.namen.get(stems[:n])
             if gid:
-                return gid, toks[n - 1][1]
+                return gid, toks[n - 1][1], stems[:n]
         return None
 
     def name_im_text(self, text, ausser=None):
         for mm in WORT.finditer(text):
-            r = self.name_am_anfang(text[mm.start():])
-            if r and r[0] != ausser:
+            r = self.name_mit_schluessel(text[mm.start():])
+            # ein Name, den auch das Gesetz selbst trägt („Verordnung über die Prüfung zum … Industriemeister“
+            # heißen viele Verordnungen), ist kein anderes Gesetz
+            if r and r[0] != ausser and ausser not in self.mehrdeutig.get(r[2], ()):
                 return r[0]
         return None
 

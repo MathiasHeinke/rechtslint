@@ -154,6 +154,8 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
                  'zitat': zitat(A['text'], v['von'], v['bis']), 'ziel': v['ziel'], 'ziel_absatz': v['ziel_absatz'],
                  'stufe': 'kandidat', 'beleg': bel, 'notiz': '', 'vorschlag': '',
                  'roh': v['roh'], 'art': v['art'], 'anzahl': 1}
+            if v.get('fehlende_absaetze'):
+                b['fehlende_absaetze'] = v['fehlende_absaetze']   # „§ 57 Absatz 2, 3 oder 5“: alle, nicht nur der erste
             if v.get('nur_absatz'):
                 b['ebene'] = 'absatz-intern'
             elif v['ziel_absatz'] and v.get('fehlt_ebene', 'absatz') == 'absatz':
@@ -162,7 +164,9 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
                 b['ebene'] = 'norm'
             if code == 'V05':
                 b['notiz'] = ('Vollzitat vom ' + v['v05'] + ', das Ziel ist jünger') if v['v05'] != 'aelter' else \
-                    'zitierendes Gesetz ist älter als die Neufassung gleichen Namens; Ziel dort ' + v['ergebnis']
+                    'zitierendes Gesetz ist älter als die Neufassung gleichen Namens; Ziel dort ' + (
+                        'ohne Absatzzählung, der zitierte Absatz 1 stammt aus der alten Fassung' if v.get('absatz1_ohne_zaehlung')
+                        else v['ergebnis'])
             if ueb:
                 b['uebergang'] = True
             if v.get('bereichsgrenze'):

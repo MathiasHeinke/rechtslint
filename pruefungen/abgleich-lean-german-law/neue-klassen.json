@@ -1,18 +1,18 @@
 {
  "V06": {
   "seiten": {
-   "gemeinsam": 282,
-   "nur_wir": 198,
-   "nur_sie": 147
+   "gemeinsam": 283,
+   "nur_wir": 195,
+   "nur_sie": 146
   },
   "gruende_nur_sie": {
    "unser-parser-sieht-verweis-nicht": 103,
-   "unser-parser: ok": 37,
+   "unser-parser: ok": 36,
    "verweis-ausserhalb-der-eingangsformel": 5,
    "unser-parser: unpruefbar": 2
   },
   "gruende_nur_wir": {
-   "nicht-in-ihren-listen": 198
+   "nicht-in-ihren-listen": 195
   }
  },
  "T04": {

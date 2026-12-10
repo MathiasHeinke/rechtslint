@@ -192,7 +192,8 @@ def ist_zweitfund(b, ihre):
     if b['code'] == 'V02':
         if b.get('ebene') == 'norm':
             return 'unit-missing' in paar
-        return 'path-missing' in ihre.get(('tripel', basis(b['ort']), basis(b['ziel']), b['ziel_absatz']), set())
+        return any('path-missing' in ihre.get(('tripel', basis(b['ort']), basis(b['ziel']), za), set())
+                   for za in b.get('fehlende_absaetze') or [b['ziel_absatz']])
     return False
 
 
@@ -253,9 +254,9 @@ def grund_nur_sie(z, liste, B, befunde_idx, lueckig):
     # 1. Befund bei uns, aber gefiltert oder andere Klasse?
     for q in quellen:
         for b in befunde_idx.get((basis(q), z['ziel']), []):
-            if liste == 'path-missing' and b['ziel_absatz'] != za:
+            if liste == 'path-missing' and za not in (b.get('fehlende_absaetze') or [b['ziel_absatz']]):
                 if passt_klasse(b, liste) and not b['_gefiltert']:
-                    return 'gleicher-verweis-anderer-absatz (wir melden je Verweis den ersten fehlenden)'
+                    return 'gleicher-verweis-anderer-absatz'
                 continue
             if b['_gefiltert']:
                 return 'unser-filter: ' + b.get('filter', '?')
@@ -340,7 +341,7 @@ def abgleich(gesetze=None):
                     for b in befunde_idx.get((basis(q), z['ziel']), []):
                         if b['_gefiltert'] or not passt_klasse(b, liste):
                             continue
-                        if liste == 'path-missing' and b['ziel_absatz'] != (z['ziel_absatz'] or None):
+                        if liste == 'path-missing' and (z['ziel_absatz'] or None) not in (b.get('fehlende_absaetze') or [b['ziel_absatz']]):
                             continue
                         treffer = b
             zeile = {'seite': '', 'grund': '', 'quelle': z['quelle'], 'ziel': z['ziel'], 'ziel_absatz': z['ziel_absatz'],

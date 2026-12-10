@@ -30,7 +30,7 @@ QUAL = re.compile(r'\s*,?\s*(?:(?P<qz>' + Q_ZAHL + r')\s*(?P<vz>' + ZAHLWERT + L
                   r'(?:\s*(?:,|und|oder|bis|bzw\.)\s*[a-z]{1,3}\)?(?![\wäöüß]))*'
                   r'|f{1,2}\.(?=\s|,|$)'
                   r'|(?:erste[rns]?|zweite[rns]?|dritte[rns]?|vierte[rns]?|letzte[rns]?)\s+(?:Halbsatz|Teilsatz|Alternative|Variante|Spiegelstrich))')
-SEP_QUAL = re.compile(r'\s*(?:in Verbindung mit|i\.\s?V\.\s?m\.)\s*')
+SEP_QUAL = re.compile(r'\s*,?\s*(?:auch\s+|jeweils\s+)?(?:in Verbindung mit|i\.\s?V\.\s?m\.)\s*')
 SEP = re.compile(r'\s*(?:,|und/oder|oder/und|und|oder|sowie|bis|bzw\.|beziehungsweise|u\.)\s*(?:(?:und|oder|sowie)\s+)?(?:(?:der|den|die|des|dem|im|in)\s+)?')
 ART_PAR = re.compile(r'\s*§§?\s*(\d+[a-z]{0,2})(?![\wäöüß])')
 ABS_ZAHL = re.compile(r'\d+[a-z]?')
@@ -52,6 +52,20 @@ GESETZ_DES_STAMM = re.compile(r'\s*(?:[,;.)]|und\b|oder\b|sowie\b|gilt\b|gelten\
                               r'genannt|bezeichnet|vorgesehen|in der jeweils|bestimmt|festgesetzt|erlassen|zu\b|nicht\b|auch\b)')
 NAME_UNBEKANNT = re.compile(r'\s*(?:des|der)\s+((?:[A-ZÄÖÜ][\w\-äöüß]*\s+){0,3}[\w\-äöüßÄÖÜ]*(?:[Gg]esetz(?:es|s)?|[Gg]esetzbuch(?:es|s)?|[Oo]rdnung|[Vv]erordnung)'
                             r'|Gesetz(?:es)?\s+(?:über|zur|zum|zu|betreffend|für|vom|gegen|zwischen)\b[^,;()§]{0,140}?(?=\s+(?:vom\s+\d|in der\b)|[,;()§]|$))(?![\wäöüß])')
+# „Folgende Vorschriften des Vierten Buches“, „Die Vorschrift des Gebrauchsmustergesetzes über …“: ein Gesetz als
+# Quelle der folgenden Paragrafen, nicht „im Sinne des § 50 des Weingesetzes“
+VORSCHRIFTEN_DES = re.compile(r'(?:Vorschrift(?:en)?|Bestimmung(?:en)?|Regelung(?:en)?)(?:\s+(?:des|der|im|in))?\s*$')
+# „Leistungen nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung: 1. … nach § 26c“
+ALTE_FASSUNG_GENANNT = re.compile(r'(?:[Gg]esetz(?:es|s)?|[Gg]esetzbuch(?:es|s)?|[Oo]rdnung|[Vv]erordnung)\s+in der (?:am|bis zum|vor dem)\s+\d[^:;\n]{0,40}?geltenden Fassung')
+ABK_UNBEKANNT = re.compile(r'\s+([A-ZÄÖÜ][a-zäöüß]*[A-ZÄÖÜ][\wäöüß]*)(?=[\s,.;:)]|$)')
+AUSNAHME_VON = re.compile(r'\b(?:das|die|der)\s+((?:[A-ZÄÖÜ][\w\-äöüß]*\s+){0,3}[A-ZÄÖÜ]?[\w\-äöüß]*(?:[Gg]esetz|[Gg]esetzbuch|[Oo]rdnung|[Vv]erordnung))'
+                          r'\s*,?\s+mit Ausnahme\s+(?:des|der|von)\s+(?:(?:den|dem|der|des)\s+)?$')
+MONAT = r'(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)'
+# „des bis zum 31. Dezember 1992 geltenden Kriegsgefangenenentschädigungsgesetzes“, „des entsprechend anzuwendenden
+# Abkommens“: Beifügung zwischen Artikel und Name
+BEIFUEGUNG = re.compile(r'\s*(?:des|der|dem)\s+(?!vorliegenden)((?:(?:[a-zäöü][\wäöüß]*|\d{1,4}\.?|' + MONAT + r')\s+){0,7}?'
+                        r'[a-zäöü][\wäöüß]*(?:en|er|es))\s+(?=[A-ZÄÖÜ])')
+HISTORISCH_BEIF = re.compile(r'\b(?:bis zum|bis|vor dem|am|vom)\s+\d|\bfrüheren\b|\bbisherigen\b|\balten\b|\d{4}\s+geltenden')
 UNBESTIMMT = re.compile(r'\s*(?:des|der|dem)\s+(?!vorliegenden)[a-zäöü]\w*(?:en|er|es)\s+[A-ZÄÖÜ]')
 ORDINAL = (r'(?:Erst|Zweit|Dritt|Viert|Fünft|Sechst|Sieb(?:en)?t|Acht|Neunt|Zehnt|Elft|Zwölft|\w+zehnt|\w+zigst|\w+ßigst|Hundert\w*)(?:e[nrs]?)')
 ALLGEMEINER_NAME = re.compile(r'(?:' + ORDINAL + r'\s+)?(?:[A-ZÄÖÜ]\w*(?:en|er|es)\s+)?'
@@ -92,6 +106,8 @@ AENDERUNG = re.compile(
 AENDERUNGSGESETZ = re.compile(r'\b(?:Gesetz|Verordnung)\s+zur\s+Änderung|Änderungs(?:gesetz|verordnung)|\bNeuregelungsgesetz|'
                               r'Gesetz zur (?:Neuordnung|Neuregelung|Reform|Modernisierung|Umsetzung|Stärkung|Bereinigung|Anpassung)')
 KEIN_INTERN = re.compile(r'^(?:inhaltsuebersicht|inhaltsverzeichnis|anlage|anhang|muster|tabelle|verzeichnis|schlussformel|schlussformel)')
+# Satzende ohne Zeilenwechsel: eine Aufzählung „1. … 2. …“ gehört zum Satz ihres Einleitungssatzes
+SATZ = re.compile(r'(?<!\bAbs)(?<!\bArt)(?<!\bNr)(?<!\bNrn)(?<!\bvgl)(?<!\bbzw)(?<!\bZiff)(?<!\bBuchst)(?<!\blit)(?<!\bAlt)(?<!\bHalbs)(?<!\b[A-Za-z])(?<!\d)\.\s+(?=[A-ZÄÖÜ„])')
 SATZENDE = re.compile(r'(?<!\bAbs)(?<!\bArt)(?<!\bNr)(?<!\bNrn)(?<!\bvgl)(?<!\bbzw)(?<!\bZiff)(?<!\bBuchst)(?<!\blit)(?<!\bAlt)(?<!\bHalbs)(?<!\b[A-Za-z])\.\s+(?=[A-ZÄÖÜ„])|\n')
 
 
@@ -154,6 +170,13 @@ def lies_kette(text, start):
                     ende = a + (vor.start() if vor else z.start())
                     vz = text[a:ende]
                     break
+        # „Artikel 134 Abs. 4 und 135 Abs. 5“: eine Zahl, der selbst ein Absatz folgt, ist das nächste Glied
+        for z in list(re.finditer(r'\d+[a-z]?', vz))[1:]:
+            if re.match(r'\s*(?:Abs\.|Absatz|Absätze)', text[a + z.end():]):
+                vor = re.search(r'\s*(?:,|und|oder|sowie)\s*$', vz[:z.start()])
+                ende = a + (vor.start() if vor else z.start())
+                vz = text[a:ende]
+                break
         return ('abs', ABS_ZAHL.findall(vz), grenzen(vz)), ende
     range_end = False
     artikel = None   # „Artikel 248 §§ 8 und 15“: Paragrafen innerhalb eines Artikels
@@ -187,7 +210,7 @@ def lies_kette(text, start):
                     break
             pos = q.end()
         while True:
-            s = SEP.match(text, pos) or SEP_QUAL.match(text, pos)
+            s = SEP_QUAL.match(text, pos) or SEP.match(text, pos)
             if not s or s.end() == pos or '\n' in s.group(0):
                 break
             q = QUAL.match(text, s.end())
@@ -240,15 +263,33 @@ class Leser:
         self.stamm = index.stammgesetz.get(self.gid)
         t = (G['langtitel'] or '') + ' ' + (G['titel'] or '')
         # Änderungs- und Mantelgesetze: ein Verweis ohne Gesetzesnamen meint das geänderte Gesetz
+        kopf = ' '.join((G['langtitel'] or G['titel'] or '').split()[:3])
+        self.ist_vo = bool(re.search(r'verordnung|anordnung|bekanntmachung|erlass|erlaß', kopf, re.I)) and \
+            not re.match(r'\S*[Gg]esetz\b', G['langtitel'] or G['titel'] or '')
         self.aendert = bool(AENDERUNGSGESETZ.search(t)) or G['gii'].endswith('ndg') or bool(re.search(r'ndg_\d+$|ndg\d*$', G['gii']))
 
     # ---- Ziel nach der Kette bestimmen
     def ziel_nach(self, text, ende, anker_pos):
         """-> dict(art, gid|None, eu|None, laenge, name|None, datum|None)"""
+        # „§ 3 Absatz 1, auch in Verbindung mit Absatz 2 und 6, des Binnenschifffahrtsaufgabengesetzes“
+        k = re.match(r',(?=\s*des\s)', text[ende:ende + 10])
+        if k:
+            z = self.ziel_nach(text, ende + k.end(), anker_pos)
+            if z['n'] and not z.get('ohne_name') and not z.get('vorangestellt'):
+                return dict(z, n=z['n'] + k.end())
         rest = text[ende:ende + 600]
         m = INTERN_WORT.match(rest)
         if m:
+            if m.group(1) in ('Gesetzes', 'Gesetzbuchs', 'Gesetzbuches') and self.ist_vo:
+                # „§ 18a dieses Gesetzes“ in einer Verordnung meint das zuvor genannte Gesetz (HypAblV § 6)
+                vor = self.letztes_gesetz(text[:anker_pos])
+                if vor:
+                    return {'art': 'extern', 'gid': vor, 'n': m.end()}
+                return {'art': 'unaufgeloest', 'gid': None, 'n': m.end()}
             return {'art': 'intern', 'gid': self.gid, 'n': m.end(), 'container': m.group(1) == 'Artikels'}
+        if re.search(r'\b(?:Anlagen?|Anhang|Anhangs|Anlage)\s+[IVXLC\d]+[a-z]?\s*(?:zu[mr]?\s+)?$', text[max(0, anker_pos - 40):anker_pos]):
+            # „Anlage I Artikel 8 § 5 des Vertrages“: eine Stelle in der Anlage, nicht der Artikel des Vertrages selbst
+            return {'art': 'unaufgeloest', 'gid': None, 'n': 0, 'fremd': True}
         m = SGB_BUCH.match(rest)
         if m:
             nr = ORDNUNG.index(m.group(1)) + 1
@@ -266,6 +307,13 @@ class Leser:
             k = '32016R0679' if 'DS' in w or 'Datenschutz' in w else 'aeuv' if 'Arbeitsweise' in w or w == 'AEUV' else 'euv' if ('Europäische Union' in w or w == 'EUV') else \
                 'grch' if ('Charta' in w or w == 'GRCh') else 'egv'
             return {'art': 'eu', 'eu': f'eu/{k}', 'n': m.end()}
+        bf = BEIFUEGUNG.match(rest)
+        if bf:
+            r = self.ix.name_am_anfang(rest[bf.end():]) or self.ix.abk_am_anfang(rest[bf.end():])
+            if r and not HISTORISCH_BEIF.search(bf.group(1)):
+                return {'art': 'intern' if r[0] == self.gid else 'extern', 'gid': r[0], 'n': bf.end() + r[1]}
+            # früher geltende Fassung oder unbekanntes Regelwerk: nicht gegen den heutigen Bestand prüfbar
+            return {'art': 'unaufgeloest', 'gid': None, 'n': 0, 'fremd': True}
         if UNBESTIMMT.match(rest):
             return {'art': 'unaufgeloest', 'gid': None, 'n': 0}
         if POSSESSIV.search(text[max(0, anker_pos - 30):anker_pos]):
@@ -307,8 +355,24 @@ class Leser:
             return {'art': 'unaufgeloest', 'gid': None, 'n': m.end(), 'name': ' '.join(m.group(1).split()), 'nicht_im_bestand': True}
         if FREMD.match(rest):
             return {'art': 'unaufgeloest', 'gid': None, 'n': 0}
+        m = ABK_UNBEKANNT.match(rest)
+        if m and not re.fullmatch(r'[IVXLC]+', m.group(1)):
+            # „§ 6 Abs. 7 BauO“: eine Abkürzung, die wir nicht kennen, ist ein anderes Regelwerk
+            return {'art': 'unaufgeloest', 'gid': None, 'n': m.end(), 'fremd': True}
         # vorangestellter Name: „Bürgerliches Gesetzbuch (§§ 1 bis 5)“ oder „BGB § 823“
         vor = text[max(0, anker_pos - 300):anker_pos]
+        # „ist das Holzabsatzfondsgesetz mit Ausnahme des § 2 … anzuwenden“: die Kette gehört zum genannten Gesetz
+        m = AUSNAHME_VON.search(vor)
+        if m:
+            r = self.ix.name_am_anfang(m.group(1))
+            if r and r[1] >= len(m.group(1)) - 1:
+                return {'art': 'intern' if r[0] == self.gid else 'extern', 'gid': r[0], 'n': 0, 'vorangestellt': True}
+            return {'art': 'unaufgeloest', 'gid': None, 'n': 0, 'nicht_im_bestand': True, 'name': m.group(1)}
+        # „(vgl. Gesetz § 11 Abs. 2)“ in einer Verordnung: das Stammgesetz
+        if self.ist_vo and re.search(r'(?:\(|vgl\.)\s*(?:das\s+)?Gesetz(?:es)?\s*$', vor):
+            if self.stamm:
+                return {'art': 'extern', 'gid': self.stamm, 'n': 0, 'vorangestellt': True, 'stamm': True}
+            return {'art': 'unaufgeloest', 'gid': None, 'n': 0, 'fremd': True}
         if re.search(r'\(\s*(?:vgl\.\s*|siehe\s*)?$', vor):
             v = re.sub(r'\(\s*(?:vgl\.\s*|siehe\s*)?$', '', vor).rstrip()
             words = list(re.finditer(r'[\w\-äöüßÄÖÜ]+', v))
@@ -359,7 +423,7 @@ class Leser:
                     return 'weggefallen', a
             elif abs_nr:   # auch eine Norm, die nur noch „(1)“ hat (LAnpG § 24): „Abs. 2“ fehlt
                 return 'fehlt', a
-            elif not abs_nr and a != '1' and re.fullmatch(r'\d+', a):
+            elif not abs_nr and a != '1' and re.fullmatch(r'\d+[a-z]?', a):
                 # Norm ohne Absatzzählung: „Absatz 1“ ist ihr Text, „Absatz 2“ gibt es nicht (SGB IV § 18)
                 return 'fehlt', a
         return 'ok', None
@@ -428,7 +492,13 @@ class Leser:
                         v['v05'] = v05
                     else:
                         erg, abs_ = self.pruefe(gid, slug, absaetze)
-                        if erg == 'fehlt' and gid != self.gid and len(glieder) > 1 and \
+                        neue_klammer = any(text[g2['von']:g2['von'] + 3].startswith(('§', 'Art')) for g2 in glieder[i_g + 1:])
+                        # „§§ 29 bis 31 des X“: ein Bereich direkt vor dem Namen gehört ganz zu ihm
+                        bereich_am_namen = not neue_klammer and (
+                            g.get('bis_glied') or (i_g + 1 < len(glieder) and glieder[i_g + 1].get('bis_glied')))
+                        if (erg == 'fehlt' or (erg == 'weggefallen' and not text[g['von']:g['von'] + 3].startswith(('§', 'Art'))
+                                                and neue_klammer)) \
+                                and gid != self.gid and len(glieder) > 1 and not bereich_am_namen and \
                                 self.pruefe(self.gid, slug, absaetze)[0] in ('ok', 'weggefallen'):
                             # „§ 68a, die §§ 247 und 247a sowie die §§ 171b und 172 des GVG“: der Name gilt
                             # vielleicht nur für den letzten Teil; im eigenen Gesetz gibt es die Vorschrift
@@ -437,6 +507,9 @@ class Leser:
                         v['ergebnis'] = erg
                         if abs_:
                             v['ziel_absatz'] = abs_
+                            alle = [x for x in absaetze if self.pruefe(gid, slug, [x])[0] in ('fehlt', 'weggefallen')]
+                            if len(alle) > 1:
+                                v['fehlende_absaetze'] = alle
                         if erg in ('fehlt', 'weggefallen'):
                             v['fehlt_ebene'] = 'absatz' if abs_ else 'norm'   # was fehlt: die Norm oder nur ihr Absatz
                         # Grenze eines Bereichs („§§ 4 bis 7k“, „Absatz 2 bis 5“): der Bereich deckt, was noch da ist
@@ -444,14 +517,23 @@ class Leser:
                                 (abs_ and any(abs_ in q[2] for q in g['quals'] if q[0] == 'abs')) or
                                 (not abs_ and (g.get('bis_glied') or (i_g + 1 < len(glieder) and glieder[i_g + 1].get('bis_glied'))))):
                             v['bereichsgrenze'] = True
-                    if (v['ergebnis'] in ('fehlt', 'weggefallen') and gid != self.gid
-                            and gid in self.ix.neufassung_gleichen_namens
-                            and (self.G['ausfertigung'] or '9') < (self.ix.gesetze[gid]['ausfertigung'] or '0')):
+                    aelter = (gid != self.gid and gid in self.ix.neufassung_gleichen_namens
+                              and (self.G['ausfertigung'] or '9') < (self.ix.gesetze[gid]['ausfertigung'] or '0'))
+                    if aelter and v['ergebnis'] == 'ok' and '1' in absaetze:
+                        # „§ 29 Abs. 1 des Berufsbildungsgesetzes“ in einer Verordnung von 2002: die Neufassung von 2005
+                        # zählt in § 29 keine Absätze; der zitierte Absatz 1 stammt aus dem alten Gesetz
+                        e = self.ix.bestand[gid].normen.get(slug)
+                        if e and not e[1]:
+                            v['ergebnis'], v['ziel_absatz'], v['fehlt_ebene'] = 'fehlt', '1', 'absatz'
+                            v['absatz1_ohne_zaehlung'] = True
+                    if aelter and v['ergebnis'] in ('fehlt', 'weggefallen'):
                         v['v05'] = 'aelter'
                     if z.get('stamm'):
                         v['stammgesetz'] = True
                     if z.get('ohne_name'):
                         v['ohne_name'] = True
+                if z.get('fremd'):
+                    v['fremd'] = True
                 elif z.get('nicht_im_bestand'):
                     v['ergebnis'] = 'gesetz-nicht-im-bestand'
                     v['name'] = z['name']
@@ -473,6 +555,9 @@ class Leser:
         auf ein im selben Satz genanntes Gesetz, ist er nicht beweisbar intern."""
         ext = [v for v in vs if v['art'] == 'extern' and v.get('ziel')]
         weitere = None   # Gesetze, die irgendwo im Absatz genannt sind, und das Stammgesetz
+        # ein benanntes Regelwerk, das wir nicht prüfen: EU-Recht, ein Gesetz außerhalb des Bestands, eine alte Fassung
+        zitiert = {e['ziel'].rsplit('/', 1)[0] for e in ext}
+        fremde = [v for v in vs if v['art'] == 'eu' or v['ergebnis'] == 'gesetz-nicht-im-bestand' or v.get('fremd')]
         for v in vs:
             if not v.get('ohne_name') or v['ergebnis'] not in ('fehlt', 'weggefallen'):
                 continue
@@ -488,27 +573,76 @@ class Leser:
                     v['mehrdeutig'] = gid
                     break
             else:
-                if v['ergebnis'] != 'fehlt':
-                    continue   # weggefallen heißt: die Vorschrift gab es hier, der Verweis ist intern
-                # „die Vorschriften … der Strafprozessordnung mit Ausnahme der §§ 139, 140“: der Name steht
-                # vor der Kette oder weit weg; passt der Paragraf dort und nicht hier, ist er nicht beweisbar intern
+                # „die Vorschriften … der Strafprozessordnung mit Ausnahme der §§ 139, 140“, „Folgende Vorschriften
+                # des Vierten Buches gelten entsprechend: die §§ 37, …“: der Name steht vor der Kette oder weit weg;
+                # passt die Vorschrift dort, ist der Verweis nicht beweisbar intern
                 if weitere is None:
                     weitere = self.genannte_gesetze(text)
-                for gid in weitere:
+                if v['ergebnis'] == 'fehlt':
+                    kandidaten = [g for g, _ in weitere]
+                else:
+                    # weggefallen heißt: die Vorschrift gab es hier. Nur ein Gesetz, das im selben Satz davor
+                    # genannt ist („Folgende Vorschriften des Vierten Buches gelten entsprechend: die §§ 37, …“),
+                    # macht den Verweis mehrdeutig
+                    kandidaten = [g for g, o in weitere if o is not None and o < v['von'] and not SATZ.search(text, o, v['von'])
+                                  and VORSCHRIFTEN_DES.search(text[max(0, o - 40):o])]
+                for gid in dict.fromkeys(kandidaten):
                     if self.pruefe(gid, slug, abs_)[0] == 'ok':
                         v['ergebnis'] = 'unpruefbar'
                         v['mehrdeutig'] = gid
                         break
+                else:
+                    if v['ergebnis'] != 'fehlt':
+                        continue   # weggefallen heißt: die Vorschrift gab es hier, der Verweis ist intern
+                    satz = text[max([0] + [m.end() for m in SATZ.finditer(text, 0, v['von'])]):v['von']]
+                    # das fremde Regelwerk im selben Satz und im selben Listenpunkt (nicht „d) nach § 2a, e) nach § 2b“
+                    # neben einer EU-Verordnung drei Punkte weiter)
+                    if any(not SATZ.search(text, *sorted((f['von'], v['von']))) and '\n' not in text[min(f['von'], v['von']):max(f['von'], v['von'])]
+                           for f in fremde) or ALTE_FASSUNG_GENANNT.search(satz):
+                        # derselbe Absatz nennt ein Regelwerk, das wir nicht prüfen können (BVG in alter Fassung,
+                        # ein Abkommen, eine EU-Verordnung): eine hier fehlende Nummer gehört vermutlich dorthin
+                        v['ergebnis'] = 'unpruefbar'
+                        v['mehrdeutig'] = 'fremdes-regelwerk'
+                    elif self.jenseits(slug):
+                        # „§ 563b“ im BKleingG mit 22 Paragrafen: hinter der eigenen Zählung, gemeint ist ein anderes Gesetz
+                        v['ergebnis'] = 'unpruefbar'
+                        v['mehrdeutig'] = 'jenseits-der-zaehlung'
+
+    def jenseits(self, slug):
+        """Nummer liegt hinter der höchsten Nummer des eigenen Gesetzes (gleiche Art: Paragraf oder Artikel)."""
+        art = slug.startswith('art-')
+        m = re.match(r'(\d+)', slug[4:] if art else slug)
+        if not m:
+            return False
+        B = self.ix.bestand[self.gid]
+        nums = [int(x.group(1)) for k in B.normen for x in [re.fullmatch(r'art-(\d+)[a-z]*' if art else r'(\d+)[a-z]*', k)] if x]
+        nums += [int(re.match(r'\d+', (b[4:] if art else b)).group()) for _, b in B.bereiche + B.ohne_text
+                 if b.startswith('art-') == art and re.match(r'\d+', b[4:] if art else b)]
+        return bool(nums) and int(m.group(1)) > max(nums)
 
     def genannte_gesetze(self, text):
+        """Stammgesetz und jede Nennung eines Gesetzes im Text: Paare (gid, Stelle; beim Stammgesetz None)."""
         out = []
         st = self.ix.stammgesetz.get(self.gid)
         if st:
-            out.append(st)
+            out.append((st, None))
+        for mm in SGB_BUCH.finditer(text):   # „Vorschriften des Vierten Buches“
+            gid = self.ix.sgb.get(ORDNUNG.index(mm.group(1)) + 1)
+            if gid and gid != self.gid:
+                out.append((gid, mm.start()))
         for mm in WORT_ANFANG.finditer(text):
             r = self.ix.name_am_anfang(text[mm.start():mm.start() + 200]) or self.ix.abk_am_anfang(text[mm.start():mm.start() + 30])
-            if r and r[0] != self.gid and r[0] not in out:
-                out.append(r[0])
+            if r and r[0] != self.gid:
+                out.append((r[0], mm.start()))
+        return out
+
+    def letztes_gesetz(self, text):
+        """Das zuletzt genannte Gesetz (nicht Verordnung) in text, sonst None."""
+        out = None
+        for mm in WORT_ANFANG.finditer(text):
+            r = self.ix.name_am_anfang(text[mm.start():mm.start() + 200])
+            if r and r[0] != self.gid and re.search(r'[Gg]esetz', text[mm.start():mm.start() + r[1]]):
+                out = r[0]
         return out
 
     def _satz_aendert(self, text, pos):
@@ -519,7 +653,7 @@ class Leser:
 
     # ---- „Absatz 3“ ohne Paragraf: zeigt in die eigene Norm
     ABS_BLANK = re.compile(r'(?<![\w.§])(?:Absatz|Absätze|Absätzen|Absatzes|Abs\.)\s*(\d+[a-z]?)(?![\w.])(?!\s*(?:Prozent|%|vom Hundert|Euro))'
-                           r'((?:\s*(?:,|und|oder|bis|sowie)\s*\d+[a-z]?(?![\w.]))*)')
+                           r'((?:\s*(?:,|und|oder|bis|sowie)\s*(?:(?:Absatz|Abs\.)\s*)?\d+[a-z]?(?![\w.]))*)')
     ABS_FREMD = re.compile(r'\s*(?:(?:Satz|Sätze|S\.|Nr\.|Nummer|Buchstabe)\s*\d*[a-z]?\s*)*(?:des|der|dieses|dieser|von|im|in|zu|zum|zur|nach|einer?|eines|gemäß)\b(?!\s+(?:Fall|Fällen|Satz|Sätze|Nummer|Nummern|Halbsatz|Buchstabe|Vorschrift|Regelung|Absatz))')
 
     def absatz_bezuege(self, N, A, text, belegt):
@@ -533,7 +667,9 @@ class Leser:
             if self.ABS_FREMD.match(text, m.end()):
                 continue
             vor = text[max(0, m.start() - 40):m.start()]
-            if re.search(r'(?:§§?|Art\.|Artikel|Anlage|Anhang)\s*\d+[a-z]?\s*,?\s*$', vor):
+            if re.search(r'(?:§§?|Art\.|Artikel|Anlage|Anhang)\s*\d+[a-z]?\s*,?\s*$', vor) or \
+                    re.search(r'(?<![\wäöü])[A-ZÄÖÜ][\wäöüß]*\.?\s+(?:\d+[a-z]?|[IVXLC]+|[A-Z])\s*,?\s*$', vor):
+                # die Absatzangabe gehört zu „Regel 5“, „Abschnitt B“, „Teil VI“, nicht zur eigenen Norm
                 continue
             # „§ 11 Absatz 1, auch in Verbindung mit Absatz 3“, „§ 14a, auch in Verbindung mit dessen Absätzen 6“:
             # der Absatz gehört zum zuvor genannten Paragrafen, nicht zur eigenen Norm
