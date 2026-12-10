@@ -1,0 +1,34 @@
+code	schluessel	klasse	muster	begruendung
+O01	angemessen	kern	(?:un)?angemessen\w*	Klassische Wertungsklausel: Was angemessen ist, sagt das Gesetz fast nie, die Grenze ziehen Behörde und Gericht im Einzelfall.
+O01	unverzueglich	kern	unverzüglich\w*	Zeitbegriff ohne Zahl. Im BGB als „ohne schuldhaftes Zögern“ umschrieben (§ 121 BGB); auch diese Umschreibung braucht eine Wertung.
+O01	wichtiger-grund	kern	wichtige[nrm]? Grund\w*	Generalklausel für Kündigung, Abberufung, Ausnahmen; ob ein Grund wichtig ist, entscheidet die Abwägung im Einzelfall.
+O01	zumutbar	kern	(?:un)?zumutbar\w*|Zumutbarkeit|Unzumutbarkeit	Verlangt eine Abwägung von Belastung und Zweck; keine Zahl, kein Katalog.
+O01	oeffentliches-interesse	kern	öffentliche[nms]? Interesse\w*	Das öffentliche Interesse wird erst in der Anwendung bestimmt; der Begriff verweist auf eine Wertung, nicht auf eine Regel.
+O01	oeffentliche-belange	kern	öffentliche[nr]? Belange\w*	Sammelbegriff vor allem im Bau- und Planungsrecht; § 35 Abs. 3 BauGB zählt Beispiele auf, abschließend ist die Liste nicht („insbesondere“).
+O01	treu-und-glauben	kern	Treu und Glauben	Generalklausel (§ 242 BGB); ihr Inhalt besteht aus Fallgruppen der Rechtsprechung.
+O01	gute-sitten	kern	guten? Sitten|sittenwidrig\w*|Sittenwidrigkeit	Generalklausel (§ 138, § 826 BGB); Maßstab ist das „Anstandsgefühl aller billig und gerecht Denkenden“, also eine Wertung.
+O01	billigkeit	kern	Billigkeit\w*|(?:un)?billig(?:e[nmrs]?)?(?=\s+(?:Härte|Ermessen|Entschädigung|Ausgleich))|unbillig\w*	Billigkeit verlangt eine Gerechtigkeitsabwägung im Einzelfall. „billiges Ermessen“ zählt zusätzlich als O02.
+O01	wohl	kern	Wohl der Allgemeinheit|Wohl des Kindes|Kindeswohl\w*|Gemeinwohl\w*	Zielbegriffe ohne Messgröße; was dem Wohl dient, bestimmt die Anwendung.
+O01	stand-der-technik	kern	Stand der Technik|Stand von Wissenschaft und Technik|anerkannte[nr]? Regeln der Technik	Dynamische Verweisung auf außerrechtliches Wissen. Manche Gesetze definieren den Begriff (§ 3 Abs. 6 BImSchG), aber auch die Definition verweist auf den jeweiligen Fachstand.
+O01	zuverlaessig	kern	(?:un)?zuverlässig\w*|(?:Un)?[Zz]uverlässigkeit	Gewerbe- und Berufsrecht: Ob jemand zuverlässig ist, wird aus seinem Verhalten prognostiziert. Regelbeispiele gibt es nur in einzelnen Gesetzen.
+O01	berechtigtes-interesse	kern	berechtigte[nms]? Interesse\w*	Schwelle für Auskunft, Einsicht, Kündigung; was berechtigt ist, entscheidet die Abwägung.
+O01	haerte	kern	(?:besondere|unbillige|unzumutbare|soziale|außergewöhnliche)[nr]? Härte\w*|Härtefall\w*	Ventil für den Einzelfall: Die Regel soll weichen, wenn ihre Folge zu hart ist. Wann das so ist, sagt das Gesetz nicht.
+O01	verhaeltnismaessig	kern	(?:un)?verhältnismäßig\w*|(?:Un)?[Vv]erhältnismäßigkeit	Abwägung von Mittel und Zweck; Verfassungsgrundsatz, im Gesetzestext ausdrücklich als Prüfauftrag.
+O01	oeffentliche-sicherheit	kern	öffentliche[nr]? Sicherheit (?:oder|und) Ordnung	Polizeirechtliche Generalklausel; „Ordnung“ verweist auf ungeschriebene Sozialnormen.
+O01	erheblich	kern	(?:un)?erheblich\w*|(?:Un)?[Ee]rheblichkeit	Schwellenbegriff ohne Zahl („erhebliche Nachteile“, „nicht unerheblich“). Fehltreffer, wo „erheblich“ nur „rechtserheblich“ meint, misst die Stichprobe.
+O01	ordnungsgemaess	kern	ordnungsgemäß\w*|ordnungsmäßig\w*|Ordnungsmäßigkeit	Verweist auf einen ungeschriebenen Standard („ordnungsgemäße Buchführung“, „ordnungsgemäße Bewirtschaftung“).
+O01	rechtzeitig	kern	(?<!nicht )rechtzeitig\w*	Zeitbegriff ohne Zahl; was rechtzeitig ist, hängt vom Zweck ab. Nicht gezählt: „nicht rechtzeitig“ in Bußgeld- und Sanktionsformeln („nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig“); dort steht die Frist in der verwiesenen Norm (drei von 25 gelesenen Kerntreffern der ersten Stichprobe).
+O01	grob-fahrlaessig	kern	grob(?:e[rn]?)? (?:Fahrlässigkeit|fahrlässig\w*)	Fahrlässigkeit ist in § 276 BGB umschrieben, die Steigerung „grob“ nirgends.
+O01	sachgerecht	kern	sachgerecht\w*	Maßstab ohne Inhalt außer dem Verweis auf die Sache selbst.
+O01	einzelfall	weit	im Einzelfall|Umstände des Einzelfall\w*|Umstände des einzelnen Falle\w*	Ausdrücklicher Verweis auf die Einzelfallwürdigung; oft nur Floskel, deshalb Klasse weit.
+O01	erforderlich	weit	erforderlich\w*|Erforderlichkeit	Kann offene Wertung sein („soweit erforderlich“) oder bloß „verlangt“ heißen („die erforderliche Mehrheit“). Deshalb Klasse weit, Trefferquote aus der Stichprobe.
+O01	notwendig	weit	notwendig\w*|Notwendigkeit	Wie erforderlich: teils Wertung, teils feste Anforderung.
+O01	wesentlich	weit	wesentlich\w*	„Wesentliche Änderung“ ist eine Schwelle ohne Zahl, „im Wesentlichen“ oft nur eine Floskel. Klasse weit.
+O01	geeignet	weit	(?:un)?geeignet\w*	Eignungsurteil, teils mit Kriterien unterlegt, teils offen.
+O01	ausreichend	weit	"(?<![„""])(?:ausreichend\w*|hinreichend\w*)(?![“""])"	Mengen- oder Qualitätsschwelle ohne Zahl. Nicht gezählt: die Note „ausreichend“ in Anführungszeichen (Prüfungsordnungen).
+O01	zweckmaessig	weit	(?:un)?zweckmäßig\w*|Zweckmäßigkeit	Zweckmäßigkeit ist typischer Ermessensmaßstab der Verwaltung.
+O01	vertretbar	weit	(?:un)?vertretbar\w*	Was vertretbar ist, bestimmt eine Abwägung; oft „wirtschaftlich vertretbar“.
+O02	ermessen	kern	Ermessen\w*	Das Gesetz nennt das Ermessen beim Namen („nach pflichtgemäßem Ermessen“, „billigem Ermessen“). Fehltreffer: „Ermessensfehler“ in Prüfvorschriften zählt mit, misst aber dasselbe Feld.
+O02	in-der-regel	kern	in (?:der|aller) Regel|im Regelfall	Regel mit offener Ausnahme: Abweichen ist erlaubt, wenn der Fall atypisch ist, und das entscheidet die Behörde.
+O02	soll	soll	soll|sollen	Soll-Vorschrift: im Regelfall gebunden, im atypischen Fall frei. Fehltreffer bei Zweckangaben („soll dienen“) und Beschreibungen; Quote aus der Stichprobe. „sollte“ zählt nicht.
+O02	kann	kann	kann|können	Kann-Vorschrift räumt Ermessen ein, wenn eine Behörde, ein Gericht oder ein Verordnungsgeber Subjekt ist. Viele Treffer sind keine (Möglichkeit, Antragsrecht eines Bürgers, „kann nicht“). Darum zusätzlich die Teilmenge kann-stelle: Satz enthält eine Stelle als möglichen Träger.

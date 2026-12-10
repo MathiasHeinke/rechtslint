@@ -1,0 +1,72 @@
+{
+ "S0 Sonnet, erster Auftrag": {
+  "saetze": 95,
+  "ja": 85,
+  "grenzfall": 0,
+  "nein": 10,
+  "vollstaendigkeit": 0.551948051948052
+ },
+ "G0 Gemini, erster Auftrag": {
+  "saetze": 134,
+  "ja": 107,
+  "grenzfall": 0,
+  "nein": 27,
+  "vollstaendigkeit": 0.6948051948051948
+ },
+ "S1 Sonnet, geschärfter Auftrag": {
+  "saetze": 115,
+  "ja": 102,
+  "grenzfall": 0,
+  "nein": 13,
+  "vollstaendigkeit": 0.6623376623376623
+ },
+ "S2 Sonnet, geschärft, zwei Durchgänge": {
+  "saetze": 148,
+  "ja": 124,
+  "grenzfall": 0,
+  "nein": 24,
+  "vollstaendigkeit": 0.8051948051948052
+ },
+ "O1 Opus, geschärfter Auftrag": {
+  "saetze": 158,
+  "ja": 136,
+  "grenzfall": 0,
+  "nein": 22,
+  "vollstaendigkeit": 0.8831168831168831
+ },
+ "H1 Haiku, geschärfter Auftrag": {
+  "saetze": 157,
+  "ja": 138,
+  "grenzfall": 0,
+  "nein": 19,
+  "vollstaendigkeit": 0.8961038961038961
+ },
+ "G1 Gemini, geschärfter Auftrag": {
+  "saetze": 159,
+  "ja": 139,
+  "grenzfall": 0,
+  "nein": 20,
+  "vollstaendigkeit": 0.9025974025974026
+ },
+ "S0 + G0 vereinigt": {
+  "saetze": 138,
+  "ja": 110,
+  "grenzfall": 0,
+  "nein": 28,
+  "vollstaendigkeit": 0.7142857142857143
+ },
+ "S1 + G1 vereinigt": {
+  "saetze": 167,
+  "ja": 142,
+  "grenzfall": 0,
+  "nein": 25,
+  "vollstaendigkeit": 0.922077922077922
+ },
+ "S1 + O1 vereinigt": {
+  "saetze": 163,
+  "ja": 139,
+  "grenzfall": 0,
+  "nein": 24,
+  "vollstaendigkeit": 0.9025974025974026
+ }
+}

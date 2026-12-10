@@ -1,0 +1,28 @@
+{
+ "code": "V02",
+ "vor_filter": 1633,
+ "nach_filter": 580,
+ "gefiltert_nach_grund": {
+  "eingangsformel": 323,
+  "uebergangsvorschrift": 220,
+  "erledigtes-gesetz": 202,
+  "fassung": 224,
+  "abgeloeste-jahresfassung": 35,
+  "berlin-klausel": 11,
+  "aenderung": 7,
+  "zitat": 3,
+  "tarifvertrag": 28
+ },
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "kandidat": 537,
+  "verworfen": 20,
+  "gelesen": 23
+ },
+ "ebenen": {
+  "norm": 177,
+  "absatz": 324,
+  "absatz-intern": 79
+ }
+}

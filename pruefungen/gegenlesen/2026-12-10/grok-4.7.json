@@ -1,0 +1,218 @@
+[
+ {
+  "fall": 1,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "§ 60 verweist auf § 5 des BNetzA-Gesetzes und auf § 63 Absatz 3 EnWG; keiner davon ist als weggefallen belegt, und der Wortlaut enthält kein doppeltes Wort, kein unmögliches Datum und keine überholte Größe.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 2,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die §§ 207 bis 212 werden nur für nicht anwendbar erklärt; § 207 hat Text, und für einen Ausfall der übrigen Nummern oder einen Schreibfehler gibt der Wortlaut nichts her.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 3,
+  "mangel": "ja",
+  "art": "redaktionsfehler",
+  "stelle": "hat befreiende Wirkung nach nach den §§ 291 und 292 des Handelsgesetzbuchs",
+  "gewicht": "folgenlos",
+  "begruendung": "In Absatz 2 steht das Wort „nach“ doppelt. Gemeint ist eindeutig die befreiende Wirkung nach den §§ 291 und 292 HGB, die beide Text haben.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 4,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "In den Fällen der §§ 731, 767 bis 770, 785, 786, 791 der Zivilprozeßordnung",
+  "gewicht": "folgenlos",
+  "begruendung": "§ 791 ZPO wird als weggefallen geführt, steht aber in der geltenden Zuständigkeitsliste. Die übrigen Nummern haben Text; einen Anwendungsfall des § 791 gibt es nicht mehr, die Ersetzung des Prozessgerichts im Übrigen bleibt lesbar.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 5,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "abweichend von § 39d Abs. 1 des Einkommensteuergesetzes",
+  "gewicht": "erheblich",
+  "begruendung": "Die Einreihung in die Steuerklassen ist als Abweichung von § 39d Absatz 1 EStG gebaut, der als weggefallen geführt wird. Die Vorschrift ist nicht als Übergangs- oder Altfalregelung gefasst, der Anknüpfungspunkt der Abweichung fehlt damit.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 6,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "die Bestimmungen des § 16 Abs. 1 oder Abs. 3 Satz 2, die Buchführungspflicht nach § 25 verletzt oder einer Auflage nach § 16 Abs. 4 zuwiderhandelt",
+  "gewicht": "erheblich",
+  "begruendung": "§ 16 und in Nummer 9 auch § 18 liegen in den als weggefallen geführten §§ 15 bis 19, werden aber als Pflicht- und Verordnungsgrundlage eines geltenden Bußgeldtatbestands genannt. Zusätzlich hat Nummer 6 keinen eigenen Tatbestand und steht nur als leere Ziffer vor Nummer 7.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 7,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die Verweise auf § 437 und § 218 BGB haben Text, und der Wortlaut der Verjährungsregel zeigt keinen Schreibfehler, kein unmögliches Datum und keine überholte Größe.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 8,
+  "mangel": "ja",
+  "art": "redaktionsfehler",
+  "stelle": "die mit Ablauf des 31. Juni 2025 noch nicht abgeschlossen sind",
+  "gewicht": "erheblich",
+  "begruendung": "Der 31. Juni existiert nicht, sodass der Stichtag in Absatz 3, bis zu dem begonnene Verfahrensschritte nach diesem Gesetz weiterlaufen, nicht bestimmbar ist. Der Einschluss des weggefallenen § 10 in die §§ 3 bis 10 betrifft demgegenüber bereits gebrauchte Regelungen.",
+  "unschuldige_erklaerung": "§ 13 ist als Übergangsregelung überschrieben; der Verweis auf das weggefallene § 10 erfasst Verfahrensschritte, bei denen von dieser Regelung schon Gebrauch gemacht worden ist."
+ },
+ {
+  "fall": 9,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die zitierten Vorschriften des BGB, des Personenstandsgesetzes, des FamFG und der ZPO sind im beigefügten Stand nicht als weggefallen geführt, und ein Schreibfehler oder eine überholte Größe ist im Wortlaut nicht nachweisbar.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 10,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "die §§ 139 bis 143, 145, 148, 151, 152 finden entsprechende Anwendung",
+  "gewicht": "erheblich",
+  "begruendung": "§§ 150 bis 152 sind als weggefallen geführt; § 152g ordnet gleichwohl die entsprechende Anwendung der §§ 151 und 152 an. Das ist keine Altfall- oder Übergangsformel, die entsprechenden Verfahrensregeln sind für diese beiden Nummern nicht auffindbar.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 11,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Der Text ist als Auszug gekennzeichnet und bricht deshalb mitten im Wort ab; das ist kein Fehler der Vorschrift. Hochgestellte Einheiten erscheinen nur entformatiert, und die neben der CLP-Verordnung genannte Richtlinie 67/548/EWG ist als parallele Einstufungsgrundlage ausgeschrieben, nicht als weggefallene deutsche Vorschrift belegt.",
+  "unschuldige_erklaerung": "R-Sätze und Tabelle 3.2 sind neben den Gefahrenhinweisen der CLP-Verordnung ausdrücklich als alternative Grundlage bereits abgeleiteter Einstufungen genannt."
+ },
+ {
+  "fall": 12,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "nach den Festlegungen des Bundesfachplans Offshore nach § 17a des Energiewirtschaftsgesetzes",
+  "gewicht": "unklar",
+  "begruendung": "§ 17a EnWG wird als weggefallen geführt, ist aber eine von zwei Grundlagen, nach denen Seegebiete für die Veränderungssperre ernsthaft in Betracht kommen müssen. Die Alternative des Flächenentwicklungsplans nach § 5 hat Text, der Bundesfachplan-Ast nicht.",
+  "unschuldige_erklaerung": "Der Bundesfachplan Offshore ist durch den Flächenentwicklungsplan abgelöst; der Verweis kann stehen gebliebene Altplanungen meinen, ist aber nicht als Übergangsregel gekennzeichnet."
+ },
+ {
+  "fall": 13,
+  "mangel": "ja",
+  "art": "redaktionsfehler",
+  "stelle": "§ 1516 Abs. 2 Absatz 2 Satz 2 und 3",
+  "gewicht": "folgenlos",
+  "begruendung": "Die Verweisung nennt Absatz 2 zweimal hintereinander. § 1516 hat Text; Satz 2 und 3 lassen sich nur auf diesen einen Absatz 2 beziehen.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 14,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "Der Bericht der Bundesnetzagentur nach § 112a Abs. 1 zur Einführung einer Anreizregulierung",
+  "gewicht": "unklar",
+  "begruendung": "§ 112a EnWG wird als weggefallen geführt, Absatz 4 verpflichtet aber im Präsens dazu, den dort genannten Bericht im Benehmen mit dem Länderausschuss zu erstellen und den Ausschuss laufend zu unterrichten. Die geltende Anreizregelung steht in § 21a, nicht in § 112a.",
+  "unschuldige_erklaerung": "Der Bericht betraf der eigenen Zweckangabe nach nur die Einführung der Anreizregulierung und kann als bereits erledigter einmaliger Vorgang stehen geblieben sein."
+ },
+ {
+  "fall": 15,
+  "mangel": "ja",
+  "art": "redaktionsfehler",
+  "stelle": "27,60 Euro Euro für einen Personalausweis",
+  "gewicht": "folgenlos",
+  "begruendung": "In Absatz 1 Nummer 1 ist das Währungszeichen „Euro“ verdoppelt. Der geschuldete Betrag bleibt 27,60 Euro.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 16,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die Deutsche Mark ist hier nicht ein versehentlich stehen gebliebener Geldbetrag, sondern die Recheneinheit des Wirtschaftswerts, die § 32 ALG weiterhin verwendet und die diese Verordnung für 2024 ausdrücklich aufgreift und an den genannten Euro-Umrechnungskurs knüpft.",
+  "unschuldige_erklaerung": "Die Schwellen 25 000 und 48 000 Deutsche Mark wiederholen die noch geltende Staffel des § 32 Absatz 6 ALG."
+ },
+ {
+  "fall": 17,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die Verweise auf HGB, Wertpapierhandelsgesetz und § 5 PublG sind nicht als weggefallen belegt; ein doppeltes Wort, ein unmögliches Datum oder eine überholte Größe steht im Text nicht.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 18,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "§ 31 Abs. 2, §§ 36, 38 Abs. 1 und § 40 sind nicht anzuwenden.",
+  "gewicht": "folgenlos",
+  "begruendung": "§ 36 Atomgesetz wird als weggefallen geführt und in Nummer 2 dennoch unter den nicht anzuwendenden Vorschriften genannt. §§ 31, 38 und 40 haben Text; der Ausschluss einer selbst nicht mehr bestehenden Vorschrift ändert die Haftung nicht.",
+  "unschuldige_erklaerung": "Die Anordnung ist nur negativ; seit § 36 entfallen ist, läuft gerade dieser Teil der Ausschlussliste leer."
+ },
+ {
+  "fall": 19,
+  "mangel": "ja",
+  "art": "redaktionsfehler",
+  "stelle": "gegenseitig sowie durch durch Einsparungen bei den Ausgaben nach § 6 Absatz 1 Nummer 2 deckungsfähig",
+  "gewicht": "folgenlos",
+  "begruendung": "In Absatz 2 steht das Wort „durch“ doppelt. Die Deckungsfähigkeit bis 20 Prozent über Einsparungen bei Absatz 1 Nummer 2 bleibt eindeutig; § 5 hat Text.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 20,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "die Bezifferung einer Verpflichtungserklärung nach § 790 der Zivilprozessordnung",
+  "gewicht": "erheblich",
+  "begruendung": "§ 790 ZPO wird als weggefallen geführt, ist aber zweimal die Grundlage der Bezifferung und der dagegen gerichteten Einwendungen. §§ 794 und 59 haben Text; ohne § 790 ist das Bezifferungsverfahren nicht mehr aus der zitierten Vorschrift bestimmbar.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 21,
+  "mangel": "nein",
+  "art": "",
+  "stelle": "",
+  "gewicht": "",
+  "begruendung": "Die Verweise auf das Pariser Übereinkommen und auf § 12a sind im beigefügten Stand nicht als weggefallen geführt. „Absatz a Ziffer iv“ folgt der Gliederung des Übereinkommens und ist kein verstümmelter Paragraphenverweis.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 22,
+  "mangel": "ja",
+  "art": "ueberholte_groesse",
+  "stelle": "für einen US-Dollar 1,70 Deutsche Mark",
+  "gewicht": "unklar",
+  "begruendung": "Die Vorschrift setzt in geltender Form durchweg Deutsche Mark als zugrunde zu legende Werte an, darunter 1,70 Deutsche Mark je US-Dollar und die Kohlen- und Kalipreise in Deutscher Mark. Eine Umrechnung in Euro nennt sie nicht.",
+  "unschuldige_erklaerung": "Es sind festgeschriebene historische Mittelwerte der Grundbuchbereinigung, keine aktuelle Preisliste; gesetzliche DM-Beträge werden nach dem Euro-Einführungsgesetz zum festen Kurs in Euro überführt."
+ },
+ {
+  "fall": 23,
+  "mangel": "ja",
+  "art": "toter_verweis",
+  "stelle": "sind die §§ 229 bis 231 entsprechend anzuwenden",
+  "gewicht": "erheblich",
+  "begruendung": "§ 229 UmwG wird als weggefallen geführt, Absatz 1 ordnet aber die entsprechende Anwendung der §§ 229 bis 231 an. §§ 230 und 231 haben Text; § 229 ist keine Übergangs- oder Altfalverweisung.",
+  "unschuldige_erklaerung": ""
+ },
+ {
+  "fall": 24,
+  "mangel": "ja",
+  "art": "ueberholte_groesse",
+  "stelle": "deren Verkaufspreis über 250 Deutsche Mark beträgt",
+  "gewicht": "erheblich",
+  "begruendung": "Die noch geltende Aufzeichnungspflicht im Einzelhandel knüpft daran, dass der Verkaufspreis über 250 Deutsche Mark liegt. Die Deutsche Mark ist keine gesetzliche Währung mehr, der Schwellenbetrag in Euro steht in der Vorschrift nicht.",
+  "unschuldige_erklaerung": ""
+ }
+]

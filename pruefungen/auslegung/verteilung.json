@@ -1,0 +1,258 @@
+{
+ "quelle": "daten/bund (Strang A), nur geltende Normen",
+ "normen": 106314,
+ "normen_ab_50_woertern": 71852,
+ "woerter": 18329898,
+ "gesetze": 5986,
+ "o01_kern": 37536,
+ "o01_weit": 55242,
+ "o02_kern": 3223,
+ "o02_soll": 21685,
+ "o02_kann": 83298,
+ "o02_kann_stelle": 29215,
+ "o01_kern_je_1000": 2.05,
+ "o02_eng_je_1000": 2.95,
+ "o01_kern_je_1000_ohne_anlagen": 2.34,
+ "o02_eng_je_1000_ohne_anlagen": 3.47,
+ "normen_mit_o01_kern": 18115,
+ "normen_mit_o02_eng": 24539,
+ "anteil_normen_mit_o01_kern": 0.252,
+ "anteil_normen_mit_o02_eng": 0.342,
+ "verteilung_o01_kern_je_norm": {
+  "50": 0.0,
+  "75": 1.0,
+  "90": 2.0,
+  "99": 6.0,
+  "max": 104
+ },
+ "verteilung_o02_eng_je_norm": {
+  "50": 0.0,
+  "75": 1.0,
+  "90": 2.0,
+  "99": 7.0,
+  "max": 402
+ },
+ "schwelle_O01": 6,
+ "schwelle_O02": 7,
+ "befunde_O01": 727,
+ "befunde_O02": 806,
+ "stichproben": {
+  "O01_kern": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 23,
+   "quote": 0.92,
+   "wilson95": [
+    0.75,
+    0.978
+   ]
+  },
+  "O01_weit": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 18,
+   "quote": 0.72,
+   "wilson95": [
+    0.524,
+    0.857
+   ]
+  },
+  "O02_kern": {
+   "n": 10,
+   "gelesen": 10,
+   "treffer": 8,
+   "quote": 0.8,
+   "wilson95": [
+    0.49,
+    0.943
+   ]
+  },
+  "O02_soll": {
+   "n": 15,
+   "gelesen": 15,
+   "treffer": 10,
+   "quote": 0.667,
+   "wilson95": [
+    0.417,
+    0.848
+   ]
+  },
+  "O02_kann": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 13,
+   "quote": 0.52,
+   "wilson95": [
+    0.335,
+    0.7
+   ]
+  },
+  "O02_kann_stelle_nein": {
+   "n": 13,
+   "gelesen": 13,
+   "treffer": 4,
+   "quote": 0.308,
+   "wilson95": [
+    0.127,
+    0.576
+   ]
+  },
+  "O02_kann_stelle_ja": {
+   "n": 12,
+   "gelesen": 12,
+   "treffer": 9,
+   "quote": 0.75,
+   "wilson95": [
+    0.468,
+    0.911
+   ]
+  }
+ },
+ "hochrechnung_o01": {
+  "schaetzung": 74307,
+  "unten95": 57099,
+  "oben95": 84053
+ },
+ "hochrechnung_o02": {
+  "schaetzung": 60357,
+  "unten95": 38527,
+  "oben95": 79737
+ },
+ "hochrechnung_hinweis": "Summe aus Treffern je Klasse mal gelesener Trefferquote; Grenzen aus den Wilson-Intervallen je Klasse, aufsummiert (grob, eher zu weit).",
+ "ranglisten_mindestgroesse_woerter": 5000,
+ "bauvorhaben": {
+  "mehrfamilienhaus": [
+   {
+    "weg": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "normen": 13,
+    "woerter": 4454,
+    "o01_kern": 24,
+    "o02_eng": 29,
+    "o01_kern_je_1000": 5.39,
+    "o02_eng_je_1000": 6.51,
+    "o01_kern_je_1000_ohne_anlagen": 5.39,
+    "o02_eng_je_1000_ohne_anlagen": 6.51
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M8"
+    ],
+    "normen": 10,
+    "woerter": 3776,
+    "o01_kern": 19,
+    "o02_eng": 14,
+    "o01_kern_je_1000": 5.03,
+    "o02_eng_je_1000": 3.71,
+    "o01_kern_je_1000_ohne_anlagen": 5.03,
+    "o02_eng_je_1000_ohne_anlagen": 3.71
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M6"
+    ],
+    "normen": 8,
+    "woerter": 3054,
+    "o01_kern": 16,
+    "o02_eng": 16,
+    "o01_kern_je_1000": 5.24,
+    "o02_eng_je_1000": 5.24,
+    "o01_kern_je_1000_ohne_anlagen": 5.24,
+    "o02_eng_je_1000_ohne_anlagen": 5.24
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M7"
+    ],
+    "normen": 9,
+    "woerter": 3859,
+    "o01_kern": 17,
+    "o02_eng": 15,
+    "o01_kern_je_1000": 4.41,
+    "o02_eng_je_1000": 3.89,
+    "o01_kern_je_1000_ohne_anlagen": 4.41,
+    "o02_eng_je_1000_ohne_anlagen": 3.89
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M9"
+    ],
+    "normen": 8,
+    "woerter": 2937,
+    "o01_kern": 17,
+    "o02_eng": 14,
+    "o01_kern_je_1000": 5.79,
+    "o02_eng_je_1000": 4.77,
+    "o01_kern_je_1000_ohne_anlagen": 5.79,
+    "o02_eng_je_1000_ohne_anlagen": 4.77
+   }
+  ],
+  "windenergieanlage": [
+   {
+    "weg": [
+     "W1",
+     "W3",
+     "W4",
+     "W5",
+     "W6",
+     "W8"
+    ],
+    "normen": 23,
+    "woerter": 24238,
+    "o01_kern": 49,
+    "o02_eng": 55,
+    "o01_kern_je_1000": 2.02,
+    "o02_eng_je_1000": 2.27,
+    "o01_kern_je_1000_ohne_anlagen": 4.52,
+    "o02_eng_je_1000_ohne_anlagen": 5.2
+   },
+   {
+    "weg": [
+     "W1",
+     "W3",
+     "W4",
+     "W5",
+     "W7",
+     "W8"
+    ],
+    "normen": 20,
+    "woerter": 21920,
+    "o01_kern": 40,
+    "o02_eng": 37,
+    "o01_kern_je_1000": 1.82,
+    "o02_eng_je_1000": 1.69,
+    "o01_kern_je_1000_ohne_anlagen": 4.71,
+    "o02_eng_je_1000_ohne_anlagen": 4.46
+   },
+   {
+    "weg": [
+     "W1",
+     "W2"
+    ],
+    "normen": 7,
+    "woerter": 3322,
+    "o01_kern": 11,
+    "o02_eng": 21,
+    "o01_kern_je_1000": 3.31,
+    "o02_eng_je_1000": 6.32,
+    "o01_kern_je_1000_ohne_anlagen": 3.31,
+    "o02_eng_je_1000_ohne_anlagen": 6.32
+   }
+  ]
+ }
+}

@@ -1,0 +1,101 @@
+rang	gewicht	id	bez	titel	woerter	aus_normen	ausnahmen	n3	g3	satz_max	adresstiefe	huelle_normen
+1	1.0	bund/estg/52	§ 52	Anwendungsvorschriften	14553	99	15	1290	154	160	3	17474
+2	1.0	bund/estg/3	§ 3		7256	121	17	1522	170	657	5	17474
+3	0.9999	bund/ustg-1980/4	§ 4	Steuerbefreiungen bei Lieferungen und sonstigen Leistungen	4830	81	12	1156	113	4830	3	17474
+4	0.9998	bund/kredwg/2	§ 2	Ausnahmen	5039	64	9	1134	103	1605	3	17474
+5	0.9995	bund/sgb-5/87	§ 87	Bundesmantelvertrag, einheitlicher Bewertungsmaßstab, bundeseinheitliche Orientierungswerte	7053	52	8	760	75	1125	2	17474
+6	0.9995	bund/fmstfg/8a	§ 8a	Bundesrechtliche Abwicklungsanstalten	3110	69	7	873	82	964	2	17474
+7	0.9995	bund/ustg-1980/27	§ 27	Allgemeine Übergangsvorschriften	3021	47	8	981	109	205	2	17489
+8	0.9994	bund/estg/10	§ 10		3556	33	10	953	120	248	5	17474
+9	0.9993	bund/wphg/120	§ 120	Bußgeldvorschriften; Verordnungsermächtigung	13032	66	6	709	61	3786	3	17474
+10	0.9992	bund/kredwg/1	§ 1	Begriffsbestimmungen; Verordnungsermächtigung	5411	31	6	1029	103	1138	4	17474
+11	0.9991	bund/ustg-1980/18	§ 18	Besteuerungsverfahren	3878	35	15	559	77	713	4	17474
+12	0.9991	bund/estg/20	§ 20		2940	26	10	864	107	207	4	17474
+13	0.9989	bund/sgb-5/129	§ 129	Rahmenvertrag über die Arzneimittelversorgung, Verordnungsermächtigung	4733	26	14	576	63	661	3	17474
+14	0.9987	bund/findag/15	§ 15	Gesonderte Erstattung; Verordnungsermächtigung	2042	56	5	1084	78	1602	4	17474
+15	0.9986	bund/kmag/47	§ 47	Bußgeldvorschriften	5242	33	6	525	66	2844	3	17502
+16	0.9985	bund/sgb-5/299	§ 299	Datenverarbeitung für Zwecke der Qualitätssicherung	2135	26	9	574	65	680	3	17474
+17	0.9984	bund/sgb-5/75	§ 75	Inhalt und Umfang der Sicherstellung	2567	26	6	607	66	772	2	17474
+18	0.9983	bund/sgb-4/28a	§ 28a	Meldepflicht	2603	20	9	611	106	320	3	17474
+19	0.9983	bund/umwstg-2006/27	§ 27	Anwendungsvorschriften	1978	24	6	797	105	322	3	17477
+20	0.9982	bund/eeg-2014/100	§ 100	Übergangsbestimmungen	5068	67	23	381	37	397	3	17474
+21	0.9982	bund/enwg-2005/118	§ 118	Übergangsregelungen	3796	52	4	740	78	457	2	17486
+22	0.9982	bund/estg/49	§ 49	Beschränkt steuerpflichtige Einkünfte	2029	21	12	617	95	419	5	17474
+23	0.9981	bund/kstg-1977/34	§ 34	Schlussvorschriften	3894	31	4	1078	127	143	3	17474
+24	0.9981	bund/erbstg-1974/13b	§ 13b	Begünstigtes Vermögen	2462	23	5	813	104	1114	4	17474
+25	0.9981	bund/wphg/3	§ 3	Ausnahmen; Verordnungsermächtigung	2019	20	7	776	72	1829	3	17474
+26	0.998	bund/kstg-1977/5	§ 5	Befreiungen	2524	31	4	914	104	312	5	17474
+27	0.998	bund/kredwg/53b	§ 53b	Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums	2235	37	4	904	95	336	2	17474
+28	0.9979	bund/kstg-1977/8b	§ 8b	Beteiligung an anderen Körperschaften und Personenvereinigungen	1801	18	14	864	116	96	2	17474
+29	0.9977	bund/sgb-5/360	§ 360	Elektronische Übermittlung und Verarbeitung vertragsärztlicher elektronischer Verordnungen	2252	19	13	496	50	340	2	17474
+30	0.9977	bund/kagb/353	§ 353	Besondere Übergangsvorschriften für AIF-Verwaltungsgesellschaften, die geschlossene AIF verwalten, und für geschlossene AIF	1745	37	7	443	47	352	2	17480
+31	0.9973	bund/sgb-5/5	§ 5	Versicherungspflicht	2143	24	8	405	62	799	3	17474
+32	0.9973	bund/sgb-5/73	§ 73	Kassenärztliche Versorgung, Verordnungsermächtigung	1807	31	4	613	58	357	2	17474
+33	0.9972	bund/sgb-5/87a	§ 87a	Regionale Euro-Gebührenordnung, Morbiditätsbedingte Gesamtvergütung, Behandlungsbedarf der Versicherten	4541	16	6	549	60	1003	2	17474
+34	0.9972	bund/khentgg/5	§ 5	Vereinbarung und Abrechnung von Zu- und Abschlägen	3967	22	5	435	42	488	3	17474
+35	0.9972	bund/khentgg/8	§ 8	Berechnung der Entgelte	1917	31	5	437	38	363	2	17474
+36	0.9971	bund/gewo/34d	§ 34d	Versicherungsvermittler, Versicherungsberater	2276	18	6	493	80	270	4	17474
+37	0.9971	bund/gewstg/9	§ 9	Kürzungen	1956	18	5	658	111	171	4	17474
+38	0.9971	bund/aregv/34	§ 34	Übergangsregelungen	1553	25	7	435	40	222	2	17486
+39	0.997	bund/sgb-5/130a	§ 130a	Rabatte der pharmazeutischen Unternehmer	5016	16	21	436	41	595	2	17474
+40	0.997	bund/sgb-5/116b	§ 116b	Ambulante spezialfachärztliche Versorgung	2328	17	5	592	58	460	3	17474
+41	0.9969	bund/fvg-1971/5	§ 5	Aufgaben des Bundeszentralamtes für Steuern	4548	84	3	1528	180	3858	4	17474
+42	0.9968	bund/enwg-2005/95	§ 95	Bußgeldvorschriften	1709	33	4	499	62	602	3	17474
+43	0.9968	bund/vermanlg/32	§ 32	Übergangsvorschriften	1637	20	5	521	53	164	1	17493
+44	0.9966	bund/estg/32b	§ 32b	Progressionsvorbehalt	1149	21	6	767	103	426	4	17474
+45	0.9965	bund/estg/6	§ 6	Bewertung	3198	13	8	746	109	456	5	17474
+46	0.9965	bund/sgb-5/40	§ 40	Leistungen zur medizinischen Rehabilitation	1491	20	6	447	49	649	1	17474
+47	0.9964	bund/khentgg/4	§ 4	Vereinbarung eines Erlösbudgets	3706	17	8	371	34	1033	3	17474
+48	0.9963	bund/ensig-1975/29	§ 29	Erleichterungen zur Durchführung von Stabilisierungsmaßnahmen	1919	49	7	303	65	1116	3	17474
+49	0.996	bund/sgb-5/35a	§ 35a	Bewertung des Nutzens von Arzneimitteln mit neuen Wirkstoffen, Verordnungsermächtigung	2504	15	7	408	51	645	2	17474
+50	0.996	bund/khentgg/10	§ 10	Vereinbarung auf Landesebene, Verordnungsermächtigung	2179	20	5	362	34	347	2	17474
+51	0.9958	bund/wogg/14	§ 14	Jahreseinkommen	1472	41	3	1097	120	1257	3	17474
+52	0.9957	bund/sgb-5/275a	§ 275a	Prüfungen zu Qualitätskriterien, Strukturmerkmalen, Qualitätsanforderungen und Vorgaben bei Zuschlägen im Krankenhaus	2177	18	6	340	36	420	2	17474
+53	0.9957	bund/estg/43	§ 43	Kapitalerträge mit Steuerabzug	1882	24	3	852	125	212	4	17474
+54	0.9957	bund/wpig/3	§ 3	Ausnahmen	1815	15	4	715	75	1579	3	17474
+55	0.9957	bund/hgb/335	§ 335	Festsetzung von Ordnungsgeld; Verordnungsermächtigungen	1778	41	3	558	61	290	3	17474
+56	0.9957	bund/estg/51a	§ 51a	Festsetzung und Erhebung von Zuschlagsteuern	1487	16	4	915	117	111	3	17474
+57	0.9955	bund/azrg/6	§ 6	Übermittelnde Stellen, Inhalt der Datenübermittlung	1839	16	5	413	52	716	2	17474
+58	0.9954	bund/enwg-2005/91	§ 91	Gebührenpflichtige Handlungen; Verordnungsermächtigung	1170	52	4	420	54	404	2	17474
+59	0.9954	bund/kstg-1977/1a	§ 1a	Option zur Körperschaftsbesteuerung	979	20	7	567	88	104	3	17474
+60	0.9952	bund/khg/17b	§ 17b	Einführung eines pauschalierenden Entgeltsystems für DRG-Krankenhäuser, Verordnungsermächtigung	4198	41	3	391	37	664	3	17474
+61	0.9952	bund/sgb-5/31	§ 31	Arznei- und Verbandmittel, Verordnungsermächtigung	1659	15	6	396	45	379	3	17474
+62	0.9952	bund/sgb-5/275	§ 275	Begutachtung und Beratung	1603	24	3	680	75	391	3	17474
+63	0.9951	bund/kredwg/32	§ 32	Erlaubnis	2462	19	3	544	59	631	3	17474
+64	0.9951	bund/stvg/35	§ 35	Übermittlung von Fahrzeugdaten und Halterdaten	1954	27	3	473	93	772	4	17474
+65	0.9951	bund/ao-1977/93	§ 93	Auskunftspflicht der Beteiligten und anderer Personen	1252	15	5	562	107	379	3	17474
+66	0.995	bund/wphg/2	§ 2	Begriffsbestimmungen	4763	17	3	570	66	561	3	17474
+67	0.9949	bund/estg/4	§ 4	Gewinnbegriff im Allgemeinen	2079	13	5	467	90	239	3	17474
+68	0.9949	bund/estg/39b	§ 39b	Einbehaltung der Lohnsteuer	1428	21	3	802	106	454	4	17474
+69	0.9949	bund/eeg-2014/88a	§ 88a	Verordnungsermächtigung zu grenzüberschreitenden Ausschreibungen	1270	30	11	290	38	891	4	17474
+70	0.9948	bund/ki-mig/2	§ 2	Zuständige Marktüberwachungsbehörden	1376	23	3	767	84	792	2	17474
+71	0.9948	bund/estg/50	§ 50	Sondervorschriften für beschränkt Steuerpflichtige	1243	30	3	727	106	264	4	17474
+72	0.9946	bund/sgb-12/82	§ 82	Begriff des Einkommens	1175	27	3	827	111	471	3	17474
+73	0.9945	bund/sgb-5/130b	§ 130b	Vereinbarungen zwischen dem Spitzenverband Bund der Krankenkassen und pharmazeutischen Unternehmern über Erstattungsbeträge für Arzneimittel	3656	14	4	399	43	665	3	17474
+74	0.9945	bund/svg-2025/120	§ 120	Übergangsregelungen aus Anlass des Versorgungsänderungsgesetzes 2001 sowie des Dienstrechtsneuordnungsgesetzes	1258	39	3	493	77	376	2	17474
+75	0.9945	bund/gwg-2017/59	§ 59	Übergangsregelung	1030	18	4	667	111	124	2	17475
+76	0.9943	bund/estg/92a	§ 92a	Verwendung für eine selbst genutzte Wohnung	2428	15	3	592	96	311	5	17474
+77	0.9943	bund/wpig/78	§ 78	Besondere Pflichten des Prüfers; Verordnungsermächtigung	1272	28	4	326	38	552	3	17474
+78	0.9942	bund/kagb/1	§ 1	Begriffsbestimmungen	4264	19	3	387	43	3686	4	17474
+79	0.9942	bund/wphg/63	§ 63	Allgemeine Verhaltensregeln; Verordnungsermächtigung	2102	13	5	392	53	570	3	17474
+80	0.9942	bund/wofg/21	§ 21	Begriff des Jahreseinkommens	1019	40	3	1024	115	892	4	17481
+81	0.9941	bund/apobetro-1987/17	§ 17	Erwerb und Abgabe von Arzneimitteln und Medizinprodukten	2132	15	6	295	28	343	2	17474
+82	0.9941	bund/sgb-5/73b	§ 73b	Hausarztzentrierte Versorgung	1391	19	3	549	63	327	2	17474
+83	0.994	bund/sgb-5/64e	§ 64e	Modellvorhaben zur umfassenden Diagnostik und Therapiefindung mittels Genomsequenzierung bei seltenen und bei onkologischen Erkrankungen, Verordnungsermächtigung	4373	12	4	476	59	519	3	17475
+84	0.9939	bund/kredwg/10	§ 10	Ergänzende Anforderungen an die Eigenmittelausstattung von Instituten, Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen; Verordnungsermächtigung	2168	31	3	324	44	597	3	17474
+85	0.9939	bund/gewo/14	§ 14	Anzeigepflicht; Verordnungsermächtigung	1695	18	3	441	55	487	2	17474
+86	0.9939	bund/pfandbg/30	§ 30	Trennungsprinzip bei Insolvenz der Pfandbriefbank; Fälligkeitsverschiebung	1566	29	4	280	35	264	2	17474
+87	0.9939	bund/ustg-1980/15	§ 15	Vorsteuerabzug	1017	16	4	624	78	189	3	17474
+88	0.9936	bund/geev-2017/39	§ 39	Inhalt der völkerrechtlichen Vereinbarungen	1321	30	23	234	40	1152	2	17506
+89	0.9934	bund/astg/21	§ 21	Anwendungsvorschriften	1199	17	3	643	91	329	2	17476
+90	0.9933	bund/wphg/6	§ 6	Aufgaben und allgemeine Befugnisse der Bundesanstalt	2605	18	4	263	42	252	3	17474
+91	0.9933	bund/khentgg/9	§ 9	Vereinbarung auf Bundesebene	1857	15	3	443	40	797	3	17474
+92	0.9931	bund/beeg/1	§ 1	Berechtigte	903	21	4	430	78	334	3	17474
+93	0.993	bund/erbstg-1974/13a	§ 13a	Steuerbefreiung für Betriebsvermögen, Betriebe der Land- und Forstwirtschaft und Anteile an Kapitalgesellschaften	2553	16	3	353	63	601	2	17474
+94	0.993	bund/wphg/64	§ 64	Besondere Verhaltensregeln bei der Erbringung von Anlageberatung und Finanzportfolioverwaltung; Verordnungsermächtigung	2070	12	6	323	40	494	3	17474
+95	0.993	bund/apog/14	§ 14		1198	19	3	439	50	327	3	17474
+96	0.993	bund/aufenthg-2004/104	§ 104	Übergangsregelungen	1150	26	4	290	38	150	2	17474
+97	0.9928	bund/sgb-5/95	§ 95	Teilnahme an der vertragsärztlichen Versorgung	1840	15	3	395	44	286	2	17474
+98	0.9928	bund/estg/39	§ 39	Lohnsteuerabzugsmerkmale	1147	15	3	772	112	116	4	17474
+99	0.9927	bund/estg/9	§ 9	Werbungskosten	2135	12	3	666	96	117	3	17474
+100	0.9926	bund/kwkg-2016/33a	§ 33a	Verordnungsermächtigungen zur Ausschreibung der Zuschlagzahlungen für KWK-Anlagen	2381	22	12	194	30	1413	4	17474

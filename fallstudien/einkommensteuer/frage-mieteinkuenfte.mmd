@@ -1,0 +1,26 @@
+%% Frage „Wie werden die Einkünfte aus der vermieteten Wohnung ermittelt?“. Erzeugt von pruefungen/graph/bauen.py aus dem Verweisgraphen.
+flowchart LR
+  subgraph S0["Ausgangsnormen"]
+    s0["§ 21 EStG"]
+    s1["§ 2 EStG"]
+    s2["§ 8 EStG"]
+    s3["§ 9 EStG"]
+    s4["§ 7 EStG"]
+  end
+  subgraph S1["Schritt 1: 34 Normen"]
+    d0["EStG: § 2, § 3, § 3c, § 4, § 4k, § 5, § 6, § 6e …"]
+    d1["AktG: § 15"]
+    d2["BBesG: § 54"]
+    d3["ForstSchAusglG: § 3"]
+    d4["SGB 4: § 17"]
+    d5["ZAG: § 2"]
+  end
+  S0 --> S1
+  S2(["Schritt 2: 294 Normen in 60 Gesetzen"])
+  S1 --> S2
+  S3(["Schritt 3: 1069 Normen in 138 Gesetzen"])
+  S2 --> S3
+  S4(["Schritt 4: 2564 Normen in 231 Gesetzen"])
+  S3 --> S4
+  H(["bis zum Abschluss nach 26 Schritten: 17470 Normen in 773 Gesetzen"])
+  S4 -.-> H

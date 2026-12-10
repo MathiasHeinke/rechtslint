@@ -1,0 +1,40 @@
+%% Offene Begriffe je Verfahrensschritt (O01 Kern / O02 eng), erzeugt aus schritte.json
+%% und pruefungen/auslegung. Messgröße, kein Fehler; Rohzahlen ohne Abzug der Fehltreffer.
+flowchart LR
+  subgraph mehrfamilienhaus
+    M1["M1 Planungsrechtliche Lage klären<br/>O01 9 · O02 10"]
+    M2["M2 Bebauungsplan aufstellen (nur wenn kei<br/>O01 13 · O02 13"]
+    M3["M3 Planung sichern: Veränderungssperre od<br/>O01 2 · O02 6"]
+    M4["M4 Art und Maß der Nutzung prüfen<br/>O01 6 · O02 3"]
+    M5["M5 Bauantrag und bauaufsichtliches Verfah<br/>O01 0 · O02 0"]
+    M6["M6 Einvernehmen der Gemeinde<br/>O01 1 · O02 3"]
+    M7["M7 Naturschutz: Eingriffsregelung entfäll<br/>O01 2 · O02 2"]
+    M8["M8 Energiestandard nachweisen<br/>O01 4 · O02 1"]
+    M9["M9 Niederschlags- und Schmutzwasser<br/>O01 2 · O02 1"]
+    M1 --> M2
+    M2 --> M3
+    M1 --> M4
+    M4 --> M5
+    M5 --> M6
+    M5 --> M7
+    M5 --> M8
+    M5 --> M9
+  end
+  subgraph windenergieanlage
+    W1["W1 Flächen für Windenergie ausweisen (Lan<br/>O01 5 · O02 7"]
+    W2["W2 Raumverträglichkeitsprüfung (nur wenn <br/>O01 6 · O02 14"]
+    W3["W3 Genehmigungsbedürftigkeit und Verfahre<br/>O01 8 · O02 3"]
+    W4["W4 UVP-Pflicht prüfen<br/>O01 10 · O02 5"]
+    W5["W5 Antrag und Vollständigkeitsprüfung<br/>O01 6 · O02 15"]
+    W6["W6 Beteiligung der Fachbehörden und der G<br/>O01 14 · O02 31"]
+    W7["W7 Wasserrechtliche Erlaubnis (falls nöti<br/>O01 2 · O02 0"]
+    W8["W8 Entscheidung über die Genehmigung<br/>O01 12 · O02 20"]
+    W1 --> W2
+    W1 --> W3
+    W3 --> W4
+    W4 --> W5
+    W5 --> W6
+    W5 --> W7
+    W6 --> W8
+    W7 --> W8
+  end

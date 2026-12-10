@@ -1,0 +1,1266 @@
+{
+ "hinweis": "Messgröße, kein Fehler. Gezählt sind Kernbegriffe O01 und enges Ermessen O02 (Ermessen, in der Regel, soll, kann mit einer Stelle im Satz) in den ganzen Normen, die schritte.json je Schritt nennt. Die Rohzahlen enthalten Fehltreffer; Trefferquoten aus den gelesenen Stichproben stehen in pruefungen/auslegung/verteilung.json. Hypothese (unbelegt, keine Quelle zu Verfahrensdauern): Verfahren hängen dort, wo sich offene Begriffe hintereinander stapeln.",
+ "stichprobenquoten": {
+  "O01_kern": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 23,
+   "quote": 0.92,
+   "wilson95": [
+    0.75,
+    0.978
+   ]
+  },
+  "O01_weit": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 18,
+   "quote": 0.72,
+   "wilson95": [
+    0.524,
+    0.857
+   ]
+  },
+  "O02_kern": {
+   "n": 10,
+   "gelesen": 10,
+   "treffer": 8,
+   "quote": 0.8,
+   "wilson95": [
+    0.49,
+    0.943
+   ]
+  },
+  "O02_soll": {
+   "n": 15,
+   "gelesen": 15,
+   "treffer": 10,
+   "quote": 0.667,
+   "wilson95": [
+    0.417,
+    0.848
+   ]
+  },
+  "O02_kann": {
+   "n": 25,
+   "gelesen": 25,
+   "treffer": 13,
+   "quote": 0.52,
+   "wilson95": [
+    0.335,
+    0.7
+   ]
+  },
+  "O02_kann_stelle_nein": {
+   "n": 13,
+   "gelesen": 13,
+   "treffer": 4,
+   "quote": 0.308,
+   "wilson95": [
+    0.127,
+    0.576
+   ]
+  },
+  "O02_kann_stelle_ja": {
+   "n": 12,
+   "gelesen": 12,
+   "treffer": 9,
+   "quote": 0.75,
+   "wilson95": [
+    0.468,
+    0.911
+   ]
+  }
+ },
+ "mehrfamilienhaus": {
+  "schritte": [
+   {
+    "nr": "M1",
+    "titel": "Planungsrechtliche Lage klären",
+    "nach": [],
+    "o01_kern": 9,
+    "o02_eng": 10,
+    "woerter": 2374,
+    "normen": [
+     {
+      "norm": "bund/bbaug/29",
+      "woerter": 41,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/30",
+      "woerter": 90,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/34",
+      "woerter": 588,
+      "o01_kern": 2,
+      "o02_eng": 4,
+      "begriffe": {
+       "soll": 1,
+       "oeffentliche-belange": 2,
+       "kann": 3
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/35",
+      "woerter": 1655,
+      "o01_kern": 7,
+      "o02_eng": 6,
+      "begriffe": {
+       "oeffentliche-belange": 5,
+       "soll": 4,
+       "in-der-regel": 1,
+       "angemessen": 2,
+       "kann": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M2",
+    "titel": "Bebauungsplan aufstellen (nur wenn keiner besteht und die Gemeinde planen will)",
+    "nach": [
+     "M1"
+    ],
+    "o01_kern": 13,
+    "o02_eng": 13,
+    "woerter": 1473,
+    "normen": [
+     {
+      "norm": "bund/bbaug/2",
+      "woerter": 220,
+      "o01_kern": 3,
+      "o02_eng": 2,
+      "begriffe": {
+       "kann": 1,
+       "angemessen": 1,
+       "erheblich": 2,
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/3",
+      "woerter": 485,
+      "o01_kern": 2,
+      "o02_eng": 2,
+      "begriffe": {
+       "angemessen": 1,
+       "wichtiger-grund": 1,
+       "soll": 2
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/4",
+      "woerter": 243,
+      "o01_kern": 7,
+      "o02_eng": 6,
+      "begriffe": {
+       "oeffentliche-belange": 4,
+       "kann": 2,
+       "angemessen": 1,
+       "wichtiger-grund": 1,
+       "soll": 4,
+       "erheblich": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/10",
+      "woerter": 107,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/uvpg/50",
+      "woerter": 137,
+      "o01_kern": 1,
+      "o02_eng": 1,
+      "begriffe": {
+       "erheblich": 1,
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bnatschg-2009/18",
+      "woerter": 281,
+      "o01_kern": 0,
+      "o02_eng": 2,
+      "begriffe": {
+       "kann": 2
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M3",
+    "titel": "Planung sichern: Veränderungssperre oder Zurückstellung",
+    "nach": [
+     "M2"
+    ],
+    "o01_kern": 2,
+    "o02_eng": 6,
+    "woerter": 607,
+    "normen": [
+     {
+      "norm": "bund/bbaug/14",
+      "woerter": 163,
+      "o01_kern": 2,
+      "o02_eng": 1,
+      "begriffe": {
+       "erheblich": 1,
+       "kann": 1,
+       "oeffentliche-belange": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/15",
+      "woerter": 304,
+      "o01_kern": 0,
+      "o02_eng": 2,
+      "begriffe": {
+       "soll": 1,
+       "kann": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/17",
+      "woerter": 140,
+      "o01_kern": 0,
+      "o02_eng": 3,
+      "begriffe": {
+       "kann": 3
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M4",
+    "titel": "Art und Maß der Nutzung prüfen",
+    "nach": [
+     "M1"
+    ],
+    "o01_kern": 6,
+    "o02_eng": 3,
+    "woerter": 473,
+    "normen": [
+     {
+      "norm": "bund/baunvo/4",
+      "woerter": 48,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/31",
+      "woerter": 169,
+      "o01_kern": 4,
+      "o02_eng": 1,
+      "begriffe": {
+       "oeffentliche-belange": 3,
+       "erheblich": 1,
+       "kann": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/246e",
+      "woerter": 256,
+      "o01_kern": 2,
+      "o02_eng": 2,
+      "begriffe": {
+       "oeffentliche-belange": 1,
+       "erheblich": 1,
+       "kann": 2
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M5",
+    "titel": "Bauantrag und bauaufsichtliches Verfahren",
+    "nach": [
+     "M4"
+    ],
+    "o01_kern": 0,
+    "o02_eng": 0,
+    "woerter": 41,
+    "normen": [
+     {
+      "norm": "bund/bbaug/29",
+      "woerter": 41,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M6",
+    "titel": "Einvernehmen der Gemeinde",
+    "nach": [
+     "M5"
+    ],
+    "o01_kern": 1,
+    "o02_eng": 3,
+    "woerter": 207,
+    "normen": [
+     {
+      "norm": "bund/bbaug/36",
+      "woerter": 207,
+      "o01_kern": 1,
+      "o02_eng": 3,
+      "begriffe": {
+       "rechtzeitig": 1,
+       "kann": 3
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M7",
+    "titel": "Naturschutz: Eingriffsregelung entfällt, Artenschutz bleibt",
+    "nach": [
+     "M5"
+    ],
+    "o01_kern": 2,
+    "o02_eng": 2,
+    "woerter": 1012,
+    "normen": [
+     {
+      "norm": "bund/bnatschg-2009/18",
+      "woerter": 281,
+      "o01_kern": 0,
+      "o02_eng": 2,
+      "begriffe": {
+       "kann": 2
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bnatschg-2009/44",
+      "woerter": 731,
+      "o01_kern": 2,
+      "o02_eng": 0,
+      "begriffe": {
+       "erheblich": 2
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M8",
+    "titel": "Energiestandard nachweisen",
+    "nach": [
+     "M5"
+    ],
+    "o01_kern": 4,
+    "o02_eng": 1,
+    "woerter": 929,
+    "normen": [
+     {
+      "norm": "bund/geg/10",
+      "woerter": 224,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/geg/80",
+      "woerter": 587,
+      "o01_kern": 4,
+      "o02_eng": 1,
+      "begriffe": {
+       "unverzueglich": 4,
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/geg/92",
+      "woerter": 118,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "M9",
+    "titel": "Niederschlags- und Schmutzwasser",
+    "nach": [
+     "M5"
+    ],
+    "o01_kern": 2,
+    "o02_eng": 1,
+    "woerter": 90,
+    "normen": [
+     {
+      "norm": "bund/whg-2009/55",
+      "woerter": 90,
+      "o01_kern": 2,
+      "o02_eng": 1,
+      "begriffe": {
+       "wohl": 2,
+       "soll": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   }
+  ],
+  "ketten": [
+   {
+    "weg": [
+     "M1",
+     "M2",
+     "M3"
+    ],
+    "normen": 13,
+    "woerter": 4454,
+    "o01_kern": 24,
+    "o02_eng": 29,
+    "o01_kern_je_1000": 5.39,
+    "o02_eng_je_1000": 6.51,
+    "o01_kern_je_1000_ohne_anlagen": 5.39,
+    "o02_eng_je_1000_ohne_anlagen": 6.51,
+    "begriffe": {
+     "soll": 14,
+     "kann": 14,
+     "oeffentliche-belange": 12,
+     "angemessen": 5,
+     "erheblich": 5,
+     "wichtiger-grund": 2,
+     "in-der-regel": 1
+    },
+    "stufen": [
+     {
+      "nr": "M1",
+      "o01_kern_kumuliert": 9,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "M2",
+      "o01_kern_kumuliert": 22,
+      "o02_eng_kumuliert": 23
+     },
+     {
+      "nr": "M3",
+      "o01_kern_kumuliert": 24,
+      "o02_eng_kumuliert": 29
+     }
+    ]
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M8"
+    ],
+    "normen": 10,
+    "woerter": 3776,
+    "o01_kern": 19,
+    "o02_eng": 14,
+    "o01_kern_je_1000": 5.03,
+    "o02_eng_je_1000": 3.71,
+    "o01_kern_je_1000_ohne_anlagen": 5.03,
+    "o02_eng_je_1000_ohne_anlagen": 3.71,
+    "begriffe": {
+     "oeffentliche-belange": 11,
+     "kann": 7,
+     "soll": 6,
+     "unverzueglich": 4,
+     "angemessen": 2,
+     "erheblich": 2,
+     "in-der-regel": 1
+    },
+    "stufen": [
+     {
+      "nr": "M1",
+      "o01_kern_kumuliert": 9,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "M4",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M5",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M8",
+      "o01_kern_kumuliert": 19,
+      "o02_eng_kumuliert": 14
+     }
+    ]
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M6"
+    ],
+    "normen": 8,
+    "woerter": 3054,
+    "o01_kern": 16,
+    "o02_eng": 16,
+    "o01_kern_je_1000": 5.24,
+    "o02_eng_je_1000": 5.24,
+    "o01_kern_je_1000_ohne_anlagen": 5.24,
+    "o02_eng_je_1000_ohne_anlagen": 5.24,
+    "begriffe": {
+     "oeffentliche-belange": 11,
+     "kann": 10,
+     "soll": 5,
+     "angemessen": 2,
+     "erheblich": 2,
+     "in-der-regel": 1,
+     "rechtzeitig": 1
+    },
+    "stufen": [
+     {
+      "nr": "M1",
+      "o01_kern_kumuliert": 9,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "M4",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M5",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M6",
+      "o01_kern_kumuliert": 16,
+      "o02_eng_kumuliert": 16
+     }
+    ]
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M7"
+    ],
+    "normen": 9,
+    "woerter": 3859,
+    "o01_kern": 17,
+    "o02_eng": 15,
+    "o01_kern_je_1000": 4.41,
+    "o02_eng_je_1000": 3.89,
+    "o01_kern_je_1000_ohne_anlagen": 4.41,
+    "o02_eng_je_1000_ohne_anlagen": 3.89,
+    "begriffe": {
+     "oeffentliche-belange": 11,
+     "kann": 9,
+     "soll": 5,
+     "erheblich": 4,
+     "angemessen": 2,
+     "in-der-regel": 1
+    },
+    "stufen": [
+     {
+      "nr": "M1",
+      "o01_kern_kumuliert": 9,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "M4",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M5",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M7",
+      "o01_kern_kumuliert": 17,
+      "o02_eng_kumuliert": 15
+     }
+    ]
+   },
+   {
+    "weg": [
+     "M1",
+     "M4",
+     "M5",
+     "M9"
+    ],
+    "normen": 8,
+    "woerter": 2937,
+    "o01_kern": 17,
+    "o02_eng": 14,
+    "o01_kern_je_1000": 5.79,
+    "o02_eng_je_1000": 4.77,
+    "o01_kern_je_1000_ohne_anlagen": 5.79,
+    "o02_eng_je_1000_ohne_anlagen": 4.77,
+    "begriffe": {
+     "oeffentliche-belange": 11,
+     "kann": 7,
+     "soll": 6,
+     "angemessen": 2,
+     "erheblich": 2,
+     "wohl": 2,
+     "in-der-regel": 1
+    },
+    "stufen": [
+     {
+      "nr": "M1",
+      "o01_kern_kumuliert": 9,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "M4",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M5",
+      "o01_kern_kumuliert": 15,
+      "o02_eng_kumuliert": 13
+     },
+     {
+      "nr": "M9",
+      "o01_kern_kumuliert": 17,
+      "o02_eng_kumuliert": 14
+     }
+    ]
+   }
+  ]
+ },
+ "windenergieanlage": {
+  "schritte": [
+   {
+    "nr": "W1",
+    "titel": "Flächen für Windenergie ausweisen (Land, Region, Gemeinde)",
+    "nach": [],
+    "o01_kern": 5,
+    "o02_eng": 7,
+    "woerter": 2114,
+    "normen": [
+     {
+      "norm": "bund/windbg/3",
+      "woerter": 324,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/windbg/2",
+      "woerter": 246,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/rog-2008/7",
+      "woerter": 455,
+      "o01_kern": 1,
+      "o02_eng": 2,
+      "begriffe": {
+       "soll": 2,
+       "erheblich": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/2",
+      "woerter": 220,
+      "o01_kern": 3,
+      "o02_eng": 2,
+      "begriffe": {
+       "kann": 1,
+       "angemessen": 1,
+       "erheblich": 2,
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/249",
+      "woerter": 869,
+      "o01_kern": 1,
+      "o02_eng": 3,
+      "begriffe": {
+       "soll": 1,
+       "angemessen": 1,
+       "kann": 1,
+       "in-der-regel": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W2",
+    "titel": "Raumverträglichkeitsprüfung (nur wenn die Raumordnungsbehörde sie einleitet)",
+    "nach": [
+     "W1"
+    ],
+    "o01_kern": 6,
+    "o02_eng": 14,
+    "woerter": 1208,
+    "normen": [
+     {
+      "norm": "bund/rog-2008/15",
+      "woerter": 1021,
+      "o01_kern": 5,
+      "o02_eng": 12,
+      "begriffe": {
+       "kann": 7,
+       "erheblich": 2,
+       "soll": 5,
+       "angemessen": 2,
+       "zumutbar": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/rog-2008/16",
+      "woerter": 187,
+      "o01_kern": 1,
+      "o02_eng": 2,
+      "begriffe": {
+       "erheblich": 1,
+       "soll": 1,
+       "kann": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W3",
+    "titel": "Genehmigungsbedürftigkeit und Verfahrensart bestimmen",
+    "nach": [
+     "W1"
+    ],
+    "o01_kern": 8,
+    "o02_eng": 3,
+    "woerter": 7614,
+    "normen": [
+     {
+      "norm": "bund/bimschg/4",
+      "woerter": 217,
+      "o01_kern": 2,
+      "o02_eng": 1,
+      "begriffe": {
+       "erheblich": 2,
+       "kann": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschv-4-2026/anhang-1",
+      "woerter": 6820,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschv-4-2026/2",
+      "woerter": 316,
+      "o01_kern": 0,
+      "o02_eng": 2,
+      "begriffe": {
+       "soll": 2
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschg/19",
+      "woerter": 261,
+      "o01_kern": 6,
+      "o02_eng": 0,
+      "begriffe": {
+       "erheblich": 3,
+       "angemessen": 3
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W4",
+    "titel": "UVP-Pflicht prüfen",
+    "nach": [
+     "W3"
+    ],
+    "o01_kern": 10,
+    "o02_eng": 5,
+    "woerter": 7950,
+    "normen": [
+     {
+      "norm": "bund/uvpg/anlage-1",
+      "woerter": 7025,
+      "o01_kern": 2,
+      "o02_eng": 1,
+      "begriffe": {
+       "erheblich": 2,
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/uvpg/7",
+      "woerter": 424,
+      "o01_kern": 4,
+      "o02_eng": 3,
+      "begriffe": {
+       "erheblich": 4,
+       "kann": 3
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/windbg/6",
+      "woerter": 501,
+      "o01_kern": 4,
+      "o02_eng": 1,
+      "begriffe": {
+       "verhaeltnismaessig": 2,
+       "erheblich": 2,
+       "soll": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W5",
+    "titel": "Antrag und Vollständigkeitsprüfung",
+    "nach": [
+     "W4"
+    ],
+    "o01_kern": 6,
+    "o02_eng": 15,
+    "woerter": 2046,
+    "normen": [
+     {
+      "norm": "bund/bimschg/10",
+      "woerter": 1729,
+      "o01_kern": 3,
+      "o02_eng": 13,
+      "begriffe": {
+       "angemessen": 1,
+       "kann": 11,
+       "soll": 2,
+       "unverzueglich": 1,
+       "rechtzeitig": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschv-9/7",
+      "woerter": 317,
+      "o01_kern": 3,
+      "o02_eng": 2,
+      "begriffe": {
+       "angemessen": 1,
+       "unverzueglich": 2,
+       "soll": 1,
+       "kann": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W6",
+    "titel": "Beteiligung der Fachbehörden und der Gemeinde",
+    "nach": [
+     "W5"
+    ],
+    "o01_kern": 14,
+    "o02_eng": 31,
+    "woerter": 4279,
+    "normen": [
+     {
+      "norm": "bund/bimschg/10",
+      "woerter": 1729,
+      "o01_kern": 3,
+      "o02_eng": 13,
+      "begriffe": {
+       "angemessen": 1,
+       "kann": 11,
+       "soll": 2,
+       "unverzueglich": 1,
+       "rechtzeitig": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschv-9/11",
+      "woerter": 108,
+      "o01_kern": 0,
+      "o02_eng": 1,
+      "begriffe": {
+       "soll": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/36",
+      "woerter": 207,
+      "o01_kern": 1,
+      "o02_eng": 3,
+      "begriffe": {
+       "rechtzeitig": 1,
+       "kann": 3
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bnatschg-2009/17",
+      "woerter": 665,
+      "o01_kern": 3,
+      "o02_eng": 9,
+      "begriffe": {
+       "soll": 5,
+       "angemessen": 2,
+       "kann": 4,
+       "sachgerecht": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bnatschg-2009/44",
+      "woerter": 731,
+      "o01_kern": 2,
+      "o02_eng": 0,
+      "begriffe": {
+       "erheblich": 2
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bnatschg-2009/45b",
+      "woerter": 839,
+      "o01_kern": 5,
+      "o02_eng": 5,
+      "begriffe": {
+       "in-der-regel": 3,
+       "kann": 2,
+       "zumutbar": 4,
+       "oeffentliches-interesse": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W7",
+    "titel": "Wasserrechtliche Erlaubnis (falls nötig), außerhalb der Konzentration",
+    "nach": [
+     "W5"
+    ],
+    "o01_kern": 2,
+    "o02_eng": 0,
+    "woerter": 275,
+    "normen": [
+     {
+      "norm": "bund/bimschg/13",
+      "woerter": 43,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/whg-2009/8",
+      "woerter": 191,
+      "o01_kern": 2,
+      "o02_eng": 0,
+      "begriffe": {
+       "unverzueglich": 1,
+       "rechtzeitig": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/whg-2009/10",
+      "woerter": 41,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     }
+    ]
+   },
+   {
+    "nr": "W8",
+    "titel": "Entscheidung über die Genehmigung",
+    "nach": [
+     "W6",
+     "W7"
+    ],
+    "o01_kern": 12,
+    "o02_eng": 20,
+    "woerter": 3693,
+    "normen": [
+     {
+      "norm": "bund/bimschg/6",
+      "woerter": 211,
+      "o01_kern": 1,
+      "o02_eng": 0,
+      "begriffe": {
+       "stand-der-technik": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschg/10",
+      "woerter": 1729,
+      "o01_kern": 3,
+      "o02_eng": 13,
+      "begriffe": {
+       "angemessen": 1,
+       "kann": 11,
+       "soll": 2,
+       "unverzueglich": 1,
+       "rechtzeitig": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bimschg/13",
+      "woerter": 43,
+      "o01_kern": 0,
+      "o02_eng": 0,
+      "begriffe": {},
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/bbaug/35",
+      "woerter": 1655,
+      "o01_kern": 7,
+      "o02_eng": 6,
+      "begriffe": {
+       "oeffentliche-belange": 5,
+       "soll": 4,
+       "in-der-regel": 1,
+       "angemessen": 2,
+       "kann": 1
+      },
+      "im_bestand": true
+     },
+     {
+      "norm": "bund/eeg-2014/2",
+      "woerter": 55,
+      "o01_kern": 1,
+      "o02_eng": 1,
+      "begriffe": {
+       "oeffentliches-interesse": 1,
+       "soll": 1
+      },
+      "im_bestand": true
+     }
+    ]
+   }
+  ],
+  "ketten": [
+   {
+    "weg": [
+     "W1",
+     "W3",
+     "W4",
+     "W5",
+     "W6",
+     "W8"
+    ],
+    "normen": 23,
+    "woerter": 24238,
+    "o01_kern": 49,
+    "o02_eng": 55,
+    "o01_kern_je_1000": 2.02,
+    "o02_eng_je_1000": 2.27,
+    "o01_kern_je_1000_ohne_anlagen": 4.52,
+    "o02_eng_je_1000_ohne_anlagen": 5.2,
+    "begriffe": {
+     "kann": 28,
+     "soll": 22,
+     "erheblich": 18,
+     "angemessen": 11,
+     "in-der-regel": 5,
+     "oeffentliche-belange": 5,
+     "zumutbar": 4,
+     "unverzueglich": 3,
+     "verhaeltnismaessig": 2,
+     "rechtzeitig": 2,
+     "oeffentliches-interesse": 2,
+     "sachgerecht": 1,
+     "stand-der-technik": 1
+    },
+    "stufen": [
+     {
+      "nr": "W1",
+      "o01_kern_kumuliert": 5,
+      "o02_eng_kumuliert": 7
+     },
+     {
+      "nr": "W3",
+      "o01_kern_kumuliert": 13,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "W4",
+      "o01_kern_kumuliert": 23,
+      "o02_eng_kumuliert": 15
+     },
+     {
+      "nr": "W5",
+      "o01_kern_kumuliert": 29,
+      "o02_eng_kumuliert": 30
+     },
+     {
+      "nr": "W6",
+      "o01_kern_kumuliert": 40,
+      "o02_eng_kumuliert": 48
+     },
+     {
+      "nr": "W8",
+      "o01_kern_kumuliert": 49,
+      "o02_eng_kumuliert": 55
+     }
+    ]
+   },
+   {
+    "weg": [
+     "W1",
+     "W3",
+     "W4",
+     "W5",
+     "W7",
+     "W8"
+    ],
+    "normen": 20,
+    "woerter": 21920,
+    "o01_kern": 40,
+    "o02_eng": 37,
+    "o01_kern_je_1000": 1.82,
+    "o02_eng_je_1000": 1.69,
+    "o01_kern_je_1000_ohne_anlagen": 4.71,
+    "o02_eng_je_1000_ohne_anlagen": 4.46,
+    "begriffe": {
+     "kann": 19,
+     "soll": 16,
+     "erheblich": 16,
+     "angemessen": 9,
+     "oeffentliche-belange": 5,
+     "unverzueglich": 4,
+     "in-der-regel": 2,
+     "verhaeltnismaessig": 2,
+     "rechtzeitig": 2,
+     "stand-der-technik": 1,
+     "oeffentliches-interesse": 1
+    },
+    "stufen": [
+     {
+      "nr": "W1",
+      "o01_kern_kumuliert": 5,
+      "o02_eng_kumuliert": 7
+     },
+     {
+      "nr": "W3",
+      "o01_kern_kumuliert": 13,
+      "o02_eng_kumuliert": 10
+     },
+     {
+      "nr": "W4",
+      "o01_kern_kumuliert": 23,
+      "o02_eng_kumuliert": 15
+     },
+     {
+      "nr": "W5",
+      "o01_kern_kumuliert": 29,
+      "o02_eng_kumuliert": 30
+     },
+     {
+      "nr": "W7",
+      "o01_kern_kumuliert": 31,
+      "o02_eng_kumuliert": 30
+     },
+     {
+      "nr": "W8",
+      "o01_kern_kumuliert": 40,
+      "o02_eng_kumuliert": 37
+     }
+    ]
+   },
+   {
+    "weg": [
+     "W1",
+     "W2"
+    ],
+    "normen": 7,
+    "woerter": 3322,
+    "o01_kern": 11,
+    "o02_eng": 21,
+    "o01_kern_je_1000": 3.31,
+    "o02_eng_je_1000": 6.32,
+    "o01_kern_je_1000_ohne_anlagen": 3.31,
+    "o02_eng_je_1000_ohne_anlagen": 6.32,
+    "begriffe": {
+     "soll": 10,
+     "kann": 10,
+     "erheblich": 6,
+     "angemessen": 4,
+     "in-der-regel": 1,
+     "zumutbar": 1
+    },
+    "stufen": [
+     {
+      "nr": "W1",
+      "o01_kern_kumuliert": 5,
+      "o02_eng_kumuliert": 7
+     },
+     {
+      "nr": "W2",
+      "o01_kern_kumuliert": 11,
+      "o02_eng_kumuliert": 21
+     }
+    ]
+   }
+  ]
+ }
+}

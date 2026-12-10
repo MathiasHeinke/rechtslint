@@ -1,0 +1,15 @@
+korpus/
+vorbild/
+pilot/out/kanten.tsv
+pilot/out/funde_fehlt_intern.jsonl
+pilot/out/funde_name_unbekannt.jsonl
+__pycache__/
+.DS_Store
+.lake/
+daten/
+md/
+node_modules/
+.next/
+.vercel/
+nachbar/
+marke/

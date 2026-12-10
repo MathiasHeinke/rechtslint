@@ -1,0 +1,345 @@
+{
+ "verweisquelle": "a",
+ "einlesen": {
+  "verweisquelle": "a",
+  "gesetze": 6153,
+  "normen": 107926,
+  "verweise": 375535,
+  "ergebnis_ok": 292335,
+  "ergebnis_unpruefbar": 74062,
+  "ergebnis_weggefallen": 2921,
+  "ergebnis_fehlt": 2222,
+  "norm_ohne_xml_gegenstueck": 1592,
+  "ergebnis_gesetz-nicht-im-bestand": 3995
+ },
+ "normen": 107926,
+ "normen_mit_aufgeloestem_verweis": 52897,
+ "kanten_normebene": 169133,
+ "kanten_gesetzesebene": 16401,
+ "aus_normen": {
+  "p50": 2,
+  "p75": 4,
+  "p90": 6,
+  "p99": 18,
+  "p999": 52,
+  "max": 290,
+  "n": 52897
+ },
+ "n1": {
+  "p50": 2,
+  "p75": 4,
+  "p90": 6,
+  "p99": 18,
+  "p999": 52,
+  "max": 290,
+  "n": 52897
+ },
+ "n2": {
+  "p50": 6,
+  "p75": 14,
+  "p90": 29,
+  "p99": 102,
+  "p999": 223,
+  "max": 892,
+  "n": 52897
+ },
+ "n3": {
+  "p50": 12,
+  "p75": 38,
+  "p90": 105,
+  "p99": 422,
+  "p999": 793,
+  "max": 1871,
+  "n": 52897
+ },
+ "g3": {
+  "p50": 2,
+  "p75": 7,
+  "p90": 19,
+  "p99": 60,
+  "p999": 105,
+  "max": 180,
+  "n": 52897
+ },
+ "huelle_normen": {
+  "p50": 17474,
+  "p75": 17476,
+  "p90": 17484,
+  "p99": 17535,
+  "p999": 17604,
+  "max": 18113,
+  "n": 52897
+ },
+ "huelle_gesetze": {
+  "p50": 772,
+  "p75": 772,
+  "p90": 773,
+  "p99": 776,
+  "p999": 781,
+  "max": 827,
+  "n": 52897
+ },
+ "ein_normen": {
+  "p50": 2,
+  "p75": 4,
+  "p90": 8,
+  "p99": 23,
+  "p999": 63,
+  "max": 300,
+  "n": 47238
+ },
+ "woerter_inhaltsnormen": {
+  "p50": 101,
+  "p75": 204,
+  "p90": 377,
+  "p99": 1032,
+  "p999": 2387,
+  "max": 14553,
+  "n": 93100
+ },
+ "satz_max_inhaltsnormen": {
+  "p50": 62,
+  "p75": 105,
+  "p90": 173,
+  "p99": 500,
+  "p999": 1263,
+  "max": 5845,
+  "n": 93100
+ },
+ "ausnahmen_inhaltsnormen": {
+  "p50": 0,
+  "p75": 0,
+  "p90": 1,
+  "p99": 3,
+  "p999": 7,
+  "max": 35,
+  "n": 93100
+ },
+ "adresstiefe_inhaltsnormen": {
+  "0": 27281,
+  "1": 37277,
+  "2": 22804,
+  "3": 5185,
+  "4": 477,
+  "5": 65,
+  "6": 4,
+  "9": 3,
+  "8": 2,
+  "7": 1,
+  "10": 1
+ },
+ "riesenkomponente": {
+  "normen": 10150,
+  "gesetze": 558,
+  "groesste_gesetze": [
+   [
+    "bund/sgb-5",
+    422
+   ],
+   [
+    "bund/kagb",
+    257
+   ],
+   [
+    "bund/vag-2016",
+    189
+   ],
+   [
+    "bund/enwg-2005",
+    167
+   ],
+   [
+    "bund/stpo",
+    167
+   ],
+   [
+    "bund/estg",
+    165
+   ],
+   [
+    "bund/ao-1977",
+    152
+   ],
+   [
+    "bund/aktg",
+    146
+   ],
+   [
+    "bund/aufenthg-2004",
+    139
+   ],
+   [
+    "bund/kredwg",
+    136
+   ],
+   [
+    "bund/hgb",
+    134
+   ],
+   [
+    "bund/sgb-11",
+    134
+   ]
+  ]
+ },
+ "normen_die_riesenkomponente_erreichen": 30096,
+ "komponenten_groesser_1": 1248,
+ "gegenseitige_normpaare": 4758,
+ "gegenseitige_normpaare_zwischen_gesetzen": 399,
+ "gegenseitige_gesetzespaare": 1322,
+ "schwellwerte": {
+  "K01_n1": 32,
+  "K01_n3": 422,
+  "K01_n3_tukey_zum_vergleich": 1714,
+  "K03_woerter": 1929
+ },
+ "schwellwerte_anteil_darueber": {
+  "K01_n1": 0.00285,
+  "K01_n3": 0.01004,
+  "K03_woerter": 0.00204
+ },
+ "ermaechtigungskanten_normebene": 3561,
+ "zyklen": {
+  "klassen_gegenseitige_paare": {
+   "rueckverweis": 4713,
+   "absatzgenau_geschlossen": 615,
+   "definition-mit-rueckbezug": 17,
+   "gegenseitige-begriffsbezuege": 25,
+   "zirkeldefinition-kandidat": 3
+  },
+  "komponenten_groesse_3_plus": 532,
+  "groesste_komponenten": [
+   {
+    "normen": 10150,
+    "gesetze": [
+     "bund/a-g",
+     "bund/aa-g",
+     "bund/abbergv",
+     "bund/abfverbrg-2007",
+     "bund/abgg",
+     "bund/absfinag",
+     "bund/ad-bag",
+     "bund/advermig-1976"
+    ]
+   },
+   {
+    "normen": 53,
+    "gesetze": [
+     "bund/ewkfondsg",
+     "bund/ustatg-2005",
+     "bund/verpackdg"
+    ]
+   },
+   {
+    "normen": 36,
+    "gesetze": [
+     "bund/aeg-1994",
+     "bund/eregg",
+     "bund/regg"
+    ]
+   },
+   {
+    "normen": 32,
+    "gesetze": [
+     "bund/elektrog-2015"
+    ]
+   },
+   {
+    "normen": 26,
+    "gesetze": [
+     "bund/geoldg"
+    ]
+   },
+   {
+    "normen": 22,
+    "gesetze": [
+     "bund/tiergesg"
+    ]
+   },
+   {
+    "normen": 22,
+    "gesetze": [
+     "bund/betrvgdv1wo"
+    ]
+   },
+   {
+    "normen": 21,
+    "gesetze": [
+     "bund/geev-2017"
+    ]
+   },
+   {
+    "normen": 21,
+    "gesetze": [
+     "bund/wusolvv"
+    ]
+   },
+   {
+    "normen": 19,
+    "gesetze": [
+     "bund/kspg"
+    ]
+   }
+  ]
+ },
+ "befunde": {
+  "K01": 611,
+  "K02": 645,
+  "K03": 190
+ },
+ "verwaiste_gesetze": {
+  "anzahl": 1351,
+  "davon_mit_unaufgeloesten_verweisen": 960,
+  "davon_unter_500_woertern": 1173
+ },
+ "fallstudien": {
+  "bauvorhaben": {
+   "zitatpruefung": {
+    "ok": 88
+   },
+   "fragen": {
+    "mehrfamilienhaus": {
+     "schritte_bis_abschluss": 28,
+     "normen_huelle": 17470,
+     "gesetze_huelle": 773,
+     "n1": 23,
+     "n2": 73,
+     "n3": 172,
+     "g3": 20
+    },
+    "windenergieanlage": {
+     "schritte_bis_abschluss": 28,
+     "normen_huelle": 17468,
+     "gesetze_huelle": 773,
+     "n1": 32,
+     "n2": 112,
+     "n3": 243,
+     "g3": 33
+    }
+   }
+  },
+  "einkommensteuer": {
+   "zitatpruefung": {},
+   "fragen": {
+    "erklaerungspflicht": {
+     "schritte_bis_abschluss": 23,
+     "normen_huelle": 17472,
+     "gesetze_huelle": 773,
+     "n1": 40,
+     "n2": 241,
+     "n3": 853,
+     "g3": 119
+    },
+    "mieteinkuenfte": {
+     "schritte_bis_abschluss": 26,
+     "normen_huelle": 17470,
+     "gesetze_huelle": 773,
+     "n1": 34,
+     "n2": 294,
+     "n3": 1069,
+     "g3": 138
+    }
+   }
+  }
+ }
+}

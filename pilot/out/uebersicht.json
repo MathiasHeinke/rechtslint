@@ -1,0 +1,70 @@
+{
+ "stats": {
+  "normen": 108832,
+  "paragrafen_geltend": 88576,
+  "gesetze": 6153,
+  "paragrafen_weggefallen": 2294,
+  "paragrafen_weggefallen_bereich": 559,
+  "verweise_gesamt": 306894,
+  "verweise_intern": 154506,
+  "pruefung_ok": 184601,
+  "verweise_extern_aufgeloest": 44378,
+  "pruefung_weg": 1612,
+  "verweise_extern_nicht_gelesen": 21073,
+  "verweise_intern_ohne_paragrafenstruktur": 82897,
+  "pruefung_fehlt": 11164,
+  "verweise_extern_name_unbekannt": 3942,
+  "verweise_extern_mehrdeutig": 98,
+  "pruefung_unpruefbar": 1507,
+  "woerter": 20981055
+ },
+ "funde_anzahl": {
+  "absatz_fehlt": 527,
+  "absatz_fehlt_hist": 101,
+  "absatz_weggefallen": 62,
+  "absatz_weggefallen_hist": 59,
+  "datum_unmoeglich": 1,
+  "fehlt_extern": 233,
+  "fehlt_extern_hist": 109,
+  "fehlt_intern": 9774,
+  "fehlt_intern_hist": 1048,
+  "name_unbekannt": 3942,
+  "tot_extern": 413,
+  "tot_extern_hist": 196,
+  "tot_intern": 720,
+  "tot_intern_hist": 283,
+  "wort_doppelt": 1247
+ },
+ "altlasten_treffer": {
+  "waehrung_dm": 4648,
+  "eg_ewg": 1249,
+  "alte_rechtschreibung_dass": 7838,
+  "ddr": 1523,
+  "eu_richtlinie_alt": 5170,
+  "reich": 1185,
+  "eu_verordnung_alt": 4659,
+  "bundespost_bundesbahn": 557,
+  "bundesanstalt_fuer_arbeit": 80,
+  "waehrung_reichsmark": 238
+ },
+ "altlasten_gesetze": {
+  "waehrung_dm": 427,
+  "eg_ewg": 364,
+  "alte_rechtschreibung_dass": 1106,
+  "ddr": 210,
+  "eu_richtlinie_alt": 700,
+  "reich": 306,
+  "eu_verordnung_alt": 604,
+  "bundespost_bundesbahn": 136,
+  "bundesanstalt_fuer_arbeit": 19,
+  "waehrung_reichsmark": 38
+ },
+ "fristen": {
+  "fristen_gesamt": 7143,
+  "fristen_vor_2026": 6436,
+  "fristen_vor_2000": 1722
+ },
+ "gesetze_mit_doppelter_paragrafenzaehlung": 35,
+ "namen_einwort": 2159,
+ "abkuerzungen": 6998
+}

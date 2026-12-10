@@ -1,0 +1,51 @@
+rang	id	abk	titel	ausfertigung	normen	normen_geltend	woerter	satz_max	ausnahmen	verweise_roh	verweise_intern	verweise_aus_extern	verweise_ein_extern	ziel_gesetze	quell_gesetze	nachbar_gesetze	huelle_gesetze_gesetzesgraph	max_n3	norm_mit_max_n3	normen_in_riesenkomponente	ermaechtigungs_nachbarn
+1	bund/gg	GG	Grundgesetz für die Bundesrepublik Deutschland	1949-05-23	205	201	23422	491	48	284	137	3	1103	2	466	467	1105	16	bund/gg/art-115k	0	35
+2	bund/bbig-2005	BBiG 2005	Berufsbildungsgesetz	2005-03-23	121	121	18104	336	23	360	223	38	911	18	434	447	1105	65	bund/bbig-2005/3	16	223
+3	bund/bgb	BGB	Bürgerliches Gesetzbuch	1896-08-18	2549	2485	207938	1166	569	3574	2369	218	2664	42	428	435	1105	735	bund/bgb/310	121	6
+4	bund/zpo	ZPO	Zivilprozessordnung	1950-09-12	1093	1053	99772	365	189	1754	941	196	2582	39	374	385	1105	294	bund/zpo/115	72	10
+5	bund/owig-1968	OWiG 1968	Gesetz über Ordnungswidrigkeiten	1968-05-24	148	146	18352	508	28	448	152	158	653	17	321	332	1105	220	bund/owig-1968/46	35	31
+6	bund/ao-1977	AO 1977	Abgabenordnung	1976-03-16	503	497	88030	782	201	1902	703	366	1716	70	302	324	1105	975	bund/ao-1977/31b	152	24
+7	bund/vwvfg	VwVfG	Verwaltungsverfahrensgesetz	1976-05-25	130	127	16786	199	44	222	116	25	749	10	268	272	1105	131	bund/vwvfg/3a	7	1
+8	bund/stgb	StGB	Strafgesetzbuch	1871-05-15	562	519	70586	1143	75	1700	953	113	2109	30	249	254	1105	407	bund/stgb/76a	62	0
+9	bund/m-nzg-2002	MünzG 2002	Münzgesetz	1999-12-16	14	13	1154	100	4	27	5	1	698	1	233	234	1106	3	bund/m-nzg-2002/12	0	1
+10	bund/sgb-5	SGB 5	Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung - (Artikel 1 des Gesetzes v. 20. Dezember 1988, BGBl. I S. 2477)	1988-12-20	700	656	330570	6018	466	7753	2576	900	1576	108	182	232	1105	760	bund/sgb-5/87	422	46
+11	bund/estg	EStG	Einkommensteuergesetz	1934-10-16	247	225	153116	1175	291	3563	1004	594	1269	87	180	222	1105	1522	bund/estg/3	165	12
+12	bund/bbg-2009	BBG 2009	Bundesbeamtengesetz	2009-02-05	157	157	24081	256	32	276	99	56	578	23	206	221	1105	195	bund/bbg-2009/127	15	89
+13	bund/stpo	StPO	Strafprozeßordnung	1950-09-12	685	675	89216	971	115	2426	993	764	1147	63	193	213	1105	518	bund/stpo/492	167	6
+14	bund/einigvtr	EinigVtr	Einigungsvertrag	1990-08-31	285	285	133458	8044	267	4133	105	296	297	70	150	196	1105	1045	bund/einigvtr/anlage-ii-kap-iii-d-i	0	6
+15	bund/hgb	HGB	Handelsgesetzbuch	1897-05-10	696	664	106821	1656	220	2465	1146	329	2014	35	174	186	1105	715	bund/hgb/340n	134	10
+16	bund/hwo	HwO	Handwerksordnung	1953-09-17	196	194	32226	918	43	572	336	57	376	15	174	183	1105	163	bund/hwo/16	25	210
+17	bund/sgb-6	SGB 6	Sozialgesetzbuch (SGB) Sechstes Buch (VI) - Gesetzliche Rentenversicherung - (Artikel 1 des Gesetzes v. 18. Dezember 1989, BGBl. I S. 2261, 1990 I S. 1337)	1989-12-18	501	463	110301	3293	165	1406	371	372	557	60	130	157	1105	529	bund/sgb-6/154	88	57
+18	bund/aktg	AktG	Aktiengesetz	1965-09-06	393	380	66095	359	114	1319	631	236	1099	28	145	155	1105	408	bund/aktg/134a	146	3
+19	bund/sgb-4	SGB 4	Sozialgesetzbuch (SGB) Viertes Buch (IV) - Gemeinsame Vorschriften für die Sozialversicherung - (Artikel I des Gesetzes vom 23. Dezember 1976, BGBl. I S. 3845)	1976-12-23	211	202	50898	913	98	869	246	202	847	45	137	155	1105	863	bund/sgb-4/18a	81	21
+20	bund/aufenthg-2004	AufenthG 2004	Aufenthaltsgesetz	2004-07-30	202	200	84154	1343	186	2215	869	261	788	52	136	153	1105	508	bund/aufenthg-2004/71	139	6
+21	bund/kredwg	KredWG	Kreditwesengesetz	1961-07-10	244	230	123621	1605	149	3481	808	336	1203	52	132	152	1105	1134	bund/kredwg/2	136	15
+22	bund/gewo	GewO	Gewerbeordnung	1869-06-21	173	132	42431	918	54	1185	353	194	364	60	103	143	1105	847	bund/gewo/34f	60	10
+23	bund/sgb-3	SGB 3	Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung - (Artikel 1 des Gesetzes vom 24. März 1997, BGBl. I S. 594)	1997-03-24	405	356	62588	772	117	1045	382	291	333	62	96	132	1105	448	bund/sgb-3/153	74	22
+24	bund/sgb-7	SGB 7	Siebtes Buch Sozialgesetzbuch - Gesetzliche Unfallversicherung - (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254)	1996-08-07	254	236	42096	917	71	823	265	191	318	46	101	128	1105	449	bund/sgb-7/2	66	30
+25	bund/vwgo	VwGO	Verwaltungsgerichtsordnung	1960-01-21	216	206	21454	803	58	400	161	126	343	38	108	128	1105	220	bund/vwgo/48	25	3
+26	bund/enwg-2005	EnWG 2005	Energiewirtschaftsgesetz	2005-07-07	331	302	131359	3813	189	3031	942	427	678	61	86	119	1105	740	bund/enwg-2005/118	167	15
+27	bund/bimschg	BImSchG	Bundes-Immissionsschutzgesetz	1974-03-15	128	128	39750	1093	87	936	332	88	505	33	102	119	1105	167	bund/bimschg/62	55	19
+28	bund/bbesg	BBesG	Bundesbesoldungsgesetz	1975-05-23	117	104	27764	1206	42	364	93	72	314	26	107	118	1105	147	bund/bbesg/7a	23	18
+29	bund/sgb-2	SGB 2	Sozialgesetzbuch (SGB) Zweites Buch (II) - Grundsicherung für Arbeitsuchende	2003-12-24	156	141	34578	426	83	754	261	203	287	42	89	115	1105	586	bund/sgb-2/11a	65	26
+30	bund/famfg	FamFG	Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit	2008-12-17	529	523	51133	523	76	1214	348	609	455	57	82	114	1105	453	bund/famfg/375	38	1
+31	bund/vag-2016	VAG 2016	Versicherungsaufsichtsgesetz	2015-04-01	405	402	93490	1970	151	2456	1114	306	513	34	97	114	1105	714	bund/vag-2016/332	189	18
+32	bund/gvg	GVG	Gerichtsverfassungsgesetz	1950-09-12	220	201	22490	497	29	482	109	197	343	41	90	109	1105	336	bund/gvg/120	17	2
+33	bund/sgb-10	SGB 10	Zehntes Buch Sozialgesetzbuch - Sozialverwaltungsverfahren und Sozialdatenschutz -	1980-08-18	135	135	26309	531	65	513	105	186	355	52	67	108	1105	1180	bund/sgb-10/71	29	1
+34	bund/bdsg-2018	BDSG 2018	Bundesdatenschutzgesetz	2017-06-30	87	86	20329	694	46	335	79	43	250	14	99	108	1105	88	bund/bdsg-2018/41	7	0
+35	bund/bho	BHO	Bundeshaushaltsordnung	1969-08-19	124	124	12449	301	26	156	50	34	240	11	94	102	1105	81	bund/bho/87	2	1
+36	bund/inso	InsO	Insolvenzordnung	1994-10-05	411	407	41748	354	59	759	415	160	415	23	89	97	1105	335	bund/inso/21	65	4
+37	bund/sgb-11	SGB 11	Sozialgesetzbuch (SGB) - Elftes Buch (XI) - Soziale Pflegeversicherung (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014)	1994-05-26	240	235	94653	647	102	2173	823	332	431	42	75	93	1105	728	bund/sgb-11/55a	134	9
+38	bund/gwb	GWB	Gesetz gegen Wettbewerbsbeschränkungen	1998-08-26	241	236	57636	591	117	1575	576	223	387	54	61	93	1105	402	bund/gwb/187	94	2
+39	bund/sgb-9-2018	SGB 9 2018	Neuntes Buch Sozialgesetzbuch	2016-12-23	249	249	48605	374	55	908	396	199	361	39	71	92	1105	334	bund/sgb-9-2018/110	104	3
+40	bund/bzrg	BZRG	Bundeszentralregistergesetz	1971-03-18	91	87	13858	412	18	445	125	186	161	27	72	92	1105	152	bund/bzrg/52	19	0
+41	bund/amg-1976	AMG 1976	Arzneimittelgesetz	1976-08-24	218	192	68979	1108	175	1564	609	66	516	23	74	87	1105	219	bund/amg-1976/34	86	27
+42	bund/wphg	WpHG	Wertpapierhandelsgesetz	1994-07-26	168	159	77129	3786	116	2372	347	236	487	31	72	86	1105	776	bund/wphg/3	71	6
+43	bund/beamtvg	BeamtVG	Beamtenversorgungsgesetz	1976-08-24	129	125	30308	916	59	958	407	132	425	24	75	86	1105	606	bund/beamtvg/53	77	8
+44	bund/ustg-1980	UStG 1980	Umsatzsteuergesetz	1979-11-26	93	87	52401	4830	161	1303	420	157	101	44	48	86	1105	1156	bund/ustg-1980/4	53	2
+45	bund/kagb	KAGB	Kapitalanlagegesetzbuch	2013-07-04	416	410	143967	3686	187	4268	1701	300	559	36	65	84	1105	956	bund/kagb/340	257	8
+46	bund/lfgb	LFGB	Lebensmittel- und Futtermittelgesetzbuch	2005-09-01	88	83	33180	1467	53	813	241	31	215	18	70	82	1105	524	bund/lfgb/38a	4	6
+47	bund/tkg-2021	TKG 2021	Telekommunikationsgesetz	2021-06-23	232	232	72214	3036	91	1597	555	155	197	41	58	80	1105	518	bund/tkg-2021/228	92	3
+48	bund/gwg-2017	GwG 2017	Geldwäschegesetz	2017-06-23	75	74	39454	1730	50	1029	258	147	272	46	46	79	1105	1042	bund/gwg-2017/31	47	7
+49	bund/luftvg	LuftVG	Luftverkehrsgesetz	1922-08-01	138	134	34552	1077	72	748	249	79	215	27	62	78	1105	110	bund/luftvg/30	27	28
+50	bund/bgebg	BGebG	Bundesgebührengesetz	2013-08-07	24	24	3171	226	6	52	23	3	172	3	75	78	1105	21	bund/bgebg/12	7	28

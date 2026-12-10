@@ -1,0 +1,19 @@
+{
+ "code": "T02",
+ "vor_filter": 20,
+ "nach_filter": 8,
+ "gefiltert_nach_grund": {
+  "partizipialattribut": 12
+ },
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "kandidat": 1,
+  "bestaetigt": 4,
+  "verworfen": 2,
+  "gelesen": 1
+ },
+ "ebenen": {
+  "-": 8
+ }
+}

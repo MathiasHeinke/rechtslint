@@ -1,0 +1,20 @@
+rechtslint
+Copyright 2026 FYN Labs LLC
+
+Lizenziert unter der Apache License, Version 2.0 (siehe LICENSE).
+
+Gesetzestexte
+Die geprüften Gesetze und Verordnungen sind amtliche Werke (§ 5 UrhG) und
+stammen von gesetze-im-internet.de, bezogen über das Repository
+QuantLaw/gesetze-im-internet. Das Repo enthält keine Volltexte, nur
+Zählungen, Kennungen und kurze Zitate mit Fundstelle.
+
+Nachbarprojekte
+lean4germanlaw von Lukas Kawerau (github.com/lukaskawerau/lean4germanlaw)
+ist ein eigenes Projekt und nicht Teil dieses Repos oder dieser Lizenz.
+Funde, die zuerst dort beschrieben wurden, sind in den Befunden mit seinem
+Namen gekennzeichnet.
+
+Kein Rechtsrat
+Alle Befunde sind maschinell erzeugte Kandidaten. Verbindlich ist allein die
+Verkündung im Bundesgesetzblatt.

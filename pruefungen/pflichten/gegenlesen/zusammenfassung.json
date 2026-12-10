@@ -1,0 +1,14 @@
+{
+ "portionen": 14,
+ "woerter": 34073,
+ "beide": 90,
+ "nur_erste": 6,
+ "nur_zweite": 53,
+ "art_gleich": 70,
+ "wer_gleich": 75,
+ "form_gleich": 84,
+ "zweite_zitat_falsch": 0,
+ "fehler": [],
+ "modell_zweite": "gemini-4-neon-high",
+ "seed": 20261210
+}

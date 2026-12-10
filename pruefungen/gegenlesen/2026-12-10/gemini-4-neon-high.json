@@ -1,0 +1,218 @@
+[
+  {
+    "fall": 1,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "Der Wortlaut von § 60 EnWG enthält weder Schreib- oder Redaktionsfehler noch tote Verweise oder überholte Größen. Sowohl § 5 des Gesetzes über die Bundesnetzagentur als auch § 63 Absatz 3 EnWG sind geltende Vorschriften.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 2,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "Die Vorschrift ist sprachlich und redaktionell fehlerfrei. Die in Bezug genommenen §§ 207 bis 212 UmwG über das Barabfindungsangebot beim Formwechsel bestehen fort.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 3,
+    "mangel": "ja",
+    "art": "redaktionsfehler",
+    "stelle": "hat befreiende Wirkung nach nach den §§ 291 und 292 des Handelsgesetzbuchs",
+    "gewicht": "folgenlos",
+    "begruendung": "In Absatz 2 Satz 2 findet sich die offensichtliche Wortdoppelung „nach nach“. Der Regelungsgehalt bleibt eindeutig, sodass der Redaktionsfehler rechtlich folgenlos ist.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 4,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "In den Fällen der §§ 731, 767 bis 770, 785, 786, 791 der Zivilprozeßordnung",
+    "gewicht": "folgenlos",
+    "begruendung": "Absatz 2 Satz 3 zählt § 791 ZPO ausdrücklich als Einzelfall für die Zuständigkeit des Amtsgerichts auf, obwohl § 791 ZPO weggefallen ist. Der Verweis läuft damit ins Leere, beeinträchtigt die übrigen genannten Vorschriften aber nicht.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 5,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "abweichend von § 39d Abs. 1 des Einkommensteuergesetzes",
+    "gewicht": "unklar",
+    "begruendung": "Absatz 1 ordnet die Steuerklasseneinreihung ausdrücklich „abweichend von § 39d Abs. 1 des Einkommensteuergesetzes“ an, obwohl § 39d EStG weggefallen ist. Zwar regelt Absatz 1 die Steuerklassen selbst positiv, doch bleibt das Verhältnis zu den heute geltenden Lohnsteuerabzugsnormen des EStG für beschränkt Steuerpflichtige unklar.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 6,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "die Bestimmungen des § 16 Abs. 1 oder Abs. 3 Satz 2, die Buchführungspflicht nach § 25 verletzt oder einer Auflage nach § 16 Abs. 4 zuwiderhandelt",
+    "gewicht": "unklar",
+    "begruendung": "Absatz 1 Nummer 5 und Nummer 9 belegen Verstöße gegen die weggefallenen §§ 16 und 18 MilchFettG mit Geldbuße, wodurch diese Bußgeldtatbestände ins Leere laufen und hinsichtlich etwaiger Altverordnungen nach § 18 Unsicherheit entsteht. Zudem weist Nummer 5 eine fehlende Konjunktion vor „die Buchführungspflicht“ auf und Nummer 6 ist leer („6. 7.“).",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 7,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "§ 438 BGB weist keine Schreib- oder Redaktionsfehler, keine toten Verweise und keine überholten Größen auf. Die zitierten §§ 218 und 437 BGB sind geltendes Recht.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 8,
+    "mangel": "ja",
+    "art": "redaktionsfehler",
+    "stelle": "die mit Ablauf des 31. Juni 2025 noch nicht abgeschlossen sind",
+    "gewicht": "unklar",
+    "begruendung": "Absatz 3 nennt mit dem „31. Juni 2025“ ein kalendarisch unmögliches Datum, sodass beim genauen Stichtagsablauf (30. Juni oder 1. Juli 2025) Auslegungsbedarf entsteht. Der in Absatz 3 enthaltene Bereichsverweis „§§ 3 bis 10“ erfasst zwar den weggefallenen § 10 LNGG, ist aber im Übergangsrecht für bereits genutzte Verfahrensschritte als Bereichsangabe erklärlich.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 9,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "§ 59 SGB VIII ist sprachlich und redaktionell fehlerfrei. Alle in den Nummern 1 bis 9 angeführten Vorschriften des BGB, PStG, AdÜbAG, FamFG und der ZPO sind geltendes Recht.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 10,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "sowie die §§ 139 bis 143, 145, 148, 151, 152 finden entsprechende Anwendung.",
+    "gewicht": "unklar",
+    "begruendung": "Satz 2 ordnet die entsprechende Anwendung der einzeln genannten §§ 151 und 152 SAG an, obwohl die §§ 150 bis 152 SAG weggefallen sind. Für Rechtsanwender bleibt offen, ob die Verweise ersatzlos ins Leere laufen oder etwaige Nachfolgeregelungen erfasst sein sollen.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 11,
+    "mangel": "unklar",
+    "art": "toter_verweis",
+    "stelle": "nach Anhang VI Tabelle 3.2 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1 oder Kategorie 2 (R45: „Kann Krebs erzeugen“)",
+    "gewicht": "folgenlos",
+    "begruendung": "Nummer 1.2 Buchstabe b verweist im Präsens auf Anhang VI Tabelle 3.2 der dynamisch zitierten Verordnung (EG) Nr. 1272/2008, obwohl diese Tabelle zum 1. Juni 2017 gestrichen wurde; ebenso nennen Nummern 1.1 und 4.1 die aufgehobene Richtlinie 67/548/EWG. Da betroffene Stoffe zugleich über Tabelle 3 (vormals 3.1) erfasst werden und R-Sätze aus Altprüfungen bewusst nutzbar bleiben sollen, bleibt dies praktisch folgenlos.",
+    "unschuldige_erklaerung": "Die Nennung der aufgehobenen Richtlinie 67/548/EWG und der R-Sätze (einschließlich Tabelle 3.2) dient erkennbar dazu, historische Stoffprüfungen und Alt-Einstufungen weiter verwerten zu können."
+  },
+  {
+    "fall": 12,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "nach den Festlegungen des Bundesfachplans Offshore nach § 17a des Energiewirtschaftsgesetzes oder des Flächenentwicklungsplans nach § 5.",
+    "gewicht": "folgenlos",
+    "begruendung": "Absatz 1 Satz 2 Nummer 2 verweist ohne Fassungszusatz auf den Bundesfachplan Offshore nach § 17a EnWG, obwohl § 17a EnWG weggefallen ist. Praktisch bleibt der Mangel folgenlos, da der Flächenentwicklungsplan nach § 5 WindSeeG die maßgebliche Planungsgrundlage bildet.",
+    "unschuldige_erklaerung": "Der Verweis war vermutlich darauf gerichtet, bereits erlassene Festlegungen früherer Bundesfachpläne Offshore bis zu deren Ablösung durch den Flächenentwicklungsplan weiterhin zu erfassen."
+  },
+  {
+    "fall": 13,
+    "mangel": "ja",
+    "art": "redaktionsfehler",
+    "stelle": "gilt die Vorschrift des § 1516 Abs. 2 Absatz 2 Satz 2 und 3 entsprechend.",
+    "gewicht": "folgenlos",
+    "begruendung": "In Absatz 1 Satz 2 ist die Absatzbezeichnung doppelt abgedruckt („Abs. 2 Absatz 2“). Gemeint ist eindeutig § 1516 Absatz 2 Satz 2 und 3 BGB, sodass der Redaktionsfehler folgenlos bleibt.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 14,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "Der Bericht der Bundesnetzagentur nach § 112a Abs. 1 zur Einführung einer Anreizregulierung",
+    "gewicht": "folgenlos",
+    "begruendung": "Absatz 4 regelt die Beteiligung des Länderausschusses am Bericht nach § 112a Absatz 1 EnWG, obwohl § 112a EnWG weggefallen ist. Der gesamte Absatz ist gegenstandslos geworden und läuft folgenlos ins Leere.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 15,
+    "mangel": "ja",
+    "art": "redaktionsfehler",
+    "stelle": "27,60 Euro Euro für einen Personalausweis",
+    "gewicht": "folgenlos",
+    "begruendung": "In Absatz 1 Nummer 1 ist das Wort „Euro“ versehentlich doppelt abgedruckt („27,60 Euro Euro“). Die geschuldete Gebühr ist dennoch eindeutig erkennbar, sodass der Fehler folgenlos bleibt.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 16,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "Obwohl die Verordnung für 2024 Wirtschaftswerte in „Deutsche Mark“ nennt, liegt kein handwerklicher Mangel vor. Die Verordnung knüpft bewusst an die historisch in DM festgestellten steuerlichen Wirtschaftswerte an, bindet ausdrücklich den amtlichen Euro-Umrechnungskurs nach Verordnung (EG) Nr. 2866/98 ein und rundet das Arbeitseinkommen nach Absatz 5 auf volle Euro ab.",
+    "unschuldige_erklaerung": "Die DM-Beträge spiegeln die fortgeltenden Einheits- beziehungsweise Wirtschaftswertbescheide der Finanzverwaltung wider und werden über die Beziehungswerte gezielt in Euro-Einkommen überführt."
+  },
+  {
+    "fall": 17,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "§ 13 PublG enthält keine Schreibfehler, verstümmelten Verweise oder überholten Größen; die bloße Mischung alter und neuer Rechtschreibung („Konzernabschluß“/„Konzernabschluss“) ist kein handwerklicher Mangel. Die pauschale Bereichsangabe „§§ 294 bis 314 des Handelsgesetzbuchs“ in Absatz 2 ist als globale Verweisung unschädlich.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 18,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "§ 31 Abs. 2, §§ 36, 38 Abs. 1 und § 40 sind nicht anzuwenden.",
+    "gewicht": "folgenlos",
+    "begruendung": "Absatz 1 Nummer 2 Satz 2 schließt ausdrücklich die Anwendung des § 36 AtG aus, obwohl § 36 AtG weggefallen ist. Da lediglich die Nichtanwendbarkeit einer ohnehin nicht mehr existierenden Vorschrift angeordnet wird, bleibt der tote Verweis rechtlich folgenlos.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 19,
+    "mangel": "ja",
+    "art": "redaktionsfehler",
+    "stelle": "sowie durch durch Einsparungen bei den Ausgaben nach § 6 Absatz 1 Nummer 2 deckungsfähig.",
+    "gewicht": "folgenlos",
+    "begruendung": "In Absatz 2 steht die offensichtliche Wortdoppelung „durch durch“. Die Regelung zur gegenseitigen Deckungsfähigkeit bleibt eindeutig verständlich, sodass der Fehler folgenlos ist.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 20,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "Das Gleiche gilt für die Bezifferung einer Verpflichtungserklärung nach § 790 der Zivilprozessordnung.",
+    "gewicht": "erheblich",
+    "begruendung": "Sowohl Satz 3 Nummer 1 Satz 2 als auch Nummer 2 knüpfen die Zuständigkeit des Jugendamts für die Bezifferung dynamischer Unterhaltstitel sowie die gerichtliche Entscheidung über Einwendungen an den weggefallenen § 790 ZPO (heute im FamFG geregelt). Wegen der unmittelbaren Bedeutung für behördliche Befugnisse und Rechtsschutz im Massenverfahren ist dieser tote Verweis rechtlich erheblich.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 21,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "§ 25 AtG weist weder Redaktionsfehler noch tote Verweise oder überholte Größen auf. Die in Bezug genommenen Bestimmungen des Pariser Übereinkommens und § 12a AtG sind sachlich stimmig eingebunden.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 22,
+    "mangel": "nein",
+    "art": "",
+    "stelle": "",
+    "gewicht": "folgenlos",
+    "begruendung": "Die Angabe der Werte in „Deutsche Mark“ ist kein handwerklicher Mangel, weil § 12 SachenR-DV historische Umrechnungs- und Stichtagswerte für die Grundbuchbereinigung alter wertbeständiger Grundpfandrechte nach § 3 des Grundbuchbereinigungsgesetzes aus den 1990er Jahren festlegt. Dies zeigen bereits die Bezugsgrößen wie das historische Rheinisch-Westfälische Kohlesyndikat sowie ober- und niederschlesische Kohle.",
+    "unschuldige_erklaerung": "Es handelt sich um historische Bereinigungs- und Stichtagswerte für die Umstellung von Vorkriegs-Grundpfandrechten auf Deutsche Mark, die bei späterer Anwendung nach dem allgemeinen Euro-Umrechnungskurs umzurechnen sind."
+  },
+  {
+    "fall": 23,
+    "mangel": "ja",
+    "art": "toter_verweis",
+    "stelle": "sind die §§ 229 bis 231 entsprechend anzuwenden.",
+    "gewicht": "folgenlos",
+    "begruendung": "Absatz 1 Satz 1 beginnt seine Verweisungskette ausdrücklich mit dem weggefallenen § 229 UmwG, sodass nur noch die §§ 230 und 231 UmwG Bestand haben. Weil gerade die Eingangsnorm der kurzen Bereichsangabe weggefallen ist, liegt eine unterbliebene Folgeänderung vor, die jedoch ins Leere läuft und folgenlos bleibt.",
+    "unschuldige_erklaerung": ""
+  },
+  {
+    "fall": 24,
+    "mangel": "ja",
+    "art": "ueberholte_groesse",
+    "stelle": "deren Verkaufspreis über 250 Deutsche Mark beträgt.",
+    "gewicht": "unklar",
+    "begruendung": "Absatz 1 Satz 2 knüpft eine heute im Einzelhandel laufend anwendbare Aufzeichnungspflicht an einen Verkaufspreis in der abgeschafften Währung „250 Deutsche Mark“, was für Anwender eine Umrechnung erfordert und Rechtsunsicherheit schafft. Zudem verweist Absatz 2 auf den seit dem Bilanzrichtliniengesetz weggefallenen § 43 Abs. 2 bis 4 Satz 1 und 2 HGB (heute § 239 HGB).",
+    "unschuldige_erklaerung": ""
+  }
+]

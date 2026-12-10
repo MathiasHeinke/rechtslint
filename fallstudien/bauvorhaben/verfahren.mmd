@@ -1,0 +1,42 @@
+%% Verfahrensablauf, erzeugt aus fallstudien/bauvorhaben/schritte.json. Durchgezogen = nacheinander,
+%% gleiche Ebene = nebeneinander möglich. Kursiv markierte Schritte sind Lesart.
+flowchart TD
+  subgraph mehrfamilienhaus["Mehrfamilienhaus in einer Gemeinde in Sachsen-Anhalt"]
+    M1["M1 Planungsrechtliche Lage klären"]
+    M2["M2 Bebauungsplan aufstellen (nur wenn keiner besteht und die Gemeinde planen will)<br/><small>Veröffentlichung des Entwurfs einen Monat, mindestens 30 Tage</small>"]
+    M3["M3 Planung sichern: Veränderungssperre oder Zurückstellung<br/><small>Zurückstellung bis zu zwölf Monate</small>"]
+    M4["M4 Art und Maß der Nutzung prüfen<br/><small>Sonderregel § 246e BauGB befristet bis 31. Dezember 2030</small>"]
+    M5["M5 <i>Bauantrag und bauaufsichtliches Verfahren</i><br/><small>Bundesrecht setzt keine Entscheidungsfrist</small>"]
+    M6["M6 Einvernehmen der Gemeinde<br/><small>Einvernehmen gilt als erteilt, wenn es nicht binnen zwei Monaten verwe…</small>"]
+    M7["M7 <i>Naturschutz: Eingriffsregelung entfällt, Artenschutz bleibt</i>"]
+    M8["M8 Energiestandard nachweisen<br/><small>Erfüllungserklärung nach Fertigstellung, soweit Landesrecht keinen and…</small>"]
+    M9["M9 <i>Niederschlags- und Schmutzwasser</i>"]
+    M1 --> M2
+    M2 --> M3
+    M1 --> M4
+    M4 --> M5
+    M5 --> M6
+    M6 <-.->|parallel| M7
+    M5 --> M7
+    M5 --> M8
+    M5 --> M9
+  end
+  subgraph windenergieanlage["Windenergieanlage an Land in Sachsen-Anhalt (Gesamthöhe über 50 m)"]
+    W1["W1 Flächen für Windenergie ausweisen (Land, Region, Gemeinde)<br/><small>Flächenbeitragswerte bis 31. Dezember 2027 und bis 31. Dezember 2032</small>"]
+    W2["W2 <i>Raumverträglichkeitsprüfung (nur wenn die Raumordnungsbehörde sie einleitet)</i><br/><small>Einleitungsentscheidung binnen vier Wochen</small>"]
+    W3["W3 Genehmigungsbedürftigkeit und Verfahrensart bestimmen"]
+    W4["W4 UVP-Pflicht prüfen<br/><small>Feststellung spätestens sechs Wochen nach Erhalt der Angaben, verlänge…</small>"]
+    W5["W5 Antrag und Vollständigkeitsprüfung<br/><small>Vollständigkeitsprüfung innerhalb eines Monats, einmal um zwei Wochen …</small>"]
+    W6["W6 Beteiligung der Fachbehörden und der Gemeinde<br/><small>Behörden: ein Monat, danach gilt Schweigen als ‚nicht äußern‘</small>"]
+    W7["W7 <i>Wasserrechtliche Erlaubnis (falls nötig), außerhalb der Konzentration</i>"]
+    W8["W8 Entscheidung über die Genehmigung<br/><small>Entscheidung binnen sieben Monaten, im vereinfachten Verfahren binnen …</small>"]
+    W1 --> W2
+    W1 --> W3
+    W3 --> W4
+    W4 --> W5
+    W5 --> W6
+    W6 <-.->|parallel| W7
+    W5 --> W7
+    W6 --> W8
+    W7 --> W8
+  end

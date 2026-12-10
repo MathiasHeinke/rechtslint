@@ -1,0 +1,51 @@
+id	urteil	notiz
+Q01-000071	echt	„1 Rind über zwei Jahre“, „2 Rinder unter zwei Jahren“: Rind von genau zwei Jahren ohne Zuordnung
+Q01-000039	echt	„nach dem 1. Januar 2020 begonnen“ gefördert, „vor dem 1. Januar 2020 begonnene“ nur als Abschnitt: Beginn am Stichtag ungeregelt
+Q01-000062	echt	„seit mehr als zehn Millionen Jahren“ günstig, „weniger als zehn Millionen Jahren“ bedingt günstig: genau zehn Millionen Jahre ohne Bewertung
+Q01-000061	echt	Wartezeit „bis zu 240 Monaten“ und „ab 240 Monaten“: genau 240 Monate in beiden Stufen
+Q01-000032	lesefehler	„44-46 bis 900 m“: 44-46 sind Herkunftsgebiete, kein Intervall; bis/über 900 m schließen an
+Q01-000019	echt	AIS-Einbau „vor“ und „nach dem 1. Dezember 2015“, der Stichtag selbst fehlt
+Q01-000054	lesefehler	Schnittkäse „ab 45 %“ mit Halbfestem Schnittkäse „bis 45 %“ gepaart (echte Lücke Schnittkäse 40–45 % übersehen)
+Q01-000040	lesefehler	„vor dem … begonnenen Vorhabens“ und „nach dem … begonnen“ betreffen Vorhaben und Abschnitt, keine Staffel
+Q01-000037	echt	Speicherraum „weniger als 5 000 000 m3“ Zone IV, „mehr als 5 000 000 m3“ Zone V: genau 5 000 000 m3 ohne Zone
+Q01-000014	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000047	echt	„bis 2 000 Kilogramm“ E/G und „von 2 000 bis 5 700 Kilogramm“ F/I: 2 000 kg in zwei Klassen
+Q01-000017	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000041	lesefehler	Vorhaben „vor dem 1. Juli 2025 begonnen“ und Abschnitt „nach dem 1. Juli 2025“: keine Staffel
+Q01-000072	echt	Bandbreiten „bis einschließlich 2,5“ und „von 2,5 bis 7,5 Gigawattstunden“: 2,5 GWh in beiden
+Q01-000043	gewollt	im Browser gegengelesen, Lücke folgenlos (Generator unter 500 kW erzwingt Gebot unter 500 kW); vorher: Satz 1 „mehr als 500 Kilowatt“, Satz 3 ausnahmsweise „weniger als 500 Kilowatt“: Gebot über genau 500 kW ist nach keinem Satz zulässig
+Q01-000046	lesefehler	zwei verschiedene Nachweise mit „nicht länger als 24 Monate“
+Q01-000045	gewollt	Gebührenrahmen „5 001 bis 24 000 EUR“ und „24 000 bis 50 000 EUR“ sind Rahmen, keine Stufen
+Q01-000011	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000029	echt	Satz 5 „nach dem 5. Mai 2006 angeschafft“, Satz 6 „vor dem 5. Mai 2006 angeschafft“: Anschaffung am Stichtag von keinem Satz erfasst
+Q01-000035	echt	GOT Nr. 264/265: „11 bis zu 100 Tieren“ und „100 bis zu 500 Tieren“: 100 Tiere in beiden
+Q01-000050	echt	„weniger als zwei Jahre“ vorübergehend, „mehr als zwei Jahre“ dauernd untauglich: genau zwei Jahre ohne Einstufung
+Q01-000067	gewollt	„100 Prozent bis 60 Prozent“ absteigend richtig
+Q01-000004	echt	„unterhalb von zwei Stunden“ und „oberhalb von zwei Stunden“: Rückkehrzeit von genau zwei Stunden ohne Vergütungsstufe
+Q01-000033	echt	„Bis 40 Jahre“ und „Ab 40 Jahre“ überlappen bei 40 (englisch „Under 40“/„Over 40“ dagegen Lücke)
+Q01-000036	echt	Calciumchlorid-Lösung „mehr als 35 %“ und „weniger als 35 %“: genau 35 % nicht gelistet
+Q01-000042	lesefehler	Ausschreibungsvolumen „unterschreitet 10 Megawatt“ und Erhöhung „um mehr als 10 Megawatt“ sind verschiedene Größen
+Q01-000005	lesefehler	Zeitgebühr bis 2 km und Wegegeld ab 2 km sind verschiedene Gebühren
+Q01-000016	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000030	echt	Größenklassen „100 bis 150 Millionen Euro“ und „150 Millionen Euro oder mehr“: 150 Mio. in beiden
+Q01-000007	lesefehler	Spalten gemischt: „höchstens 40 v.H.“ (Rente) mit „von 40 bis 49 v.H.“ (Erwerbsminderung) gepaart
+Q01-000022	lesefehler	Tabellenspalten falsch gepaart
+Q01-000025	echt	„nach dem 13. Juli 2017 erhoben“ und „vor dem 13. Juli 2017 erhoben“: Erhebung am Stichtag ungeregelt
+Q01-000031	echt	„nach dem 5. Oktober 2021 installiert“ und „vor dem 5. Oktober 2021 installierte“: Installation am Stichtag ungeregelt
+Q01-000001	lesefehler	Größen nicht im Absatz, verschiedene Werte
+Q01-000044	gewollt	Gebührenrahmen in vollen Euro („200 bis 500“, „501 bis 10 000 EUR“), keine Stufen
+Q01-000069	lesefehler	„nach dem 1. März 2010“ und „vor dem 1. März 2010 eingeleitet“ gelten für verschiedene Vorhabennummern
+Q01-000063	lesefehler	Täter „über einundzwanzig“, Opfer „unter sechzehn“: verschiedene Personen
+Q01-000021	echt	Fischereifahrzeuge „von mindestens 24 Meter Länge“ und „bis 24 Meter Länge“: 24 m in zwei Gebührennummern
+Q01-000028	echt	Satz 1 „Veräußerungen … nach dem 31. Juli 2019“, Satz 2 auf Antrag „vor dem 31. Juli 2019“: Veräußerung am Stichtag von keinem Satz erfasst
+Q01-000018	echt	Feuerungswärmeleistung „bis zu 600 MW“ und „600 MW oder mehr“: 600 MW in beiden
+Q01-000027	echt	Streckenlänge „weniger als 10 000 km“ und „mehr als 10 000 km“: genau 10 000 km ohne Gebühr
+Q01-000038	echt	Objektliste Raumakustik: 500 m3 und 1 000 m3 in zwei Honorarzonen
+Q01-000026	echt	„bis zum 1. Oktober 2023 ausschließlich“ altes, „ab dem 1. Oktober 2023 ausschließlich“ neues Recht: Stichtag in beiden
+Q01-000003	echt	Regel „überschreitet 1 200 m2“, Gegenbeweis „bei weniger als 1 200 m2“ oder „bei mehr als 1 200 m2“: genau 1 200 m2 nicht erfasst (folgenarm)
+Q01-000012	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000052	echt	Klage „vor dem 1. Januar 1995“ und „nach dem 1. Januar 1995“ erhoben: Stichtag ungeregelt (Neujahr, folgenarm)
+Q01-000013	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000020	echt	„bis 0,15 m oberhalb“ wasserdicht, „mindestens 0,15 m oberhalb“ sprühwasserdicht: 0,15 m in beiden (folgenlos, strengere Stufe gilt)
+Q01-000008	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000065	echt	Größenklassen „100 Millionen Euro bis 150 Millionen Euro“ und „150 Millionen Euro oder mehr“

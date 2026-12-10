@@ -1,0 +1,51 @@
+id	urteil	notiz
+Q01-000155	gewollt	Nenngrößen von Gewichtstücken (1 kg, 2 kg), keine Staffel über einen stetigen Wert
+Q01-000248	lesefehler	verschiedene Fristen (sechs Monate nach Aufnahme, alle fünf Jahre)
+Q01-000241	lesefehler	keine Staffel, verschiedene Bedingungen
+Q01-000128	lesefehler	„weniger als 25 oder mehr als 45 Prozent“ ist eine Disjunktion
+Q01-000076	lesefehler	„bis zum 31. Dezember 2016 geltende Fassung“ ist Fassungsangabe, keine Grenze
+Q01-000214	lesefehler	verschiedene Größen (Tiefe, Breite)
+Q01-000159	lesefehler	Wassergehalt und Laktosegehalt sind verschiedene Größen
+Q01-000073	lesefehler	verschiedene Größen (Strafhöhe, Zeitabstand)
+Q01-000028	lesefehler	Studiendauer und Praxisanteil sind verschiedene Größen
+Q01-000206	lesefehler	„am 1. Mai 1974“ und „nach dem 1. Mai 1974“ schließen lückenlos an
+Q01-000093	lesefehler	verschiedene Fristen
+Q01-000140	lesefehler	„bis 500 Kilowatt oder mehr als 50 Megawatt“ ist eine Disjunktion
+Q01-000184	lesefehler	verschiedene Größen
+Q01-000034	lesefehler	Bindungsdauer und Kündigungsfrist
+Q01-000163	lesefehler	verschiedene Gehalte
+Q01-000242	gewollt	Stichtag 1. April 1951 ist im ersten Halbsatz („am 1. April 1951“) geregelt
+Q01-000170	lesefehler	Präsentation allein und Präsentation mit Fachgespräch
+Q01-000179	lesefehler	verschiedene Zeiträume
+Q01-000043	gewollt	Cent-Lücke, aber ALG § 32 Abs. 2 rundet das Einkommen auf volle Euro ab
+Q01-000116	lesefehler	Stoffname mit Mischungsanteilen
+Q01-000251	lesefehler	Disjunktion „weniger als 10 Euro oder mehr als 50 000 Euro“
+Q01-000198	lesefehler	„im 15. Lebensjahr“ schließt die Lücke, war nicht erkannt
+Q01-000148	echt	„weniger als zwei Jahre“ vorübergehend, „mehr als zwei Jahre“ dauerhaft: genau zwei Jahre fällt in keine Kategorie
+Q01-000015	lesefehler	verschiedene Fristen
+Q01-000129	lesefehler	keine Staffel
+Q01-000143	echt	Grundbeträge „von 1.020 bis 1.534 Euro“, „von 1.535 bis 2.044 Euro“: Centbeträge dazwischen ohne Stufe, keine Rundungsregel im LAG gefunden
+Q01-000217	lesefehler	wie Q01-000214
+Q01-000168	lesefehler	Mehrausgaben und Minderausgaben sind verschiedene Größen
+Q01-000017	lesefehler	verschiedene Fristen
+Q01-000063	lesefehler	„frühestens sechs und spätestens drei Monate vor“ ist ein gültiges Fenster
+Q01-000120	echt	Objektliste Raumakustik: „bis 500 m3“ Zone II und „500 bis 1 500 m3“ Zone III, 500 m3 in beiden (ebenso 1 000 m3)
+Q01-000254	lesefehler	Fassungsangabe gepaart mit Verfahrensbeginn
+Q01-000087	lesefehler	keine Grenzen
+Q01-000099	gewollt	„weniger als 80 und mehr als 110 Kilogramm“: „und“ zählt zwei ausgeschlossene Bereiche auf
+Q01-000122	lesefehler	zweiter Satz erweitert den ersten, keine Staffel
+Q01-000002	lesefehler	Größen nicht im gezeigten Absatz, Fehlzuordnung
+Q01-000100	gewollt	„48 bis 24 Stunden vor“ ist absteigend richtig
+Q01-000146	lesefehler	verschiedene Zeiträume
+Q01-000228	lesefehler	verschiedene Bezugsgrößen
+Q01-000083	echt	„nach dem 31. Dezember 2023 und vor dem 25. Februar 2025“ / „nach dem 25. Februar 2025 und vor dem 1. Januar 2026“: Zuschlag am 25. Februar 2025 ohne Höchstanteil
+Q01-000110	gewollt	„bis zum 1. November 1976 anzuwendende“ und „vom 1. November 1976 an geltende“ Sätze meinen den Wechsel
+Q01-000072	lesefehler	verschiedene Strafarten
+Q01-000106	lesefehler	keine Staffel
+Q01-000222	lesefehler	Antrag und Beschwerde sind verschiedene Ereignisse
+Q01-000239	lesefehler	Zeitfenster relativ zu Decken und Abferkeln
+Q01-000104	lesefehler	„frühestens acht und spätestens fünf Wochen vor“ ist gültig
+Q01-000009	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000090	echt	„bis zum 1. Oktober 2023 ausschließlich nach § 13g“ und „ab dem 1. Oktober 2023 ausschließlich nach Satz 2“: der 1. Oktober 2023 fällt unter beide
+Q01-000204	gewollt	Gewerkzugehörigkeit in vollen Jahren gezählt
+Q01-000250	gewollt	Altersgruppen in vollendeten Monaten („bis einschließlich 18 Monate“, „ab 19 Monaten“)

@@ -1,0 +1,51 @@
+id	urteil	notiz
+Q02-000036	echt	Traditionsschiffe „bis 24 m“ und „ab 24 m“ (24 m in beiden), dazu „weniger als 24 m“ (Urteil aus runde1)
+Q02-000020	echt	§ 51 Abs. 2 Nr. 2 „weniger als 2 Kilowatt“, Steckersolargeräte § 8 Abs. 5a „bis zu 2 Kilowatt“: ein 2-kW-Steckersolargerät fällt aus der Ausnahme (Urteil aus runde1)
+Q02-000016	lesefehler	Größenordnungen „1 000 bis 10 000“ und „über 10 000 Tonnen“ schließen an (Urteil aus runde1)
+Q02-000010	echt	§ 52 „ab einer Last von 70 Prozent“ und „bis 70 Prozent“ (70 % in beiden), § 33 „unter 70 Prozent“ (Urteil aus runde1)
+Q02-000027	gewollt	Stückzahlangabe „weniger als 100 Gramm“ und Ausnahme Feine Backwaren „100 Gramm oder weniger“: verschiedene Regeln (Urteil aus runde1)
+Q02-000052	gewollt	verschiedene Vorhaben (Bundesstraße „10 km oder mehr“, Radweg „bis zu zehn Kilometern“) (Urteil aus runde1)
+Q02-000019	gewollt	§ 51 „weniger als 100 Kilowatt“ und ausgeförderte Anlagen „bis zu 100 Kilowatt“: verschiedene Regelungszwecke (Urteil aus runde1)
+Q02-000007	echt	§ 5 Abs. 3 „50 MW bis 100 MW“ / „mehr als 100 MW“, § 28 „100 MW oder mehr“: Klassengrenze 100 MW wechselt (Urteil aus runde1)
+Q02-000035	echt	Fischereifahrzeuge „unter 24 m“ (11×) und „bis zu 24 m“ (Urteil aus runde1)
+Q02-000009	gewollt	„weniger als 50 mg/m³“ als Bedingung, „nicht mehr als 50 mg/m³“ als Ziel: gewollte Logik (Urteil aus runde1)
+Q02-000011	echt	Abfallmitverbrennende Feuerungsanlage „unter 50 MW“, in § 8 dagegen „50 MW oder weniger“ neben „weniger als 50 MW“ (Urteil aus runde1)
+Q02-000041	lesefehler	„30 m nicht übersteigt“ und „30 m übersteigt“ schließen lückenlos an (Urteil aus runde1)
+Q02-000033	echt	Traditionsschiffe „bis 15 m“ und „unter 15 m“ in derselben Anlage (Urteil aus runde1)
+Q02-000005	gewollt	Herde „unter 15 Kilowatt“ und Feuerungsanlagen „bis zu 15 Kilowatt“: verschiedene Anlagen (Urteil aus runde1)
+Q02-000030	gewollt	Tabelle ab „mehr als 4 000 Euro“, Mindestgegenstandswert „mindestens 4 000 Euro“: passt zusammen (Urteil aus runde1)
+Q02-000053	gewollt	„5 km bis 15 km“ und „mehr als 15 km“ schließen an (Urteil aus runde1)
+Q02-000039	echt	Anlage 4: „weniger als 25 Personen“ und „mehr als 25 Personen“ (genau 25 fehlt), § 1 „nicht mehr als 25 Personen“ (Urteil aus runde1)
+Q02-000013	echt	Abs. 1 „mindestens 90 Prozent“, Bekanntgabe nach Abs. 5 nur „über 90 Prozent“: genau 90 % wird nicht bekannt gemacht (Urteil aus runde1)
+Q02-000037	gewollt	Mindestbesetzung „mindestens zwei Personen“ und Anwendungsbedingung „mehr als zwei Personen“ (Urteil aus runde1)
+Q02-000001	gewollt	Mindestbesetzung „mindestens zwei Personen“ und Anwendungsbedingung „mehr als zwei Personen“ (Urteil aus runde1)
+Q02-000038	echt	geschlepptes Sportfahrzeug § 51 „weniger als 15 Metern“, § 50 „bis zu 15 Meter“ (Urteil aus runde1)
+Q02-000048	lesefehler	derselbe Satz zweimal gepaart („nicht mehr als ± 2 Prozent“) (Urteil aus runde1)
+Q02-000014	lesefehler	Lichterabstand „mindestens 1,00 m tiefer“ und Tiefgang „mehr als 1,00 m“: verschiedene Größen (Urteil aus runde1)
+Q02-000040	echt	Traditionsschiffe § 1 „unter 15 Meter und nicht mehr als 25 Personen“, Anlage 4 „bis zu 15 Meter“ (Urteil aus runde1)
+Q02-000042	gewollt	EE-Anlagen „bis zu 1 Megawatt“, KWK-Anlagen „weniger als 1 Megawatt“: verschiedene Anlagenarten (Urteil aus runde1)
+Q02-000018	gewollt	§ 9 Nr. 1 „mindestens 100 Kilowatt“ und Nr. 2 „weniger als 100 Kilowatt“ schließen an (Urteil aus runde1)
+Q02-000043	gewollt	Zusatzzeichen „überschreitet 7,5 t“ und § 3 „über 7,5 t“ passen zusammen (Urteil aus runde1)
+Q02-000028	echt	§ 149 registriert Geldbußen über 200 Euro, § 153 Abs. 7 „nicht mehr als 200 Euro“, § 150a Nr. 3 aber „weniger als 200 Euro“: Geldbuße von genau 200 Euro fällt aus § 150a heraus; gii gegengelesen 2026-12-10: § 150a Abs. 2 Nr. 3 „weniger als 200 Euro“, § 149 Abs. 2 Nr. 3 „mehr als 200 Euro“, § 153 Abs. 7 „nicht mehr als 200 Euro“ (Urteil aus runde1)
+Q02-000017	gewollt	Liste 1 „weniger als 1 vom Hundert“, Liste 2 „1 vom Hundert oder weniger“: verschiedene Listen (Urteil aus runde1)
+Q02-000008	echt	§ 5 Abs. 1 „mehr als 300 MW“, sonst durchgehend „300 MW oder mehr“ (20×) (Urteil aus runde1)
+Q02-000045	gewollt	AU-Ausnahme „weniger als 50 km/h“ und Bremsleuchten-Ausnahme „nicht mehr als 50 km/h“: verschiedene Ausnahmen; ob dieselbe Fahrzeugklasse gemeint ist, offen (Urteil aus runde1)
+Q02-000046	echt	unterster Leuchtenpunkt § 51c „mehr als 350 mm“, § 51 „nicht weniger als 350 mm“ (Urteil aus runde1)
+Q02-000006	echt	Großfeuerungsanlagen: Klassengrenze 100 MW sonst „weniger als 100 MW“ (22×), § 18 Abs. 3 „höchstens 100 MW“ (Urteil aus runde1)
+Q02-000031	gewollt	„mehr als 1 350 Personen“ und „bis zu 1 350 Personen“ schließen an
+Q02-000051	lesefehler	„nicht mehr als 10 Tieren“ und „mehr als 10 Tieren“ schließen an
+Q02-000044	echt	Sichtweite § 18 Abs. 11 „auf 50 m oder weniger“, § 3 Abs. 1 „weniger als 50 m“
+Q02-000024	gewollt	Nr. 4 Erdkabel „110 Kilovolt oder weniger“, Nr. 5 „unter 110 Kilovolt“ für Mitführung: 110 kV deckt schon Nr. 4
+Q02-000029	echt	Talfahrer „Breite über 15 m“ (Lichtsignal) und „Breite von 15 m und mehr“ (Meldepflicht)
+Q02-000004	echt	ermäßigter Steuersatz nur bei „weniger als 200 000 hl“ (Abs. 2), Lizenzbrauen unschädlich bis „200 000 hl nicht übersteigt“ (Abs. 3)
+Q02-000049	echt	Anhang Nr. 1 „20 MW oder mehr“, § 20 Abs. 7 und weitere Nummern „mehr als 20 MW“
+Q02-000026	gewollt	Prüfungsfahrzeug „mindestens 12 000 kg“ und Schlüsselzahl 79 „mehr als 12 000 kg“: verschiedene Regeln
+Q02-000032	echt	Fischereifahrzeuge „weniger als 12 m“ und „mehr als 12 m“ (genau 12 m fehlt), daneben „bis zu 12 m“ und „L ≤ 12 m“
+Q02-000022	gewollt	§ 20 und § 15 übernehmen den Wortlaut zweier Richtlinien („weniger als“ / „nicht mehr als 6 km/h“)
+Q02-000023	gewollt	Radarberatung „Tiefgang unter 6 m“ und Befreiung Tankschiffe „nicht mehr als 6,00 m“: verschiedene Erleichterungen
+Q02-000002	gewollt	Anteil höchste WGK „mehr als 3 Prozent“ und Gemisch-Einstufung „geringer als 3 Prozent“: verschiedene Regeln
+Q02-000012	echt	Definition Großfeuerungsanlage „50 MW oder mehr“, Grenzwerttabelle 4.3 „mehr als 50 MW“ (Tabelle selbst „50 MW bis 100 MW“)
+Q02-000047	echt	ein Scheinwerfer genügt bis „1 000 mm nicht übersteigt“, Begrenzungsleuchten entfallen nur unter „weniger als 1 000 mm“
+Q02-000050	echt	§ 20 Abs. 7 „mehr als 20 Megawatt“, Anhang Nr. 1 „20 MW oder mehr“
+Q02-000034	echt	Fischereifahrzeuge „unter 24 m“ und „bis zu 24 m“
+Q02-000003	gewollt	§ 47 „bis zu drei“ / „mehr als drei Mitgliedern“ und § 15 „mindestens drei Mitgliedern“ passen zusammen

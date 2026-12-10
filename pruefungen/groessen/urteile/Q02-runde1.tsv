@@ -1,0 +1,51 @@
+id	urteil	notiz
+Q02-000071	gewollt	AU-Ausnahme „weniger als 50 km/h“ und Bremsleuchten-Ausnahme „nicht mehr als 50 km/h“: verschiedene Ausnahmen; ob dieselbe Fahrzeugklasse gemeint ist, offen
+Q02-000039	gewollt	Stückzahlangabe „weniger als 100 Gramm“ und Ausnahme Feine Backwaren „100 Gramm oder weniger“: verschiedene Regeln
+Q02-000062	gewollt	Strafrahmen: Höchstmaß „mehr als zehn Jahren“ und Mindeststrafe „nicht unter zehn Jahren“
+Q02-000061	gewollt	verwirkte Strafe „mehr als einem Jahr“ und Verbrechensbegriff „ein Jahr oder darüber“
+Q02-000032	echt	Fernsteuerbarkeit: § 9 „ab 25 Kilowatt“, § 10b „mehr als 25 Kilowatt“ für dieselbe Leistungsgrenze
+Q02-000019	echt	Abfallmitverbrennende Feuerungsanlage „unter 50 MW“, in § 8 dagegen „50 MW oder weniger“ neben „weniger als 50 MW“
+Q02-000054	gewollt	Mindestbesetzung „mindestens zwei Personen“ und Anwendungsbedingung „mehr als zwei Personen“
+Q02-000040	echt	§ 149 registriert Geldbußen über 200 Euro, § 153 Abs. 7 „nicht mehr als 200 Euro“, § 150a Nr. 3 aber „weniger als 200 Euro“: Geldbuße von genau 200 Euro fällt aus § 150a heraus
+Q02-000037	gewollt	Anrechnung „nicht mehr als zwei Jahre“ und junge Finanzmittel „weniger als zwei Jahre“: verschiedene Fristen
+Q02-000014	echt	Großfeuerungsanlagen: Klassengrenze 100 MW sonst „weniger als 100 MW“ (22×), § 18 Abs. 3 „höchstens 100 MW“
+Q02-000047	gewollt	Tabelle ab „mehr als 4 000 Euro“, Mindestgegenstandswert „mindestens 4 000 Euro“: passt zusammen
+Q02-000017	gewollt	„weniger als 50 mg/m³“ als Bedingung, „nicht mehr als 50 mg/m³“ als Ziel: gewollte Logik
+Q02-000022	lesefehler	Lichterabstand „mindestens 1,00 m tiefer“ und Tiefgang „mehr als 1,00 m“: verschiedene Größen
+Q02-000058	lesefehler	„30 m nicht übersteigt“ und „30 m übersteigt“ schließen lückenlos an
+Q02-000008	echt	Kind „unter 14 Jahren“ (§ 10) und Kind „bis zu 14 Jahren“ (§ 15) für dieselbe Erziehungsleistung
+Q02-000065	gewollt	Strafrahmen „mehr als fünf Jahren“ und „nicht unter fünf Jahren“
+Q02-000009	lesefehler	„mindestens“ gehört zu 30 Prozent, nicht zu sechs Monaten
+Q02-000016	echt	§ 5 Abs. 1 „mehr als 300 MW“, sonst durchgehend „300 MW oder mehr“ (20×)
+Q02-000078	gewollt	verschiedene Vorhaben (Bundesstraße „10 km oder mehr“, Radweg „bis zu zehn Kilometern“)
+Q02-000030	gewollt	§ 51 „weniger als 100 Kilowatt“ und ausgeförderte Anlagen „bis zu 100 Kilowatt“: verschiedene Regelungszwecke
+Q02-000007	gewollt	Erkrankung „mehr als einem Jahr“ und Sozialleistung „seit mindestens einem Jahr“
+Q02-000068	lesefehler	„gleich oder mehr als 1 Megawatt“ ist ≥, nicht >
+Q02-000025	gewollt	Strafrahmen „bis zu zwei Jahren“ und „nicht unter zwei Jahren“
+Q02-000031	echt	§ 51 Abs. 2 Nr. 2 „weniger als 2 Kilowatt“, Steckersolargeräte § 8 Abs. 5a „bis zu 2 Kilowatt“: ein 2-kW-Steckersolargerät fällt aus der Ausnahme
+Q02-000001	gewollt	Mindestbesetzung „mindestens zwei Personen“ und Anwendungsbedingung „mehr als zwei Personen“
+Q02-000067	gewollt	EE-Anlagen „bis zu 1 Megawatt“, KWK-Anlagen „weniger als 1 Megawatt“: verschiedene Anlagenarten
+Q02-000072	echt	unterster Leuchtenpunkt § 51c „mehr als 350 mm“, § 51 „nicht weniger als 350 mm“
+Q02-000055	echt	geschlepptes Sportfahrzeug § 51 „weniger als 15 Metern“, § 50 „bis zu 15 Meter“
+Q02-000021	echt	Abs. 1 „mindestens 90 Prozent“, Bekanntgabe nach Abs. 5 nur „über 90 Prozent“: genau 90 % wird nicht bekannt gemacht
+Q02-000028	lesefehler	„90 Tage oder mehr als 90 Tage“ im selben Satz
+Q02-000018	echt	§ 52 „ab einer Last von 70 Prozent“ und „bis 70 Prozent“ (70 % in beiden), § 33 „unter 70 Prozent“
+Q02-000027	gewollt	Liste 1 „weniger als 1 vom Hundert“, Liste 2 „1 vom Hundert oder weniger“: verschiedene Listen
+Q02-000052	echt	Fischereifahrzeuge „unter 24 m“ (11×) und „bis zu 24 m“
+Q02-000074	lesefehler	derselbe Satz zweimal gepaart („nicht mehr als ± 2 Prozent“)
+Q02-000026	lesefehler	Größenordnungen „1 000 bis 10 000“ und „über 10 000 Tonnen“ schließen an
+Q02-000003	gewollt	„mindestens dreißig Jahre aufzubewahren“, „länger als dreißig Jahre“ anonymisieren
+Q02-000023	echt	Sichtweite „unter 50 m“ (Nr. 6, 9, 21) und „50 m oder weniger“ (Nr. 18 Abs. 11)
+Q02-000053	echt	Traditionsschiffe „bis 24 m“ und „ab 24 m“ (24 m in beiden), dazu „weniger als 24 m“
+Q02-000079	gewollt	„5 km bis 15 km“ und „mehr als 15 km“ schließen an
+Q02-000015	echt	§ 5 Abs. 3 „50 MW bis 100 MW“ / „mehr als 100 MW“, § 28 „100 MW oder mehr“: Klassengrenze 100 MW wechselt
+Q02-000013	gewollt	Herde „unter 15 Kilowatt“ und Feuerungsanlagen „bis zu 15 Kilowatt“: verschiedene Anlagen
+Q02-000066	gewollt	„an mindestens zehn Tagen“ und „länger als zehn Tage“: verschiedene Regeln
+Q02-000057	echt	Traditionsschiffe § 1 „unter 15 Meter und nicht mehr als 25 Personen“, Anlage 4 „bis zu 15 Meter“
+Q02-000050	echt	Traditionsschiffe „bis 15 m“ und „unter 15 m“ in derselben Anlage
+Q02-000044	gewollt	„länger als ein Jahr nicht verwendet“ und „Eichfristen, die mindestens ein Jahr betragen“
+Q02-000060	gewollt	Strafbemessung „unter einem Jahr“ und Strafrahmen „bis zu einem Jahr“
+Q02-000069	gewollt	Zusatzzeichen „überschreitet 7,5 t“ und § 3 „über 7,5 t“ passen zusammen
+Q02-000010	gewollt	Sprachnachweis „weniger als einem Jahr“ und Zustimmung „höchstens ein Jahr“
+Q02-000029	gewollt	§ 9 Nr. 1 „mindestens 100 Kilowatt“ und Nr. 2 „weniger als 100 Kilowatt“ schließen an
+Q02-000056	echt	Anlage 4: „weniger als 25 Personen“ und „mehr als 25 Personen“ (genau 25 fehlt), § 1 „nicht mehr als 25 Personen“

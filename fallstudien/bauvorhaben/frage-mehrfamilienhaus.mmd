@@ -1,0 +1,23 @@
+%% Frage „Ist ein Mehrfamilienhaus planungsrechtlich zulässig, und was braucht es außerdem?“. Erzeugt von pruefungen/graph/bauen.py aus dem Verweisgraphen.
+flowchart LR
+  subgraph S0["Ausgangsnormen"]
+    s0["§ 30 BauGB"]
+    s1["§ 34 BauGB"]
+    s2["§ 36 BauGB"]
+    s3["§ 4 BauNVO"]
+    s4["§ 10 GModG"]
+  end
+  subgraph S1["Schritt 1: 23 Normen"]
+    d0["BauGB: § 1, § 1a, § 2a, § 9, § 9a, § 10, § 12, § 13 …"]
+    d1["GModG: § 15, § 16, § 18, § 19, § 42, § 45"]
+    d2["BImSchG: § 50"]
+  end
+  S0 --> S1
+  S2(["Schritt 2: 73 Normen in 11 Gesetzen"])
+  S1 --> S2
+  S3(["Schritt 3: 172 Normen in 20 Gesetzen"])
+  S2 --> S3
+  S4(["Schritt 4: 359 Normen in 37 Gesetzen"])
+  S3 --> S4
+  H(["bis zum Abschluss nach 28 Schritten: 17470 Normen in 773 Gesetzen"])
+  S4 -.-> H

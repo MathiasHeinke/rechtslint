@@ -1,0 +1,51 @@
+schluessel	id	ort	ziel	ziel_absatz	zitat	beleg	zitat_amtlich	ziel_amtlich	urteil	notiz
+bund/natpvorpblv/4|None|Absatz fehlt: (4)	T03-000032	bund/natpvorpblv/4			(1) (2) (3) (5)	https://www.gesetze-im-internet.de/natpvorpblv/__4.html	nein		echt	Lücke ohne Platzhalter
+bund/pkdbsa/xiv|None|Absatz doppelt: (2); Absatz fehlt: (1)	T03-000034	bund/pkdbsa/xiv			(2) (3) (4) (5) (2)	https://www.gesetze-im-internet.de/pkdbsa/index.html	nein		lesefehler	zitierte Versicherungsbedingungen mit eigener Zählung
+bund/mbbo/18|None|Absatz fehlt: (2)	T03-000029	bund/mbbo/18			(1) (3)	https://www.gesetze-im-internet.de/mbbo/__18.html	nein		echt	Quelltext: „&“ statt Absatzumbruch vor (2)
+bund/pkdbsa/xv|None|Absatz doppelt: (2), (3); Absatz fehlt: (1)	T03-000037	bund/pkdbsa/xv			(2) (3) (4) (2) (3)	https://www.gesetze-im-internet.de/pkdbsa/index.html	nein		lesefehler	zitierte Versicherungsbedingungen
+bund/aufenthg-2004/90|None|Absatz fehlt: (6)	T03-000003	bund/aufenthg-2004/90			(1) (2) (3) (4) (5) (7)	https://www.gesetze-im-internet.de/aufenthg_2004/__90.html	nein		echt	Lücke ohne Platzhalter
+bund/wpig/2|None|Absatz doppelt: (39)	T03-000048	bund/wpig/2			(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21) (22) (23) (24) (25) (26) (27) (28) (29) (30) (31) (32) (33) (34) (35) (36) (37) (38) (39) (39)	https://www.gesetze-im-internet.de/wpig/__2.html	nein		echt	Abs. 39 doppelt
+bund/zo-zahn-rzte/37|None|Absatz fehlt: (3)	T03-000051	bund/zo-zahn-rzte/37			(1) (2) (4)	https://www.gesetze-im-internet.de/zo-zahn_rzte/__37.html	nein		echt	Lücke ohne Platzhalter
+bund/baf-g-teilerla-v/5|None|Absatz fehlt: (2)	T03-000004	bund/baf-g-teilerla-v/5			(1) (3)	https://www.gesetze-im-internet.de/baf_g-teilerla_v/__5.html	nein		echt	Quelltext: „-&“ statt Absatzumbruch vor (2)
+bund/asylvfg-1992/31|None|Absatz doppelt: (3)	T03-000002	bund/asylvfg-1992/31			(1) (2) (3) (3) (4)	https://www.gesetze-im-internet.de/asylvfg_1992/__31.html	nein		echt	Abs. 3 doppelt
+bund/bsig-2025/66|None|doppelt 66	T03-000010	bund/bsig-2025/66			§ 66 kommt 2-mal vor	https://www.gesetze-im-internet.de/bsig_2025/__66.html	nein		echt	§ 66 doppelt (Anwendungsbestimmungen; Notifizierung)
+bund/luftpersv/35|None|luecke § 35	T03-000028	bund/luftpersv/35			nach § 34 folgt § 36	https://www.gesetze-im-internet.de/luftpersv/	nein		echt	§ 35 fehlt, auch im Inhaltsverzeichnis
+bund/fpersv/25|None|luecke § 25	T03-000016	bund/fpersv/25			nach § 24 folgt § 26	https://www.gesetze-im-internet.de/fpersv/	nein		echt	§ 25 fehlt, auch im Inhaltsverzeichnis
+bund/pelzvausbv/9|None|luecke § 9	T03-000033	bund/pelzvausbv/9			nach § 8 folgt § 10	https://www.gesetze-im-internet.de/pelzvausbv/	nein		echt	§ 9 fehlt, auch im Inhaltsverzeichnis
+bund/zo-rzte/37|None|Absatz fehlt: (3)	T03-000050	bund/zo-rzte/37			(1) (2) (4)	https://www.gesetze-im-internet.de/zo-_rzte/__37.html	nein		echt	Lücke ohne Platzhalter
+bund/wphg/17|None|Absatz doppelt: (4)	T03-000047	bund/wphg/17			(1) (2) (3) (4) (4)	https://www.gesetze-im-internet.de/wphg/__17.html	nein		echt	Abs. 4 doppelt
+bund/schsihafv/32|None|Absatz doppelt: (2), (3), (4)	T03-000040	bund/schsihafv/32			(1) (2) (3) (4) (5) (2) (3) (4)	https://www.gesetze-im-internet.de/schsihafv/__32.html	nein		lesefehler	Koordinatenliste (1) bis (5)
+bund/pkdbsa/xvi|None|Absatz fehlt: (1)	T03-000036	bund/pkdbsa/xvi			(2) (3)	https://www.gesetze-im-internet.de/pkdbsa/index.html	nein		lesefehler	zitierte Versicherungsbedingungen
+bund/euausk-bkg/11|None|doppelt 11	T03-000015	bund/euausk-bkg/11			§ 11 kommt 2-mal vor	https://www.gesetze-im-internet.de/euausk_bkg/__11.html	nein		echt	§ 11 doppelt (zweites ist Berlin-Klausel)
+bund/emslotsv-2003/1|None|Absatz fehlt: (10), (11)	T03-000013	bund/emslotsv-2003/1			(1) (2) (3) (4) (5) (6) (7) (8) (9) (12)	https://www.gesetze-im-internet.de/emslotsv_2003/__1.html	nein		echt	Abs. 10 und 11 fehlen ohne Platzhalter
+bund/insvv/19|None|Absatz doppelt: (5)	T03-000024	bund/insvv/19			(1) (2) (3) (4) (5) (5)	https://www.gesetze-im-internet.de/insvv/__19.html	nein		echt	Abs. 5 doppelt
+bund/postbagsa/1|None|Absatz fehlt: (2)	T03-000038	bund/postbagsa/1			(1) (3)	https://www.gesetze-im-internet.de/postbagsa/__1.html	nein		lesefehler	Abs. 2 steht im amtlichen Text im selben Absatzblock
+bund/bverfgg/35b|None|Absatz fehlt: (1)	T03-000011	bund/bverfgg/35b			(2) (3) (4) (5) (6) (7)	https://www.gesetze-im-internet.de/bverfgg/__35b.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/yugstrghg/6|None|Absatz doppelt: (2)	T03-000049	bund/yugstrghg/6			(1) (2) (2)	https://www.gesetze-im-internet.de/yugstrghg/__6.html	nein		echt	Abs. 2 doppelt
+bund/bewg/204|None|luecke § 204	T03-000008	bund/bewg/204			nach § 203 folgt § 218	https://www.gesetze-im-internet.de/bewg/	nein		gewollt historisch	§§ 204 bis 217 bewusst frei, Siebenter Abschnitt beginnt mit § 218
+bund/fspersav/30|None|Absatz doppelt: (2)	T03-000017	bund/fspersav/30			(1) (2) (2)	https://www.gesetze-im-internet.de/fspersav/__30.html	nein		echt	Abs. 2 doppelt
+bund/ensig-1975/29|None|Absatz doppelt: (3), (4)	T03-000014	bund/ensig-1975/29			(1) (1a) (2) (3) (4) (3) (4) (5) (6) (7) (8)	https://www.gesetze-im-internet.de/ensig_1975/__29.html	nein		lesefehler	erste (3) und (4) sind zitierter Maßgabetext in Abs. 2 (NeuRIS-Struktur)
+bund/natpjasmundv/8|None|Absatz fehlt: (2)	T03-000031	bund/natpjasmundv/8			(1) (3)	https://www.gesetze-im-internet.de/natpjasmundv/__8.html	nein		echt	Lücke ohne Platzhalter
+bund/verkfing/art-4|None|doppelt art-4	T03-000046	bund/verkfing/art-4			Art 4 kommt 5-mal vor	https://www.gesetze-im-internet.de/verkfing/art_4.html	nein		gewollt historisch	Mantelgesetz, jeder Abschnitt zählt neu
+bund/lmhfortbpr-fv/26|None|doppelt 26	T03-000027	bund/lmhfortbpr-fv/26			§ 26 kommt 2-mal vor	https://www.gesetze-im-internet.de/lmhfortbpr_fv/__26.html	nein		echt	§ 26 doppelt (Übergang; Wiederholungsprüfung)
+bund/invstg-2018/57|None|Absatz doppelt: (11)	T03-000025	bund/invstg-2018/57			(1) (2) (3) (4) (5) (6) (7) (8) (9) (10) (11) (11)	https://www.gesetze-im-internet.de/invstg_2018/__57.html	nein		echt	Abs. 11 doppelt
+bund/blg-5/1|None|Absatz fehlt: (1)	T03-000009	bund/blg-5/1			(2) (3) (4) (5) (6) (7)	https://www.gesetze-im-internet.de/_blg_5/__1.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/pkdbsa/xi|None|Absatz doppelt: (2), (3); Absatz fehlt: (1)	T03-000035	bund/pkdbsa/xi			(2) (3) (2) (3) (2) (3) (2) (2)	https://www.gesetze-im-internet.de/pkdbsa/index.html	nein		lesefehler	zitierte Versicherungsbedingungen
+bund/geoitausbv/15|None|Absatz fehlt: (3)	T03-000020	bund/geoitausbv/15			(1) (2) (4)	https://www.gesetze-im-internet.de/geoitausbv/__15.html	nein		echt	Lücke ohne Platzhalter
+bund/hwreintrv/2|None|Absatz fehlt: (1)	T03-000022	bund/hwreintrv/2			(2) (3)	https://www.gesetze-im-internet.de/hwreintrv/__2.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/baufordsig/3|None|luecke § 3	T03-000005	bund/baufordsig/3			nach § 2 folgt § 4	https://www.gesetze-im-internet.de/baufordsig/	nein		echt	§ 3 fehlt, auch im Inhaltsverzeichnis
+bund/gbberg-1993/9a|None|Absatz fehlt: (1)	T03-000019	bund/gbberg-1993/9a			(2) (3) (4)	https://www.gesetze-im-internet.de/gbberg_1993/__9a.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/g10-2001/7|None|Absatz fehlt: (4)	T03-000018	bund/g10-2001/7			(1) (2) (3) (5) (6)	https://www.gesetze-im-internet.de/g10_2001/__7.html	nein		echt	Lücke ohne Platzhalter
+bund/tabstg-2009/29|None|luecke § 29	T03-000044	bund/tabstg-2009/29			nach § 28 folgt § 30	https://www.gesetze-im-internet.de/tabstg_2009/	nein		echt	§ 29 fehlt, auch im Inhaltsverzeichnis
+bund/r-ckabzinsv/8|None|doppelt 8	T03-000039	bund/r-ckabzinsv/8			§ 8 kommt 2-mal vor	https://www.gesetze-im-internet.de/r_ckabzinsv/__8.html	nein		echt	§ 8 doppelt (Inkrafttreten; Übergang)
+bund/indmechaausbv/1|None|Absatz fehlt: (3)	T03-000023	bund/indmechaausbv/1			(1) (2) (4)	https://www.gesetze-im-internet.de/indmechaausbv/__1.html	nein		echt	Lücke ohne Platzhalter
+bund/stvg/65|None|Absatz doppelt: (4)	T03-000043	bund/stvg/65			(1) (2) (2a) (3) (4) (4) (4) (5) (6) (7)	https://www.gesetze-im-internet.de/stvg/__65.html	nein		echt	Abs. 4 dreifach
+bund/uerv/52|None|doppelt 52	T03-000045	bund/uerv/52			§ 52 kommt 2-mal vor	https://www.gesetze-im-internet.de/uerv/__52.html	nein		echt	§ 52 doppelt (Übergang; Inkrafttreten)
+bund/ebv/3|None|Absatz fehlt: (1)	T03-000012	bund/ebv/3			(2) (3)	https://www.gesetze-im-internet.de/ebv/__3.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/sgb-12/71|None|Absatz doppelt: (5)	T03-000041	bund/sgb-12/71			(1) (2) (3) (4) (5) (5)	https://www.gesetze-im-internet.de/sgb_12/__71.html	nein		echt	Abs. 5 doppelt
+bund/lbg/54|None|Absatz fehlt: (1)	T03-000026	bund/lbg/54			(2) (3) (4)	https://www.gesetze-im-internet.de/lbg/__54.html	nein		echt	Abs. 1 ohne Nummer im amtlichen Text
+bund/gr-ndstvtr-sl-rp/art-1|None|Absatz fehlt: (3)	T03-000021	bund/gr-ndstvtr-sl-rp/art-1			(1) (2) (4)	https://www.gesetze-im-internet.de/gr_ndstvtr_sl_rp/art_1.html	nein		echt	Lücke ohne Platzhalter
+bund/sgb-8/10|None|Absatz fehlt: (6)	T03-000042	bund/sgb-8/10			(1) (2) (3) (4) (5) (7)	https://www.gesetze-im-internet.de/sgb_8/__10.html	nein		echt	Lücke ohne Platzhalter
+bund/apobetro-1987/23|None|Absatz fehlt: (4)	T03-000001	bund/apobetro-1987/23			(1) (2) (3) (5) (6)	https://www.gesetze-im-internet.de/apobetro_1987/__23.html	nein		echt	Lücke ohne Platzhalter
+bund/baufordsig/5|None|luecke § 5	T03-000006	bund/baufordsig/5			nach § 4 folgt § 7	https://www.gesetze-im-internet.de/baufordsig/	nein		echt	§§ 5 und 6 fehlen, auch im Inhaltsverzeichnis
+bund/mphg/9|None|Absatz fehlt: (1)	T03-000030	bund/mphg/9			(2) (3) (4)	https://www.gesetze-im-internet.de/mphg/__9.html	nein		echt	Abs. 1 ohne Nummer, (2) bis (4) weggefallen

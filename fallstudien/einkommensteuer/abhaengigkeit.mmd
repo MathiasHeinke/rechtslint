@@ -1,0 +1,19 @@
+%% Abhängigkeitsbild, erzeugt von pruefungen/graph/bauen.py. Pfeil = verweist auf; Zahl = Normverweise.
+flowchart LR
+  estg["EStG<br/>247 Normen"]
+  estdv_1955["EStDV 1955<br/>75 Normen"]
+  ao_1977["AO<br/>503 Normen"]
+  solzg_1995["SolzG 1995<br/>6 Normen"]
+  estg -->|181| ao_1977
+  ao_1977 -->|33| estg
+  solzg_1995 -->|18| estg
+  estdv_1955 -->|17| ao_1977
+  estg -->|10| estdv_1955
+  estdv_1955 -->|8| estg
+  solzg_1995 -->|2| ao_1977
+  ao_1977 -->|1| estdv_1955
+  rest(("übriges Bundesrecht<br/>129 Gesetze"))
+  estg -.->|403| rest
+  estdv_1955 -.->|17| rest
+  ao_1977 -.->|332| rest
+  solzg_1995 -.->|3| rest

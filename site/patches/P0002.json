@@ -1,0 +1,12 @@
+{
+ "id": "P0002",
+ "titel": "SGB VIII § 60: Verweis auf weggefallenen § 790 ZPO ersetzen",
+ "ort": "bund/sgb-8/60",
+ "absatz": "",
+ "codes": ["V01"],
+ "stufe": "entwurf",
+ "alt": "1. Die vollstreckbare Ausfertigung sowie die Bestätigungen nach § 1079 der Zivilprozessordnung werden von den Beamten oder Angestellten des Jugendamts erteilt, denen die Beurkundung der Verpflichtungserklärung übertragen ist. Das Gleiche gilt für die Bezifferung einer Verpflichtungserklärung nach § 790 der Zivilprozessordnung.\n2. Über Einwendungen, die die Zulässigkeit der Vollstreckungsklausel oder die Zulässigkeit der Bezifferung nach § 790 der Zivilprozessordnung betreffen, über die Erteilung einer weiteren vollstreckbaren Ausfertigung sowie über Anträge nach § 1081 der Zivilprozessordnung entscheidet das für das Jugendamt zuständige Amtsgericht.",
+ "neu": "1. Die vollstreckbare Ausfertigung sowie die Bestätigungen nach § 1079 der Zivilprozessordnung werden von den Beamten oder Angestellten des Jugendamts erteilt, denen die Beurkundung der Verpflichtungserklärung übertragen ist. Das Gleiche gilt für die Bezifferung einer Verpflichtungserklärung nach § 245 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit.\n2. Über Einwendungen, die die Zulässigkeit der Vollstreckungsklausel oder die Zulässigkeit der Bezifferung nach § 245 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit betreffen, über die Erteilung einer weiteren vollstreckbaren Ausfertigung sowie über Anträge nach § 1081 der Zivilprozessordnung entscheidet das für das Jugendamt zuständige Amtsgericht.",
+ "begruendung": "§ 790 der Zivilprozessordnung ist weggefallen. Die Bezifferung dynamisierter Unterhaltstitel zur Zwangsvollstreckung im Ausland regelt heute § 245 FamFG. Der Vorschlag zieht die Verweise in Satz 3 Nummer 1 und 2 nach.",
+ "offen": "Juristisch gegenlesen: ob § 245 FamFG die Funktion des alten § 790 ZPO für Jugendamtsurkunden vollständig übernimmt."
+}

@@ -1,0 +1,107 @@
+%% Abhängigkeitsbild, erzeugt von pruefungen/graph/bauen.py. Pfeil = verweist auf; Zahl = Normverweise.
+flowchart LR
+  bbaug["BauGB<br/>297 Normen"]
+  baunvo["BauNVO<br/>40 Normen"]
+  bimschg["BImSchG<br/>128 Normen"]
+  bimschv_4_2026["4. BImSchV<br/>6 Normen"]
+  bimschv_9["9. BImSchV<br/>42 Normen"]
+  uvpg["UVPG<br/>86 Normen"]
+  bnatschg_2009["BNatSchG<br/>91 Normen"]
+  whg_2009["WHG<br/>149 Normen"]
+  geg["GModG<br/>131 Normen"]
+  vwvfg["VwVfG<br/>130 Normen"]
+  rog_2008["ROG<br/>31 Normen"]
+  eeg_2014["EEG 2023<br/>206 Normen"]
+  windbg["WindBG<br/>10 Normen"]
+  bimschv_9 -->|29| bimschg
+  bbaug -->|22| bnatschg_2009
+  bbaug -->|14| whg_2009
+  bnatschg_2009 -->|14| bbaug
+  eeg_2014 -->|14| bnatschg_2009
+  uvpg -->|13| bbaug
+  uvpg -->|13| bnatschg_2009
+  bbaug -->|12| baunvo
+  bimschv_9 -->|12| uvpg
+  baunvo -->|11| bbaug
+  rog_2008 -->|11| bnatschg_2009
+  uvpg -->|11| vwvfg
+  whg_2009 -->|10| bbaug
+  bbaug -->|9| windbg
+  whg_2009 -->|9| bimschv_4_2026
+  windbg -->|9| bbaug
+  windbg -->|9| bnatschg_2009
+  bbaug -->|8| bimschg
+  uvpg -->|8| whg_2009
+  whg_2009 -->|8| bimschg
+  uvpg -->|7| rog_2008
+  whg_2009 -->|7| vwvfg
+  eeg_2014 -->|6| bbaug
+  rog_2008 -->|6| whg_2009
+  whg_2009 -->|6| bnatschg_2009
+  windbg -->|6| rog_2008
+  uvpg -->|5| bimschg
+  windbg -->|5| eeg_2014
+  bimschv_4_2026 -->|4| bimschg
+  bnatschg_2009 -->|4| whg_2009
+  eeg_2014 -->|4| baunvo
+  rog_2008 -->|4| uvpg
+  rog_2008 -->|4| bbaug
+  bbaug -->|3| uvpg
+  bnatschg_2009 -->|3| rog_2008
+  bnatschg_2009 -->|3| windbg
+  rog_2008 -->|3| windbg
+  bbaug -->|2| rog_2008
+  bimschg -->|2| bimschv_9
+  bimschg -->|2| whg_2009
+  bimschg -->|2| vwvfg
+  bimschv_9 -->|2| vwvfg
+  bnatschg_2009 -->|2| vwvfg
+  eeg_2014 -->|2| whg_2009
+  eeg_2014 -->|2| bimschg
+  eeg_2014 -->|2| windbg
+  uvpg -->|2| baunvo
+  whg_2009 -->|2| uvpg
+  baunvo -->|1| bimschg
+  bbaug -->|1| eeg_2014
+  bbaug -->|1| geg
+  bbaug -->|1| vwvfg
+  bimschg -->|1| bbaug
+  bimschg -->|1| uvpg
+  bimschg -->|1| windbg
+  bimschg -->|1| bnatschg_2009
+  bimschv_9 -->|1| bimschv_4_2026
+  bimschv_9 -->|1| rog_2008
+  bimschv_9 -->|1| bnatschg_2009
+  bnatschg_2009 -->|1| uvpg
+  bnatschg_2009 -->|1| eeg_2014
+  bnatschg_2009 -->|1| bimschg
+  bnatschg_2009 -->|1| bimschv_9
+  geg -->|1| eeg_2014
+  whg_2009 -->|1| windbg
+  windbg -->|1| bimschg
+  windbg -->|1| whg_2009
+  rest(("übriges Bundesrecht<br/>98 Gesetze"))
+  bbaug -.->|75| rest
+  baunvo -.->|1| rest
+  bimschg -.->|78| rest
+  bimschv_4_2026 -.->|2| rest
+  bimschv_9 -.->|5| rest
+  uvpg -.->|37| rest
+  bnatschg_2009 -.->|33| rest
+  whg_2009 -.->|43| rest
+  geg -.->|11| rest
+  vwvfg -.->|25| rest
+  rog_2008 -.->|1| rest
+  eeg_2014 -.->|92| rest
+  windbg -.->|3| rest
+  subgraph LAND["Landesrecht Sachsen-Anhalt und Satzungen (nur benannt)"]
+    L0["Bauordnung des Landes Sachsen-Anhalt (BauO LSA): Verfahrensarten, Bauantrag, Bauvorlagen, Abstandsflächen, Stellplätze, Fristen"]
+    L1["Bauvorlagenverordnung Sachsen-Anhalt (Name von Strang D zu bestätigen)"]
+    L2["Landesverordnung zur Durchführung des GEG in Sachsen-Anhalt (Zuständigkeit, Erfüllungserklärung; von Strang D zu bestätigen)"]
+    L3["Wassergesetz für das Land Sachsen-Anhalt"]
+    L4["kommunale Abwassersatzung"]
+    L5["Landesentwicklungsgesetz und Landesentwicklungsplan Sachsen-Anhalt"]
+    L6["Regionalpläne der regionalen Planungsgemeinschaften"]
+    L7["Landesrechtliche Umsetzung der Flächenbeitragswerte (von Strang D zu bestätigen)"]
+    L8["Zuständigkeitsverordnung Immissionsschutz Sachsen-Anhalt (Name von Strang D zu bestätigen)"]
+  end

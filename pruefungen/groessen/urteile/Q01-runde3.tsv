@@ -1,0 +1,51 @@
+id	urteil	notiz
+Q01-000071	echt	Wartezeit „bis zu 240 Monaten“ DM 56 und „ab 240 Monaten“ DM 61: genau 240 Monate in beiden Stufen
+Q01-000039	echt	Speicherraum „mehr als 100 000 m3 und weniger als 5 000 000 m3“ Zone IV, „mehr als 5 000 000 m3“ Zone V: genau 5 000 000 m3 ohne Zone
+Q01-000062	lesefehler	„spätestens … nach“ und „frühestens … vor“ sind Zeitpunkte, keine Staffel
+Q01-000061	echt	wie BinSchStrO: AIS-Einbau „vor“ und „nach dem 1. Dezember 2015“, der Stichtag selbst fehlt
+Q01-000032	echt	Satz 5 „nach dem 5. Mai 2006 angeschafft“, Satz 6 „vor dem 5. Mai 2006 angeschafft“: Anschaffung am 5. Mai 2006 von keinem Satz erfasst
+Q01-000019	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000054	echt	Rezidiv-Rate „zwischen 2 und 5 %“ und „zwischen 5 und 20 %“: 5 % in beiden
+Q01-000040	echt	Objektliste Raumakustik: 500 m3 und 1 000 m3 in zwei Honorarzonen
+Q01-000037	echt	GOT Nr. 264/265: „11 bis zu 100 Tieren“ und „100 bis zu 500 Tieren“
+Q01-000014	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000047	lesefehler	verschiedene Größen (Volumen, Erhöhung)
+Q01-000070	echt	Wartezeit „bis zu 240 Monaten“ und „ab 240 Monaten“ (Euro-Fassung)
+Q01-000017	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000022	echt	AIS-Einbau am 1. Dezember 2015 ungeregelt
+Q01-000058	gewollt	Zuschlag „ab 1 000 l, je angefangene 1 000 l“ ist additiv
+Q01-000075	echt	Größenklassen überlappen an jeder Klassengrenze, zuletzt 150 Millionen Euro
+Q01-000008	lesefehler	Zeitgebühr bis 2 km und Wegegeld ab 2 km sind verschiedene Gebühren
+Q01-000065	lesefehler	absteigende Intervalle („100 % bis 91 %“, „unter 91 % bis 81 %“) falsch gepaart
+Q01-000009	lesefehler	Richtwerte verschiedener Behandlungen
+Q01-000082	echt	„1 Rind über zwei Jahre“, „2 Rinder unter zwei Jahren“: Rind von genau zwei Jahren ohne Zuordnung
+Q01-000060	lesefehler	Zeitfenster „ab drei Stunden vor bis drei Stunden nach Hochwasser“
+Q01-000077	lesefehler	verschiedene Zeitangaben
+Q01-000044	lesefehler	„außerhalb befunden“ und „wieder eingeführt“ sind verschiedene Ereignisse
+Q01-000025	lesefehler	Tabellenspalten falsch gepaart
+Q01-000031	echt	Satz 1 „Veräußerungen … nach dem 31. Juli 2019“, Satz 2 auf Antrag „vor dem 31. Juli 2019“: Veräußerung am 31. Juli 2019 von keinem Satz erfasst
+Q01-000072	echt	„seit mehr als zehn Millionen Jahren“ günstig, „weniger als zehn Millionen Jahren“ bedingt günstig: genau zehn Millionen Jahre ohne Bewertung
+Q01-000001	lesefehler	Fehlzuordnung, Größen nicht im Absatz
+Q01-000063	echt	„Maschinenraum kleiner 120 kW“ und „größer 120 kW“: genau 120 kW ohne Löschervorgabe
+Q01-000078	gewollt	„100 Prozent bis 60 Prozent“ absteigend richtig
+Q01-000059	lesefehler	Schnittkäse und Halbfester Schnittkäse gepaart (dabei echte Lücke „bis 40 %“/„ab 45 %“ übersehen)
+Q01-000021	echt	Feuerungswärmeleistung „bis zu 600 MW: 45 mg/m³“ und „600 MW oder mehr: 40 mg/m³“: 600 MW in beiden
+Q01-000028	echt	„nach dem 13. Juli 2017 erhoben“ und „vor dem 13. Juli 2017 erhoben“: Erhebung am Stichtag ungeregelt
+Q01-000018	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000027	echt	Zuschlag am 25. Februar 2025 ohne Höchstanteil
+Q01-000056	lesefehler	keine Staffel
+Q01-000083	echt	Bandbreiten 2,5 GWh in beiden
+Q01-000026	lesefehler	„90 Tage oder mehr als 90 Tage“ nicht als ≥ 90 gelesen
+Q01-000003	lesefehler	Grad der Behinderung und Ermäßigung gepaart
+Q01-000023	echt	0,15 m in beiden Stufen (folgenlos)
+Q01-000057	lesefehler	keine Staffel
+Q01-000085	echt	Beteiligungen „bis zu 20 %“ und „zwischen 20 % und 50 %“ (Anlage 2)
+Q01-000015	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000013	gewollt	Cent-Lücke, ALG § 32 Abs. 2 rundet auf volle Euro ab
+Q01-000086	echt	75 und 90 Prozent in zwei Stufen
+Q01-000084	echt	Beteiligungen „bis zu 20 %“ und „zwischen 20 % und 50 %“ (Anlage 1)
+Q01-000080	lesefehler	verschiedene Vorhabennummern
+Q01-000048	lesefehler	Mindest- und Höchstgebotsmenge
+Q01-000007	lesefehler	gepaart „bis zwölf“/„oberhalb von zwölf“ (lückenlos); echte Lücke ist genau zwei Stunden („unterhalb“/„oberhalb von zwei Stunden“), nicht erkannt
+Q01-000074	echt	„vor dem 1. Januar 1975 begangenen Taten“ altes Recht, „nach dem 1. Januar 1975 begangenen Taten“ neues Recht: Taten am 1. Januar 1975 ohne Regel
+Q01-000010	lesefehler	Spalten (Rentenhöhe, Erwerbsminderung) gepaart

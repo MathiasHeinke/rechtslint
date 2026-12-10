@@ -1,0 +1,5572 @@
+{
+ "studie": "bauvorhaben",
+ "erzeugt_von": "pruefungen/graph/bauen.py",
+ "gesetze": [
+  {
+   "id": "bund/bbaug",
+   "abk": "BauGB",
+   "titel": "Baugesetzbuch",
+   "normen": 297,
+   "woerter": 65471
+  },
+  {
+   "id": "bund/baunvo",
+   "abk": "BauNVO",
+   "titel": "Baunutzungsverordnung",
+   "normen": 40,
+   "woerter": 5349
+  },
+  {
+   "id": "bund/bimschg",
+   "abk": "BImSchG",
+   "titel": "Bundes-Immissionsschutzgesetz",
+   "normen": 128,
+   "woerter": 39750
+  },
+  {
+   "id": "bund/bimschv-4-2026",
+   "abk": "4. BImSchV",
+   "titel": "Verordnung über genehmigungsbedürftige Anlagen",
+   "normen": 6,
+   "woerter": 9399
+  },
+  {
+   "id": "bund/bimschv-9",
+   "abk": "9. BImSchV",
+   "titel": "Verordnung über das Genehmigungsverfahren",
+   "normen": 42,
+   "woerter": 9584
+  },
+  {
+   "id": "bund/uvpg",
+   "abk": "UVPG",
+   "titel": "Gesetz über die Umweltverträglichkeitsprüfung",
+   "normen": 86,
+   "woerter": 25051
+  },
+  {
+   "id": "bund/bnatschg-2009",
+   "abk": "BNatSchG",
+   "titel": "Bundesnaturschutzgesetz",
+   "normen": 91,
+   "woerter": 30880
+  },
+  {
+   "id": "bund/whg-2009",
+   "abk": "WHG",
+   "titel": "Wasserhaushaltsgesetz",
+   "normen": 149,
+   "woerter": 32622
+  },
+  {
+   "id": "bund/geg",
+   "abk": "GModG",
+   "titel": "Gebäudemodernisierungsgesetz",
+   "normen": 131,
+   "woerter": 31414
+  },
+  {
+   "id": "bund/vwvfg",
+   "abk": "VwVfG",
+   "titel": "Verwaltungsverfahrensgesetz",
+   "normen": 130,
+   "woerter": 16786
+  },
+  {
+   "id": "bund/rog-2008",
+   "abk": "ROG",
+   "titel": "Raumordnungsgesetz",
+   "normen": 31,
+   "woerter": 9778
+  },
+  {
+   "id": "bund/eeg-2014",
+   "abk": "EEG 2023",
+   "titel": "Erneuerbare-Energien-Gesetz",
+   "normen": 206,
+   "woerter": 60607
+  },
+  {
+   "id": "bund/windbg",
+   "abk": "WindBG",
+   "titel": "Windenergieflächenbedarfsgesetz",
+   "normen": 10,
+   "woerter": 3997
+  }
+ ],
+ "kanten_gesetze": [
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/bimschg",
+   "normverweise": 29
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 22
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/whg-2009",
+   "normverweise": 14
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/bbaug",
+   "normverweise": 14
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 14
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/bbaug",
+   "normverweise": 13
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 13
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/baunvo",
+   "normverweise": 12
+  },
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/uvpg",
+   "normverweise": 12
+  },
+  {
+   "von": "bund/baunvo",
+   "nach": "bund/bbaug",
+   "normverweise": 11
+  },
+  {
+   "von": "bund/rog-2008",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 11
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/vwvfg",
+   "normverweise": 11
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/bbaug",
+   "normverweise": 10
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/windbg",
+   "normverweise": 9
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/bimschv-4-2026",
+   "normverweise": 9
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/bbaug",
+   "normverweise": 9
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 9
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/bimschg",
+   "normverweise": 8
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/whg-2009",
+   "normverweise": 8
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/bimschg",
+   "normverweise": 8
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/rog-2008",
+   "normverweise": 7
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/vwvfg",
+   "normverweise": 7
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/bbaug",
+   "normverweise": 6
+  },
+  {
+   "von": "bund/rog-2008",
+   "nach": "bund/whg-2009",
+   "normverweise": 6
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 6
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/rog-2008",
+   "normverweise": 6
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/bimschg",
+   "normverweise": 5
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/eeg-2014",
+   "normverweise": 5
+  },
+  {
+   "von": "bund/bimschv-4-2026",
+   "nach": "bund/bimschg",
+   "normverweise": 4
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/whg-2009",
+   "normverweise": 4
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/baunvo",
+   "normverweise": 4
+  },
+  {
+   "von": "bund/rog-2008",
+   "nach": "bund/uvpg",
+   "normverweise": 4
+  },
+  {
+   "von": "bund/rog-2008",
+   "nach": "bund/bbaug",
+   "normverweise": 4
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/uvpg",
+   "normverweise": 3
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/rog-2008",
+   "normverweise": 3
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/windbg",
+   "normverweise": 3
+  },
+  {
+   "von": "bund/rog-2008",
+   "nach": "bund/windbg",
+   "normverweise": 3
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/rog-2008",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/bimschv-9",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/whg-2009",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/vwvfg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/vwvfg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/vwvfg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/whg-2009",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/bimschg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/eeg-2014",
+   "nach": "bund/windbg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/uvpg",
+   "nach": "bund/baunvo",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/uvpg",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/baunvo",
+   "nach": "bund/bimschg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/eeg-2014",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/geg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bbaug",
+   "nach": "bund/vwvfg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/bbaug",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/uvpg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/windbg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschg",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/bimschv-4-2026",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/rog-2008",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bimschv-9",
+   "nach": "bund/bnatschg-2009",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/uvpg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/eeg-2014",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/bimschg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/bnatschg-2009",
+   "nach": "bund/bimschv-9",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/geg",
+   "nach": "bund/eeg-2014",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/whg-2009",
+   "nach": "bund/windbg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/bimschg",
+   "normverweise": 1
+  },
+  {
+   "von": "bund/windbg",
+   "nach": "bund/whg-2009",
+   "normverweise": 1
+  }
+ ],
+ "verweise_ins_uebrige_bundesrecht": {
+  "gesetze": 98,
+  "je_gesetz": {
+   "bund/bbaug": 75,
+   "bund/baunvo": 1,
+   "bund/bimschg": 78,
+   "bund/bimschv-4-2026": 2,
+   "bund/bimschv-9": 5,
+   "bund/uvpg": 37,
+   "bund/bnatschg-2009": 33,
+   "bund/whg-2009": 43,
+   "bund/geg": 11,
+   "bund/vwvfg": 25,
+   "bund/rog-2008": 1,
+   "bund/eeg-2014": 92,
+   "bund/windbg": 3
+  }
+ },
+ "fragen": {
+  "mehrfamilienhaus": {
+   "frage": "Ist ein Mehrfamilienhaus planungsrechtlich zulässig, und was braucht es außerdem?",
+   "start": [
+    "bund/bbaug/30",
+    "bund/bbaug/34",
+    "bund/bbaug/36",
+    "bund/baunvo/4",
+    "bund/geg/10"
+   ],
+   "start_fehlt": [],
+   "stufen": [
+    {
+     "schritt": 1,
+     "neue_normen": 21,
+     "normen_gesamt": 21,
+     "gesetze_gesamt": 4,
+     "beispiele": [
+      "bund/bbaug/1",
+      "bund/bbaug/1a",
+      "bund/bbaug/2a",
+      "bund/bbaug/9",
+      "bund/bbaug/9a",
+      "bund/bbaug/10",
+      "bund/bbaug/12",
+      "bund/bbaug/13",
+      "bund/bbaug/14",
+      "bund/bbaug/15",
+      "bund/bbaug/29",
+      "bund/bbaug/31"
+     ]
+    },
+    {
+     "schritt": 2,
+     "neue_normen": 52,
+     "normen_gesamt": 73,
+     "gesetze_gesamt": 11,
+     "beispiele": [
+      "bund/aeg-1994/2b",
+      "bund/baunvo/10",
+      "bund/bbaug/2",
+      "bund/bbaug/3",
+      "bund/bbaug/4",
+      "bund/bbaug/4a",
+      "bund/bbaug/4c",
+      "bund/bbaug/5",
+      "bund/bbaug/6",
+      "bund/bbaug/6a",
+      "bund/bbaug/8",
+      "bund/bbaug/10a"
+     ]
+    },
+    {
+     "schritt": 3,
+     "neue_normen": 99,
+     "normen_gesamt": 172,
+     "gesetze_gesamt": 20,
+     "beispiele": []
+    },
+    {
+     "schritt": 4,
+     "neue_normen": 187,
+     "normen_gesamt": 359,
+     "gesetze_gesamt": 37,
+     "beispiele": []
+    },
+    {
+     "schritt": 5,
+     "neue_normen": 336,
+     "normen_gesamt": 695,
+     "gesetze_gesamt": 66,
+     "beispiele": []
+    },
+    {
+     "schritt": 6,
+     "neue_normen": 501,
+     "normen_gesamt": 1196,
+     "gesetze_gesamt": 114,
+     "beispiele": []
+    },
+    {
+     "schritt": 7,
+     "neue_normen": 771,
+     "normen_gesamt": 1967,
+     "gesetze_gesamt": 163,
+     "beispiele": []
+    },
+    {
+     "schritt": 8,
+     "neue_normen": 1327,
+     "normen_gesamt": 3294,
+     "gesetze_gesamt": 239,
+     "beispiele": []
+    },
+    {
+     "schritt": 9,
+     "neue_normen": 1915,
+     "normen_gesamt": 5209,
+     "gesetze_gesamt": 330,
+     "beispiele": []
+    },
+    {
+     "schritt": 10,
+     "neue_normen": 2406,
+     "normen_gesamt": 7615,
+     "gesetze_gesamt": 431,
+     "beispiele": []
+    },
+    {
+     "schritt": 11,
+     "neue_normen": 2350,
+     "normen_gesamt": 9965,
+     "gesetze_gesamt": 509,
+     "beispiele": []
+    },
+    {
+     "schritt": 12,
+     "neue_normen": 2130,
+     "normen_gesamt": 12095,
+     "gesetze_gesamt": 592,
+     "beispiele": []
+    },
+    {
+     "schritt": 13,
+     "neue_normen": 1655,
+     "normen_gesamt": 13750,
+     "gesetze_gesamt": 651,
+     "beispiele": []
+    },
+    {
+     "schritt": 14,
+     "neue_normen": 1161,
+     "normen_gesamt": 14911,
+     "gesetze_gesamt": 695,
+     "beispiele": []
+    },
+    {
+     "schritt": 15,
+     "neue_normen": 758,
+     "normen_gesamt": 15669,
+     "gesetze_gesamt": 718,
+     "beispiele": []
+    },
+    {
+     "schritt": 16,
+     "neue_normen": 607,
+     "normen_gesamt": 16276,
+     "gesetze_gesamt": 739,
+     "beispiele": []
+    },
+    {
+     "schritt": 17,
+     "neue_normen": 391,
+     "normen_gesamt": 16667,
+     "gesetze_gesamt": 751,
+     "beispiele": []
+    },
+    {
+     "schritt": 18,
+     "neue_normen": 300,
+     "normen_gesamt": 16967,
+     "gesetze_gesamt": 754,
+     "beispiele": []
+    },
+    {
+     "schritt": 19,
+     "neue_normen": 206,
+     "normen_gesamt": 17173,
+     "gesetze_gesamt": 765,
+     "beispiele": []
+    },
+    {
+     "schritt": 20,
+     "neue_normen": 100,
+     "normen_gesamt": 17273,
+     "gesetze_gesamt": 768,
+     "beispiele": []
+    },
+    {
+     "schritt": 21,
+     "neue_normen": 81,
+     "normen_gesamt": 17354,
+     "gesetze_gesamt": 769,
+     "beispiele": []
+    },
+    {
+     "schritt": 22,
+     "neue_normen": 54,
+     "normen_gesamt": 17408,
+     "gesetze_gesamt": 771,
+     "beispiele": []
+    },
+    {
+     "schritt": 23,
+     "neue_normen": 30,
+     "normen_gesamt": 17438,
+     "gesetze_gesamt": 772,
+     "beispiele": []
+    },
+    {
+     "schritt": 24,
+     "neue_normen": 8,
+     "normen_gesamt": 17446,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 25,
+     "neue_normen": 10,
+     "normen_gesamt": 17456,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 26,
+     "neue_normen": 8,
+     "normen_gesamt": 17464,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 27,
+     "neue_normen": 4,
+     "normen_gesamt": 17468,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 28,
+     "neue_normen": 2,
+     "normen_gesamt": 17470,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    }
+   ],
+   "schritte_bis_abschluss": 28,
+   "normen_huelle": 17470,
+   "gesetze_huelle": 773,
+   "direkt": [
+    {
+     "id": "bund/bbaug/1",
+     "bez": "§ 1",
+     "titel": "Aufgabe, Begriff und Grundsätze der Bauleitplanung"
+    },
+    {
+     "id": "bund/bbaug/1a",
+     "bez": "§ 1a",
+     "titel": "Ergänzende Vorschriften zum Umweltschutz"
+    },
+    {
+     "id": "bund/bbaug/2a",
+     "bez": "§ 2a",
+     "titel": "Begründung zum Bauleitplanentwurf, Umweltbericht"
+    },
+    {
+     "id": "bund/bbaug/9",
+     "bez": "§ 9",
+     "titel": "Inhalt des Bebauungsplans"
+    },
+    {
+     "id": "bund/bbaug/9a",
+     "bez": "§ 9a",
+     "titel": "Verordnungsermächtigung"
+    },
+    {
+     "id": "bund/bbaug/10",
+     "bez": "§ 10",
+     "titel": "Beschluss, Genehmigung und Inkrafttreten des Bebauungsplans"
+    },
+    {
+     "id": "bund/bbaug/12",
+     "bez": "§ 12",
+     "titel": "Vorhaben- und Erschließungsplan"
+    },
+    {
+     "id": "bund/bbaug/13",
+     "bez": "§ 13",
+     "titel": "Vereinfachtes Verfahren"
+    },
+    {
+     "id": "bund/bbaug/14",
+     "bez": "§ 14",
+     "titel": "Veränderungssperre"
+    },
+    {
+     "id": "bund/bbaug/15",
+     "bez": "§ 15",
+     "titel": "Zurückstellung von Baugesuchen"
+    },
+    {
+     "id": "bund/bbaug/29",
+     "bez": "§ 29",
+     "titel": "Begriff des Vorhabens; Geltung von Rechtsvorschriften"
+    },
+    {
+     "id": "bund/bbaug/30",
+     "bez": "§ 30",
+     "titel": "Zulässigkeit von Vorhaben im Geltungsbereich eines Bebauungsplans"
+    },
+    {
+     "id": "bund/bbaug/31",
+     "bez": "§ 31",
+     "titel": "Ausnahmen und Befreiungen"
+    },
+    {
+     "id": "bund/bbaug/33",
+     "bez": "§ 33",
+     "titel": "Zulässigkeit von Vorhaben während der Planaufstellung"
+    },
+    {
+     "id": "bund/bbaug/34",
+     "bez": "§ 34",
+     "titel": "Zulässigkeit von Vorhaben innerhalb der im Zusammenhang bebauten Ortsteile"
+    },
+    {
+     "id": "bund/bbaug/35",
+     "bez": "§ 35",
+     "titel": "Bauen im Außenbereich"
+    },
+    {
+     "id": "bund/bimschg/50",
+     "bez": "§ 50",
+     "titel": "Planung"
+    },
+    {
+     "id": "bund/geg/15",
+     "bez": "§ 15",
+     "titel": "Gesamtenergiebedarf"
+    },
+    {
+     "id": "bund/geg/16",
+     "bez": "§ 16",
+     "titel": "Baulicher Wärmeschutz"
+    },
+    {
+     "id": "bund/geg/18",
+     "bez": "§ 18",
+     "titel": "Gesamtenergiebedarf"
+    },
+    {
+     "id": "bund/geg/19",
+     "bez": "§ 19",
+     "titel": "Baulicher Wärmeschutz"
+    },
+    {
+     "id": "bund/geg/42",
+     "bez": "§ 42",
+     "titel": "Grundsatz"
+    },
+    {
+     "id": "bund/geg/45",
+     "bez": "§ 45",
+     "titel": "Einbau einer Heizungsanlage zur Nutzung fester Biomasse"
+    }
+   ]
+  },
+  "windenergieanlage": {
+   "frage": "Wird eine Windenergieanlage über 50 m genehmigt?",
+   "start": [
+    "bund/bimschg/4",
+    "bund/bimschg/6",
+    "bund/bimschg/10",
+    "bund/bbaug/35",
+    "bund/uvpg/7",
+    "bund/bnatschg-2009/45b",
+    "bund/windbg/6"
+   ],
+   "start_fehlt": [],
+   "stufen": [
+    {
+     "schritt": 1,
+     "neue_normen": 31,
+     "normen_gesamt": 31,
+     "gesetze_gesamt": 10,
+     "beispiele": [
+      "bund/aeg-1994/2b",
+      "bund/bbaug/1",
+      "bund/bbaug/2",
+      "bund/bbaug/10",
+      "bund/bbaug/13",
+      "bund/bbaug/249",
+      "bund/bimschg/5",
+      "bund/bimschg/7",
+      "bund/bimschg/7a",
+      "bund/bimschg/8",
+      "bund/bimschg/8a",
+      "bund/bimschg/9"
+     ]
+    },
+    {
+     "schritt": 2,
+     "neue_normen": 81,
+     "normen_gesamt": 112,
+     "gesetze_gesamt": 21,
+     "beispiele": [
+      "bund/anlg/31",
+      "bund/baunvo/8",
+      "bund/baunvo/9",
+      "bund/bbaug/1a",
+      "bund/bbaug/2a",
+      "bund/bbaug/3",
+      "bund/bbaug/4",
+      "bund/bbaug/4c",
+      "bund/bbaug/6",
+      "bund/bbaug/6a",
+      "bund/bbaug/8",
+      "bund/bbaug/9"
+     ]
+    },
+    {
+     "schritt": 3,
+     "neue_normen": 131,
+     "normen_gesamt": 243,
+     "gesetze_gesamt": 33,
+     "beispiele": []
+    },
+    {
+     "schritt": 4,
+     "neue_normen": 273,
+     "normen_gesamt": 516,
+     "gesetze_gesamt": 69,
+     "beispiele": []
+    },
+    {
+     "schritt": 5,
+     "neue_normen": 510,
+     "normen_gesamt": 1026,
+     "gesetze_gesamt": 125,
+     "beispiele": []
+    },
+    {
+     "schritt": 6,
+     "neue_normen": 1158,
+     "normen_gesamt": 2184,
+     "gesetze_gesamt": 201,
+     "beispiele": []
+    },
+    {
+     "schritt": 7,
+     "neue_normen": 2045,
+     "normen_gesamt": 4229,
+     "gesetze_gesamt": 335,
+     "beispiele": []
+    },
+    {
+     "schritt": 8,
+     "neue_normen": 2660,
+     "normen_gesamt": 6889,
+     "gesetze_gesamt": 426,
+     "beispiele": []
+    },
+    {
+     "schritt": 9,
+     "neue_normen": 2652,
+     "normen_gesamt": 9541,
+     "gesetze_gesamt": 523,
+     "beispiele": []
+    },
+    {
+     "schritt": 10,
+     "neue_normen": 2389,
+     "normen_gesamt": 11930,
+     "gesetze_gesamt": 598,
+     "beispiele": []
+    },
+    {
+     "schritt": 11,
+     "neue_normen": 1747,
+     "normen_gesamt": 13677,
+     "gesetze_gesamt": 659,
+     "beispiele": []
+    },
+    {
+     "schritt": 12,
+     "neue_normen": 1122,
+     "normen_gesamt": 14799,
+     "gesetze_gesamt": 689,
+     "beispiele": []
+    },
+    {
+     "schritt": 13,
+     "neue_normen": 865,
+     "normen_gesamt": 15664,
+     "gesetze_gesamt": 715,
+     "beispiele": []
+    },
+    {
+     "schritt": 14,
+     "neue_normen": 545,
+     "normen_gesamt": 16209,
+     "gesetze_gesamt": 733,
+     "beispiele": []
+    },
+    {
+     "schritt": 15,
+     "neue_normen": 378,
+     "normen_gesamt": 16587,
+     "gesetze_gesamt": 747,
+     "beispiele": []
+    },
+    {
+     "schritt": 16,
+     "neue_normen": 273,
+     "normen_gesamt": 16860,
+     "gesetze_gesamt": 756,
+     "beispiele": []
+    },
+    {
+     "schritt": 17,
+     "neue_normen": 197,
+     "normen_gesamt": 17057,
+     "gesetze_gesamt": 759,
+     "beispiele": []
+    },
+    {
+     "schritt": 18,
+     "neue_normen": 160,
+     "normen_gesamt": 17217,
+     "gesetze_gesamt": 765,
+     "beispiele": []
+    },
+    {
+     "schritt": 19,
+     "neue_normen": 102,
+     "normen_gesamt": 17319,
+     "gesetze_gesamt": 768,
+     "beispiele": []
+    },
+    {
+     "schritt": 20,
+     "neue_normen": 64,
+     "normen_gesamt": 17383,
+     "gesetze_gesamt": 769,
+     "beispiele": []
+    },
+    {
+     "schritt": 21,
+     "neue_normen": 31,
+     "normen_gesamt": 17414,
+     "gesetze_gesamt": 770,
+     "beispiele": []
+    },
+    {
+     "schritt": 22,
+     "neue_normen": 20,
+     "normen_gesamt": 17434,
+     "gesetze_gesamt": 771,
+     "beispiele": []
+    },
+    {
+     "schritt": 23,
+     "neue_normen": 12,
+     "normen_gesamt": 17446,
+     "gesetze_gesamt": 772,
+     "beispiele": []
+    },
+    {
+     "schritt": 24,
+     "neue_normen": 7,
+     "normen_gesamt": 17453,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 25,
+     "neue_normen": 8,
+     "normen_gesamt": 17461,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 26,
+     "neue_normen": 4,
+     "normen_gesamt": 17465,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 27,
+     "neue_normen": 1,
+     "normen_gesamt": 17466,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 28,
+     "neue_normen": 2,
+     "normen_gesamt": 17468,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    }
+   ],
+   "schritte_bis_abschluss": 28,
+   "normen_huelle": 17468,
+   "gesetze_huelle": 773,
+   "direkt": [
+    {
+     "id": "bund/aeg-1994/2b",
+     "bez": "§ 2b",
+     "titel": "Übergeordnetes Netz"
+    },
+    {
+     "id": "bund/bbaug/1",
+     "bez": "§ 1",
+     "titel": "Aufgabe, Begriff und Grundsätze der Bauleitplanung"
+    },
+    {
+     "id": "bund/bbaug/2",
+     "bez": "§ 2",
+     "titel": "Aufstellung der Bauleitpläne"
+    },
+    {
+     "id": "bund/bbaug/10",
+     "bez": "§ 10",
+     "titel": "Beschluss, Genehmigung und Inkrafttreten des Bebauungsplans"
+    },
+    {
+     "id": "bund/bbaug/13",
+     "bez": "§ 13",
+     "titel": "Vereinfachtes Verfahren"
+    },
+    {
+     "id": "bund/bbaug/249",
+     "bez": "§ 249",
+     "titel": "Sonderregelungen für Windenergieanlagen an Land"
+    },
+    {
+     "id": "bund/bimschg/5",
+     "bez": "§ 5",
+     "titel": "Pflichten der Betreiber genehmigungsbedürftiger Anlagen"
+    },
+    {
+     "id": "bund/bimschg/6",
+     "bez": "§ 6",
+     "titel": "Genehmigungsvoraussetzungen"
+    },
+    {
+     "id": "bund/bimschg/7",
+     "bez": "§ 7",
+     "titel": "Rechtsverordnungen über Anforderungen an genehmigungsbedürftige Anlagen; Verordnungsermächtigung"
+    },
+    {
+     "id": "bund/bimschg/7a",
+     "bez": "§ 7a",
+     "titel": "Rechtsverordnungen über Anforderungen an Anlagen nach der Industrieemissions-Richtlinie; Verordnungsermächtigung"
+    },
+    {
+     "id": "bund/bimschg/8",
+     "bez": "§ 8",
+     "titel": "Teilgenehmigung"
+    },
+    {
+     "id": "bund/bimschg/8a",
+     "bez": "§ 8a",
+     "titel": "Zulassung vorzeitigen Beginns"
+    },
+    {
+     "id": "bund/bimschg/9",
+     "bez": "§ 9",
+     "titel": "Vorbescheid"
+    },
+    {
+     "id": "bund/bimschg/17",
+     "bez": "§ 17",
+     "titel": "Nachträgliche Anordnungen"
+    },
+    {
+     "id": "bund/bimschg/19",
+     "bez": "§ 19",
+     "titel": "Vereinfachtes Verfahren"
+    },
+    {
+     "id": "bund/bimschg/48",
+     "bez": "§ 48",
+     "titel": "Verwaltungsvorschriften"
+    },
+    {
+     "id": "bund/bimschg/48a",
+     "bez": "§ 48a",
+     "titel": "Rechtsverordnungen über Emissionswerte und Immissionswerte"
+    },
+    {
+     "id": "bund/bimschg/50",
+     "bez": "§ 50",
+     "titel": "Planung"
+    },
+    {
+     "id": "bund/bimschg/51",
+     "bez": "§ 51",
+     "titel": "Anhörung beteiligter Kreise"
+    },
+    {
+     "id": "bund/bimschv-9/20",
+     "bez": "§ 20",
+     "titel": "Entscheidung"
+    },
+    {
+     "id": "bund/bnatschg-2009/6",
+     "bez": "§ 6",
+     "titel": "Beobachtung von Natur und Landschaft"
+    },
+    {
+     "id": "bund/bnatschg-2009/44",
+     "bez": "§ 44",
+     "titel": "Vorschriften für besonders geschützte und bestimmte andere Tier- und Pflanzenarten"
+    },
+    {
+     "id": "bund/bnatschg-2009/45",
+     "bez": "§ 45",
+     "titel": "Ausnahmen; Ermächtigung zum Erlass von Rechtsverordnungen"
+    },
+    {
+     "id": "bund/bnatschg-2009/45d",
+     "bez": "§ 45d",
+     "titel": "Nationale Artenhilfsprogramme"
+    },
+    {
+     "id": "bund/eeg-2014/36h",
+     "bez": "§ 36h",
+     "titel": "Anzulegender Wert für Windenergieanlagen an Land"
+    },
+    {
+     "id": "bund/eeg-2014/48",
+     "bez": "§ 48",
+     "titel": "Solare Strahlungsenergie"
+    },
+    {
+     "id": "bund/rog-2008/8",
+     "bez": "§ 8",
+     "titel": "Umweltprüfung bei der Aufstellung von Raumordnungsplänen"
+    },
+    {
+     "id": "bund/uig-2005/8",
+     "bez": "§ 8",
+     "titel": "Schutz öffentlicher Belange"
+    },
+    {
+     "id": "bund/uig-2005/9",
+     "bez": "§ 9",
+     "titel": "Schutz sonstiger Belange"
+    },
+    {
+     "id": "bund/uvpg/25",
+     "bez": "§ 25",
+     "titel": "Begründete Bewertung der Umweltauswirkungen und Berücksichtigung des Ergebnisses bei der Entscheidung"
+    },
+    {
+     "id": "bund/windbg/2",
+     "bez": "§ 2",
+     "titel": "Begriffsbestimmungen"
+    },
+    {
+     "id": "bund/windbg/5",
+     "bez": "§ 5",
+     "titel": "Feststellung und Bekanntmachung des Erreichens der Flächenbeitragswerte"
+    }
+   ]
+  }
+ },
+ "andockstellen": [
+  {
+   "norm": "bund/bbaug/1",
+   "bez": "§ 1",
+   "titel": "Aufgabe, Begriff und Grundsätze der Bauleitplanung",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "(1) Aufgabe der Bauleitplanung ist es, die bauliche und sonstige Nutzung der Grundstücke in der Gemeinde nach Maßgabe dieses Gesetzbuchs vorzubereiten und zu leiten.  (2) Bauleitpläne sind der Flächennutz"
+  },
+  {
+   "norm": "bund/bbaug/1a",
+   "bez": "§ 1a",
+   "titel": "Ergänzende Vorschriften zum Umweltschutz",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "sätzlichen Inanspruchnahme von Flächen für bauliche Nutzungen die Möglichkeiten der Entwicklung der Gemeinde insbesondere durch Wiedernutzbarmachung von Flächen, Nachverdichtung und andere Maßnahmen zur Innen"
+  },
+  {
+   "norm": "bund/bbaug/2",
+   "bez": "§ 2",
+   "titel": "Aufstellung der Bauleitpläne",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Bauleitpläne sind von der Gemeinde in eigener Verantwortung aufzustellen. Der Beschluss, einen Bauleitplan aufzustellen, ist ortsüblic"
+  },
+  {
+   "norm": "bund/bbaug/2a",
+   "bez": "§ 2a",
+   "titel": "Begründung zum Bauleitplanentwurf, Umweltbericht",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde hat im Aufstellungsverfahren dem Entwurf des Bauleitplans eine Begründung beizufügen. In ihr sind e"
+  },
+  {
+   "norm": "bund/bbaug/3",
+   "bez": "§ 3",
+   "titel": "Beteiligung der Öffentlichkeit",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ung führt.  (2) Die Entwürfe der Bauleitpläne sind mit der Begründung und den nach Einschätzung der Gemeinde wesentlichen, bereits vorliegenden umweltbezogenen Stellungnahmen für die Dauer eines Monats, minde"
+  },
+  {
+   "norm": "bund/bbaug/4",
+   "bez": "§ 4",
+   "titel": "Beteiligung der Behörden",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "as Verfahren nach Absatz 2 auch an, wenn die Äußerung zu einer Änderung der Planung führt.  (2) Die Gemeinde holt die Stellungnahmen der Behörden und sonstigen Träger öffentlicher Belange, deren Aufgabenberei"
+  },
+  {
+   "norm": "bund/bbaug/4a",
+   "bez": "§ 4a",
+   "titel": "Gemeinsame Vorschriften zur Beteiligung",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "öffentlicher Belange beschränkt werden, es sei denn, diese Beschränkung führt nach Einschätzung der Gemeinde zu einer längeren Verfahrensdauer.  (4) Bei Bauleitplänen, die erhebliche Auswirkungen auf Nachbars"
+  },
+  {
+   "norm": "bund/bbaug/4b",
+   "bez": "§ 4b",
+   "titel": "Einschaltung eines Dritten",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde kann insbesondere zur Beschleunigung des Bauleitplanverfahrens die Vorbereitung und Durchführung vo"
+  },
+  {
+   "norm": "bund/bbaug/4c",
+   "bez": "§ 4c",
+   "titel": "Überwachung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der Durchführung der Bauleitpläne ein"
+  },
+  {
+   "norm": "bund/bbaug/5",
+   "bez": "§ 5",
+   "titel": "Inhalt des Flächennutzungsplans",
+   "treffer": 6,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Im Flächennutzungsplan ist für das ganze Gemeindegebiet die sich aus der beabsichtigten städtebaulichen Entwicklung ergebende Art der Bodennutzung na"
+  },
+  {
+   "norm": "bund/bbaug/6",
+   "bez": "§ 6",
+   "titel": "Genehmigung des Flächennutzungsplans",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "tändigen übergeordneten Behörde verlängert werden, in der Regel jedoch nur bis zu drei Monaten. Die Gemeinde ist von der Fristverlängerung in Kenntnis zu setzen. Die Genehmigung gilt als erteilt, wenn sie nic"
+  },
+  {
+   "norm": "bund/bbaug/7",
+   "bez": "§ 7",
+   "titel": "Anpassung an den Flächennutzungsplan",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "nzupassen, als sie diesem Plan nicht widersprochen haben. Der Widerspruch ist bis zum Beschluss der Gemeinde einzulegen. Macht eine Veränderung der Sachlage eine abweichende Planung erforderlich, haben sie si"
+  },
+  {
+   "norm": "bund/bbaug/8",
+   "bez": "§ 8",
+   "titel": "Zweck des Bebauungsplans",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "e Gründe es erfordern und wenn der Bebauungsplan der beabsichtigten städtebaulichen Entwicklung des Gemeindegebiets nicht entgegenstehen wird (vorzeitiger Bebauungsplan). Gilt bei Gebiets- oder Bestandsänderu"
+  },
+  {
+   "norm": "bund/bbaug/9",
+   "bez": "§ 9",
+   "titel": "Inhalt des Bebauungsplans",
+   "treffer": 7,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "e zu erwarten sind, ganz oder teilweise zugeordnet werden; dies gilt auch für Maßnahmen auf von der Gemeinde bereitgestellten Flächen.  (2) Im Bebauungsplan kann in besonderen Fällen festgesetzt werden, dass "
+  },
+  {
+   "norm": "bund/bbaug/10",
+   "bez": "§ 10",
+   "titel": "Beschluss, Genehmigung und Inkrafttreten des Bebauungsplans",
+   "treffer": 4,
+   "arten": [
+    "als satzung",
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "(1) Die Gemeinde beschließt den Bebauungsplan als Satzung.  (2) Bebauungspläne nach § 8 Absatz 2 Satz 2, Absatz 3 Sa"
+  },
+  {
+   "norm": "bund/bbaug/11",
+   "bez": "§ 11",
+   "titel": "Städtebaulicher Vertrag",
+   "treffer": 6,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die Gemeinde kann städtebauliche Verträge schließen. Gegenstände eines städtebaulichen Vertrags können insbesond"
+  },
+  {
+   "norm": "bund/bbaug/12",
+   "bez": "§ 12",
+   "titel": "Vorhaben- und Erschließungsplan",
+   "treffer": 10,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann durch einen vorhabenbezogenen Bebauungsplan die Zulässigkeit von Vorhaben bestimmen, wenn der "
+  },
+  {
+   "norm": "bund/bbaug/13",
+   "bez": "§ 13",
+   "titel": "Vereinfachtes Verfahren",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "tlich verändert oder enthält er lediglich Festsetzungen nach § 9 Absatz 2a oder Absatz 2b, kann die Gemeinde das vereinfachte Verfahren anwenden, wenn 1. die Zulässigkeit von Vorhaben, die einer Pflicht zur D"
+  },
+  {
+   "norm": "bund/bbaug/13a",
+   "bez": "§ 13a",
+   "titel": "Bebauungspläne der Innenentwicklung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "ung einer Umweltverträglichkeitsprüfung nach dem Gesetz über die Umweltverträglichkeitsprüfung oder nach Landesrecht unterliegen. Das beschleunigte Verfahren ist auch ausgeschlossen, wenn Anhaltspunkte für eine Beein"
+  },
+  {
+   "norm": "bund/bbaug/14",
+   "bez": "§ 14",
+   "titel": "Veränderungssperre",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Ist ein Beschluss über die Aufstellung eines Bebauungsplans gefasst, kann die Gemeinde zur Sicherung der Planung für den künftigen Planbereich eine Veränderungssperre mit dem Inhalt besc"
+  },
+  {
+   "norm": "bund/bbaug/15",
+   "bez": "§ 15",
+   "titel": "Zurückstellung von Baugesuchen",
+   "treffer": 8,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "sene Veränderungssperre noch nicht in Kraft getreten, hat die Baugenehmigungsbehörde auf Antrag der Gemeinde die Entscheidung über die Zulässigkeit von Vorhaben im Einzelfall für einen Zeitraum bis zu zwölf M"
+  },
+  {
+   "norm": "bund/bbaug/16",
+   "bez": "§ 16",
+   "titel": "Beschluss über die Veränderungssperre",
+   "treffer": 3,
+   "arten": [
+    "als satzung",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Veränderungssperre wird von der Gemeinde als Satzung beschlossen.  (2) Die Gemeinde hat die Veränderungssperre ortsüblich bekannt zu machen."
+  },
+  {
+   "norm": "bund/bbaug/17",
+   "bez": "§ 17",
+   "titel": "Geltungsdauer der Veränderungssperre",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "der ersten Zurückstellung eines Baugesuchs nach § 15 Absatz 1 abgelaufene Zeitraum anzurechnen. Die Gemeinde kann die Frist um ein Jahr verlängern.  (2) Wenn besondere Umstände es erfordern, kann die Gemeinde"
+  },
+  {
+   "norm": "bund/bbaug/18",
+   "bez": "§ 18",
+   "titel": "Entschädigung bei Veränderungssperre",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "iften des Zweiten Abschnitts des Dritten Teils zu entschädigen wäre.  (2) Zur Entschädigung ist die Gemeinde verpflichtet. Der Entschädigungsberechtigte kann Entschädigung verlangen, wenn die in Absatz 1 Satz"
+  },
+  {
+   "norm": "bund/bbaug/22",
+   "bez": "§ 22",
+   "titel": "Sicherung von Gebieten mit Fremdenverkehrsfunktionen",
+   "treffer": 13,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die Gemeinden, die oder deren Teile überwiegend durch den Fremdenverkehr geprägt sind, können in einem Bebauungs"
+  },
+  {
+   "norm": "bund/bbaug/24",
+   "bez": "§ 24",
+   "titel": "Allgemeines Vorkaufsrecht",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Der Gemeinde steht ein Vorkaufsrecht zu beim Kauf von Grundstücken 1. im Geltungsbereich eines Bebauungsplans, s"
+  },
+  {
+   "norm": "bund/bbaug/25",
+   "bez": "§ 25",
+   "titel": "Besonderes Vorkaufsrecht",
+   "treffer": 4,
+   "arten": [
+    "durch satzung",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann 1. im Geltungsbereich eines Bebauungsplans durch Satzung ihr Vorkaufsrecht an unbebauten Grund"
+  },
+  {
+   "norm": "bund/bbaug/27",
+   "bez": "§ 27",
+   "titel": "Abwendung des Vorkaufsrechts",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "n kann und er sich vor Ablauf der Frist nach § 28 Absatz 2 Satz 1 zur Beseitigung verpflichtet. Die Gemeinde hat die Frist nach § 28 Absatz 2 Satz 1 auf Antrag des Käufers um zwei Monate zu verlängern, wenn d"
+  },
+  {
+   "norm": "bund/bbaug/27a",
+   "bez": "§ 27a",
+   "titel": "Ausübung des Vorkaufsrechts zugunsten Dritter",
+   "treffer": 5,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann 1. ihr Vorkaufsrecht zugunsten eines Dritten ausüben, wenn der Dritte zu der mit der Ausübung "
+  },
+  {
+   "norm": "bund/bbaug/28",
+   "bez": "§ 28",
+   "titel": "Verfahren und Entschädigung",
+   "treffer": 22,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Der Verkäufer hat der Gemeinde den Inhalt des Kaufvertrags unverzüglich mitzuteilen; die Mitteilung des Verkäufers wird durch die "
+  },
+  {
+   "norm": "bund/bbaug/31",
+   "bez": "§ 31",
+   "titel": "Ausnahmen und Befreiungen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "igung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist.  (3) Mit Zustimmung der Gemeinde kann im Einzelfall oder in mehreren vergleichbaren Fällen von den Festsetzungen des Bebauungsplans "
+  },
+  {
+   "norm": "bund/bbaug/34",
+   "bez": "§ 34",
+   "titel": "Zulässigkeit von Vorhaben innerhalb der im Zusammenhang bebauten Ortsteile",
+   "treffer": 13,
+   "arten": [
+    "durch satzung",
+    "gemeinde",
+    "nach landesrecht",
+    "satzungen"
+   ],
+   "beispiel": " nach Absatz 1 oder 2 dürfen keine schädlichen Auswirkungen auf zentrale Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden zu erwarten sein.  (3a) Vom Erfordernis des Einfügens in die Eigenart der"
+  },
+  {
+   "norm": "bund/bbaug/35",
+   "bez": "§ 35",
+   "titel": "Bauen im Außenbereich",
+   "treffer": 6,
+   "arten": [
+    "durch satzung",
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": " zugehörigen Nebenanlagen und Freiflächen insgesamt in Anspruch genommene Gesamtfläche in derselben Gemeinde überschreitet nicht 0,5 Prozent der Gemeindefläche und beträgt höchstens 50 000 Quadratmeter.      "
+  },
+  {
+   "norm": "bund/bbaug/36",
+   "bez": "§ 36",
+   "titel": "Einvernehmen der Gemeinde und Zustimmung der höheren Verwaltungsbehörde",
+   "treffer": 11,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "wie § 35 wird im bauaufsichtlichen Verfahren von der Baugenehmigungsbehörde im Einvernehmen mit der Gemeinde entschieden. Das Einvernehmen der Gemeinde ist auch erforderlich, wenn in einem anderen Verfahren ü"
+  },
+  {
+   "norm": "bund/bbaug/36a",
+   "bez": "§ 36a",
+   "titel": "Zustimmung der Gemeinde",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Vorhaben nach § 31 Absatz 3 und § 34 Absatz 3b sind nur mit Zustimmung der Gemeinde zulässig, auch wenn die Gemeinde selbst die zuständige Bauaufsichtsbehörde ist. Die Gemeinde erteil"
+  },
+  {
+   "norm": "bund/bbaug/37",
+   "bez": "§ 37",
+   "titel": "Bauliche Maßnahmen des Bundes und der Länder",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " auf Grund dieses Gesetzbuchs erlassenen Vorschriften abzuweichen oder ist das Einvernehmen mit der Gemeinde nach § 14 oder § 36 nicht erreicht worden, entscheidet die höhere Verwaltungsbehörde.  (2) Handelt "
+  },
+  {
+   "norm": "bund/bbaug/37a",
+   "bez": "§ 37a",
+   "titel": "Außenbereichsvorhaben zur Herstellung oder Lagerung von Produkten zur Landesverteidigung",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "igkeit von Vorhaben nach Absatz 1 entscheidet die höhere Verwaltungsbehörde im Einvernehmen mit der Gemeinde. Lehnt die höhere Verwaltungsbehörde das Vorhaben ab oder versagt die Gemeinde das nach Satz 1 oder"
+  },
+  {
+   "norm": "bund/bbaug/38",
+   "bez": "§ 38",
+   "titel": "Bauliche Maßnahmen von überörtlicher Bedeutung auf Grund von Planfeststellungsverfahren; öffentlich zugängliche Abfallbeseitigungsanlagen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "cher Abfallbeseitigungsanlagen geltenden Verfahren sind die §§ 29 bis 37 nicht anzuwenden, wenn die Gemeinde beteiligt wird; städtebauliche Belange sind zu berücksichtigen. Eine Bindung nach § 7 bleibt unberü"
+  },
+  {
+   "norm": "bund/bbaug/39",
+   "bez": "§ 39",
+   "titel": "Vertrauensschaden",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "g oder Aufhebung des Bebauungsplans an Wert verlieren. Dies gilt auch für Abgaben nach bundes- oder landesrechtlichen Vorschriften, die für die Erschließung des Grundstücks erhoben wurden."
+  },
+  {
+   "norm": "bund/bbaug/42",
+   "bez": "§ 42",
+   "titel": "Entschädigung bei Änderung oder Aufhebung einer zulässigen Nutzung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "stücks aufgehoben, besteht auch der Übernahmeanspruch nach § 40 Absatz 2 Satz 1 Nummer 1.  (10) Die Gemeinde hat dem Eigentümer auf Verlangen Auskunft zu erteilen, ob ein sich aus Absatz 2 ergebender vermögen"
+  },
+  {
+   "norm": "bund/bbaug/44",
+   "bez": "§ 44",
+   "titel": "Entschädigungspflichtige, Fälligkeit und Erlöschen der Entschädigungsansprüche",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "rstanden ist. Ist ein Begünstigter nicht bestimmt oder liegt sein Einverständnis nicht vor, ist die Gemeinde zur Entschädigung verpflichtet. Erfüllt der Begünstigte seine Verpflichtung nicht, ist dem Eigentüm"
+  },
+  {
+   "norm": "bund/bbaug/46",
+   "bez": "§ 46",
+   "titel": "Zuständigkeit und Voraussetzungen",
+   "treffer": 12,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Umlegung ist von der Gemeinde (Umlegungsstelle) in eigener Verantwortung anzuordnen und durchzuführen, wenn und sobald sie zur Ve"
+  },
+  {
+   "norm": "bund/bbaug/48",
+   "bez": "§ 48",
+   "titel": "Beteiligte",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Grundstücks berechtigt oder den Verpflichteten in der Benutzung des Grundstücks beschränkt,  4. die Gemeinde,  5. unter den Voraussetzungen des § 55 Absatz 5 die Bedarfsträger und  6. die Erschließungsträger."
+  },
+  {
+   "norm": "bund/bbaug/50",
+   "bez": "§ 50",
+   "titel": "Bekanntmachung des Umlegungsbeschlusses",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Der Umlegungsbeschluss ist in der Gemeinde ortsüblich bekannt zu machen.  (2) Die Bekanntmachung des Umlegungsbeschlusses hat die Aufforderung"
+  },
+  {
+   "norm": "bund/bbaug/51",
+   "bez": "§ 51",
+   "titel": "Verfügungs- und Veränderungssperre",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "em Inkrafttreten der Veränderungssperre baurechtlich genehmigt worden sind, Vorhaben, von denen die Gemeinde nach Maßgabe des Bauordnungsrechts Kenntnis erlangt hat und mit deren Ausführung vor dem Inkrafttre"
+  },
+  {
+   "norm": "bund/bbaug/53",
+   "bez": "§ 53",
+   "titel": "Bestandskarte und Bestandsverzeichnis",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Nummer 1 und 2 bezeichneten Teile des Bestandsverzeichnisses sind auf die Dauer eines Monats in der Gemeinde öffentlich auszulegen. Ort und Dauer der Auslegung sind mindestens eine Woche vor der Auslegung ort"
+  },
+  {
+   "norm": "bund/bbaug/55",
+   "bez": "§ 55",
+   "titel": "Umlegungsmasse und Verteilungsmasse",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "reinigt (Umlegungsmasse).  (2) Aus der Umlegungsmasse sind vorweg die Flächen auszuscheiden und der Gemeinde oder dem sonstigen Erschließungsträger zuzuteilen, die nach dem Bebauungsplan festgesetzt sind oder"
+  },
+  {
+   "norm": "bund/bbaug/59",
+   "bez": "§ 59",
+   "titel": "Zuteilung und Abfindung",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "eils sind entsprechend anzuwenden.  (7) Die Umlegungsstelle – der Umlegungsausschuss auf Antrag der Gemeinde – kann bei der Zuteilung von Grundstücken unter den Voraussetzungen des § 176 ein Baugebot, unter d"
+  },
+  {
+   "norm": "bund/bbaug/61",
+   "bez": "§ 61",
+   "titel": "Aufhebung, Änderung und Begründung von Rechten",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "bsatz 3 oder andere Gemeinschaftsanlagen festgelegt und ihre Rechtsverhältnisse geregelt werden. Im Landesrecht vorgesehene öffentlich-rechtliche Verpflichtungen zu einem das Grundstück betreffenden Tun, Dulden "
+  },
+  {
+   "norm": "bund/bbaug/64",
+   "bez": "§ 64",
+   "titel": "Geldleistungen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde ist Gläubigerin und Schuldnerin der im Umlegungsplan festgesetzten Geldleistungen.  (2) Geldleistun"
+  },
+  {
+   "norm": "bund/bbaug/69",
+   "bez": "§ 69",
+   "titel": "Bekanntmachung des Umlegungsplans, Einsichtnahme",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ie Umlegungsstelle hat den Beschluss über die Aufstellung des Umlegungsplans (§ 66 Absatz 1) in der Gemeinde ortsüblich bekannt zu machen. In der Bekanntmachung ist darauf hinzuweisen, dass der Umlegungsplan "
+  },
+  {
+   "norm": "bund/bbaug/72",
+   "bez": "§ 72",
+   "titel": "Wirkungen der Bekanntmachung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "chließt die Einweisung der neuen Eigentümer in den Besitz der zugeteilten Grundstücke ein.  (2) Die Gemeinde hat den Umlegungsplan zu vollziehen, sobald seine Unanfechtbarkeit nach § 71 bekannt gemacht worden"
+  },
+  {
+   "norm": "bund/bbaug/77",
+   "bez": "§ 77",
+   "titel": "Vorzeitige Besitzeinweisung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "uungsplans, wenn das Wohl der Allgemeinheit es erfordert, 1. vor Aufstellung des Umlegungsplans die Gemeinde oder den sonstigen Bedarfs- oder Erschließungsträger in den Besitz der Grundstücke, die in dem Beba"
+  },
+  {
+   "norm": "bund/bbaug/78",
+   "bez": "§ 78",
+   "titel": "Verfahrens- und Sachkosten",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde trägt die Verfahrenskosten und die nicht durch Beiträge nach § 64 Absatz 3 gedeckten Sachkosten."
+  },
+  {
+   "norm": "bund/bbaug/79",
+   "bez": "§ 79",
+   "titel": "Abgaben- und Auslagenbefreiung",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "owie von Auslagen; dies gilt nicht für die Kosten eines Rechtsstreits. Unberührt bleiben Regelungen nach landesrechtlichen Vorschriften.  (2) Die Abgabenfreiheit ist von der zuständigen Behörde ohne Nachprüfung anzue"
+  },
+  {
+   "norm": "bund/bbaug/80",
+   "bez": "§ 80",
+   "titel": "Zweck, Anwendungsbereich, Zuständigkeiten",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Gemeinde kann eine Umlegung im Sinne des § 45 als vereinfachte Umlegung durchführen, wenn die in § 46 Absatz"
+  },
+  {
+   "norm": "bund/bbaug/81",
+   "bez": "§ 81",
+   "titel": "Geldleistungen",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ten Teils sind entsprechend anzuwenden.  (2) Gläubigerin und Schuldnerin der Geldleistungen ist die Gemeinde. Die Beteiligten können mit Zustimmung der Gemeinde andere Vereinbarungen treffen. Die Geldleistung"
+  },
+  {
+   "norm": "bund/bbaug/82",
+   "bez": "§ 82",
+   "titel": "Beschluss über die vereinfachte Umlegung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde setzt nach Erörterung mit den Eigentümern durch Beschluss die neuen Grenzen sowie die Geldleistung "
+  },
+  {
+   "norm": "bund/bbaug/83",
+   "bez": "§ 83",
+   "titel": "Bekanntmachung und Rechtswirkungen der vereinfachten Umlegung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde hat ortsüblich bekannt zu machen, in welchem Zeitpunkt der Beschluss über die vereinfachte Umlegung"
+  },
+  {
+   "norm": "bund/bbaug/84",
+   "bez": "§ 84",
+   "titel": "Berichtigung der öffentlichen Bücher",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde übersendet dem Grundbuchamt und der für die Führung des Liegenschaftskatasters zuständigen Stelle e"
+  },
+  {
+   "norm": "bund/bbaug/85",
+   "bez": "§ 85",
+   "titel": "Enteignungszweck",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "eiben 1. die Vorschriften über die Enteignung zu anderen als den in Absatz 1 genannten Zwecken,  2. landesrechtliche Vorschriften über die Enteignung zu den in Absatz 1 Nummer 6 genannten Zwecken."
+  },
+  {
+   "norm": "bund/bbaug/87",
+   "bez": "§ 87",
+   "titel": "Voraussetzungen für die Zulässigkeit der Enteignung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Nummer 1) oder es der baulichen Nutzung zuzuführen (§ 85 Absatz 1 Nummer 2), darf nur zugunsten der Gemeinde oder eines öffentlichen Bedarfs- oder Erschließungsträgers erfolgen. In den Fällen des § 85 Absatz "
+  },
+  {
+   "norm": "bund/bbaug/88",
+   "bez": "§ 88",
+   "titel": "Enteignung aus zwingenden städtebaulichen Gründen",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Wird die Enteignung eines Grundstücks von der Gemeinde zu den in § 85 Absatz 1 Nummer 1 und 2 bezeichneten Zwecken aus zwingenden städtebaulichen Gründen "
+  },
+  {
+   "norm": "bund/bbaug/89",
+   "bez": "§ 89",
+   "titel": "Veräußerungspflicht",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde hat Grundstücke zu veräußern, 1. die sie durch Ausübung des Vorkaufsrechts erlangt hat oder  2. die"
+  },
+  {
+   "norm": "bund/bbaug/90",
+   "bez": "§ 90",
+   "titel": "Enteignung von Grundstücken zur Entschädigung in Land",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " dem Grundbesitz des Enteignungsbegünstigten noch aus dem Grundbesitz des Bundes, des Landes, einer Gemeinde (Gemeindeverband) oder einer juristischen Person des Privatrechts, an der der Bund, das Land oder e"
+  },
+  {
+   "norm": "bund/bbaug/102",
+   "bez": "§ 102",
+   "titel": "Rückenteignung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "teignungszweck verwendet oder den Enteignungszweck vor Ablauf der Frist aufgegeben hat oder  2. die Gemeinde ihre Verpflichtung zur Übereignung nach § 89 nicht erfüllt hat.    (2) Die Rückenteignung kann nich"
+  },
+  {
+   "norm": "bund/bbaug/104",
+   "bez": "§ 104",
+   "titel": "Enteignungsbehörde",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": " Die Enteignung wird von der höheren Verwaltungsbehörde durchgeführt (Enteignungsbehörde).  (2) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass an den Entscheidungen der Enteignungsbehörde ehrenamt"
+  },
+  {
+   "norm": "bund/bbaug/105",
+   "bez": "§ 105",
+   "titel": "Enteignungsantrag",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Der Enteignungsantrag ist bei der Gemeinde, in deren Gemarkung das zu enteignende Grundstück liegt, einzureichen. Die Gemeinde legt ihn mit ih"
+  },
+  {
+   "norm": "bund/bbaug/106",
+   "bez": "§ 106",
+   "titel": "Beteiligte",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": ". die Eigentümer der Grundstücke, die durch eine Enteignung nach § 91 betroffen werden, und  6. die Gemeinde.    (2) Die in Absatz 1 Nummer 3 bezeichneten Personen werden in dem Zeitpunkt Beteiligte, in dem d"
+  },
+  {
+   "norm": "bund/bbaug/107",
+   "bez": "§ 107",
+   "titel": "Vorbereitung der mündlichen Verhandlung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "len.  (3) Enteignungsverfahren können miteinander verbunden werden. Sie sind zu verbinden, wenn die Gemeinde es beantragt. Verbundene Enteignungsverfahren können wieder getrennt werden."
+  },
+  {
+   "norm": "bund/bbaug/108",
+   "bez": "§ 108",
+   "titel": "Einleitung des Enteignungsverfahrens und Anberaumung des Termins zur mündlichen Verhandlung; Enteignungsvermerk",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ümer des betroffenen Grundstücks, die sonstigen aus dem Grundbuch ersichtlichen Beteiligten und die Gemeinde zu laden. Die Ladung ist zuzustellen. Die Ladungsfrist beträgt einen Monat.  (2) Das Enteignungsver"
+  },
+  {
+   "norm": "bund/bbaug/117",
+   "bez": "§ 117",
+   "titel": "Ausführung des Enteignungsbeschlusses",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "eren Rechtsstellung durch den Enteignungsbeschluss betroffen wird. Die Ausführungsanordnung ist der Gemeinde abschriftlich mitzuteilen, in deren Bezirk das von der Enteignung betroffene Grundstück liegt. § 11"
+  },
+  {
+   "norm": "bund/bbaug/119",
+   "bez": "§ 119",
+   "titel": "Verteilungsverfahren",
+   "treffer": 2,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "iederkehrende Nebenleistungen jedoch nur für die Zeit bis zur Hinterlegung.    (4) Soweit auf Grund landesrechtlicher Vorschriften die Verteilung des Erlöses im Falle einer Zwangsversteigerung nicht von dem Voll"
+  },
+  {
+   "norm": "bund/bbaug/120",
+   "bez": "§ 120",
+   "titel": "Aufhebung des Enteignungsbeschlusses",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " Enteignung Begünstigte zu hören. Der Aufhebungsbeschluss ist allen Beteiligten zuzustellen und der Gemeinde und dem Grundbuchamt abschriftlich mitzuteilen."
+  },
+  {
+   "norm": "bund/bbaug/121",
+   "bez": "§ 121",
+   "titel": "Kosten",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "es Vertreters ist dem Vertretenen zuzurechnen.  (4) Die Kosten des Verfahrens richten sich nach den landesrechtlichen Vorschriften. Die Enteignungsbehörde setzt die Kosten im Enteignungsbeschluss oder durch beso"
+  },
+  {
+   "norm": "bund/bbaug/123",
+   "bez": "§ 123",
+   "titel": "Erschließungslast",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die Erschließung ist Aufgabe der Gemeinde, soweit sie nicht nach anderen gesetzlichen Vorschriften oder öffentlich-rechtlichen Verpflichtunge"
+  },
+  {
+   "norm": "bund/bbaug/124",
+   "bez": "§ 124",
+   "titel": "Erschließungspflicht nach abgelehntem Vertragsangebot",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Hat die Gemeinde einen Bebauungsplan im Sinne des § 30 Absatz 1 erlassen und lehnt sie das zumutbare Angebot zum Abs"
+  },
+  {
+   "norm": "bund/bbaug/126",
+   "bez": "§ 126",
+   "titel": "Pflichten des Eigentümers",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "Entscheidung sind die Beteiligten zu hören.  (3) Der Eigentümer hat sein Grundstück mit der von der Gemeinde festgesetzten Nummer zu versehen. Im Übrigen gelten die landesrechtlichen Vorschriften."
+  },
+  {
+   "norm": "bund/bbaug/127",
+   "bez": "§ 127",
+   "titel": "Erhebung des Erschließungsbeitrags",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinden erheben zur Deckung ihres anderweitig nicht gedeckten Aufwands für Erschließungsanlagen einen Ersc"
+  },
+  {
+   "norm": "bund/bbaug/128",
+   "bez": "§ 128",
+   "titel": "Umfang des Erschließungsaufwands",
+   "treffer": 4,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": " als gemeindliche Erschließungsanlagen.  Der Erschließungsaufwand umfasst auch den Wert der von der Gemeinde aus ihrem Vermögen bereitgestellten Flächen im Zeitpunkt der Bereitstellung. Zu den Kosten für den "
+  },
+  {
+   "norm": "bund/bbaug/129",
+   "bez": "§ 129",
+   "titel": "Beitragsfähiger Erschließungsaufwand",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "hm auf Grund baurechtlicher Vorschriften verlangt werden, dürfen Beiträge nicht erhoben werden. Die Gemeinden tragen mindestens 10 vom Hundert des beitragsfähigen Erschließungsaufwands.  (2) Kosten, die ein E"
+  },
+  {
+   "norm": "bund/bbaug/130",
+   "bez": "§ 130",
+   "titel": "Art der Ermittlung des beitragsfähigen Erschließungsaufwands",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "tstandenen Kosten oder nach Einheitssätzen ermittelt werden. Die Einheitssätze sind nach den in der Gemeinde üblicherweise durchschnittlich aufzuwendenden Kosten vergleichbarer Erschließungsanlagen festzusetz"
+  },
+  {
+   "norm": "bund/bbaug/132",
+   "bez": "§ 132",
+   "titel": "Regelung durch Satzung",
+   "treffer": 2,
+   "arten": [
+    "durch satzung",
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinden regeln durch Satzung 1. die Art und den Umfang der Erschließungsanlagen im Sinne des § 129,  2. di"
+  },
+  {
+   "norm": "bund/bbaug/133",
+   "bez": "§ 133",
+   "titel": "Gegenstand und Entstehung der Beitragspflicht",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "wenn sie nach der Verkehrsauffassung Bauland sind und nach der geordneten baulichen Entwicklung der Gemeinde zur Bebauung anstehen. Die Gemeinde gibt bekannt, welche Grundstücke nach Satz 2 der Beitragspflich"
+  },
+  {
+   "norm": "bund/bbaug/135",
+   "bez": "§ 135",
+   "titel": "Fälligkeit und Zahlung des Beitrags",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Der Beitrag wird einen Monat nach der Bekanntgabe des Beitragsbescheids fällig.  (2) Die Gemeinde kann zur Vermeidung unbilliger Härten im Einzelfall, insbesondere soweit dies zur Durchführung eine"
+  },
+  {
+   "norm": "bund/bbaug/135a",
+   "bez": "§ 135a",
+   "titel": "Pflichten des Vorhabenträgers; Durchführung durch die Gemeinde; Kostenerstattung",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "ahmen zum Ausgleich an anderer Stelle den Grundstücken nach § 9 Absatz 1a zugeordnet sind, soll die Gemeinde diese anstelle und auf Kosten der Vorhabenträger oder der Eigentümer der Grundstücke durchführen un"
+  },
+  {
+   "norm": "bund/bbaug/135b",
+   "bez": "§ 135b",
+   "titel": "Verteilungsmaßstäbe für die Abrechnung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Soweit die Gemeinde Maßnahmen zum Ausgleich nach § 135a Absatz 2 durchführt, sind die Kosten auf die zugeordneten Grund"
+  },
+  {
+   "norm": "bund/bbaug/135c",
+   "bez": "§ 135c",
+   "titel": "Satzungsrecht",
+   "treffer": 2,
+   "arten": [
+    "durch satzung",
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde kann durch Satzung regeln 1. Grundsätze für die Ausgestaltung von Maßnahmen zum Ausgleich entsprech"
+  },
+  {
+   "norm": "bund/bbaug/138",
+   "bez": "§ 138",
+   "titel": "Auskunftspflicht",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " Grundstücks, Gebäudes oder Gebäudeteils Berechtigte sowie ihre Beauftragten sind verpflichtet, der Gemeinde oder ihren Beauftragten Auskunft über die Tatsachen zu erteilen, deren Kenntnis zur Beurteilung der"
+  },
+  {
+   "norm": "bund/bbaug/139",
+   "bez": "§ 139",
+   "titel": "Beteiligung und Mitwirkung öffentlicher Aufgabenträger",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Der Bund, einschließlich seiner Sondervermögen, die Länder, die Gemeindeverbände und die sonstigen Körperschaften, Anstalten und Stiftungen des öffentlichen R"
+  },
+  {
+   "norm": "bund/bbaug/140",
+   "bez": "§ 140",
+   "titel": "Vorbereitung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Vorbereitung der Sanierung ist Aufgabe der Gemeinde; sie umfasst 1. die vorbereitenden Untersuchungen,  2. die förmliche Festlegung des Sanierungsgebie"
+  },
+  {
+   "norm": "bund/bbaug/141",
+   "bez": "§ 141",
+   "titel": "Vorbereitende Untersuchungen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde hat vor der förmlichen Festlegung des Sanierungsgebiets die vorbereitenden Untersuchungen durchzufü"
+  },
+  {
+   "norm": "bund/bbaug/142",
+   "bez": "§ 142",
+   "titel": "Sanierungssatzung",
+   "treffer": 4,
+   "arten": [
+    "als satzung",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann ein Gebiet, in dem eine städtebauliche Sanierungsmaßnahme durchgeführt werden soll, durch Besc"
+  },
+  {
+   "norm": "bund/bbaug/143",
+   "bez": "§ 143",
+   "titel": "Bekanntmachung der Sanierungssatzung, Sanierungsvermerk",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde hat die Sanierungssatzung ortsüblich bekannt zu machen. Sie kann auch ortsüblich bekannt machen, da"
+  },
+  {
+   "norm": "bund/bbaug/144",
+   "bez": "§ 144",
+   "titel": "Genehmigungspflichtige Vorhaben und Rechtsvorgänge",
+   "treffer": 5,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Im förmlich festgelegten Sanierungsgebiet bedürfen der schriftlichen Genehmigung der Gemeinde 1. die in § 14 Absatz 1 bezeichneten Vorhaben und sonstigen Maßnahmen;  2. Vereinbarungen, durch di"
+  },
+  {
+   "norm": "bund/bbaug/145",
+   "bez": "§ 145",
+   "titel": "Genehmigung",
+   "treffer": 7,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Genehmigung wird durch die Gemeinde erteilt; § 22 Absatz 5 Satz 2 bis 5 ist entsprechend anzuwenden. Ist eine baurechtliche Genehmigung"
+  },
+  {
+   "norm": "bund/bbaug/146",
+   "bez": "§ 146",
+   "titel": "Durchführung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " überwiegendes öffentliches Interesse an der Durchführung der Sanierungsmaßnahmen besteht.  (3) Die Gemeinde kann die Durchführung der Ordnungsmaßnahmen und die Errichtung oder Änderung von Gemeinbedarfs- und"
+  },
+  {
+   "norm": "bund/bbaug/147",
+   "bez": "§ 147",
+   "titel": "Ordnungsmaßnahmen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Durchführung der Ordnungsmaßnahmen ist Aufgabe der Gemeinde; hierzu gehören 1. die Bodenordnung einschließlich des Erwerbs von Grundstücken,  2. der Umzug von "
+  },
+  {
+   "norm": "bund/bbaug/148",
+   "bez": "§ 148",
+   "titel": "Baumaßnahmen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ntümern überlassen, soweit die zügige und zweckmäßige Durchführung durch sie gewährleistet ist; der Gemeinde obliegt jedoch 1. für die Errichtung und Änderung der Gemeinbedarfs- und Folgeeinrichtungen zu sorg"
+  },
+  {
+   "norm": "bund/bbaug/149",
+   "bez": "§ 149",
+   "titel": "Kosten- und Finanzierungsübersicht",
+   "treffer": 9,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die Gemeinde hat nach dem Stand der Planung eine Kosten- und Finanzierungsübersicht aufzustellen. Die Übersicht "
+  },
+  {
+   "norm": "bund/bbaug/150",
+   "bez": "§ 150",
+   "titel": "Ersatz für Änderungen von Einrichtungen, die der öffentlichen Versorgung dienen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "t erforderliche Maß hinausgehen, zum Beispiel der Ersatz oder die Verlegung dieser Anlagen, hat die Gemeinde dem Träger der Aufgabe die ihm dadurch entstehenden Kosten zu erstatten. Vorteile und Nachteile, di"
+  },
+  {
+   "norm": "bund/bbaug/151",
+   "bez": "§ 151",
+   "titel": "Abgaben- und Auslagenbefreiung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "2) Die Abgabenbefreiung gilt nicht für die Kosten eines Rechtsstreits. Unberührt bleiben Regelungen nach landesrechtlichen Vorschriften.  (3) Erwerbsvorgänge im Sinne des Absatzes 1 Nummer 2 sind 1. der Erwerb eines "
+  },
+  {
+   "norm": "bund/bbaug/153",
+   "bez": "§ 153",
+   "titel": "Bemessung von Ausgleichs- und Entschädigungsleistungen, Kaufpreise, Umlegung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "atz 3 Satz 2 oder 3 die Verpflichtung zur Entrichtung des Ausgleichsbetrags erloschen ist.  (3) Die Gemeinde oder der Sanierungsträger darf beim Erwerb eines Grundstücks keinen höheren Kaufpreis vereinbaren, "
+  },
+  {
+   "norm": "bund/bbaug/154",
+   "bez": "§ 154",
+   "titel": "Ausgleichsbetrag des Eigentümers",
+   "treffer": 9,
+   "arten": [
+    "durch satzung",
+    "gemeinde"
+   ],
+   "beispiel": "mlich festgelegten Sanierungsgebiet gelegenen Grundstücks hat zur Finanzierung der Sanierung an die Gemeinde einen Ausgleichsbetrag in Geld zu entrichten, der der durch die Sanierung bedingten Erhöhung des Bo"
+  },
+  {
+   "norm": "bund/bbaug/155",
+   "bez": "§ 155",
+   "titel": "Anrechnung auf den Ausgleichsbetrag, Absehen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "trag entfällt, wenn eine Umlegung nach Maßgabe des § 153 Absatz 5 durchgeführt worden ist.  (3) Die Gemeinde kann für das förmlich festgelegte Sanierungsgebiet oder für zu bezeichnende Teile des Sanierungsgeb"
+  },
+  {
+   "norm": "bund/bbaug/156a",
+   "bez": "§ 156a",
+   "titel": "Kosten und Finanzierung der Sanierungsmaßnahme",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "lichen Sanierungsmaßnahme und der Übertragung eines Treuhandvermögens des Sanierungsträgers auf die Gemeinde bei ihr ein Überschuss der bei der Vorbereitung und Durchführung der städtebaulichen Sanierungsmaßn"
+  },
+  {
+   "norm": "bund/bbaug/157",
+   "bez": "§ 157",
+   "titel": "Erfüllung von Aufgaben für die Gemeinde",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann sich zur Erfüllung von Aufgaben, die ihr bei der Vorbereitung oder Durchführung der Sanierung "
+  },
+  {
+   "norm": "bund/bbaug/159",
+   "bez": "§ 159",
+   "titel": "Erfüllung der Aufgaben als Sanierungsträger",
+   "treffer": 17,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Der Sanierungsträger erfüllt die ihm von der Gemeinde übertragenen Aufgaben nach § 157 Absatz 1 Satz 2 Nummer 1 oder 2 im eigenen Namen für Rechnung der "
+  },
+  {
+   "norm": "bund/bbaug/160",
+   "bez": "§ 160",
+   "titel": "Treuhandvermögen",
+   "treffer": 12,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Ist dem Sanierungsträger eine Aufgabe als Treuhänder der Gemeinde übertragen, erfüllt er sie mit einem Treuhandvermögen in eigenem Namen für Rechnung der Gemeinde. D"
+  },
+  {
+   "norm": "bund/bbaug/161",
+   "bez": "§ 161",
+   "titel": "Sicherung des Treuhandvermögens",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Sanierungsträger nicht mit dem Treuhandvermögen haftet, die Zwangsvollstreckung betrieben, kann die Gemeinde auf Grund des Treuhandverhältnisses gegen die Zwangsvollstreckung nach Maßgabe des § 771 der Zivilp"
+  },
+  {
+   "norm": "bund/bbaug/162",
+   "bez": "§ 162",
+   "titel": "Aufhebung der Sanierungssatzung",
+   "treffer": 4,
+   "arten": [
+    "als satzung",
+    "gemeinde"
+   ],
+   "beispiel": "egten Sanierungsgebiets gegeben, ist die Satzung für diesen Teil aufzuheben.  (2) Der Beschluss der Gemeinde, durch den die förmliche Festlegung des Sanierungsgebiets ganz oder teilweise aufgehoben wird, erge"
+  },
+  {
+   "norm": "bund/bbaug/163",
+   "bez": "§ 163",
+   "titel": "Fortfall von Rechtswirkungen für einzelne Grundstücke",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann die Sanierung für ein Grundstück als abgeschlossen erklären, wenn entsprechend den Zielen und "
+  },
+  {
+   "norm": "bund/bbaug/164",
+   "bez": "§ 164",
+   "titel": "Anspruch auf Rückübertragung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "en Anspruch gegenüber dem jeweiligen Eigentümer auf Rückübertragung dieses Grundstücks, wenn es die Gemeinde oder der Sanierungsträger von ihm nach der förmlichen Festlegung des Sanierungsgebiets zur Durchfüh"
+  },
+  {
+   "norm": "bund/bbaug/164a",
+   "bez": "§ 164a",
+   "titel": "Einsatz von Städtebauförderungsmitteln",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "wird; zu den Kosten der Ordnungsmaßnahmen gehören nicht die persönlichen oder sachlichen Kosten der Gemeindeverwaltung,  3. die Durchführung von Baumaßnahmen nach § 148,  4. die Gewährung einer angemessenen V"
+  },
+  {
+   "norm": "bund/bbaug/164b",
+   "bez": "§ 164b",
+   "titel": "Verwaltungsvereinbarung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "setzes den Ländern nach Maßgabe des jeweiligen Haushaltsgesetzes Finanzhilfen für Investitionen der Gemeinden und Gemeindeverbände nach einem in gleicher Weise geltenden, allgemeinen und sachgerechten Maßstab"
+  },
+  {
+   "norm": "bund/bbaug/165",
+   "bez": "§ 165",
+   "titel": "Städtebauliche Entwicklungsmaßnahmen",
+   "treffer": 9,
+   "arten": [
+    "als satzung",
+    "gemeinde"
+   ],
+   "beispiel": "  (2) Mit städtebaulichen Entwicklungsmaßnahmen nach Absatz 1 sollen Ortsteile und andere Teile des Gemeindegebiets entsprechend ihrer besonderen Bedeutung für die städtebauliche Entwicklung und Ordnung der G"
+  },
+  {
+   "norm": "bund/bbaug/166",
+   "bez": "§ 166",
+   "titel": "Zuständigkeit und Aufgaben",
+   "treffer": 7,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Entwicklungsmaßnahme wird von der Gemeinde vorbereitet und durchgeführt, sofern nicht nach Absatz 4 eine abweichende Regelung getroffen wird. "
+  },
+  {
+   "norm": "bund/bbaug/167",
+   "bez": "§ 167",
+   "titel": "Erfüllung von Aufgaben für die Gemeinde; Entwicklungsträger",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann sich zur Erfüllung von Aufgaben, die ihr bei der Vorbereitung oder Durchführung der städtebaul"
+  },
+  {
+   "norm": "bund/bbaug/168",
+   "bez": "§ 168",
+   "titel": "Übernahmeverlangen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Der Eigentümer eines im städtebaulichen Entwicklungsbereich gelegenen Grundstücks kann von der Gemeinde die Übernahme des Grundstücks verlangen, wenn es ihm mit Rücksicht auf die Erklärung zum städtebaul"
+  },
+  {
+   "norm": "bund/bbaug/169",
+   "bez": "§ 169",
+   "titel": "Besondere Vorschriften für den städtebaulichen Entwicklungsbereich",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "en.  (3) Die Enteignung ist im städtebaulichen Entwicklungsbereich ohne Bebauungsplan zugunsten der Gemeinde oder des Entwicklungsträgers zur Erfüllung ihrer Aufgaben zulässig. Sie setzt voraus, dass der Antr"
+  },
+  {
+   "norm": "bund/bbaug/170",
+   "bez": "§ 170",
+   "titel": "Sonderregelung für Anpassungsgebiete",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "em im Zusammenhang bebauten Gebiet Maßnahmen zur Anpassung an die vorgesehene Entwicklung, kann die Gemeinde dieses Gebiet in der Entwicklungssatzung förmlich festlegen (Anpassungsgebiet). Das Anpassungsgebie"
+  },
+  {
+   "norm": "bund/bbaug/171",
+   "bez": "§ 171",
+   "titel": "Kosten und Finanzierung der Entwicklungsmaßnahme",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "en Entwicklungsmaßnahme und der Übertragung eines Treuhandvermögens des Entwicklungsträgers auf die Gemeinde bei ihr ein Überschuss der bei der Vorbereitung und Durchführung der städtebaulichen Entwicklungsma"
+  },
+  {
+   "norm": "bund/bbaug/171b",
+   "bez": "§ 171b",
+   "titel": "Stadtumbaugebiet, städtebauliches Entwicklungskonzept",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde legt das Gebiet, in dem Stadtumbaumaßnahmen durchgeführt werden sollen, durch Beschluss als Stadtum"
+  },
+  {
+   "norm": "bund/bbaug/171c",
+   "bez": "§ 171c",
+   "titel": "Stadtumbauvertrag",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde soll soweit erforderlich zur Umsetzung ihres städtebaulichen Entwicklungskonzeptes die Möglichkeit "
+  },
+  {
+   "norm": "bund/bbaug/171d",
+   "bez": "§ 171d",
+   "titel": "Sicherung von Durchführungsmaßnahmen",
+   "treffer": 3,
+   "arten": [
+    "durch satzung",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann durch Satzung ein Gebiet bezeichnen, das ein festgelegtes Stadtumbaugebiet (§ 171b Absatz 1) o"
+  },
+  {
+   "norm": "bund/bbaug/171e",
+   "bez": "§ 171e",
+   "titel": "Maßnahmen der Sozialen Stadt",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "rung und Aufwertung von durch soziale Missstände benachteiligten Ortsteilen oder anderen Teilen des Gemeindegebiets, in denen ein besonderer Entwicklungsbedarf besteht. Soziale Missstände liegen insbesondere "
+  },
+  {
+   "norm": "bund/bbaug/171f",
+   "bez": "§ 171f",
+   "titel": "Private Initiativen zur Stadtentwicklung, Landesrecht",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach diesem Gesetzbuch Gebiete festgelegt werden, in denen "
+  },
+  {
+   "norm": "bund/bbaug/172",
+   "bez": "§ 172",
+   "titel": "Erhaltung baulicher Anlagen und der Eigenart von Gebieten (Erhaltungssatzung)",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Gemeinde kann in einem Bebauungsplan oder durch eine sonstige Satzung Gebiete bezeichnen, in denen 1. zur Er"
+  },
+  {
+   "norm": "bund/bbaug/173",
+   "bez": "§ 173",
+   "titel": "Genehmigung, Übernahmeanspruch",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Die Genehmigung wird durch die Gemeinde erteilt; § 22 Absatz 5 Satz 2 bis 5 ist entsprechend anzuwenden. Ist eine baurechtliche Genehmigung"
+  },
+  {
+   "norm": "bund/bbaug/174",
+   "bez": "§ 174",
+   "titel": "Ausnahmen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ein Grundstück der in Absatz 1 bezeichneten Art im Geltungsbereich einer Erhaltungssatzung, hat die Gemeinde den Bedarfsträger hiervon zu unterrichten. Beabsichtigt der Bedarfsträger ein Vorhaben im Sinne des"
+  },
+  {
+   "norm": "bund/bbaug/175",
+   "bez": "§ 175",
+   "titel": "Allgemeines",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Beabsichtigt die Gemeinde, ein Baugebot (§ 176), ein Modernisierungs- oder Instandsetzungsgebot (§ 177), ein Pflanzgebot (§ 1"
+  },
+  {
+   "norm": "bund/bbaug/176",
+   "bez": "§ 176",
+   "titel": "Baugebot",
+   "treffer": 7,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Im Geltungsbereich eines Bebauungsplans kann die Gemeinde den Eigentümer durch Bescheid verpflichten, innerhalb einer zu bestimmenden angemessenen Frist 1. s"
+  },
+  {
+   "norm": "bund/bbaug/176a",
+   "bez": "§ 176a",
+   "titel": "Städtebauliches Entwicklungskonzept zur Stärkung der Innenentwicklung",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann ein städtebauliches Entwicklungskonzept beschließen, das Aussagen zum räumlichen Geltungsberei"
+  },
+  {
+   "norm": "bund/bbaug/177",
+   "bez": "§ 177",
+   "titel": "Modernisierungs- und Instandsetzungsgebot",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "auf, deren Beseitigung oder Behebung durch Modernisierung oder Instandsetzung möglich ist, kann die Gemeinde die Beseitigung der Missstände durch ein Modernisierungsgebot und die Behebung der Mängel durch ein"
+  },
+  {
+   "norm": "bund/bbaug/178",
+   "bez": "§ 178",
+   "titel": "Pflanzgebot",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde kann den Eigentümer durch Bescheid verpflichten, sein Grundstück innerhalb einer zu bestimmenden an"
+  },
+  {
+   "norm": "bund/bbaug/179",
+   "bez": "§ 179",
+   "titel": "Rückbau- und Entsiegelungsgebot",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Die Gemeinde kann den Eigentümer verpflichten zu dulden, dass eine bauliche Anlage ganz oder teilweise beseitigt"
+  },
+  {
+   "norm": "bund/bbaug/180",
+   "bez": "§ 180",
+   "titel": "Sozialplan",
+   "treffer": 10,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "die persönlichen Lebensumstände der in dem Gebiet wohnenden oder arbeitenden Menschen aus, soll die Gemeinde Vorstellungen entwickeln und mit den Betroffenen erörtern, wie nachteilige Auswirkungen möglichst v"
+  },
+  {
+   "norm": "bund/bbaug/181",
+   "bez": "§ 181",
+   "titel": "Härteausgleich",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Soweit es die Billigkeit erfordert, soll die Gemeinde bei der Durchführung dieses Gesetzbuchs zur Vermeidung oder zum Ausgleich wirtschaftlicher Nachteil"
+  },
+  {
+   "norm": "bund/bbaug/182",
+   "bez": "§ 182",
+   "titel": "Aufhebung von Miet- oder Pachtverhältnissen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "r eine Maßnahme nach den §§ 176 bis 179 die Aufhebung eines Miet- oder Pachtverhältnisses, kann die Gemeinde das Rechtsverhältnis auf Antrag des Eigentümers oder im Hinblick auf ein städtebauliches Gebot mit "
+  },
+  {
+   "norm": "bund/bbaug/183",
+   "bez": "§ 183",
+   "titel": "Aufhebung von Miet- oder Pachtverhältnissen über unbebaute Grundstücke",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "k eine andere Nutzung vorgesehen und ist die alsbaldige Änderung der Nutzung beabsichtigt, kann die Gemeinde auf Antrag des Eigentümers Miet- oder Pachtverhältnisse aufheben, die sich auf das Grundstück bezie"
+  },
+  {
+   "norm": "bund/bbaug/185",
+   "bez": "§ 185",
+   "titel": "Entschädigung bei Aufhebung von Miet- oder Pachtverhältnissen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " des Fünften Teils des Ersten Kapitels sind entsprechend anzuwenden.  (2) Zur Entschädigung ist die Gemeinde verpflichtet. Kommt eine Einigung über die Entschädigung nicht zustande, entscheidet die höhere Ver"
+  },
+  {
+   "norm": "bund/bbaug/186",
+   "bez": "§ 186",
+   "titel": "Verlängerung von Miet- oder Pachtverhältnissen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Die Gemeinde kann auf Antrag des Mieters oder Pächters ein Miet- oder Pachtverhältnis über Wohn- oder Geschäftsr"
+  },
+  {
+   "norm": "bund/bbaug/187",
+   "bez": "§ 187",
+   "titel": "Abstimmung von Maßnahmen; Bauleitplanung und Maßnahmen zur Verbesserung der Agrarstruktur",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " dass Maßnahmen zur Verbesserung der Agrarstruktur zu Auswirkungen auf die bauliche Entwicklung des Gemeindegebiets führen, hat die Gemeinde darüber zu befinden, ob Bauleitpläne aufzustellen sind und ob sonst"
+  },
+  {
+   "norm": "bund/bbaug/188",
+   "bez": "§ 188",
+   "titel": "Bauleitplanung und Flurbereinigung",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Ist eine Flurbereinigung auf Grund des Flurbereinigungsgesetzes in einer Gemeinde nach Mitteilung der Flurbereinigungsbehörde beabsichtigt oder ist sie bereits angeordnet, ist die G"
+  },
+  {
+   "norm": "bund/bbaug/189",
+   "bez": "§ 189",
+   "titel": "Ersatzlandbeschaffung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "hme ein land- oder forstwirtschaftlicher Betrieb ganz oder teilweise in Anspruch genommen, soll die Gemeinde mit dem Eigentümer des Betriebs auch klären, ob er einen anderen land- oder forstwirtschaftlichen B"
+  },
+  {
+   "norm": "bund/bbaug/190",
+   "bez": "§ 190",
+   "titel": "Flurbereinigung aus Anlass einer städtebaulichen Maßnahme",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "che Maßnahmen land- oder forstwirtschaftliche Grundstücke in Anspruch genommen, kann auf Antrag der Gemeinde mit Zustimmung der höheren Verwaltungsbehörde nach § 87 Absatz 1 des Flurbereinigungsgesetzes ein F"
+  },
+  {
+   "norm": "bund/bbaug/195",
+   "bez": "§ 195",
+   "titel": "Kaufpreissammlung",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "en unberührt.  (5) Auskünfte aus der Kaufpreissammlung sind bei berechtigtem Interesse nach Maßgabe landesrechtlicher Vorschriften zu erteilen (§ 199 Absatz 2 Nummer 4)."
+  },
+  {
+   "norm": "bund/bbaug/199",
+   "bez": "§ 199",
+   "titel": "Ermächtigungen",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "ür die Wertermittlung erforderlichen Daten einschließlich der Bodenrichtwerte zu erlassen.  (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung 1. die Bildung und das Tätigwerden der Gutachterausschüss"
+  },
+  {
+   "norm": "bund/bbaug/200",
+   "bez": "§ 200",
+   "titel": "Grundstücke; Rechte an Grundstücken; Baulandkataster",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ch nichts anderes vorschreibt, entsprechend auch auf grundstücksgleiche Rechte anzuwenden.  (3) Die Gemeinde kann sofort oder in absehbarer Zeit bebaubare Flächen in Karten oder Listen auf der Grundlage eines"
+  },
+  {
+   "norm": "bund/bbaug/201a",
+   "bez": "§ 201a",
+   "titel": "Verordnungsermächtigung zur Bestimmung von Gebieten mit einem angespannten Wohnungsmarkt",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Gebiete mit einem angespannten Wohnungsmarkt zu bestimmen"
+  },
+  {
+   "norm": "bund/bbaug/203",
+   "bez": "§ 203",
+   "titel": "Abweichende Zuständigkeitsregelung",
+   "treffer": 12,
+   "arten": [
+    "durch landesgesetz",
+    "gemeinde",
+    "nach landesrecht",
+    "satzungen"
+   ],
+   "beispiel": "(1) Die Landesregierung oder die von ihr bestimmte Behörde kann im Einvernehmen mit der Gemeinde durch Rechtsverordnung bestimmen, dass die nach diesem Gesetzbuch der Gemeinde obliegenden Aufgaben"
+  },
+  {
+   "norm": "bund/bbaug/204",
+   "bez": "§ 204",
+   "titel": "Gemeinsamer Flächennutzungsplan, Bauleitplanung bei Bildung von Planungsverbänden und bei Gebiets- oder Bestandsänderung",
+   "treffer": 10,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Benachbarte Gemeinden sollen einen gemeinsamen Flächennutzungsplan aufstellen, wenn ihre städtebauliche Entwicklung wese"
+  },
+  {
+   "norm": "bund/bbaug/205",
+   "bez": "§ 205",
+   "titel": "Planungsverbände",
+   "treffer": 8,
+   "arten": [
+    "gemeinde",
+    "landesregierungen",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Gemeinden und sonstige öffentliche Planungsträger können sich zu einem Planungsverband zusammenschließen, um"
+  },
+  {
+   "norm": "bund/bbaug/212",
+   "bez": "§ 212",
+   "titel": "Vorverfahren",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass ein nach dem Vierten oder Fünften Teil des Ersten Kap"
+  },
+  {
+   "norm": "bund/bbaug/212a",
+   "bez": "§ 212a",
+   "titel": "Entfall der aufschiebenden Wirkung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " des Kostenerstattungsbetrags nach § 135a Absatz 3 sowie des Ausgleichsbetrags nach § 154 durch die Gemeinde haben keine aufschiebende Wirkung."
+  },
+  {
+   "norm": "bund/bbaug/214",
+   "bez": "§ 214",
+   "titel": "Beachtlichkeit der Verletzung von Vorschriften über die Aufstellung des Flächennutzungsplans und der Satzungen; ergänzendes Verfahren",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": " Formvorschriften dieses Gesetzbuchs ist für die Rechtswirksamkeit des Flächennutzungsplans und der Satzungen nach diesem Gesetzbuch nur beachtlich, wenn 1. entgegen § 2 Absatz 3 die von der Planung berührten "
+  },
+  {
+   "norm": "bund/bbaug/215",
+   "bez": "§ 215",
+   "titel": "Frist für die Geltendmachung der Verletzung von Vorschriften",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ines Jahres seit Bekanntmachung des Flächennutzungsplans oder der Satzung schriftlich gegenüber der Gemeinde unter Darlegung des die Verletzung begründenden Sachverhalts geltend gemacht worden sind. Satz 1 gi"
+  },
+  {
+   "norm": "bund/bbaug/215a",
+   "bez": "§ 215a",
+   "titel": "Beendigung von Bebauungsplanverfahren und ergänzendes Verfahren für Bebauungspläne nach § 13b in der bis zum Ablauf des 22. Juni 2021 oder bis zum Ablauf des 31. Dezember 2023 geltenden Fassung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "atz 3 Satz 1 sowie § 13a Absatz 2 Nummer 4 können nur dann entsprechend angewendet werden, wenn die Gemeinde auf Grund einer Vorprüfung des Einzelfalls entsprechend § 13a Absatz 1 Satz 2 Nummer 2 zu der Einsc"
+  },
+  {
+   "norm": "bund/bbaug/216a",
+   "bez": "§ 216a",
+   "titel": "Unwirksamkeit von Bebauungsplänen mit Abweichungen von der Technischen Anleitung zum Schutz gegen Lärm",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "nden, dürfen Anforderungen nach Absatz 1 nur gestellt werden, wenn diese zumutbar sind und sich die Gemeinde, der Vorhabenträger des Wohnbauvorhabens oder ein anderer Eigentümer oder Nutzungsberechtigter zur "
+  },
+  {
+   "norm": "bund/bbaug/219",
+   "bez": "§ 219",
+   "titel": "Örtliche Zuständigkeit der Landgerichte",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "gericht, in dessen Bezirk die Stelle, die den Verwaltungsakt erlassen hat, ihren Sitz hat.  (2) Die Landesregierungen können durch Rechtsverordnung die Verhandlung und Entscheidung über Anträge auf gerichtliche Entsch"
+  },
+  {
+   "norm": "bund/bbaug/229",
+   "bez": "§ 229",
+   "titel": "Berufung, Beschwerde",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "chter eines Oberverwaltungsgerichts. § 220 Absatz 1 Satz 3 und Absatz 2 gilt entsprechend.  (2) Die Landesregierungen können durch Rechtsverordnung die Verhandlung und Entscheidung über die Berufungen und Beschwerden "
+  },
+  {
+   "norm": "bund/bbaug/232",
+   "bez": "§ 232",
+   "titel": "Weitere Zuständigkeit der Kammern (Senate) für Baulandsachen",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "Die Länder können durch Gesetz den Kammern und Senaten für Baulandsachen die Verhandlung und Entscheidung über"
+  },
+  {
+   "norm": "bund/bbaug/233",
+   "bez": "§ 233",
+   "titel": "Allgemeine Überleitungsvorschriften",
+   "treffer": 5,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "en Kapitels Zweiter Teil Vierter Abschnitt zur Planerhaltung sind auch auf Flächennutzungspläne und Satzungen entsprechend anzuwenden, die auf der Grundlage bisheriger Fassungen dieses Gesetzes in Kraft getret"
+  },
+  {
+   "norm": "bund/bbaug/234",
+   "bez": "§ 234",
+   "titel": "Überleitungsvorschriften für das Vorkaufsrecht",
+   "treffer": 2,
+   "arten": [
+    "als satzung",
+    "satzungen"
+   ],
+   "beispiel": "die jeweils zur Zeit des Verkaufsfalls geltenden städtebaurechtlichen Vorschriften anzuwenden.  (2) Satzungen, die auf Grund von § 25 des Bundesbaugesetzes erlassen worden sind, gelten als Satzungen nach § 25 "
+  },
+  {
+   "norm": "bund/bbaug/235",
+   "bez": "§ 235",
+   "titel": "Überleitungsvorschriften für städtebauliche Sanierungs- und Entwicklungsmaßnahmen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "tenden Fassung ausgeschlossen, bedarf eine Teilung auch weiterhin der schriftlichen Genehmigung der Gemeinde. Die Gemeinde hat dem Grundbuchamt Sanierungssatzungen im Sinne des Satzes 1 in entsprechender Anwe"
+  },
+  {
+   "norm": "bund/bbaug/236",
+   "bez": "§ 236",
+   "titel": "Überleitungsvorschriften für das Baugebot und die Erhaltung baulicher Anlagen",
+   "treffer": 1,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": " eine Vormerkung gesichert wurde. § 172 in der ab dem 1. Januar 1998 geltenden Fassung ist auch auf Satzungen, die vor dem 1. Januar 1998 ortsüblich bekannt gemacht worden sind, anzuwenden."
+  },
+  {
+   "norm": "bund/bbaug/239",
+   "bez": "§ 239",
+   "titel": "Überleitungsvorschrift für die Grenzregelung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Hat die Gemeinde den Beschluss über die Grenzregelung (§ 82 in der vor dem 20. Juli 2004 geltenden Fassung) vor dem "
+  },
+  {
+   "norm": "bund/bbaug/242",
+   "bez": "§ 242",
+   "titel": "Überleitungsvorschriften für die Erschließung",
+   "treffer": 4,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "landesregierungen",
+    "nach landesrecht"
+   ],
+   "beispiel": "nsammeln von Mitteln für den Straßenbau in Straßenbaukassen oder auf Sonderkonten bestanden, können die Länder ihre Abwicklung durch Gesetz regeln.  (3) § 125 Absatz 3 ist auch auf Bebauungspläne anzuwenden, di"
+  },
+  {
+   "norm": "bund/bbaug/243",
+   "bez": "§ 243",
+   "titel": "Überleitungsvorschriften für das Maßnahmengesetz zum Baugesetzbuch und das Bundesnaturschutzgesetz",
+   "treffer": 1,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "(1) § 233 ist auf Verfahren, Pläne, Satzungen und Entscheidungen, die auf der Grundlage des Maßnahmengesetzes zum Baugesetzbuch eingeleitet, in K"
+  },
+  {
+   "norm": "bund/bbaug/244",
+   "bez": "§ 244",
+   "titel": "Überleitungsvorschriften für das Europarechtsanpassungsgesetz Bau",
+   "treffer": 10,
+   "arten": [
+    "durch satzung",
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "(1) Abweichend von § 233 Absatz 1 werden Verfahren für Bauleitpläne und Satzungen nach § 34 Absatz 4 Satz 1 und § 35 Absatz 6, die nach dem 20. Juli 2004 förmlich eingeleitet worden"
+  },
+  {
+   "norm": "bund/bbaug/245",
+   "bez": "§ 245",
+   "titel": "Überleitungsvorschriften für den Stadtumbau, die Soziale Stadt und die Förderung städtebaulicher Maßnahmen",
+   "treffer": 7,
+   "arten": [
+    "die länder",
+    "gemeinde"
+   ],
+   "beispiel": "(1) Ein von einer Gemeinde bis zum 20. Juli 2004 im Hinblick auf die Verwaltungsvereinbarungen über die Gewährung von Finanzhi"
+  },
+  {
+   "norm": "bund/bbaug/245a",
+   "bez": "§ 245a",
+   "titel": "Überleitungsvorschriften und Vorschriften im Zusammenhang mit dem Gesetz zur Stärkung der Innenentwicklung in den Städten und Gemeinden und weiteren Fortentwicklung des Städtebaurechts",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "er Rechtswirkungen nach Satz 1 der ursprünglichen planerischen Zielsetzung widerspricht, stellt die Gemeinde dies in einem Beschluss fest, der ortsüblich bekannt zu machen ist. Mit der ortsüblichen Bekanntmac"
+  },
+  {
+   "norm": "bund/bbaug/245b",
+   "bez": "§ 245b",
+   "titel": "Überleitungsvorschriften für Vorhaben im Außenbereich",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) (weggefallen)  (2) Die Länder können bestimmen, dass die Frist nach § 35 Absatz 4 Satz 1 Nummer 1 Buchstabe c nicht anzuwenden is"
+  },
+  {
+   "norm": "bund/bbaug/245c",
+   "bez": "§ 245c",
+   "titel": "Überleitungsvorschrift aus Anlass des Gesetzes zur Umsetzung der Richtlinie 2014/52/EU im Städtebaurecht und zur Stärkung des neuen Zusammenlebens in der Stadt",
+   "treffer": 2,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": ". Mai 2017 eingeleitet worden ist. § 233 Absatz 1 Satz 2 bleibt unberührt.  (2) Bebauungspläne oder Satzungen mit Regelungen nach § 22 Absatz 1 Satz 1 Nummer 3 und 4 finden keine Anwendung, wenn die Regelung n"
+  },
+  {
+   "norm": "bund/bbaug/245e",
+   "bez": "§ 245e",
+   "titel": "Überleitungsvorschriften aus Anlass des Gesetzes zur Erhöhung und Beschleunigung des Ausbaus von Windenergieanlagen an Land",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "n werden. § 249 Absatz 6 bleibt unberührt.  (2) § 15 Absatz 3 ist entsprechend anzuwenden, wenn die Gemeinde beschlossen hat, einen Flächennutzungsplan aufzustellen, zu ändern oder zu ergänzen, um den Flächen"
+  },
+  {
+   "norm": "bund/bbaug/246",
+   "bez": "§ 246",
+   "titel": "Sonderregelungen für einzelne Länder; Sonderregelungen für Flüchtlingsunterkünfte",
+   "treffer": 14,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "mungen; das Land Bremen kann bestimmen, dass diese Genehmigungen oder Zustimmungen entfallen.  (1a) Die Länder können bestimmen, dass Bebauungspläne, die nicht der Genehmigung bedürfen, und Satzungen nach § 34 "
+  },
+  {
+   "norm": "bund/bbaug/246b",
+   "bez": "§ 246b",
+   "titel": "Sonderregelungen für Anlagen für gesundheitliche Zwecke im Zuge der COVID-19-Pandemie",
+   "treffer": 5,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " die gegen das Coronavirus SARS-CoV-2 geimpft oder auf dieses getestet werden sollen, im Gebiet der Gemeinde, in der sie im Wege der Errichtung, Änderung oder Nutzungsänderung von baulichen Anlagen entstehen "
+  },
+  {
+   "norm": "bund/bbaug/246c",
+   "bez": "§ 246c",
+   "titel": "Abweichungen vom Baugesetzbuch für den Wiederaufbau im Katastrophenfall; Verordnungsermächtigung",
+   "treffer": 8,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Wiederaufbaugebiete zu bestimmen. Ein Wiederaufbaugebiet "
+  },
+  {
+   "norm": "bund/bbaug/246e",
+   "bez": "§ 246e",
+   "titel": "Befristete Sonderregelung für den Wohnungsbau",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(1) Mit Zustimmung der Gemeinde kann bis zum Ablauf des 31. Dezember 2030 von den Vorschriften dieses Gesetzbuchs oder den aufgrund"
+  },
+  {
+   "norm": "bund/bbaug/247",
+   "bez": "§ 247",
+   "titel": "Sonderregelungen für Berlin als Hauptstadt der Bundesrepublik Deutschland",
+   "treffer": 2,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "(1) Bei der Aufstellung von Bauleitplänen und sonstigen Satzungen nach diesem Gesetzbuch soll in der Abwägung den Belangen, die sich aus der Entwicklung Berlins als "
+  },
+  {
+   "norm": "bund/bbaug/248",
+   "bez": "§ 248",
+   "titel": "Sonderregelung zur sparsamen und effizienten Nutzung von Energie",
+   "treffer": 1,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Nummer 2 oder 3 sind bei Maßnahmen an bestehenden Gebäuden zum Zwecke der"
+  },
+  {
+   "norm": "bund/bbaug/249",
+   "bez": "§ 249",
+   "titel": "Sonderregelungen für Windenergieanlagen an Land",
+   "treffer": 4,
+   "arten": [
+    "die länder",
+    "durch landesgesetz",
+    "gemeinde"
+   ],
+   "beispiel": "sgesetzes festgestellt, gilt die Rechtsfolge des Satzes 1 für das Gebiet der jeweiligen Region oder Gemeinde. Der Eintritt der Rechtsfolge der Sätze 1 und 2 ist gesetzliche Folge der Feststellung.  (3) Die Re"
+  },
+  {
+   "norm": "bund/bbaug/249b",
+   "bez": "§ 249b",
+   "titel": "Verordnungsermächtigungen zum Ausbau der erneuerbaren Energien in Abbaubereichen des Braunkohletagebaus",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, dass für die Entscheidung über die Zulässig"
+  },
+  {
+   "norm": "bund/bbaug/249c",
+   "bez": "§ 249c",
+   "titel": "Beschleunigungsgebiete für die Windenergie an Land",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "durch landesgesetz",
+    "gemeinde"
+   ],
+   "beispiel": ".  Die Darstellung von Regeln für Minderungsmaßnahmen kann entsprechend der Anlage 3 erfolgen.  (4) Die Länder können durch Landesgesetz bestimmen, dass es abweichend von Absatz 1 Satz 1 im Ermessen der Gemeind"
+  },
+  {
+   "norm": "bund/bbaug/250",
+   "bez": "§ 250",
+   "titel": "Bildung von Wohnungseigentum in Gebieten mit angespannten Wohnungsmärkten",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "raum geschaffen wird, oder wenn sich in dem Wohngebäude nicht mehr als fünf Wohnungen befinden. Die Landesregierungen werden ermächtigt, die Gebiete nach Satz 1 durch Rechtsverordnung zu bestimmen, die spätestens mit "
+  },
+  {
+   "norm": "bund/bbaug/anlage-2",
+   "bez": "Anlage 2",
+   "titel": "(zu § 13a Absatz 1 Satz 2 Nummer 2)",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "der Karten verzeichnete Denkmäler, Denkmalensembles, Bodendenkmäler oder Gebiete, die von der durch die Länder bestimmten Denkmalschutzbehörde als archäologisch bedeutende Landschaften eingestuft worden sind."
+  },
+  {
+   "norm": "bund/bbaug/anlage-3",
+   "bez": "Anlage 3",
+   "titel": "(zu § 249c Absatz 3 Satz 3) Darstellung von geeigneten Regeln für wirksame Minderungsmaßnahmen durch die Gemeinde",
+   "treffer": 6,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "(Fundstelle: BGBl. 2025 I Nr. 189, S. 10 - 12)    Als Regeln für Minderungsmaßnahmen bestimmt die Gemeinde für das jeweilige Beschleunigungsgebiet und unter Berücksichtigung der dort zu erwartenden Umweltau"
+  },
+  {
+   "norm": "bund/baunvo/1",
+   "bez": "§ 1",
+   "titel": "Allgemeine Vorschriften für Bauflächen und Baugebiete",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "Eigenschaften  gliedern. Die Festsetzungen nach Satz 1 können auch für mehrere Gewerbegebiete einer Gemeinde im Verhältnis zueinander getroffen werden; dies gilt auch für Industriegebiete. Absatz 5 bleibt unb"
+  },
+  {
+   "norm": "bund/baunvo/11",
+   "bez": "§ 11",
+   "titel": "Sonstige Sondergebiete",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "reich der in Satz 1 bezeichneten Betriebe, auf die Entwicklung zentraler Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden, auf das Orts- und Landschaftsbild und auf den Naturhaushalt. Auswirkunge"
+  },
+  {
+   "norm": "bund/baunvo/12",
+   "bez": "§ 12",
+   "titel": "Stellplätze und Garagen",
+   "treffer": 2,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "augebieten Stellplätze und Garagen unzulässig oder nur in beschränktem Umfang zulässig sind, soweit landesrechtliche Vorschriften nicht entgegenstehen.  (7) Die landesrechtlichen Vorschriften über die Ablösung d"
+  },
+  {
+   "norm": "bund/baunvo/20",
+   "bez": "§ 20",
+   "titel": "Vollgeschosse, Geschossflächenzahl, Geschossfläche",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Als Vollgeschosse gelten Geschosse, die nach landesrechtlichen Vorschriften Vollgeschosse sind oder auf ihre Zahl angerechnet werden.  (2) Die Geschossfläch"
+  },
+  {
+   "norm": "bund/baunvo/23",
+   "bez": "§ 23",
+   "titel": "Überbaubare Grundstücksfläche",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "Nebenanlagen im Sinne des § 14 zugelassen werden. Das Gleiche gilt für bauliche Anlagen, soweit sie nach Landesrecht in den Abstandsflächen zulässig sind oder zugelassen werden können."
+  },
+  {
+   "norm": "bund/baunvo/25b",
+   "bez": "§ 25b",
+   "titel": "Überleitungsvorschrift aus Anlass der dritten Änderungsverordnung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "r bis zum Inkrafttreten der dritten Änderungsverordnung geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bebauungsplans erneut einzuleiten, bleibt unberührt.  (2) Auf Be"
+  },
+  {
+   "norm": "bund/baunvo/25c",
+   "bez": "§ 25c",
+   "titel": "Überleitungsvorschrift aus Anlass der vierten Änderungsverordnung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "auf ihn diese Verordnung in der bis zum 26. Januar 1990 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt."
+  },
+  {
+   "norm": "bund/baunvo/25d",
+   "bez": "§ 25d",
+   "titel": "Überleitungsvorschrift aus Anlass des Gesetzes zur Stärkung der Innenentwicklung in den Städten und Gemeinden und weiteren Fortentwicklung des Städtebaurechts",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " ihn diese Verordnung in der bis zum 20. September 2013 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt."
+  },
+  {
+   "norm": "bund/baunvo/25e",
+   "bez": "§ 25e",
+   "titel": "Überleitungsvorschrift aus Anlass des Gesetzes zur Mobilisierung von Bauland",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "t auf ihn diese Verordnung in der bis zum 23. Juni 2021 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt."
+  },
+  {
+   "norm": "bund/baunvo/25f",
+   "bez": "§ 25f",
+   "titel": "Überleitungsvorschrift aus Anlass des Gesetzes zur sofortigen Verbesserung der Rahmenbedingungen für die erneuerbaren Energien im Städtebaurecht",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " auf ihn diese Verordnung in der bis zum 1. Januar 2023 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt."
+  },
+  {
+   "norm": "bund/baunvo/25g",
+   "bez": "§ 25g",
+   "titel": "Überleitungsvorschrift aus Anlass des Gesetzes zur Stärkung der Digitalisierung im Bauleitplanverfahren und zur Änderung weiterer Vorschriften",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "st auf ihn diese Verordnung in der bis zum 7. Juli 2023 geltenden Fassung anzuwenden. Das Recht der Gemeinde, das Verfahren zur Aufstellung des Bauleitplans erneut einzuleiten, bleibt unberührt."
+  },
+  {
+   "norm": "bund/bimschg/10a",
+   "bez": "§ 10a",
+   "titel": "Sonderregelungen für das Genehmigungsverfahren bei Vorhaben nach der Richtlinie (EU) 2018/2001",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " sowie alle sonstigen Zulassungsverfahren, die für die Durchführung des Vorhabens nach Bundes- oder Landesrecht erforderlich sind, über eine einheitliche Stelle abgewickelt.  (3) Die einheitliche Stelle nach Abs"
+  },
+  {
+   "norm": "bund/bimschg/21",
+   "bez": "§ 21",
+   "titel": "Widerruf der Genehmigung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "en; die Frist beginnt, sobald die Genehmigungsbehörde den Betroffenen auf sie hingewiesen hat.  (5) Die Länder können die in Absatz 4 Satz 1 getroffene Bestimmung des Entschädigungspflichtigen abweichend regeln"
+  },
+  {
+   "norm": "bund/bimschg/23",
+   "bez": "§ 23",
+   "titel": "Anforderungen an die Errichtung, die Beschaffenheit und den Betrieb nicht genehmigungsbedürftiger Anlagen",
+   "treffer": 3,
+   "arten": [
+    "landesregierungen",
+    "nach landesrecht"
+   ],
+   "beispiel": "aben und  5. bestimmte Anlagen nur betrieben werden dürfen, nachdem die Bescheinigung eines von der nach Landesrecht zuständigen Behörde bekannt gegebenen Sachverständigen vorgelegt worden ist, dass die Anlage den An"
+  },
+  {
+   "norm": "bund/bimschg/27",
+   "bez": "§ 27",
+   "titel": "Emissionserklärung",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "äischen Union in der Rechtsverordnung vorgeschrieben werden, dass die zuständigen Behörden über die nach Landesrecht zuständige Behörde dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit zu einem f"
+  },
+  {
+   "norm": "bund/bimschg/42",
+   "bez": "§ 42",
+   "titel": "Entschädigung für Schallschutzmaßnahmen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "em Träger der Baulast und dem Betroffenen keine Einigung über die Entschädigung zustande, setzt die nach Landesrecht zuständige Behörde auf Antrag eines der Beteiligten die Entschädigung durch schriftlichen Bescheid "
+  },
+  {
+   "norm": "bund/bimschg/44",
+   "bez": "§ 44",
+   "titel": "Überwachung der Luftqualität",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "suchungen nach den Anforderungen der Rechtsverordnungen nach § 48a Absatz 1 oder 1a durch.  (2) Die Landesregierungen oder die von ihnen bestimmten Stellen werden ermächtigt, durch Rechtsverordnungen Untersuchungsgebi"
+  },
+  {
+   "norm": "bund/bimschg/47",
+   "bez": "§ 47",
+   "titel": "Luftreinhaltepläne, Pläne für kurzfristig zu ergreifende Maßnahmen, Landesverordnungen",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "gesehen, haben die zuständigen Planungsträger dies bei ihren Planungen zu berücksichtigen.  (7) Die Landesregierungen oder die von ihnen bestimmten Stellen werden ermächtigt, bei der Gefahr, dass Immissionsgrenzwerte "
+  },
+  {
+   "norm": "bund/bimschg/47e",
+   "bez": "§ 47e",
+   "titel": "Zuständige Behörden",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Zuständige Behörden für die Aufgaben dieses Teils des Gesetzes sind die Gemeinden oder die nach Landesrecht zuständigen Behörden, soweit nicht nachstehend Abweichendes geregelt ist"
+  },
+  {
+   "norm": "bund/bimschg/49",
+   "bez": "§ 49",
+   "titel": "Schutz bestimmter Gebiete",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "landesrecht",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung vorzuschreiben, dass in näher zu bestimmenden Gebieten, d"
+  },
+  {
+   "norm": "bund/bimschg/61",
+   "bez": "§ 61",
+   "titel": "Berichterstattung an die Europäische Kommission",
+   "treffer": 3,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) Die Länder übermitteln dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit nach dessen Vorga"
+  },
+  {
+   "norm": "bund/bimschg/73",
+   "bez": "§ 73",
+   "titel": "Bestimmungen zum Verwaltungsverfahren",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "em Gesetz und auf Grund dieses Gesetzes getroffenen Regelungen des Verwaltungsverfahrens kann durch Landesrecht nicht abgewichen werden."
+  },
+  {
+   "norm": "bund/bimschv-9/2a",
+   "bez": "§ 2a",
+   "titel": "Unterrichtung über den Untersuchungsrahmen bei UVP-pflichtigen Vorhaben",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "rträglichkeitsprüfung erheblich sind. Sachverständige und Dritte, insbesondere Standort- und Nachbargemeinden, können hinzugezogen werden. Verfügen die Genehmigungsbehörde oder die zu beteiligenden Behörden ü"
+  },
+  {
+   "norm": "bund/bimschv-9/5",
+   "bez": "§ 5",
+   "titel": "Vordrucke und elektronische Dateiformate",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "gen verlangen. Bei elektronischer Antragstellung kann die zuständige oberste Landesbehörde oder die nach Landesrecht zu bestimmende Behörde das Datenformat festlegen."
+  },
+  {
+   "norm": "bund/bimschv-9/13",
+   "bez": "§ 13",
+   "titel": "Sachverständigengutachten",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": " ihn an einen Sachverständigen, der nach § 29b Absatz 1 des Bundes-Immissionsschutzgesetzes von der nach Landesrecht zuständigen Behörde für diesen Bereich bekanntgegeben ist, so gilt das vorgelegte Gutachten als Sac"
+  },
+  {
+   "norm": "bund/uvpg/17",
+   "bez": "§ 17",
+   "titel": "Beteiligung anderer Behörden",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "er Aufgabenbereich durch das Vorhaben berührt wird, einschließlich der von dem Vorhaben betroffenen Gemeinden und Landkreise sowie der sonstigen im Landesrecht vorgesehenen Gebietskörperschaften, über das Vor"
+  },
+  {
+   "norm": "bund/uvpg/26",
+   "bez": "§ 26",
+   "titel": "Inhalt des Bescheids über die Zulassung oder Ablehnung des Vorhabens",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "Beschreibung der vorgesehenen Überwachungsmaßnahmen nach § 28 oder nach entsprechenden bundes- oder landesrechtlichen Vorschriften sowie  3. eine Begründung, aus der die wesentlichen tatsächlichen und rechtliche"
+  },
+  {
+   "norm": "bund/uvpg/28",
+   "bez": "§ 28",
+   "titel": "Überwachung",
+   "treffer": 2,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "(1) Soweit bundes- oder landesrechtliche Regelungen keine Überwachungsmaßnahmen vorsehen, ergreift die zuständige Behörde die geeignete"
+  },
+  {
+   "norm": "bund/uvpg/31",
+   "bez": "§ 31",
+   "titel": "Zulassung eines Vorhabens durch mehrere Behörden; federführende Behörde",
+   "treffer": 2,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) Bedarf ein Vorhaben der Zulassung durch mehrere Landesbehörden, so bestimmen die Länder eine federführende Behörde.  (2) Die federführende Behörde ist zumindest für folgende Aufgaben zust"
+  },
+  {
+   "norm": "bund/uvpg/35",
+   "bez": "§ 35",
+   "titel": "SUP-Pflicht in bestimmten Plan- oder Programmbereichen und im Einzelfall",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "tscheidungen über die Zulässigkeit von in der Anlage 1 aufgeführten Vorhaben oder von Vorhaben, die nach Landesrecht einer Umweltverträglichkeitsprüfung oder Vorprüfung des Einzelfalls bedürfen, einen Rahmen setzen. "
+  },
+  {
+   "norm": "bund/uvpg/39",
+   "bez": "§ 39",
+   "titel": "Festlegung des Untersuchungsrahmens",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "er zur Stellungnahme über die nach Absatz 1 zu treffenden Festlegungen. Sachverständige, betroffene Gemeinden, nach § 60 Absatz 1 zu beteiligende Behörden, nach § 3 des Umwelt-Rechtsbehelfsgesetzes anerkannte"
+  },
+  {
+   "norm": "bund/uvpg/52",
+   "bez": "§ 52",
+   "titel": "Landschaftsplanungen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "splanungen richten sich die Erforderlichkeit und die Durchführung einer Strategischen Umweltprüfung nach Landesrecht."
+  },
+  {
+   "norm": "bund/uvpg/53",
+   "bez": "§ 53",
+   "titel": "Verkehrswegeplanungen auf Bundesebene",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "tz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates zu bestimmen, dass die Länder zur Anmeldung von Verkehrsprojekten für Pläne und Programme nach Nummer 1.1 der Anlage 5 bestimmte "
+  },
+  {
+   "norm": "bund/uvpg/67a",
+   "bez": "§ 67a",
+   "titel": "Zulassung des vorzeitigen Baubeginns",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "mmen wurde.  (3) Die Entscheidung über die Zulassung des vorzeitigen Baubeginns ist den anliegenden Gemeinden und den Beteiligten zuzustellen.  (4) Widerspruch und Anfechtungsklage gegen die Zulassung des vor"
+  },
+  {
+   "norm": "bund/uvpg/68",
+   "bez": "§ 68",
+   "titel": "Überwachung",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "ndschaft.  (2) Die Überwachung nach Absatz 1 kann dem Vorhabenträger aufgegeben werden, soweit dies nach landesrechtlichen Vorschriften vorgesehen ist."
+  },
+  {
+   "norm": "bund/uvpg/71",
+   "bez": "§ 71",
+   "titel": "Bestimmungen zum Verwaltungsverfahren",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "rwaltungsverfahrens, die in diesem Gesetz und aufgrund dieses Gesetzes getroffen werden, kann durch Landesrecht nur in dem Umfang abgewichen werden, der in § 1 Absatz 4 und § 38 bestimmt ist."
+  },
+  {
+   "norm": "bund/uvpg/anlage-1",
+   "bez": "Anlage 1",
+   "titel": "Liste „UVP-pflichtige Vorhaben“",
+   "treffer": 5,
+   "arten": [
+    "gemeinde",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "der Küstengewässer mit einem Fischertrag je Jahr von    13.2.1.1 1 000 t oder mehr, wenn dies durch Landesrecht vorgeschrieben ist, X   13.2.1.2 100 t oder mehr, soweit nicht von Nummer 13.2.1.1 erfasst,  A  13."
+  },
+  {
+   "norm": "bund/uvpg/anlage-3",
+   "bez": "Anlage 3",
+   "titel": "Kriterien für die Vorprüfung im Rahmen einer Umweltverträglichkeitsprüfung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "der Karten verzeichnete Denkmäler, Denkmalensembles, Bodendenkmäler oder Gebiete, die von der durch die Länder bestimmten Denkmalschutzbehörde als archäologisch bedeutende Landschaften eingestuft worden sind.  "
+  },
+  {
+   "norm": "bund/bnatschg-2009/2",
+   "bez": "§ 2",
+   "titel": "Verwirklichung der Ziele",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesregierungen"
+   ],
+   "beispiel": "utung im Sinne des § 7 Absatz 1 Nummer 6 und gesetzlich geschützte Biotope im Sinne des § 30 können die Länder freiwillige Vereinbarungen zur Förderung der Biodiversität und zu einer nachhaltigen Bewirtschaftun"
+  },
+  {
+   "norm": "bund/bnatschg-2009/3",
+   "bez": "§ 3",
+   "titel": "Zuständigkeiten, Aufgaben und Befugnisse, vertragliche Vereinbarungen, Zusammenarbeit der Behörden",
+   "treffer": 8,
+   "arten": [
+    "gemeinde",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "Die für Naturschutz und Landschaftspflege zuständigen Behörden im Sinne dieses Gesetzes sind 1. die nach Landesrecht für Naturschutz und Landschaftspflege zuständigen Behörden oder  2. das Bundesamt für Naturschutz, "
+  },
+  {
+   "norm": "bund/bnatschg-2009/6",
+   "bez": "§ 6",
+   "titel": "Beobachtung von Natur und Landschaft",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) Der Bund und die Länder beobachten im Rahmen ihrer Zuständigkeiten Natur und Landschaft (allgemeiner Grundsatz).  (2) Die B"
+  },
+  {
+   "norm": "bund/bnatschg-2009/10",
+   "bez": "§ 10",
+   "titel": "Landschaftsprogramme und Landschaftsrahmenpläne",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "aftsprogrammen und Landschaftsrahmenplänen zu Raumordnungsplänen nach § 13 des Raumordnungsgesetzes nach Landesrecht."
+  },
+  {
+   "norm": "bund/bnatschg-2009/11",
+   "bez": "§ 11",
+   "titel": "Landschaftspläne und Grünordnungspläne",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "s und der Landschaftspflege werden auf der Grundlage der Landschaftsrahmenpläne für die Gebiete der Gemeinden in Landschaftsplänen, für Teile eines Gemeindegebiets in Grünordnungsplänen dargestellt. Die Ziele"
+  },
+  {
+   "norm": "bund/bnatschg-2009/12",
+   "bez": "§ 12",
+   "titel": "Zusammenwirken der Länder bei der Planung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "en entsprechende Programme und Pläne zu berücksichtigen. Soweit dies erforderlich ist, stimmen sich die Länder untereinander ab."
+  },
+  {
+   "norm": "bund/bnatschg-2009/15",
+   "bez": "§ 15",
+   "titel": "Verursacherpflichten, Unzulässigkeit von Eingriffen; Ermächtigung zum Erlass von Rechtsverordnungen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": " seiner Ermächtigung keinen Gebrauch macht, richtet sich das Nähere zur Kompensation von Eingriffen nach Landesrecht, soweit dieses den vorstehenden Absätzen nicht widerspricht.  (8) Das Bundesministerium für Umwelt,"
+  },
+  {
+   "norm": "bund/bnatschg-2009/16",
+   "bez": "§ 16",
+   "titel": "Bevorratung von Kompensationsmaßnahmen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "§ 15 Absatz 4 auf Dritte, die vorgezogene Ausgleichs- und Ersatzmaßnahmen durchführen, richtet sich nach Landesrecht. Im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels richtet sich die"
+  },
+  {
+   "norm": "bund/bnatschg-2009/17",
+   "bez": "§ 17",
+   "titel": "Verfahren; Ermächtigung zum Erlass von Rechtsverordnungen",
+   "treffer": 2,
+   "arten": [
+    "landesrecht",
+    "landesregierungen"
+   ],
+   "beispiel": "ür Naturschutz und Landschaftspflege zuständigen Behörde zu treffen, soweit nicht nach Bundes- oder Landesrecht eine weiter gehende Form der Beteiligung vorgeschrieben ist oder die für Naturschutz und Landschaft"
+  },
+  {
+   "norm": "bund/bnatschg-2009/18",
+   "bez": "§ 18",
+   "titel": "Verhältnis zum Baurecht",
+   "treffer": 2,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "(1) Sind auf Grund der Aufstellung, Änderung, Ergänzung oder Aufhebung von Bauleitplänen oder von Satzungen nach § 34 Absatz 4 Satz 1 Nummer 3 des Baugesetzbuches Eingriffe in Natur und Landschaft zu erwarte"
+  },
+  {
+   "norm": "bund/bnatschg-2009/21",
+   "bez": "§ 21",
+   "titel": "Biotopverbund, Biotopvernetzung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "nhangs des Netzes „Natura 2000“ beitragen.  (2) Der Biotopverbund soll länderübergreifend erfolgen. Die Länder stimmen sich hierzu untereinander ab.  (3) Der Biotopverbund besteht aus Kernflächen, Verbindungsfl"
+  },
+  {
+   "norm": "bund/bnatschg-2009/22",
+   "bez": "§ 22",
+   "titel": "Erklärung zum geschützten Teil von Natur und Landschaft",
+   "treffer": 4,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "ehebung sowie die Fortgeltung bestehender Erklärungen zum geschützten Teil von Natur und Landschaft nach Landesrecht. Die Unterschutzstellung kann auch länderübergreifend erfolgen.  (2a) Erklärungen zur Unterschutzst"
+  },
+  {
+   "norm": "bund/bnatschg-2009/23",
+   "bez": "§ 23",
+   "titel": "Naturschutzgebiete",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "olche des § 41a und einer auf Grund von § 54 Absatz 4d erlassenen Rechtsverordnung sowie solche des Landesrechts, bleiben unberührt."
+  },
+  {
+   "norm": "bund/bnatschg-2009/29",
+   "bez": "§ 29",
+   "titel": "Geschützte Landschaftsbestandteile",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "baren Ersatzpflanzung oder zur Leistung von Ersatz in Geld vorgesehen werden.  (3) Vorschriften des Landesrechts über den gesetzlichen Schutz von Alleen bleiben unberührt."
+  },
+  {
+   "norm": "bund/bnatschg-2009/30",
+   "bez": "§ 30",
+   "titel": "Gesetzlich geschützte Biotope",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "r Ergänzung von Bebauungsplänen Handlungen im Sinne des Absatzes 2 zu erwarten, kann auf Antrag der Gemeinde über eine erforderliche Ausnahme oder Befreiung von den Verboten des Absatzes 2 vor der Aufstellung"
+  },
+  {
+   "norm": "bund/bnatschg-2009/30a",
+   "bez": "§ 30a",
+   "titel": "Ausbringung von Biozidprodukten",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "es 1 Nummer 1 zulassen, soweit dies zum Schutz der Gesundheit von Mensch und Tier erforderlich ist. Die Länder können unter den Voraussetzungen nach Satz 2 Ausnahmen für bestimmte Fallgruppen auch in der Erklär"
+  },
+  {
+   "norm": "bund/bnatschg-2009/31",
+   "bez": "§ 31",
+   "titel": "Aufbau und Schutz des Netzes „Natura 2000“",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 2009/147/EG ergebenden Verpflichtungen zum Aufb"
+  },
+  {
+   "norm": "bund/bnatschg-2009/32",
+   "bez": "§ 32",
+   "titel": "Schutzgebiete",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "(1) Die Länder wählen die Gebiete, die der Kommission nach Artikel 4 Absatz 1 der Richtlinie 92/43/EWG und Artikel"
+  },
+  {
+   "norm": "bund/bnatschg-2009/36",
+   "bez": "§ 36",
+   "titel": "Pläne",
+   "treffer": 1,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "rdnungsplänen im Sinne des § 3 Absatz 1 Nummer 7 des Raumordnungsgesetzes und bei Bauleitplänen und Satzungen nach § 34 Absatz 4 Satz 1 Nummer 3 des Baugesetzbuches findet § 34 Absatz 1 Satz 1 keine Anwendung."
+  },
+  {
+   "norm": "bund/bnatschg-2009/39",
+   "bez": "§ 39",
+   "titel": "Allgemeiner Schutz wild lebender Tiere und Pflanzen; Ermächtigung zum Erlass von Rechtsverordnungen",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesregierungen"
+   ],
+   "beispiel": "nd Pflanzen der in Anhang V der Richtlinie 92/43/EWG aufgeführten Arten aus der Natur zu entnehmen. Die Länder können Ausnahmen von Satz 1 unter den Voraussetzungen des § 45 Absatz 7 oder des Artikels 14 der Ri"
+  },
+  {
+   "norm": "bund/bnatschg-2009/40a",
+   "bez": "§ 40a",
+   "titel": "Maßnahmen gegen invasive Arten",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "Maßnahmen im Rahmen des Jagdschutzes durchgeführt werden können, werden sie im Einvernehmen mit den nach Landesrecht für Jagd zuständigen Behörden unbeschadet des fortbestehenden Jagdrechts nach den §§ 1, 2 und 23 de"
+  },
+  {
+   "norm": "bund/bnatschg-2009/40e",
+   "bez": "§ 40e",
+   "titel": "Managementmaßnahmen",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "Maßnahmen im Rahmen des Jagdschutzes durchgeführt werden können, werden sie im Einvernehmen mit den nach Landesrecht für Jagd zuständigen Behörden unbeschadet des fortbestehenden Jagdrechts nach den §§ 1, 2 und 23 de"
+  },
+  {
+   "norm": "bund/bnatschg-2009/40f",
+   "bez": "§ 40f",
+   "titel": "Beteiligung der Öffentlichkeit",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "essen darzustellen. Die Bekanntmachung von nach § 40e festgelegten Managementmaßnahmen richtet sich nach Landesrecht.  (4) Bei Überarbeitungen nach § 40d Absatz 2 und der Änderung von Managementmaßnahmen gelten die A"
+  },
+  {
+   "norm": "bund/bnatschg-2009/42",
+   "bez": "§ 42",
+   "titel": "Zoos",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "ungsgemäße Auflösung des Zoos und die Wiederherstellung des früheren Zustands verlangt werden.  (5) Die Länder können vorsehen, dass die in Absatz 2 Satz 1 vorgesehene Genehmigung die Erlaubnis nach § 11 Absatz"
+  },
+  {
+   "norm": "bund/bnatschg-2009/43",
+   "bez": "§ 43",
+   "titel": "Tiergehege",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "stände hergestellt werden können. In diesem Fall gilt § 42 Absatz 8 Satz 2 und 3 entsprechend.  (4) Die Länder können bestimmen, dass die Anforderungen nach Absatz 3 nicht gelten für Gehege, 1. die unter staatl"
+  },
+  {
+   "norm": "bund/bnatschg-2009/44",
+   "bez": "§ 44",
+   "titel": "Vorschriften für besonders geschützte und bestimmte andere Tier- und Pflanzenarten",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "sachenden Land-, Forst- oder Fischwirten die erforderlichen Bewirtschaftungsvorgaben an. Befugnisse nach Landesrecht zur Anordnung oder zum Erlass entsprechender Vorgaben durch Allgemeinverfügung oder Rechtsverordnun"
+  },
+  {
+   "norm": "bund/bnatschg-2009/45",
+   "bez": "§ 45",
+   "titel": "Ausnahmen; Ermächtigung zum Erlass von Rechtsverordnungen",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen",
+    "nach landesrecht"
+   ],
+   "beispiel": "ständigen Behörde zu melden. Diese kann die Herausgabe des aufgenommenen Tieres verlangen.  (6) Die nach Landesrecht zuständigen Behörden können Ausnahmen von den Besitz- und Vermarktungsverboten zulassen, soweit die"
+  },
+  {
+   "norm": "bund/bnatschg-2009/48",
+   "bez": "§ 48",
+   "titel": "Zuständige Behörden für den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "ustausch mit dem Sekretariat in Angelegenheiten der Bekämpfung der Artenschutzkriminalität,  4. die nach Landesrecht für Naturschutz und Landschaftspflege zuständigen Behörden für alle übrigen Aufgaben im Sinne der V"
+  },
+  {
+   "norm": "bund/bnatschg-2009/48a",
+   "bez": "§ 48a",
+   "titel": "Zuständige Behörden in Bezug auf invasive Arten",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "auf den durch die Gaststreitkräfte militärisch genutzten Flächen;  5. für alle übrigen Aufgaben die nach Landesrecht zuständigen Behörden.  Die in Satz 1 Nummer 3 und 4 genannten Behörden führen die in Nummer 3 Buchs"
+  },
+  {
+   "norm": "bund/bnatschg-2009/51a",
+   "bez": "§ 51a",
+   "titel": "Überwachung des Verbringens invasiver Arten in die Union",
+   "treffer": 6,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "iften der Europäischen Union bei der Verbringung in die Union amtlichen Kontrollen unterliegen, die nach Landesrecht zuständigen Behörden;  2. in Bezug auf tierische Warenkategorien, die in der Unionsliste nach Artik"
+  },
+  {
+   "norm": "bund/bnatschg-2009/54",
+   "bez": "§ 54",
+   "titel": "Ermächtigung zum Erlass von Rechtsverordnungen; Erlass von Verwaltungsvorschriften",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "der  3. Pflanzen, die durch künstliche Vermehrung gewonnen oder forstlich nutzbar sind.    (10) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung allgemeine Anforderungen an Bewirtschaftungsvorgaben für "
+  },
+  {
+   "norm": "bund/bnatschg-2009/59",
+   "bez": "§ 59",
+   "titel": "Betreten der freien Landschaft",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " sich nach dem Bundeswaldgesetz und den Waldgesetzen der Länder sowie im Übrigen nach dem sonstigen Landesrecht. Es kann insbesondere andere Benutzungsarten ganz oder teilweise dem Betreten gleichstellen sowie d"
+  },
+  {
+   "norm": "bund/bnatschg-2009/62",
+   "bez": "§ 62",
+   "titel": "Bereitstellen von Grundstücken",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts stellen in ihrem Eigentum oder Besitz ste"
+  },
+  {
+   "norm": "bund/bnatschg-2009/63",
+   "bez": "§ 63",
+   "titel": "Mitwirkungsrechte",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": ", wenn eine Öffentlichkeitsbeteiligung vorgesehen ist,  8. in weiteren Verfahren zur Ausführung von landesrechtlichen Vorschriften, wenn das Landesrecht dies vorsieht,  soweit sie durch das Vorhaben in ihrem sat"
+  },
+  {
+   "norm": "bund/bnatschg-2009/65",
+   "bez": "§ 65",
+   "titel": "Duldungspflicht",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "tragten der Naturschutzbehörden, zur Erfüllung ihrer Aufgaben Grundstücke zu betreten, richtet sich nach Landesrecht."
+  },
+  {
+   "norm": "bund/bnatschg-2009/66",
+   "bez": "§ 66",
+   "titel": "Vorkaufsrecht",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " (3) Das Vorkaufsrecht bedarf nicht der Eintragung in das Grundbuch. Es geht rechtsgeschäftlich und landesrechtlich begründeten Vorkaufsrechten mit Ausnahme solcher auf den Gebieten des Grundstücksverkehrs und d"
+  },
+  {
+   "norm": "bund/bnatschg-2009/68",
+   "bez": "§ 68",
+   "titel": "Beschränkungen des Eigentums; Entschädigung und Ausgleich",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "nach landesrecht"
+   ],
+   "beispiel": "der weitere Verbleib in seinem Eigentum wirtschaftlich nicht zuzumuten ist. Das Nähere richtet sich nach Landesrecht.  (3) Die Enteignung von Grundstücken zum Wohl der Allgemeinheit aus Gründen des Naturschutzes und "
+  },
+  {
+   "norm": "bund/bnatschg-2009/69",
+   "bez": "§ 69",
+   "titel": "Bußgeldvorschriften",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "ausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.  (8) Die Länder können gesetzlich bestimmen, dass weitere rechtswidrige und vorwerfbare Handlungen, die gegen Vorsc"
+  },
+  {
+   "norm": "bund/bnatschg-2009/70",
+   "bez": "§ 70",
+   "titel": "Verwaltungsbehörde",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "en Fällen des § 69 Absatz 3 Nummer 22 und 23 und Absatz 4 Nummer 2,  3. in allen übrigen Fällen die nach Landesrecht zuständige Behörde."
+  },
+  {
+   "norm": "bund/bnatschg-2009/74",
+   "bez": "§ 74",
+   "titel": "Übergangs- und Überleitungsregelungen; Evaluierung",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "esnaturschutzgesetzes in der bis zum 28. Februar 2010 geltenden Fassung erlassenen Vorschriften des Landesrechts.    (2) Vor dem 3. April 2002 begonnene Verwaltungsverfahren sind nach § 29 des Bundesnaturschutzg"
+  },
+  {
+   "norm": "bund/whg-2009/2",
+   "bez": "§ 2",
+   "titel": "Anwendungsbereich",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "§ 90. Die für die Bewirtschaftung der Küstengewässer geltenden Vorschriften bleiben unberührt.  (2) Die Länder können kleine Gewässer von wasserwirtschaftlich untergeordneter Bedeutung, insbesondere Straßenseit"
+  },
+  {
+   "norm": "bund/whg-2009/3",
+   "bez": "§ 3",
+   "titel": "Begriffsbestimmungen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "g von oberirdischen Gewässern, die nicht Binnenwasserstraßen des Bundes sind, richtet sich nach den landesrechtlichen Vorschriften;  2a. Meeresgewässer  die Küstengewässer sowie die Gewässer im Bereich der deuts"
+  },
+  {
+   "norm": "bund/whg-2009/4",
+   "bez": "§ 4",
+   "titel": "Gewässereigentum, Schranken des Grundeigentums",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "t nicht im Fall des § 9 Absatz 1 Nummer 3.  (5) Im Übrigen gelten für das Eigentum an Gewässern die landesrechtlichen Vorschriften."
+  },
+  {
+   "norm": "bund/whg-2009/7",
+   "bez": "§ 7",
+   "titel": "Bewirtschaftung nach Flussgebietseinheiten",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": " bis zur äußeren Grenze der Gewässer, die im Wesentlichen von Süßwasserströmungen beeinflusst sind. Die Länder können die Zuordnung auch durch Gesetz regeln."
+  },
+  {
+   "norm": "bund/whg-2009/11a",
+   "bez": "§ 11a",
+   "titel": "Verfahren bei Vorhaben zur Erzeugung von Energie aus erneuerbaren Quellen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " sowie alle sonstigen Zulassungsverfahren, die für die Durchführung des Vorhabens nach Bundes- oder Landesrecht erforderlich sind, über eine einheitliche Stelle abgewickelt.  (3) Die einheitliche Stelle nach Abs"
+  },
+  {
+   "norm": "bund/whg-2009/13a",
+   "bez": "§ 13a",
+   "titel": "Versagung und Voraussetzungen für die Erteilung der Erlaubnis für bestimmte Gewässerbenutzungen; unabhängige Expertenkommission",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "en Besonderheiten der betroffenen Gebiete und sonstige öffentliche Interessen abzuwägen.  (3) Durch Landesrecht kann bestimmt werden, dass Erlaubnisse für Benutzungen nach § 9 Absatz 2 Nummer 3 und 4 auch in ode"
+  },
+  {
+   "norm": "bund/whg-2009/20",
+   "bez": "§ 20",
+   "titel": "Alte Rechte und alte Befugnisse",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) Soweit die Länder nichts anderes bestimmen, ist keine Erlaubnis oder Bewilligung erforderlich für Gewässerbenutzungen"
+  },
+  {
+   "norm": "bund/whg-2009/23",
+   "bez": "§ 23",
+   "titel": "Rechtsverordnungen zur Gewässerbewirtschaftung",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "atz 2, § 61 Absatz 3, § 62 Absatz 4 und § 63 Absatz 2 Satz 2, keinen Gebrauch gemacht hat, sind die Landesregierungen ermächtigt, durch Rechtsverordnung entsprechende Vorschriften zu erlassen. Die Landesregierungen kö"
+  },
+  {
+   "norm": "bund/whg-2009/24",
+   "bez": "§ 24",
+   "titel": "Erleichterungen für EMAS-Standorte",
+   "treffer": 2,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": " Ermächtigung zum Erlass von Rechtsverordnungen nach Absatz 1 keinen Gebrauch gemacht hat, sind die Landesregierungen ermächtigt, durch Rechtsverordnung entsprechende Vorschriften zu erlassen. Die Landesregierungen kö"
+  },
+  {
+   "norm": "bund/whg-2009/25",
+   "bez": "§ 25",
+   "titel": "Gemeingebrauch",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "nach landesrecht"
+   ],
+   "beispiel": "Jede Person darf oberirdische Gewässer in einer Weise und in einem Umfang benutzen, wie dies nach Landesrecht als Gemeingebrauch zulässig ist, soweit nicht Rechte anderer dem entgegenstehen und soweit Befugnis"
+  },
+  {
+   "norm": "bund/whg-2009/26",
+   "bez": "§ 26",
+   "titel": "Eigentümer- und Anliegergebrauch",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "(1) Eine Erlaubnis oder eine Bewilligung ist, soweit durch Landesrecht nicht etwas anderes bestimmt ist, nicht erforderlich für die Benutzung eines oberirdischen Gewässer"
+  },
+  {
+   "norm": "bund/whg-2009/36",
+   "bez": "§ 36",
+   "titel": "Anlagen in, an, über und unter oberirdischen Gewässern",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "rführungen, Hafenanlagen und Anlegestellen,  2. Leitungsanlagen,  3. Fähren.  Im Übrigen gelten die landesrechtlichen Vorschriften.  (2) Stauanlagen und Stauhaltungsdämme sind nach den allgemein anerkannten Rege"
+  },
+  {
+   "norm": "bund/whg-2009/38",
+   "bez": "§ 38",
+   "titel": "Gewässerrandstreifen",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": " im Zusammenhang bebauten Ortsteile Gewässerrandstreifen mit einer angemessenen Breite festsetzen.  Die Länder können von den Sätzen 1 und 2 abweichende Regelungen erlassen.  (4) Eigentümer und Nutzungsberechti"
+  },
+  {
+   "norm": "bund/whg-2009/38a",
+   "bez": "§ 38a",
+   "titel": "Landwirtschaftlich genutzte Flächen mit Hangneigung an Gewässern",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " unberührt. Abweichend von Absatz 1 Satz 1 und 2 gilt die Linie des Mittelwasserstandes, sofern das Landesrecht diesen Bezugspunkt vorsieht und schädliche Gewässerveränderungen vermieden werden."
+  },
+  {
+   "norm": "bund/whg-2009/40",
+   "bez": "§ 40",
+   "titel": "Träger der Unterhaltungslast",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die Unterhaltung oberirdischer Gewässer obliegt den Eigentümern der Gewässer, soweit sie nicht nach landesrechtlichen Vorschriften Aufgabe von Gebietskörperschaften, Wasser- und Bodenverbänden, gemeindlichen Zwe"
+  },
+  {
+   "norm": "bund/whg-2009/43",
+   "bez": "§ 43",
+   "titel": "Erlaubnisfreie Benutzungen von Küstengewässern",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "Die Länder können bestimmen, dass eine Erlaubnis nicht erforderlich ist 1. für das Einleiten von Grund-, Quell"
+  },
+  {
+   "norm": "bund/whg-2009/46",
+   "bez": "§ 46",
+   "titel": "Erlaubnisfreie Benutzungen des Grundwassers",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "ose Versickerung, soweit dies in einer Rechtsverordnung nach § 23 Absatz 1 bestimmt ist.  (3) Durch Landesrecht kann bestimmt werden, dass weitere Fälle von der Erlaubnis- oder Bewilligungspflicht ausgenommen si"
+  },
+  {
+   "norm": "bund/whg-2009/49",
+   "bez": "§ 49",
+   "titel": "Erdaufschlüsse",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "nahmen anzuordnen. Satz 1 gilt entsprechend, wenn unbefugt Grundwasser erschlossen wird.  (4) Durch Landesrecht können abweichende Regelungen getroffen werden."
+  },
+  {
+   "norm": "bund/whg-2009/56",
+   "bez": "§ 56",
+   "titel": "Pflicht zur Abwasserbeseitigung",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "nach landesrecht"
+   ],
+   "beispiel": "Abwasser ist von den juristischen Personen des öffentlichen Rechts zu beseitigen, die nach Landesrecht hierzu verpflichtet sind (Abwasserbeseitigungspflichtige). Die Länder können bestimmen, unter welch"
+  },
+  {
+   "norm": "bund/whg-2009/60",
+   "bez": "§ 60",
+   "titel": "Abwasseranlagen",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": " Vorschriften dies erfordern. § 13 Absatz 1, § 16 Absatz 1 und 3 und § 17 gelten entsprechend.  (4) Die Länder können regeln, dass die Errichtung, der Betrieb und die wesentliche Änderung von Abwasseranlagen, d"
+  },
+  {
+   "norm": "bund/whg-2009/62",
+   "bez": "§ 62",
+   "titel": "Anforderungen an den Umgang mit wassergefährdenden Stoffen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "organisationen sowie an Fachbetriebe und Güte- und Überwachungsgemeinschaften.    (5) Weitergehende landesrechtliche Vorschriften für besonders schutzbedürftige Gebiete bleiben unberührt.  (6) Die §§ 62 und 63 g"
+  },
+  {
+   "norm": "bund/whg-2009/68",
+   "bez": "§ 68",
+   "titel": "Planfeststellung, Plangenehmigung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "fung besteht, kann anstelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilt werden. Die Länder können bestimmen, dass Bauten des Küstenschutzes, für die nach dem Gesetz über die Umweltverträglic"
+  },
+  {
+   "norm": "bund/whg-2009/70a",
+   "bez": "§ 70a",
+   "titel": "Planfeststellungsverfahren bei Häfen im transeuropäischen Verkehrsnetz",
+   "treffer": 2,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "rweiterung des Seehafens oder Binnenhafens für den Güterverkehr nach Anlage 3 nach Bundesrecht oder Landesrecht erforderlich sind, über eine einheitliche Stelle abzuwickeln. Die einheitliche Stelle hat im Intern"
+  },
+  {
+   "norm": "bund/whg-2009/73",
+   "bez": "§ 73",
+   "titel": "Bewertung von Hochwasserrisiken, Risikogebiete",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "g der Hochwasserrisiken und die Bestimmung der Risikogebiete erfolgen für jede Flussgebietseinheit. Die Länder können bestimmte Küstengebiete, einzelne Einzugsgebiete oder Teileinzugsgebiete zur Bewertung der R"
+  },
+  {
+   "norm": "bund/whg-2009/76",
+   "bez": "§ 76",
+   "titel": "Überschwemmungsgebiete an oberirdischen Gewässern",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "erden. Dies gilt nicht für Gebiete, die überwiegend von den Gezeiten beeinflusst sind, soweit durch Landesrecht nichts anderes bestimmt ist.  (2) Die Landesregierung setzt durch Rechtsverordnung 1. innerhalb der"
+  },
+  {
+   "norm": "bund/whg-2009/78",
+   "bez": "§ 78",
+   "titel": "Bauliche Schutzvorschriften für festgesetzte Überschwemmungsgebiete",
+   "treffer": 4,
+   "arten": [
+    "gemeinde",
+    "satzungen"
+   ],
+   "beispiel": "ungsgebieten ist die Ausweisung neuer Baugebiete im Außenbereich in Bauleitplänen oder in sonstigen Satzungen nach dem Baugesetzbuch untersagt. Satz 1 gilt nicht, wenn die Ausweisung ausschließlich der Verbess"
+  },
+  {
+   "norm": "bund/whg-2009/78b",
+   "bez": "§ 78b",
+   "titel": "Risikogebiete außerhalb von Überschwemmungsgebieten",
+   "treffer": 2,
+   "arten": [
+    "landesrecht",
+    "satzungen"
+   ],
+   "beispiel": " sind; dies gilt nicht für Gebiete, die überwiegend von den Gezeiten beeinflusst sind, soweit durch Landesrecht nichts anderes bestimmt ist. Für Risikogebiete außerhalb von Überschwemmungsgebieten gilt Folgendes"
+  },
+  {
+   "norm": "bund/whg-2009/78d",
+   "bez": "§ 78d",
+   "titel": "Hochwasserentstehungsgebiete",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "nd damit zu einer erheblichen Gefahr für die öffentliche Sicherheit und Ordnung führen können.  (2) Die Länder können Kriterien für das Vorliegen eines Hochwasserentstehungsgebietes festlegen. Hierbei sind im R"
+  },
+  {
+   "norm": "bund/whg-2009/79",
+   "bez": "§ 79",
+   "titel": "Information und aktive Beteiligung",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "geln informiert und vor zu erwartendem Hochwasser rechtzeitig gewarnt werden, richtet sich nach den landesrechtlichen Vorschriften."
+  },
+  {
+   "norm": "bund/whg-2009/81",
+   "bez": "§ 81",
+   "titel": "Vermittlung durch die Bundesregierung",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "Können sich die Länder bei der Zusammenarbeit im Rahmen dieses Abschnitts über eine Maßnahme des Hochwasserschutzes nicht "
+  },
+  {
+   "norm": "bund/whg-2009/84",
+   "bez": "§ 84",
+   "titel": "Fristen für Maßnahmenprogramme und Bewirtschaftungspläne",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "(1) Maßnahmenprogramme und Bewirtschaftungspläne, die nach Maßgabe des Landesrechts vor dem 1. März 2010 aufzustellen waren, sind erstmals bis zum 22. Dezember 2015 sowie anschließen"
+  },
+  {
+   "norm": "bund/whg-2009/99a",
+   "bez": "§ 99a",
+   "titel": "Vorkaufsrecht",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": " (4) Das Vorkaufsrecht bedarf nicht der Eintragung in das Grundbuch. Es geht rechtsgeschäftlich und landesrechtlich begründeten Vorkaufsrechten mit Ausnahme solcher auf dem Gebiet des land- und forstwirtschaftli"
+  },
+  {
+   "norm": "bund/whg-2009/100",
+   "bez": "§ 100",
+   "titel": "Aufgaben der Gewässeraufsicht",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "f Grund von Vorschriften dieses Gesetzes, nach auf dieses Gesetz gestützten Rechtsverordnungen oder nach landesrechtlichen Vorschriften bestehen. Die zuständige Behörde ordnet nach pflichtgemäßem Ermessen die Maßnahm"
+  },
+  {
+   "norm": "bund/whg-2009/104",
+   "bez": "§ 104",
+   "titel": "Überleitung bestehender Erlaubnisse und Bewilligungen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "Wasserhaushaltsgesetzes erteilt worden sind, gelten als Erlaubnisse nach diesem Gesetz fort. Soweit landesrechtliche Vorschriften für bestimmte Erlaubnisse nach Satz 1 die Rechtsstellung ihrer Inhaber gegenüber "
+  },
+  {
+   "norm": "bund/whg-2009/105",
+   "bez": "§ 105",
+   "titel": "Überleitung bestehender sonstiger Zulassungen",
+   "treffer": 3,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "die vor dem 1. März 2010 begonnen haben, wenn die Einleitung nach dem am 28. Februar 2010 geltenden Landesrecht ohne Genehmigung zulässig war.  (2) Eine Zulassung, die vor dem 1. März 2010 nach § 18c des Wasserh"
+  },
+  {
+   "norm": "bund/whg-2009/107",
+   "bez": "§ 107",
+   "titel": "Übergangsbestimmung für industrielle Abwasserbehandlungsanlagen und Abwassereinleitungen aus Industrieanlagen",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Eine Zulassung, die vor dem 2. Mai 2013 nach landesrechtlichen Vorschriften für Abwasserbehandlungsanlagen im Sinne des § 60 Absatz 3 Satz 1 Nummer 2 erteil"
+  },
+  {
+   "norm": "bund/geg/3",
+   "bez": "§ 3",
+   "titel": "Begriffsbestimmungen",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "d,  2. „Aperturfläche“ die Lichteintrittsfläche einer solarthermischen Anlage,  3. „Baudenkmal“ ein nach Landesrecht geschütztes Gebäude oder eine nach Landesrecht geschützte Gebäudemehrheit,  4. „beheizter Raum“ ein"
+  },
+  {
+   "norm": "bund/geg/4",
+   "bez": "§ 4",
+   "titel": "Vorbildfunktion der öffentlichen Hand",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "nd berichtet über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung.  (4) Die Länder können durch Landesrecht für öffentliche Gebäude, mit Ausnahme der öffentlichen Gebäude des Bundes,"
+  },
+  {
+   "norm": "bund/geg/7",
+   "bez": "§ 7",
+   "titel": "Regeln der Technik",
+   "treffer": 2,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "möglich ist, weil solche Regeln nicht vorliegen oder wesentlich von ihnen abgewichen wird, sind der nach Landesrecht zuständigen Behörde die erforderlichen Nachweise für eine anderweitige Bewertung vorzulegen. Satz 1"
+  },
+  {
+   "norm": "bund/geg/9",
+   "bez": "§ 9",
+   "titel": "Länderregelung",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "Die Länder können durch Landesrecht weitergehende Anforderungen an die Erzeugung und Nutzung von Strom oder Wä"
+  },
+  {
+   "norm": "bund/geg/78",
+   "bez": "§ 78",
+   "titel": "Inspektionsbericht; Registriernummern",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "des Vollzugs der Inspektionspflicht nach § 74 Absatz 1 hat der Betreiber den Inspektionsbericht der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen."
+  },
+  {
+   "norm": "bund/geg/80",
+   "bez": "§ 80",
+   "titel": "Ausstellung und Verwendung von Energieausweisen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "n der Eigentümer nicht zugleich Bauherr des Gebäudes ist. Der Eigentümer hat den Energieausweis der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.  (2) Werden bei einem bestehenden Gebäude Änderungen "
+  },
+  {
+   "norm": "bund/geg/91",
+   "bez": "§ 91",
+   "titel": "Verhältnis zu den Anforderungen an ein Gebäude",
+   "treffer": 3,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "en nicht gefördert werden, soweit sie der Erfüllung der Anforderungen nach § 10 Absatz 2 oder einer landesrechtlichen Pflicht nach § 4 Absatz 4 oder § 9 dienen.  (2) Absatz 1 ist nicht bei den folgenden Maßnahme"
+  },
+  {
+   "norm": "bund/geg/92",
+   "bez": "§ 92",
+   "titel": "Erfüllungserklärung",
+   "treffer": 4,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Für ein zu errichtendes Gebäude hat der Bauherr oder Eigentümer der nach Landesrecht zuständigen Behörde durch eine Erfüllungserklärung nachzuweisen oder zu bescheinigen, dass die Anfo"
+  },
+  {
+   "norm": "bund/geg/93",
+   "bez": "§ 93",
+   "titel": "Pflichtangaben in der Erfüllungserklärung",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "e zur Überprüfung erforderlichen Angaben zu machen. Erforderliche Berechnungen sind beizufügen. Das Landesrecht bestimmt den näheren Umfang der Nachweispflicht."
+  },
+  {
+   "norm": "bund/geg/94",
+   "bez": "§ 94",
+   "titel": "Verordnungsermächtigung",
+   "treffer": 3,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Verfahren zur Erfüllungserklärung, die Berechtigung z"
+  },
+  {
+   "norm": "bund/geg/96",
+   "bez": "§ 96",
+   "titel": "Private Nachweise",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "dem Eigentümer mindestens zehn Jahre aufzubewahren. Der Eigentümer hat die Unternehmererklärung der nach Landesrecht zuständigen Behörde auf Verlangen vorzulegen.  (3) In einer Unternehmererklärung nach Absatz 1 ist "
+  },
+  {
+   "norm": "bund/geg/97",
+   "bez": "§ 97",
+   "titel": "Aufgaben des bevollmächtigten Bezirksschornsteinfegers",
+   "treffer": 2,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": " Zustand nicht beseitigt, unterrichtet der bevollmächtigte Bezirksschornsteinfeger unverzüglich die nach Landesrecht zuständige Behörde.  (4) Bei einer Zentralheizung, die in einem bestehenden Gebäude vorhanden ist, "
+  },
+  {
+   "norm": "bund/geg/99",
+   "bez": "§ 99",
+   "titel": "Stichprobenkontrollen von Energieausweisen und Inspektionsberichten über Klimaanlagen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "wurde.  Wird im Rahmen der Stichprobe ein Energieausweis gezogen, der bereits auf der Grundlage von Landesrecht einer zumindest gleichwertigen Überprüfung unterzogen wurde, und ist die Überprüfung einer der Opti"
+  },
+  {
+   "norm": "bund/geg/101",
+   "bez": "§ 101",
+   "titel": "Verordnungsermächtigung; Erfahrungsberichte der Länder",
+   "treffer": 5,
+   "arten": [
+    "die länder",
+    "landesregierungen"
+   ],
+   "beispiel": "(1) Die Landesregierungen werden ermächtigt, zu den in § 78 und in den §§ 98 bis 100 getroffenen Regelungen zur Erfassung und"
+  },
+  {
+   "norm": "bund/geg/102",
+   "bez": "§ 102",
+   "titel": "Befreiungen",
+   "treffer": 3,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die nach Landesrecht zuständigen Behörden haben auf Antrag des Eigentümers oder Bauherren von den Anforderungen dieses G"
+  },
+  {
+   "norm": "bund/geg/103",
+   "bez": "§ 103",
+   "titel": "Innovationsklausel",
+   "treffer": 3,
+   "arten": [
+    "die länder",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Bis zum 31. Dezember 2030 können die nach Landesrecht zuständigen Behörden auf Antrag nach § 102 Absatz 1 Satz 1 Nummer 1 1. von den Anforderungen des § "
+  },
+  {
+   "norm": "bund/geg/104",
+   "bez": "§ 104",
+   "titel": "Kleine Gebäude und Gebäude aus Raumzellen",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "bestimmt und aus Raumzellen von jeweils bis zu 50 Quadratmetern Nutzfläche zusammengesetzt ist. Die nach Landesrecht zuständige Behörde kann die Nutzungsdauer eines Gebäudes nach Satz 2 um weitere zwei Jahre verlänge"
+  },
+  {
+   "norm": "bund/geg/105",
+   "bez": "§ 105",
+   "titel": "Baudenkmäler und sonstige besonders erhaltenswerte Bausubstanz",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "Soweit bei einem Baudenkmal, bei auf Grund von Vorschriften des Bundes- oder Landesrechts besonders geschützter Bausubstanz oder bei sonstiger besonders erhaltenswerter Bausubstanz die Erf"
+  },
+  {
+   "norm": "bund/geg/109",
+   "bez": "§ 109",
+   "titel": "Anschluss- und Benutzungszwang",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "Die Gemeinden und Gemeindeverbände können von einer Bestimmung nach Landesrecht, die sie zur Begründung eines An"
+  },
+  {
+   "norm": "bund/geg/114",
+   "bez": "§ 114",
+   "titel": "Übergangsvorschrift über die vorläufige Wahrnehmung von Vollzugsaufgaben der Länder durch das Deutsche Institut für Bautechnik",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "Bis zum Inkrafttreten der erforderlichen jeweiligen landesrechtlichen Regelungen zur Aufgabenübertragung nimmt das Deutsche Institut für Bautechnik vorläufig die A"
+  },
+  {
+   "norm": "bund/vwvfg/1",
+   "bez": "§ 1",
+   "titel": "Anwendungsbereich",
+   "treffer": 5,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "unmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts,  2. der Länder, der Gemeinden und Gemeindeverbände, der sonstigen der Aufsicht des Landes unterstehenden juristischen Personen d"
+  },
+  {
+   "norm": "bund/vwvfg/33",
+   "bez": "§ 33",
+   "titel": "Beglaubigung von Dokumenten",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "er Bundesregierung durch Rechtsverordnung bestimmten Behörden im Sinne des § 1 Abs. 1 Nr. 1 und die nach Landesrecht zuständigen Behörden befugt, Abschriften zu beglaubigen, wenn die Urschrift von einer Behörde ausge"
+  },
+  {
+   "norm": "bund/vwvfg/34",
+   "bez": "§ 34",
+   "titel": "Beglaubigung von Unterschriften",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "er Bundesregierung durch Rechtsverordnung bestimmten Behörden im Sinne des § 1 Abs. 1 Nr. 1 und die nach Landesrecht zuständigen Behörden sind befugt, Unterschriften zu beglaubigen, wenn das unterzeichnete Schriftstü"
+  },
+  {
+   "norm": "bund/vwvfg/73c",
+   "bez": "§ 73c",
+   "titel": "Planänderung im Verfahren",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "4 und 5 gilt entsprechend.  (2) Wird sich die Änderung voraussichtlich auf das Gebiet einer anderen Gemeinde auswirken, gelten die §§ 73 bis 73b mit der Maßgabe, dass von einer Erörterung oder deren Ersatz du"
+  },
+  {
+   "norm": "bund/vwvfg/94",
+   "bez": "§ 94",
+   "titel": "Übertragung gemeindlicher Aufgaben",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "landesregierungen"
+   ],
+   "beispiel": "Die Landesregierungen können durch Rechtsverordnung die nach den §§ 73 und 74 dieses Gesetzes den Gemeinden obliegenden A"
+  },
+  {
+   "norm": "bund/vwvfg/100",
+   "bez": "§ 100",
+   "titel": "Landesgesetzliche Regelungen",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "Die Länder können durch Gesetz 1. eine dem § 16 entsprechende Regelung treffen;   2. bestimmen, dass für Planf"
+  },
+  {
+   "norm": "bund/rog-2008/2",
+   "bez": "§ 2",
+   "titel": "Grundsätze der Raumordnung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "g von Flächen, für die Nachverdichtung und für andere Maßnahmen zur Innenentwicklung der Städte und Gemeinden sowie zur Entwicklung vorhandener Verkehrsflächen. Beeinträchtigungen des Naturhaushalts sind ausz"
+  },
+  {
+   "norm": "bund/rog-2008/10",
+   "bez": "§ 10",
+   "titel": "Bekanntmachung von Raumordnungsplänen; Bereithaltung von Raumordnungsplänen und von Unterlagen",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "zu veröffentlichen. Zusätzlich ist Einsichtnahme an einem oder mehreren Orten zu gewähren. Wenn das Landesrecht keine Bestimmungen zum Ort der Einsichtnahme trifft, wird er von der planaufstellenden Stelle besti"
+  },
+  {
+   "norm": "bund/rog-2008/13",
+   "bez": "§ 13",
+   "titel": "Landesweite Raumordnungspläne, Regionalpläne und regionale Flächennutzungspläne",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "rdnungsplan für das Landesgebiet zu entwickeln. Die Flächennutzungspläne und die Ergebnisse der von Gemeinden beschlossenen sonstigen städtebaulichen Planungen sind entsprechend § 1 Absatz 3 in der Abwägung n"
+  },
+  {
+   "norm": "bund/rog-2008/14",
+   "bez": "§ 14",
+   "titel": "Raumordnerische Zusammenarbeit",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "als auch im Hinblick auf regionen- oder grenzübergreifende Belange erfolgen; die Zusammenarbeit von Gemeinden zur Stärkung teilräumlicher Entwicklungen (interkommunale Zusammenarbeit) ist zu unterstützen.  (2"
+  },
+  {
+   "norm": "bund/rog-2008/15",
+   "bez": "§ 15",
+   "titel": "Raumverträglichkeitsprüfung",
+   "treffer": 2,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Die nach Landesrecht zuständige Raumordnungsbehörde (zuständige Raumordnungsbehörde) prüft nach Maßgabe dieser Vorschrif"
+  },
+  {
+   "norm": "bund/rog-2008/16",
+   "bez": "§ 16",
+   "titel": "Beschleunigte Raumverträglichkeitsprüfung; Absehen von Raumverträglichkeitsprüfungen",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "hen werden, für die sichergestellt ist, dass ihre Raumverträglichkeit anderweitig geprüft wird. Die Landesregierungen können durch Rechtsverordnung regeln, welche Fälle die Durchführung einer Raumverträglichkeitsprüfu"
+  },
+  {
+   "norm": "bund/rog-2008/24",
+   "bez": "§ 24",
+   "titel": "Zusammenarbeit von Bund und Ländern",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "icklungsministerkonferenz Leitbilder für die räumliche Entwicklung des Bundesgebietes oder von über die Länder hinausgreifenden Zusammenhängen entwickeln.  (3) Der Bund beteiligt sich in Zusammenarbeit mit den "
+  },
+  {
+   "norm": "bund/rog-2008/27",
+   "bez": "§ 27",
+   "titel": "Anwendungsvorschrift für die Raumordnung in den Ländern",
+   "treffer": 4,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "spläne der Länder anzuwenden, die vor dem 28. September 2023 in Kraft getreten sind. Weiter gehende landesrechtliche Regelungen zur Unbeachtlichkeit von Fehlern bei der Planaufstellung oder durch Fristablauf ble"
+  },
+  {
+   "norm": "bund/rog-2008/28",
+   "bez": "§ 28",
+   "titel": "Sonderregelung für die Windenergie an Land",
+   "treffer": 2,
+   "arten": [
+    "die länder",
+    "durch landesgesetz"
+   ],
+   "beispiel": "/43/EWG, die für durch den Ausbau der Windenergie betroffene Arten als Habitate geeignet sind.  (3) Die Länder können durch Landesgesetz bestimmen, dass es abweichend von der Verpflichtung in Absatz 2 Satz 1 im"
+  },
+  {
+   "norm": "bund/rog-2008/anlage-2",
+   "bez": "Anlage 2",
+   "titel": "(zu § 8 Abs. 2)",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "der Karten verzeichnete Denkmäler, Denkmalensembles, Bodendenkmäler oder Gebiete, die von der durch die Länder bestimmten Denkmalschutzbehörde als archäologisch bedeutende Landschaften eingestuft worden sind."
+  },
+  {
+   "norm": "bund/eeg-2014/6",
+   "bez": "§ 6",
+   "titel": "Finanzielle Beteiligung der Kommunen am Ausbau",
+   "treffer": 26,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Anlagenbetreiber sollen Gemeinden, die von der Errichtung ihrer Anlage betroffen sind, finanziell beteiligen. Zu diesem Zweck dürfen"
+  },
+  {
+   "norm": "bund/eeg-2014/22b",
+   "bez": "§ 22b",
+   "titel": "Bürgerenergiegesellschaften",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "ligen Ausschreibungen nach § 28, § 28a oder § 28b ist während dieses Zeitraums nicht zulässig.  (6) Die Länder können weitergehende Bestimmungen zur Bürgerbeteiligung und zur Steigerung der Akzeptanz für den Ba"
+  },
+  {
+   "norm": "bund/eeg-2014/24",
+   "bez": "§ 24",
+   "titel": "Zahlungsansprüche für Strom aus mehreren Anlagen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "jeweils zuletzt in Betrieb gesetzten Generator einer Anlage gleich, wenn sie 1. innerhalb derselben Gemeinde, die für den Erlass eines Bebauungsplans zuständig ist oder gewesen wäre, errichtet worden sind und"
+  },
+  {
+   "norm": "bund/eeg-2014/29",
+   "bez": "§ 29",
+   "titel": "Bekanntmachung",
+   "treffer": 1,
+   "arten": [
+    "landesregierungen"
+   ],
+   "beispiel": "thalten: 1. den Gebotstermin,  2. das Ausschreibungsvolumen,  3. den Höchstwert,  4. die Angabe, ob Landesregierungen Rechtsverordnungen aufgrund von § 37c Absatz 2 erlassen haben und auf welchen Flächen nach diesen R"
+  },
+  {
+   "norm": "bund/eeg-2014/30",
+   "bez": "§ 30",
+   "titel": "Anforderungen an Gebote",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "hen muss,  6. die Standorte der Anlagen, auf die sich das Gebot bezieht, mit Bundesland, Landkreis, Gemeinde, Gemarkung und Flurstücken; im Fall von Solaranlagen des zweiten Segments oder in Gebäuden und von "
+  },
+  {
+   "norm": "bund/eeg-2014/37",
+   "bez": "§ 37",
+   "titel": "Gebote für Solaranlagen des ersten Segments",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "d den Betrieb öffentlich zugänglicher Abfallbeseitigungsanlagen durchgeführt worden ist, an dem die Gemeinde beteiligt wurde,  g) die im Eigentum des Bundes oder der Bundesanstalt für Immobilienaufgaben stand"
+  },
+  {
+   "norm": "bund/eeg-2014/37c",
+   "bez": "§ 37c",
+   "titel": "Nichtberücksichtigung von Geboten in benachteiligten Gebieten; Verordnungsermächtigung für die Länder",
+   "treffer": 4,
+   "arten": [
+    "die länder",
+    "landesregierungen"
+   ],
+   "beispiel": "schwelle drei Monate vor dem jeweiligen Gebotstermin der Bundesnetzagentur mitgeteilt hat.  (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, dass 1. Gebote für Freiflächenanlagen auf F"
+  },
+  {
+   "norm": "bund/eeg-2014/48",
+   "bez": "§ 48",
+   "titel": "Solare Strahlungsenergie",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "g und den Betrieb öffentlich zugänglicher Abfallbeseitigungsanlagen durchgeführt worden ist und die Gemeinde beteiligt wurde und die Fläche kein entwässerter Moorboden ist,  3. im Bereich eines beschlossenen "
+  },
+  {
+   "norm": "bund/eeg-2014/77",
+   "bez": "§ 77",
+   "titel": "Information der Öffentlichkeit",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "gen mit einer installierten Leistung von höchstens 30 Kilowatt ist nur mit der Postleitzahl und dem Gemeindeschlüssel anzugeben. Sie müssen die Angaben und den Bericht zum Ablauf des Folgejahres vorhalten. § "
+  },
+  {
+   "norm": "bund/eeg-2014/79a",
+   "bez": "§ 79a",
+   "titel": "Regionalnachweise",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "te zu der Region gehören. Dabei soll das Umweltbundesamt abweichend von Satz 2 auch auf die gesamte Gemeinde, in der der Letztverbraucher den Strom verbraucht, abstellen, wenn die Gemeinde mehrere Postleitzah"
+  },
+  {
+   "norm": "bund/eeg-2014/98",
+   "bez": "§ 98",
+   "titel": "Jährliches Monitoring zur Zielerreichung",
+   "treffer": 2,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": "(1) Die Länder berichten dem Sekretariat des Kooperationsausschusses jährlich spätestens bis zum 31. Mai über den "
+  },
+  {
+   "norm": "bund/eeg-2014/100",
+   "bez": "§ 100",
+   "titel": "Übergangsbestimmungen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "nd mit einer installierten Leistung von mehr als 750 Kilowatt bis einschließlich 1 000 Kilowatt den Gemeinden Beträge durch einseitige Zuwendungen ohne Gegenleistung anbieten dürfen. Für Windenergieanlagen an"
+  },
+  {
+   "norm": "bund/windbg/3",
+   "bez": "§ 3",
+   "titel": "Verpflichtungen der Länder",
+   "treffer": 4,
+   "arten": [
+    "die länder",
+    "landesrecht"
+   ],
+   "beispiel": "n ist die Größe der Landesflächen der Bundesländer insgesamt der Anlage Spalte 3 zu entnehmen.  (2) Die Länder erfüllen die Pflicht nach Absatz 1, indem sie 1. die zur Erreichung der Flächenbeitragswerte notwen"
+  },
+  {
+   "norm": "bund/windbg/5",
+   "bez": "§ 5",
+   "titel": "Feststellung und Bekanntmachung des Erreichens der Flächenbeitragswerte",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "eils unter Angabe des Umfangs der angerechneten Fläche. Bedarf der Plan der Genehmigung, trifft die nach Landesrecht zuständige Stelle die Feststellung nach Satz 1 in ihrer Genehmigungsentscheidung. Die Feststellung "
+  },
+  {
+   "norm": "bund/windbg/6b",
+   "bez": "§ 6b",
+   "titel": "Genehmigungserleichterung in Beschleunigungsgebieten für die Windenergie an Land",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": ".  (10) Von den in den Absätzen 1 bis 9 getroffenen Regelungen des Verwaltungsverfahrens kann durch Landesrecht nicht abgewichen werden."
+  }
+ ],
+ "handarbeit": {
+  "hinweis": "Handarbeit von Strang C, gelesen am 10.12.2026 gegen gesetze-im-internet.de (Abzug vom 09.12.2026). Jede Frist ist am Normtext belegt (frist_beleg mit wörtlichem Zitat, von bauen.py gegen den Text geprüft). Felder mit lesart=true gehen über den Normtext hinaus (Einordnung, typischer Ablauf) und sind so gekennzeichnet. Landesrecht wird nur benannt; Texte und Paragrafen der Bauordnung Sachsen-Anhalt liefert Strang D. Kein Rechtsrat.",
+  "szenarien": {
+   "mehrfamilienhaus": {
+    "titel": "Mehrfamilienhaus in einer Gemeinde in Sachsen-Anhalt",
+    "annahmen": [
+     "Grundstück im Geltungsbereich eines Bebauungsplans (§ 30 BauGB) oder im unbeplanten Innenbereich (§ 34 BauGB); Außenbereich ausgeschlossen.",
+     "Kein Vorhaben mit Pflicht zur Umweltverträglichkeitsprüfung."
+    ],
+    "schritte": [
+     {
+      "nr": "M1",
+      "titel": "Planungsrechtliche Lage klären",
+      "normen": [
+       "bund/bbaug/29",
+       "bund/bbaug/30",
+       "bund/bbaug/34",
+       "bund/bbaug/35"
+      ],
+      "entscheidung": "Welche Zulässigkeitsnorm gilt: Bebauungsplan (§ 30), Innenbereich (§ 34) oder Außenbereich (§ 35)?",
+      "dokument": "Bebauungsplan der Gemeinde (Satzung), soweit vorhanden",
+      "behoerde": "Gemeinde (Planung), Baugenehmigungsbehörde (Entscheidung)",
+      "frist": null,
+      "lesart": false,
+      "nach": [],
+      "normen_status": {
+       "bund/bbaug/29": "ok",
+       "bund/bbaug/30": "ok",
+       "bund/bbaug/34": "ok",
+       "bund/bbaug/35": "ok"
+      }
+     },
+     {
+      "nr": "M2",
+      "titel": "Bebauungsplan aufstellen (nur wenn keiner besteht und die Gemeinde planen will)",
+      "normen": [
+       "bund/bbaug/2",
+       "bund/bbaug/3",
+       "bund/bbaug/4",
+       "bund/bbaug/10",
+       "bund/uvpg/50",
+       "bund/bnatschg-2009/18"
+      ],
+      "entscheidung": "Satzungsbeschluss der Gemeinde nach Abwägung; Umweltprüfung nach § 2 Abs. 4 BauGB",
+      "dokument": "Planentwurf mit Begründung und Umweltbericht",
+      "behoerde": "Gemeinde; Behörden und Träger öffentlicher Belange",
+      "frist": "Veröffentlichung des Entwurfs einen Monat, mindestens 30 Tage; Stellungnahmen der Behörden innerhalb eines Monats",
+      "frist_beleg": [
+       {
+        "norm": "bund/bbaug/3",
+        "zitat": "für die Dauer eines Monats, mindestens jedoch für die Dauer von 30 Tagen",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/bbaug/4",
+        "zitat": "haben ihre Stellungnahmen innerhalb eines Monats abzugeben",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "M1"
+      ],
+      "normen_status": {
+       "bund/bbaug/2": "ok",
+       "bund/bbaug/3": "ok",
+       "bund/bbaug/4": "ok",
+       "bund/bbaug/10": "ok",
+       "bund/uvpg/50": "ok",
+       "bund/bnatschg-2009/18": "ok"
+      }
+     },
+     {
+      "nr": "M3",
+      "titel": "Planung sichern: Veränderungssperre oder Zurückstellung",
+      "normen": [
+       "bund/bbaug/14",
+       "bund/bbaug/15",
+       "bund/bbaug/17"
+      ],
+      "entscheidung": "Gemeinde kann Vorhaben während der Planaufstellung anhalten",
+      "dokument": "Satzung über die Veränderungssperre oder Antrag auf Zurückstellung",
+      "behoerde": "Gemeinde; Baugenehmigungsbehörde (Zurückstellung)",
+      "frist": "Zurückstellung bis zu zwölf Monate; Veränderungssperre zwei Jahre, verlängerbar um ein und ein weiteres Jahr",
+      "frist_beleg": [
+       {
+        "norm": "bund/bbaug/15",
+        "zitat": "für einen Zeitraum bis zu zwölf Monaten auszusetzen",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/bbaug/17",
+        "zitat": "Die Veränderungssperre tritt nach Ablauf von zwei Jahren außer Kraft.",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "M2"
+      ],
+      "normen_status": {
+       "bund/bbaug/14": "ok",
+       "bund/bbaug/15": "ok",
+       "bund/bbaug/17": "ok"
+      }
+     },
+     {
+      "nr": "M4",
+      "titel": "Art und Maß der Nutzung prüfen",
+      "normen": [
+       "bund/baunvo/4",
+       "bund/bbaug/31",
+       "bund/bbaug/246e"
+      ],
+      "entscheidung": "Wohngebäude sind im allgemeinen Wohngebiet zulässig; Abweichungen über Ausnahme, Befreiung oder die befristete Sonderregel für den Wohnungsbau",
+      "dokument": "Bauvorlagen (Inhalt bestimmt Landesrecht)",
+      "behoerde": "Baugenehmigungsbehörde",
+      "frist": "Sonderregel § 246e BauGB befristet bis 31. Dezember 2030",
+      "frist_beleg": [
+       {
+        "norm": "bund/bbaug/246e",
+        "zitat": "bis zum Ablauf des 31. Dezember 2030",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "M1"
+      ],
+      "normen_status": {
+       "bund/baunvo/4": "ok",
+       "bund/bbaug/31": "ok",
+       "bund/bbaug/246e": "ok"
+      }
+     },
+     {
+      "nr": "M5",
+      "titel": "Bauantrag und bauaufsichtliches Verfahren",
+      "normen": [
+       "bund/bbaug/29"
+      ],
+      "entscheidung": "Baugenehmigung oder Freistellung; Verfahrensart, Bauvorlagen und Prüfumfang bestimmt die Landesbauordnung",
+      "dokument": "Bauantrag mit Bauvorlagen",
+      "behoerde": "Untere Bauaufsichtsbehörde (Landesrecht)",
+      "frist": "Bundesrecht setzt keine Entscheidungsfrist; eine Genehmigungsfiktion gibt es nur, wenn eine Rechtsvorschrift sie anordnet",
+      "frist_beleg": [
+       {
+        "norm": "bund/vwvfg/42a",
+        "zitat": "wenn dies durch Rechtsvorschrift angeordnet und der Antrag hinreichend bestimmt ist",
+        "pruefung": "ok"
+       }
+      ],
+      "landesrecht": [
+       "Bauordnung des Landes Sachsen-Anhalt (BauO LSA): Verfahrensarten, Bauantrag, Bauvorlagen, Abstandsflächen, Stellplätze, Fristen",
+       "Bauvorlagenverordnung Sachsen-Anhalt (Name von Strang D zu bestätigen)"
+      ],
+      "lesart": true,
+      "nach": [
+       "M4"
+      ],
+      "normen_status": {
+       "bund/bbaug/29": "ok"
+      }
+     },
+     {
+      "nr": "M6",
+      "titel": "Einvernehmen der Gemeinde",
+      "normen": [
+       "bund/bbaug/36"
+      ],
+      "entscheidung": "Gemeinde erteilt oder verweigert ihr Einvernehmen (bei §§ 31, 33, 34, 35 BauGB); bei § 30 Abs. 1 nur rechtzeitige Unterrichtung",
+      "dokument": "Ersuchen der Baugenehmigungsbehörde",
+      "behoerde": "Gemeinde",
+      "frist": "Einvernehmen gilt als erteilt, wenn es nicht binnen zwei Monaten verweigert wird",
+      "frist_beleg": [
+       {
+        "norm": "bund/bbaug/36",
+        "zitat": "wenn sie nicht binnen zwei Monaten nach Eingang des Ersuchens der Genehmigungsbehörde verweigert werden",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "M5"
+      ],
+      "parallel_zu": [
+       "M7"
+      ],
+      "normen_status": {
+       "bund/bbaug/36": "ok"
+      }
+     },
+     {
+      "nr": "M7",
+      "titel": "Naturschutz: Eingriffsregelung entfällt, Artenschutz bleibt",
+      "normen": [
+       "bund/bnatschg-2009/18",
+       "bund/bnatschg-2009/44"
+      ],
+      "entscheidung": "Im Plangebiet und im Innenbereich sind §§ 14 bis 17 BNatSchG nicht anzuwenden; die Zugriffsverbote des § 44 gelten unabhängig vom Verfahren",
+      "dokument": "bei Anhaltspunkten artenschutzrechtliche Einschätzung",
+      "behoerde": "Bauherr trägt das Risiko; Naturschutzbehörde (Landesrecht)",
+      "frist": null,
+      "lesart": true,
+      "nach": [
+       "M5"
+      ],
+      "parallel_zu": [
+       "M6"
+      ],
+      "normen_status": {
+       "bund/bnatschg-2009/18": "ok",
+       "bund/bnatschg-2009/44": "ok"
+      }
+     },
+     {
+      "nr": "M8",
+      "titel": "Energiestandard nachweisen",
+      "normen": [
+       "bund/geg/10",
+       "bund/geg/80",
+       "bund/geg/92"
+      ],
+      "entscheidung": "Errichtung als Niedrigstenergiegebäude; Erfüllungserklärung gegenüber der nach Landesrecht zuständigen Behörde",
+      "dokument": "Erfüllungserklärung, Energiebedarfsausweis",
+      "behoerde": "nach Landesrecht zuständige Behörde",
+      "frist": "Erfüllungserklärung nach Fertigstellung, soweit Landesrecht keinen anderen Zeitpunkt bestimmt; Energieausweis unverzüglich nach Fertigstellung",
+      "frist_beleg": [
+       {
+        "norm": "bund/geg/92",
+        "zitat": "Die Erfüllungserklärung ist nach Fertigstellung des Gebäudes vorzulegen, soweit das Landesrecht nicht einen anderen Zeitpunkt der Vorlage bestimmt.",
+        "pruefung": "ok"
+       }
+      ],
+      "landesrecht": [
+       "Landesverordnung zur Durchführung des GEG in Sachsen-Anhalt (Zuständigkeit, Erfüllungserklärung; von Strang D zu bestätigen)"
+      ],
+      "lesart": false,
+      "nach": [
+       "M5"
+      ],
+      "normen_status": {
+       "bund/geg/10": "ok",
+       "bund/geg/80": "ok",
+       "bund/geg/92": "ok"
+      }
+     },
+     {
+      "nr": "M9",
+      "titel": "Niederschlags- und Schmutzwasser",
+      "normen": [
+       "bund/whg-2009/55"
+      ],
+      "entscheidung": "Niederschlagswasser soll ortsnah versickert oder getrennt eingeleitet werden; Anschluss und Benutzung regeln Landeswassergesetz und kommunale Satzung",
+      "dokument": "Entwässerungsantrag nach Satzung (Lesart)",
+      "behoerde": "Gemeinde oder Abwasserzweckverband (Lesart)",
+      "frist": null,
+      "landesrecht": [
+       "Wassergesetz für das Land Sachsen-Anhalt",
+       "kommunale Abwassersatzung"
+      ],
+      "lesart": true,
+      "nach": [
+       "M5"
+      ],
+      "normen_status": {
+       "bund/whg-2009/55": "ok"
+      }
+     }
+    ]
+   },
+   "windenergieanlage": {
+    "titel": "Windenergieanlage an Land in Sachsen-Anhalt (Gesamthöhe über 50 m)",
+    "annahmen": [
+     "Eine bis zwei Anlagen, also keine Windfarm nach Anlage 1 Nr. 1.6 UVPG (die beginnt bei drei Anlagen).",
+     "Variante a: Standort in einem ausgewiesenen Windenergiegebiet. Variante b: Standort außerhalb."
+    ],
+    "schritte": [
+     {
+      "nr": "W1",
+      "titel": "Flächen für Windenergie ausweisen (Land, Region, Gemeinde)",
+      "normen": [
+       "bund/windbg/3",
+       "bund/windbg/2",
+       "bund/rog-2008/7",
+       "bund/bbaug/2",
+       "bund/bbaug/249"
+      ],
+      "entscheidung": "Ausweisung von Windenergiegebieten in Raumordnungs- oder Bauleitplänen mit Umweltprüfung",
+      "dokument": "Regionalplan, Flächennutzungsplan oder Bebauungsplan",
+      "behoerde": "Land, regionale Planungsgemeinschaft, Gemeinde",
+      "frist": "Flächenbeitragswerte bis 31. Dezember 2027 und bis 31. Dezember 2032",
+      "frist_beleg": [
+       {
+        "norm": "bund/windbg/3",
+        "zitat": "bis zum 31. Dezember 2027 mindestens die Flächenbeitragswerte nach der Anlage Spalte 1",
+        "pruefung": "ok"
+       }
+      ],
+      "landesrecht": [
+       "Landesentwicklungsgesetz und Landesentwicklungsplan Sachsen-Anhalt",
+       "Regionalpläne der regionalen Planungsgemeinschaften",
+       "Landesrechtliche Umsetzung der Flächenbeitragswerte (von Strang D zu bestätigen)"
+      ],
+      "lesart": false,
+      "nach": [],
+      "normen_status": {
+       "bund/windbg/3": "ok",
+       "bund/windbg/2": "ok",
+       "bund/rog-2008/7": "ok",
+       "bund/bbaug/2": "ok",
+       "bund/bbaug/249": "ok"
+      }
+     },
+     {
+      "nr": "W2",
+      "titel": "Raumverträglichkeitsprüfung (nur wenn die Raumordnungsbehörde sie einleitet)",
+      "normen": [
+       "bund/rog-2008/15",
+       "bund/rog-2008/16"
+      ],
+      "entscheidung": "Raumverträglichkeit des Vorhabens; überschlägige Prüfung der Umweltauswirkungen",
+      "dokument": "Verfahrensunterlagen mit Angaben nach Anlage 2 UVPG",
+      "behoerde": "Raumordnungsbehörde des Landes",
+      "frist": "Einleitungsentscheidung binnen vier Wochen; Vollständigkeitsprüfung binnen eines Monats; Abschluss binnen sechs Monaten (beschleunigt drei)",
+      "frist_beleg": [
+       {
+        "norm": "bund/rog-2008/15",
+        "zitat": "Die Raumverträglichkeitsprüfung endet innerhalb einer Frist von sechs Monaten nach Vorliegen der vollständigen Verfahrensunterlagen.",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/rog-2008/15",
+        "zitat": "innerhalb von vier Wochen nach dessen Anzeige mit",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/rog-2008/16",
+        "zitat": "grundsätzlich drei Monate",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": true,
+      "nach": [
+       "W1"
+      ],
+      "normen_status": {
+       "bund/rog-2008/15": "ok",
+       "bund/rog-2008/16": "ok"
+      }
+     },
+     {
+      "nr": "W3",
+      "titel": "Genehmigungsbedürftigkeit und Verfahrensart bestimmen",
+      "normen": [
+       "bund/bimschg/4",
+       "bund/bimschv-4-2026/anhang-1",
+       "bund/bimschv-4-2026/2",
+       "bund/bimschg/19"
+      ],
+      "entscheidung": "Immissionsschutzrechtliche Genehmigung im vereinfachten Verfahren (Spalte V), förmlich nur bei UVP-Pflicht oder auf Antrag",
+      "dokument": "—",
+      "behoerde": "Immissionsschutzbehörde (Zuständigkeit nach Landesrecht)",
+      "frist": null,
+      "landesrecht": [
+       "Zuständigkeitsverordnung Immissionsschutz Sachsen-Anhalt (Name von Strang D zu bestätigen)"
+      ],
+      "lesart": false,
+      "nach": [
+       "W1"
+      ],
+      "normen_status": {
+       "bund/bimschg/4": "ok",
+       "bund/bimschv-4-2026/anhang-1": "ok",
+       "bund/bimschv-4-2026/2": "ok",
+       "bund/bimschg/19": "ok"
+      }
+     },
+     {
+      "nr": "W4",
+      "titel": "UVP-Pflicht prüfen",
+      "normen": [
+       "bund/uvpg/anlage-1",
+       "bund/uvpg/7",
+       "bund/windbg/6"
+      ],
+      "entscheidung": "Ab drei Anlagen Vorprüfung, ab 20 UVP; im Windenergiegebiet entfallen UVP und artenschutzrechtliche Prüfung, wenn bei der Ausweisung eine Umweltprüfung stattfand",
+      "dokument": "Angaben für die Vorprüfung",
+      "behoerde": "Genehmigungsbehörde",
+      "frist": "Feststellung spätestens sechs Wochen nach Erhalt der Angaben, verlängerbar um drei oder sechs Wochen",
+      "frist_beleg": [
+       {
+        "norm": "bund/uvpg/7",
+        "zitat": "spätestens sechs Wochen nach Erhalt der nach Absatz 4 erforderlichen Angaben",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "W3"
+      ],
+      "normen_status": {
+       "bund/uvpg/anlage-1": "ok",
+       "bund/uvpg/7": "ok",
+       "bund/windbg/6": "ok"
+      }
+     },
+     {
+      "nr": "W5",
+      "titel": "Antrag und Vollständigkeitsprüfung",
+      "normen": [
+       "bund/bimschg/10",
+       "bund/bimschv-9/7"
+      ],
+      "entscheidung": "Sind Antrag und Unterlagen vollständig?",
+      "dokument": "Antrag mit Zeichnungen, Erläuterungen, Unterlagen zur Prüfung nach § 6 BImSchG",
+      "behoerde": "Genehmigungsbehörde",
+      "frist": "Vollständigkeitsprüfung innerhalb eines Monats, einmal um zwei Wochen verlängerbar",
+      "frist_beleg": [
+       {
+        "norm": "bund/bimschv-9/7",
+        "zitat": "unverzüglich, innerhalb eines Monats, zu prüfen",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/bimschv-9/7",
+        "zitat": "einmal um zwei Wochen verlängern",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "W4"
+      ],
+      "normen_status": {
+       "bund/bimschg/10": "ok",
+       "bund/bimschv-9/7": "ok"
+      }
+     },
+     {
+      "nr": "W6",
+      "titel": "Beteiligung der Fachbehörden und der Gemeinde",
+      "normen": [
+       "bund/bimschg/10",
+       "bund/bimschv-9/11",
+       "bund/bbaug/36",
+       "bund/bnatschg-2009/17",
+       "bund/bnatschg-2009/44",
+       "bund/bnatschg-2009/45b"
+      ],
+      "entscheidung": "Stellungnahmen der Fachbehörden (Naturschutz im Benehmen, Artenschutz, Luftfahrt, Denkmal u. a.); Einvernehmen der Gemeinde, auch im immissionsschutzrechtlichen Verfahren",
+      "dokument": "Stellungnahmen; Einvernehmen",
+      "behoerde": "berührte Behörden, Gemeinde",
+      "frist": "Behörden: ein Monat, danach gilt Schweigen als ‚nicht äußern‘; Gemeinde: Einvernehmen gilt nach zwei Monaten als erteilt",
+      "frist_beleg": [
+       {
+        "norm": "bund/bimschg/10",
+        "zitat": "innerhalb einer Frist von einem Monat keine Stellungnahme abgegeben",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/bbaug/36",
+        "zitat": "Das Einvernehmen der Gemeinde ist auch erforderlich, wenn in einem anderen Verfahren über die Zulässigkeit nach den in Satz 1 bezeichneten Vorschriften entschieden wird",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "W5"
+      ],
+      "parallel_zu": [
+       "W7"
+      ],
+      "normen_status": {
+       "bund/bimschg/10": "ok",
+       "bund/bimschv-9/11": "ok",
+       "bund/bbaug/36": "ok",
+       "bund/bnatschg-2009/17": "ok",
+       "bund/bnatschg-2009/44": "ok",
+       "bund/bnatschg-2009/45b": "ok"
+      }
+     },
+     {
+      "nr": "W7",
+      "titel": "Wasserrechtliche Erlaubnis (falls nötig), außerhalb der Konzentration",
+      "normen": [
+       "bund/bimschg/13",
+       "bund/whg-2009/8",
+       "bund/whg-2009/10"
+      ],
+      "entscheidung": "Die BImSchG-Genehmigung schließt andere Entscheidungen ein, nicht aber Erlaubnisse und Bewilligungen nach §§ 8, 10 WHG",
+      "dokument": "eigener wasserrechtlicher Antrag",
+      "behoerde": "Wasserbehörde (Landesrecht)",
+      "frist": null,
+      "lesart": true,
+      "landesrecht": [
+       "Wassergesetz für das Land Sachsen-Anhalt"
+      ],
+      "nach": [
+       "W5"
+      ],
+      "parallel_zu": [
+       "W6"
+      ],
+      "normen_status": {
+       "bund/bimschg/13": "ok",
+       "bund/whg-2009/8": "ok",
+       "bund/whg-2009/10": "ok"
+      }
+     },
+     {
+      "nr": "W8",
+      "titel": "Entscheidung über die Genehmigung",
+      "normen": [
+       "bund/bimschg/6",
+       "bund/bimschg/10",
+       "bund/bimschg/13",
+       "bund/bbaug/35",
+       "bund/eeg-2014/2"
+      ],
+      "entscheidung": "Genehmigung, wenn Betreiberpflichten erfüllt sind und andere öffentlich-rechtliche Vorschriften nicht entgegenstehen; Belang der erneuerbaren Energien als vorrangig in Abwägungen",
+      "dokument": "Genehmigungsbescheid",
+      "behoerde": "Genehmigungsbehörde",
+      "frist": "Entscheidung binnen sieben Monaten, im vereinfachten Verfahren binnen drei Monaten nach vollständigen Unterlagen; einmal um bis zu drei Monate verlängerbar",
+      "frist_beleg": [
+       {
+        "norm": "bund/bimschg/10",
+        "zitat": "innerhalb einer Frist von sieben Monaten, in vereinfachten Verfahren innerhalb einer Frist von drei Monaten, zu entscheiden",
+        "pruefung": "ok"
+       },
+       {
+        "norm": "bund/bimschg/10",
+        "zitat": "einmalig um bis zu drei Monate verlängern",
+        "pruefung": "ok"
+       }
+      ],
+      "lesart": false,
+      "nach": [
+       "W6",
+       "W7"
+      ],
+      "normen_status": {
+       "bund/bimschg/6": "ok",
+       "bund/bimschg/10": "ok",
+       "bund/bimschg/13": "ok",
+       "bund/bbaug/35": "ok",
+       "bund/eeg-2014/2": "ok"
+      }
+     }
+    ]
+   }
+  },
+  "mehrfachpruefungen": [
+   {
+    "frage": "Umweltauswirkungen des Vorhabens",
+    "stellen": [
+     {
+      "norm": "bund/rog-2008/15",
+      "zitat": "überschlägige Prüfung der Auswirkungen des Vorhabens auf die Schutzgüter nach § 2 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/rog-2008/15",
+      "zitat": "jedoch bleibt die Prüfung der Umweltauswirkungen im Rahmen der Umweltverträglichkeitsprüfung",
+      "pruefung": "ok"
+     }
+    ],
+    "befund": "Das ROG sieht selbst vor, dass die Umweltauswirkungen erst überschlägig in der Raumverträglichkeitsprüfung und dann noch einmal im Zulassungsverfahren geprüft werden.",
+    "lesart": false
+   },
+   {
+    "frage": "Umweltprüfung im Plan und im Vorhaben",
+    "stellen": [
+     {
+      "norm": "bund/bbaug/2",
+      "zitat": "Das Ergebnis der Umweltprüfung ist in der Abwägung zu berücksichtigen.",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/uvpg/50",
+      "zitat": "Eine nach diesem Gesetz vorgeschriebene Vorprüfung entfällt, wenn für den aufzustellenden Bebauungsplan eine Umweltprüfung nach den Vorschriften des Baugesetzbuchs durchgeführt wird.",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/windbg/6",
+      "zitat": "wenn bei Ausweisung des Windenergiegebietes eine Umweltprüfung nach § 8 des Raumordnungsgesetzes oder § 2 Absatz 4 des Baugesetzbuchs durchgeführt wurde",
+      "pruefung": "ok"
+     }
+    ],
+    "befund": "Plan und Vorhaben werden beide auf Umweltauswirkungen geprüft. Bundesrecht kennt Ausnahmen: § 50 UVPG lässt die Vorprüfung entfallen, wenn ein Bebauungsplan schon eine Umweltprüfung hatte, § 6 WindBG die UVP in Windenergiegebieten. Die Ausnahmen gelten nur für die genannten Paare und nicht allgemein.",
+    "lesart": false
+   },
+   {
+    "frage": "Artenschutz",
+    "stellen": [
+     {
+      "norm": "bund/windbg/6",
+      "zitat": "abweichend von den Vorschriften des § 44 Absatz 1 des Bundesnaturschutzgesetzes eine artenschutzrechtliche Prüfung nicht durchzuführen",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/windbg/6",
+      "zitat": "geeignete und verhältnismäßige Minderungsmaßnahmen in den Windenergiegebieten anzuordnen",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/bnatschg-2009/45b",
+      "zitat": "gelten die Maßgaben der Absätze 2 bis 5",
+      "pruefung": "ok"
+     }
+    ],
+    "befund": "Außerhalb der Windenergiegebiete prüft die Genehmigungsbehörde die Zugriffsverbote des § 44 BNatSchG mit den Maßstäben des § 45b. Innerhalb der Gebiete entfällt diese Prüfung, aber die Behörde ordnet Minderungsmaßnahmen an, und zwar auf vorhandener Datengrundlage. Die artenschutzliche Frage wandert also von der Genehmigung in die Planung und bleibt in der Genehmigung als Anordnung bestehen.",
+    "lesart": true
+   },
+   {
+    "frage": "Wille der Gemeinde",
+    "stellen": [
+     {
+      "norm": "bund/bbaug/2",
+      "zitat": "Die Bauleitpläne sind von der Gemeinde in eigener Verantwortung aufzustellen.",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/bbaug/36",
+      "zitat": "im Einvernehmen mit der Gemeinde entschieden",
+      "pruefung": "ok"
+     }
+    ],
+    "befund": "Die Gemeinde legt ihren planerischen Willen im Bauleitplan fest und wird außerhalb des § 30 Abs. 1 BauGB in jedem Einzelverfahren noch einmal um ihr Einvernehmen gefragt; im Windfall auch im immissionsschutzrechtlichen Verfahren.",
+    "lesart": true
+   },
+   {
+    "frage": "Vollständigkeit der Unterlagen",
+    "stellen": [
+     {
+      "norm": "bund/rog-2008/15",
+      "zitat": "Innerhalb eines Monats nach Eingang der Verfahrensunterlagen prüft die zuständige Raumordnungsbehörde deren Vollständigkeit",
+      "pruefung": "ok"
+     },
+     {
+      "norm": "bund/bimschv-9/7",
+      "zitat": "unverzüglich, innerhalb eines Monats, zu prüfen",
+      "pruefung": "ok"
+     }
+    ],
+    "befund": "Wird eine Raumverträglichkeitsprüfung durchgeführt, gibt es zwei getrennte Vollständigkeitsprüfungen mit je einem Monat, bei zwei Behörden, mit teils gleichen Angaben (Anlage 2 UVPG).",
+    "lesart": true
+   }
+  ],
+  "nacheinander": [
+   {
+    "was": "Erst Fläche, dann Vorhaben",
+    "normen": [
+     "bund/windbg/3",
+     "bund/bbaug/249",
+     "bund/windbg/6"
+    ],
+    "befund": "Die Erleichterungen des § 6 WindBG und des § 249 BauGB knüpfen an ausgewiesene Windenergiegebiete und festgestellte Flächenbeitragswerte an. Das Vorhabenverfahren wartet damit auf den Abschluss der Planung.",
+    "lesart": true
+   },
+   {
+    "was": "Zurückstellung bis zur Planänderung",
+    "normen": [
+     "bund/bbaug/15"
+    ],
+    "befund": "Auf Antrag der Gemeinde setzt die Baugenehmigungsbehörde die Entscheidung über Außenbereichsvorhaben bis zu einem Jahr aus, und noch ein weiteres Jahr, wenn besondere Umstände es erfordern. Genehmigung und Flächennutzungsplan laufen dann nacheinander.",
+    "zitat": {
+     "norm": "bund/bbaug/15",
+     "zitat": "um höchstens ein weiteres Jahr aussetzen",
+     "pruefung": "ok"
+    },
+    "lesart": false
+   },
+   {
+    "was": "Raumverträglichkeit vor Zulassung",
+    "normen": [
+     "bund/rog-2008/15"
+    ],
+    "befund": "Die Raumverträglichkeitsprüfung geht der Zulassung voraus; ihr Ergebnis ist nur zusammen mit der Zulassungsentscheidung anfechtbar.",
+    "zitat": {
+     "norm": "bund/rog-2008/15",
+     "zitat": "nur im Rahmen des Rechtsbehelfsverfahrens gegen die nachfolgende Zulassungsentscheidung überprüft werden",
+     "pruefung": "ok"
+    },
+    "lesart": false
+   },
+   {
+    "was": "Wasserrecht neben der Konzentration",
+    "normen": [
+     "bund/bimschg/13"
+    ],
+    "befund": "Die immissionsschutzrechtliche Genehmigung schließt Erlaubnisse und Bewilligungen nach dem Wasserhaushaltsgesetz ausdrücklich nicht ein. Wird eine gebraucht, läuft ein zweites Verfahren, parallel oder danach.",
+    "zitat": {
+     "norm": "bund/bimschg/13",
+     "zitat": "wasserrechtlichen Erlaubnissen und Bewilligungen nach § 8 in Verbindung mit § 10 des Wasserhaushaltsgesetzes",
+     "pruefung": "ok"
+    },
+    "lesart": false
+   }
+  ]
+ },
+ "zitatpruefung": {
+  "ok": 88
+ },
+ "andockstellen_zahl": {
+  "bund/bbaug": 187,
+  "bund/baunvo": 11,
+  "bund/bimschg": 11,
+  "bund/bimschv-4-2026": 0,
+  "bund/bimschv-9": 3,
+  "bund/uvpg": 13,
+  "bund/bnatschg-2009": 40,
+  "bund/whg-2009": 36,
+  "bund/geg": 20,
+  "bund/vwvfg": 6,
+  "bund/rog-2008": 10,
+  "bund/eeg-2014": 12,
+  "bund/windbg": 3
+ }
+}

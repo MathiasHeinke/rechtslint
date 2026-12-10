@@ -1,0 +1,16 @@
+cache/
+
+# Schriftverkehr bleibt außerhalb des öffentlichen Repos (Mathias, 10.12.2026).
+# Neue Schreiben gehören nach intern/.
+intern/
+mails.md
+ansiedlung.md
+kontakt-vermittlung.md
+anfrage-datenabzug.md
+projektmappe.html
+projektmappe.pdf
+x-artikel/tag-und-dm.md
+x-artikel/veroeffentlicht.md
+x-artikel/neon/dm.txt
+x-artikel/neon/prompt.txt
+x-artikel/neon/antwort.txt

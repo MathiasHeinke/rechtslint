@@ -1,0 +1,2142 @@
+[
+ {
+  "nr": 1,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "4",
+  "satz": "(4) Werden an die Gewährung der Leistung Voraussetzungen geknüpft, die nicht aus den nach § 139b gespeicherten Daten bestimmt oder über amtlich bestimmte Schnittstellen der Direktauszahlungsbehörde zu anderen datenverwaltenden Stellen automatisiert bezogen werden können, sind die erforderlichen Daten von der Leistungsbehörde bei den öffentlichen Stellen zu erheben, die diese Daten verarbeiten.",
+  "gelesen_als": [
+   "behoerde/handlung: Nicht automatisiert beziehbare Leistungsvoraussetzungen bei den datenverarbeitenden öffentlichen Stellen erheben.",
+   "behoerde/beteiligung: Nicht automatisiert abrufbare Leistungsvoraussetzungen bei den zuständigen öffentlichen Stellen erheben.",
+   "behoerde/handlung: Erforderliche Daten bei den öffentlichen Stellen erheben, wenn sie nicht automatisiert beziehbar sind."
+  ]
+ },
+ {
+  "nr": 2,
+  "ort": "bund/bbaug/9",
+  "absatz": "2d",
+  "satz": "Der Satzungsbeschluss nach § 10 Absatz 1 ist bis zum Ablauf des 31. Dezember 2026 zu fassen.",
+  "gelesen_als": [
+   "gemeinde/entscheidung: Den Satzungsbeschluss über einen Bebauungsplan zur Wohnraumversorgung bis zum Fristende fassen.",
+   "gemeinde/handlung: Den Satzungsbeschluss für den Bebauungsplan zur Wohnraumversorgung bis Ende 2026 fassen.",
+   "gemeinde/handlung: Den Satzungsbeschluss für den Bebauungsplan zur Wohnraumversorgung bis Ende 2026 fassen."
+  ]
+ },
+ {
+  "nr": 3,
+  "ort": "bund/whg-2009/94",
+  "absatz": "1",
+  "satz": "Kommt eine Einigung über die Kostenteilung nach Satz 1 Nummer 4 nicht zustande, setzt die zuständige Behörde ein angemessenes Entgelt fest.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei fehlender Einigung über die Kostenteilung ein angemessenes Entgelt festsetzen.",
+   "behoerde/entscheidung: Bei fehlender Einigung über die Kostenteilung der Anlagenmitbenutzung ein angemessenes Entgelt festsetzen.",
+   "behoerde/entscheidung: Bei fehlender Einigung über die Kostenteilung ein angemessenes Entgelt festsetzen."
+  ]
+ },
+ {
+  "nr": 4,
+  "ort": "bund/bbaug/10a",
+  "absatz": "1",
+  "satz": "(1) Dem in Kraft getretenen Bebauungsplan ist eine zusammenfassende Erklärung beizufügen über die Art und Weise, wie die Umweltbelange und die Ergebnisse der Öffentlichkeits- und Behördenbeteiligung in dem Bebauungsplan berücksichtigt wurden, und über die Gründe, aus denen der Plan nach Abwägung mit den geprüften, in Betracht kommenden anderweitigen Planungsmöglichkeiten gewählt wurde.",
+  "gelesen_als": [
+   "gemeinde/handlung: Dem in Kraft getretenen Bebauungsplan eine zusammenfassende Erklärung beifügen.",
+   "gemeinde/aufzeichnung: Dem in Kraft getretenen Bebauungsplan eine zusammenfassende Erklärung zu Umweltbelangen, Beteiligung und Abwägung beifügen.",
+   "gemeinde/handlung: Dem in Kraft getretenen Bebauungsplan eine zusammenfassende Erklärung beifügen."
+  ]
+ },
+ {
+  "nr": 5,
+  "ort": "bund/whg-2009/94",
+  "absatz": "1",
+  "satz": "(1) Die zuständige Behörde kann Betreiber einer Grundstücksentwässerungs-, Wasserversorgungs- oder Abwasseranlage verpflichten, deren Mitbenutzung einer anderen Person zu gestatten, wenn\n1. diese Person Maßnahmen der Entwässerung, Wasserversorgung oder Abwasserbeseitigung anders nicht zweckmäßig oder nur mit erheblichem Mehraufwand ausführen kann,\n2. die Maßnahmen zur Gewässerbewirtschaftung oder zur Erfüllung gesetzlicher Pflichten erforderlich sind,\n3. der Betrieb der Anlage nicht wesentlich beeinträchtigt wird und\n4. die zur Mitbenutzung berechtigte Person einen angemessenen Teil der Kosten für die Errichtung, den Betrieb und die Unterhaltung der Anlage übernimmt.",
+  "gelesen_als": [
+   "unternehmen/handlung: Auf Verlangen der Behörde die Mitbenutzung der Anlage durch eine andere Person gestatten.",
+   "jeder/handlung: Auf behördliche Verpflichtung anderen Personen die Mitbenutzung einer Entwässerungs-, Wasserversorgungs- oder Abwasseranlage gestatten.",
+   "unternehmen/handlung: Auf Verpflichtung die Mitbenutzung der Anlage durch eine andere Person gestatten."
+  ]
+ },
+ {
+  "nr": 6,
+  "ort": "bund/bbaug/10",
+  "absatz": "2",
+  "satz": "(2) Bebauungspläne nach § 8 Absatz 2 Satz 2, Absatz 3 Satz 2 und Absatz 4 bedürfen der Genehmigung der höheren Verwaltungsbehörde. § 6 Absatz 2 und 4 ist entsprechend anzuwenden.",
+  "gelesen_als": [
+   "unternehmen/genehmigung: Bestimmte Bebauungspläne nur mit Genehmigung der höheren Verwaltungsbehörde beschließen.",
+   "gemeinde/genehmigung: Für bestimmte Bebauungspläne die Genehmigung der höheren Verwaltungsbehörde einholen.",
+   "gemeinde/genehmigung: Bestimmte Bebauungspläne nur mit Genehmigung der höheren Verwaltungsbehörde beschließen."
+  ]
+ },
+ {
+  "nr": 7,
+  "ort": "bund/ao-1977/325",
+  "absatz": "",
+  "satz": "Die Arrestanordnung ist aufzuheben, wenn nach ihrem Erlass Umstände bekannt werden, die die Arrestanordnung nicht mehr gerechtfertigt erscheinen lassen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die Arrestanordnung aufheben, wenn nachträglich Umstände bekannt werden, die den Arrest nicht mehr rechtfertigen.",
+   "behoerde/entscheidung: Arrestanordnung aufheben, wenn Umstände sie nicht mehr gerechtfertigt erscheinen lassen.",
+   "behoerde/entscheidung: Arrestanordnung aufheben, wenn Umstände sie nicht mehr gerechtfertigt erscheinen lassen."
+  ]
+ },
+ {
+  "nr": 8,
+  "ort": "bund/ao-1977/322",
+  "absatz": "4",
+  "satz": "(4) Zwangsversteigerung und Zwangsverwaltung soll die Vollstreckungsbehörde nur beantragen, wenn festgestellt ist, dass der Geldbetrag durch Vollstreckung in das bewegliche Vermögen nicht beigetrieben werden kann.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Vor Beantragung von Zwangsversteigerung oder Zwangsverwaltung feststellen, dass die Vollstreckung in bewegliches Vermögen erfolglos bleibt.",
+   "behoerde/entscheidung: Vor Antrag auf Zwangsversteigerung oder -verwaltung feststellen, dass bewegliches Vermögen nicht ausreicht.",
+   "behoerde/handlung: Zwangsversteigerung und Zwangsverwaltung nur beantragen, wenn feststeht, dass Beitreibung im beweglichen Vermögen nicht möglich ist."
+  ]
+ },
+ {
+  "nr": 9,
+  "ort": "bund/estg/43",
+  "absatz": "4",
+  "satz": "(4) Der Steuerabzug ist auch dann vorzunehmen, wenn die Kapitalerträge beim Gläubiger zu den Einkünften aus Land- und Forstwirtschaft, aus Gewerbebetrieb, aus selbständiger Arbeit oder aus Vermietung und Verpachtung gehören.",
+  "gelesen_als": [
+   "unternehmen/zahlung: Steuerabzug auch bei Kapitalerträgen vornehmen, die beim Gläubiger zu anderen Einkunftsarten gehören.",
+   "unternehmen/zahlung: Steuerabzug auch vornehmen, wenn die Kapitalerträge zu Betriebs- oder Vermietungseinkünften des Gläubigers gehören.",
+   "unternehmen/zahlung: Steuerabzug auch vornehmen, wenn die Kapitalerträge zu Betriebs- oder Vermietungseinkünften des Gläubigers gehören."
+  ]
+ },
+ {
+  "nr": 10,
+  "ort": "bund/bbaug/12",
+  "absatz": "5",
+  "satz": "(5) Ein Wechsel des Vorhabenträgers bedarf der Zustimmung der Gemeinde.",
+  "gelesen_als": [
+   "jeder/genehmigung: Wechsel des Vorhabenträgers nur mit Zustimmung der Gemeinde.",
+   "jeder/genehmigung: Für einen Wechsel des Vorhabenträgers die Zustimmung der Gemeinde einholen.",
+   "jeder/genehmigung: Wechsel des Vorhabenträgers nur mit Zustimmung der Gemeinde."
+  ]
+ },
+ {
+  "nr": 11,
+  "ort": "bund/ao-1977/327",
+  "absatz": "",
+  "satz": "Die Verwertung darf erst erfolgen, wenn dem Vollstreckungsschuldner die Verwertungsabsicht bekannt gegeben und seit der Bekanntgabe mindestens eine Woche verstrichen ist.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Verwertungsabsicht bekannt geben und vor Verwertung der Sicherheiten mindestens eine Woche warten.",
+   "behoerde/bekanntmachung: Vor der Verwertung von Sicherheiten dem Vollstreckungsschuldner die Verwertungsabsicht bekannt geben und mindestens eine Woche abwarten.",
+   "behoerde/beteiligung: Dem Vollstreckungsschuldner die Verwertungsabsicht bekannt geben und eine Woche abwarten."
+  ]
+ },
+ {
+  "nr": 12,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "18",
+  "satz": "(18) Abweichend von § 39c können Bieter in den Ausschreibungen für Biomasseanlagen nach den §§ 39 bis 39i in den Jahren 2024 und 2025 einmalig ein Gebot für eine bezuschlagte Biomasseanlage abgeben (Biomasse-Zusatzgebot), wenn der zuerst erteilte Zuschlag für die Biomasseanlage in einem Gebotstermin nach dem 31. Dezember 2020 und vor dem 1. Januar 2024 erteilt wurde.",
+  "gelesen_als": [
+   "unternehmen/antrag: Für eine bereits bezuschlagte Biomasseanlage 2024 oder 2025 einmalig ein Biomasse-Zusatzgebot abgeben, mit Zuschlags- und Registernummer."
+  ]
+ },
+ {
+  "nr": 13,
+  "ort": "bund/bnatschg-2009/20",
+  "absatz": "1",
+  "satz": "(1) Es wird ein Netz verbundener Biotope (Biotopverbund) geschaffen, das mindestens 10 Prozent der Fläche eines jeden Landes umfassen soll.",
+  "gelesen_als": [
+   "behoerde/handlung: Einen Biotopverbund schaffen, der mindestens 10 Prozent der Fläche jedes Landes umfasst."
+  ]
+ },
+ {
+  "nr": 14,
+  "ort": "bund/bimschg/37h",
+  "absatz": "2",
+  "satz": "(2) Übersteigt das Verhältnis aus der Übererfüllung und der Summe der Referenzwerte aller Verpflichteten in einem Verpflichtungsjahr die Differenz aus dem Prozentsatz des laufenden und des folgenden Verpflichtungsjahres, so erhöht die Bundesregierung den Prozentsatz nach § 37a Absatz 4 Satz 2 durch Rechtsverordnung ohne Zustimmung des Bundesrates für alle nachfolgenden Verpflichtungsjahre.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei übersteigender Übererfüllung den Prozentsatz per Rechtsverordnung erhöhen.",
+   "behoerde/entscheidung: Bei übersteigender Übererfüllung den Prozentsatz per Rechtsverordnung erhöhen.",
+   "behoerde/entscheidung: Bei Übersteigen der Übererfüllungsschwelle den Quotenprozentsatz für nachfolgende Jahre per Verordnung erhöhen."
+  ]
+ },
+ {
+  "nr": 15,
+  "ort": "bund/bbaug/12",
+  "absatz": "5",
+  "satz": "Die Zustimmung darf nur dann verweigert werden, wenn Tatsachen die Annahme rechtfertigen, dass die Durchführung des Vorhaben- und Erschließungsplans innerhalb der Frist nach Absatz 1 gefährdet ist.",
+  "gelesen_als": [
+   "gemeinde/entscheidung: Zustimmung zum Trägerwechsel nur bei gefährdeter fristgerechter Durchführung verweigern."
+  ]
+ },
+ {
+  "nr": 16,
+  "ort": "bund/ao-1977/141",
+  "absatz": "1",
+  "satz": "(1) Gewerbliche Unternehmer sowie Land- und Forstwirte, die nach den Feststellungen der Finanzbehörde für den einzelnen Betrieb\n1. einen Gesamtumsatz im Sinne des § 19 Absatz 2 Satz 1 des Umsatzsteuergesetzes von mehr als 800 000 Euro im Kalenderjahr oder\n2. (weggefallen)\n3. (weggefallen)\n4. einen Gewinn aus Gewerbebetrieb von mehr als 80 000 Euro im Wirtschaftsjahr oder\n5. einen Gewinn aus Land- und Forstwirtschaft von mehr als 80 000 Euro im Kalenderjahr\ngehabt haben, sind auch dann verpflichtet, für diesen Betrieb Bücher zu führen und auf Grund jährlicher Bestandsaufnahmen Abschlüsse zu machen, wenn sich eine Buchführungspflicht nicht aus § 140 ergibt.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Bei Überschreiten der Umsatz- oder Gewinngrenzen Bücher führen und jährlich Abschlüsse auf Grund von Bestandsaufnahmen machen.",
+   "unternehmen/aufzeichnung: Ab bestimmten Umsatz- oder Gewinngrenzen für den Betrieb Bücher führen und jährlich nach Bestandsaufnahme Abschlüsse erstellen.",
+   "unternehmen/aufzeichnung: Bei Überschreiten der Umsatz- oder Gewinngrenzen Bücher führen und jährlich Abschlüsse machen."
+  ]
+ },
+ {
+  "nr": 17,
+  "ort": "bund/whg-2009/89",
+  "absatz": "2",
+  "satz": "(2) Gelangen aus einer Anlage, die bestimmt ist, Stoffe herzustellen, zu verarbeiten, zu lagern, abzulagern, zu befördern oder wegzuleiten, derartige Stoffe in ein Gewässer, ohne in dieses eingebracht oder eingeleitet zu sein, und wird dadurch die Wasserbeschaffenheit nachteilig verändert, so ist der Betreiber der Anlage zum Ersatz des daraus einem anderen entstehenden Schadens verpflichtet.",
+  "gelesen_als": [
+   "unternehmen/zahlung: Schaden ersetzen, wenn Stoffe aus der Anlage ins Gewässer gelangen und es verschlechtern.",
+   "unternehmen/zahlung: Schaden ersetzen, der durch Stoffe aus einer Anlage nachteilig in ein Gewässer entsteht.",
+   "unternehmen/zahlung: Den durch aus einer Anlage ins Gewässer gelangte Stoffe verursachten Schaden ersetzen."
+  ]
+ },
+ {
+  "nr": 18,
+  "ort": "bund/ao-1977/328",
+  "absatz": "2",
+  "satz": "(2) Es ist dasjenige Zwangsmittel zu bestimmen, durch das der Pflichtige und die Allgemeinheit am wenigsten beeinträchtigt werden.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Das Zwangsmittel bestimmen, das den Pflichtigen und die Allgemeinheit am wenigsten beeinträchtigt.",
+   "behoerde/entscheidung: Das am wenigsten beeinträchtigende, verhältnismäßige Zwangsmittel bestimmen.",
+   "behoerde/entscheidung: Das Zwangsmittel so wählen, dass Pflichtige und Allgemeinheit am wenigsten beeinträchtigt werden."
+  ]
+ },
+ {
+  "nr": 19,
+  "ort": "bund/whg-2009/96",
+  "absatz": "4",
+  "satz": "(4) Wird die Nutzung eines Grundstücks infolge der die Entschädigungspflicht auslösenden behördlichen Anordnung unmöglich oder erheblich erschwert, so kann der Grundstückseigentümer verlangen, dass die entschädigungspflichtige Person das Grundstück zum Verkehrswert erwirbt.",
+  "gelesen_als": [
+   "jeder/handlung: Auf Verlangen des Eigentümers ein nicht mehr zweckmäßig nutzbares Grundstück oder Restgrundstück zum Verkehrswert erwerben."
+  ]
+ },
+ {
+  "nr": 20,
+  "ort": "bund/bbaug/9",
+  "absatz": "7",
+  "satz": "(7) Der Bebauungsplan setzt die Grenzen seines räumlichen Geltungsbereichs fest.",
+  "gelesen_als": [
+   "gemeinde/handlung: Im Bebauungsplan die Grenzen seines räumlichen Geltungsbereichs festsetzen."
+  ]
+ },
+ {
+  "nr": 21,
+  "ort": "bund/whg-2009/96",
+  "absatz": "2",
+  "satz": "(2) Soweit als Entschädigung durch Gesetz nicht wasserwirtschaftliche oder andere Maßnahmen zugelassen werden, ist die Entschädigung in Geld festzusetzen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Entschädigung in Geld festsetzen, soweit keine anderen Maßnahmen gesetzlich zugelassen sind.",
+   "behoerde/entscheidung: Entschädigung in Geld festsetzen, soweit nicht andere Maßnahmen zugelassen sind."
+  ]
+ },
+ {
+  "nr": 22,
+  "ort": "bund/ao-1977/332",
+  "absatz": "1",
+  "satz": "Zur Erfüllung der Verpflichtung ist eine angemessene Frist zu bestimmen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: In der Androhung eine angemessene Frist zur Erfüllung der Verpflichtung bestimmen.",
+   "behoerde/handlung: Bei Androhung der Zwangsmittel eine angemessene Frist zur Erfüllung bestimmen.",
+   "behoerde/entscheidung: Angemessene Frist zur Erfüllung der Verpflichtung bestimmen."
+  ]
+ },
+ {
+  "nr": 23,
+  "ort": "bund/estg/43a",
+  "absatz": "2",
+  "satz": "11Die übernehmende auszahlende Stelle hat als Anschaffungskosten den von der abgebenden Stelle angesetzten Börsenpreis anzusetzen und die bei der Übertragung als Einnahmen aus der Veräußerung angesetzten Stückzinsen nach Absatz 3 zu berücksichtigen.",
+  "gelesen_als": [
+   "unternehmen/handlung: Als Anschaffungskosten den angesetzten Börsenpreis ansetzen und Stückzinsen berücksichtigen.",
+   "unternehmen/handlung: Als Anschaffungskosten den angesetzten Börsenpreis ansetzen und Stückzinsen berücksichtigen.",
+   "unternehmen/handlung: Von abgebender Stelle angesetzten Börsenpreis als Anschaffungskosten ansetzen und Stückzinsen berücksichtigen."
+  ]
+ },
+ {
+  "nr": 24,
+  "ort": "bund/ao-1977/143",
+  "absatz": "2",
+  "satz": "(2) Aufzuzeichnen sind alle Waren einschließlich der Rohstoffe, unfertigen Erzeugnisse, Hilfsstoffe und Zutaten, die der Unternehmer im Rahmen seines Gewerbebetriebs zur Weiterveräußerung oder zum Verbrauch entgeltlich oder unentgeltlich, für eigene oder für fremde Rechnung, erwirbt; dies gilt auch dann, wenn die Waren vor der Weiterveräußerung oder dem Verbrauch be- oder verarbeitet werden sollen.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Alle zur Weiterveräußerung oder zum Verbrauch erworbenen Waren aufzeichnen.",
+   "unternehmen/aufzeichnung: Alle im Gewerbebetrieb erworbenen Waren, auch Rohstoffe und Zutaten, aufzeichnen.",
+   "unternehmen/aufzeichnung: Alle für Weiterveräußerung oder Verbrauch erworbenen Waren einschließlich Rohstoffen, Hilfsstoffen und Zutaten aufzeichnen."
+  ]
+ },
+ {
+  "nr": 25,
+  "ort": "bund/estg/50d",
+  "absatz": "8",
+  "satz": "(8) 1Sind Einkünfte eines unbeschränkt Steuerpflichtigen aus nichtselbständiger Arbeit (§ 19) nach einem Abkommen zur Vermeidung der Doppelbesteuerung von der Bemessungsgrundlage der deutschen Steuer auszunehmen, wird die Freistellung bei der Veranlagung ungeachtet des Abkommens nur gewährt, soweit der Steuerpflichtige nachweist, dass der Staat, dem nach dem Abkommen das Besteuerungsrecht zusteht, auf dieses Besteuerungsrecht verzichtet hat oder dass die in diesem Staat auf die Einkünfte festgesetzten Steuern entrichtet wurden.",
+  "gelesen_als": [
+   "jeder/nachweis: Für die abkommensrechtliche Freistellung nachweisen, dass der andere Staat verzichtet hat oder die Steuern entrichtet wurden.",
+   "buerger/nachweis: Für die Freistellung von Arbeitslohn den ausländischen Besteuerungsverzicht oder die Entrichtung der ausländischen Steuern nachweisen.",
+   "jeder/nachweis: Für Freistellung ausländischer Arbeitseinkünfte nachweisen, dass der andere Staat verzichtet hat oder Steuern entrichtet wurden."
+  ]
+ },
+ {
+  "nr": 26,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "4Auf Verlangen des Gläubigers der Kapitalerträge hat sie über die Höhe eines nicht ausgeglichenen Verlusts eine Bescheinigung nach amtlich vorgeschriebenem Muster zu erteilen; der Verlustübertrag entfällt in diesem Fall.",
+  "gelesen_als": [
+   "unternehmen/nachweis: Auf Verlangen eine Verlustbescheinigung nach amtlichem Muster erteilen.",
+   "unternehmen/nachweis: Auf Verlangen eine Bescheinigung über nicht ausgeglichene Verluste nach amtlichem Muster erteilen.",
+   "unternehmen/nachweis: Auf Verlangen des Gläubigers Verlustbescheinigung nach amtlichem Muster erteilen."
+  ]
+ },
+ {
+  "nr": 27,
+  "ort": "bund/ao-1977/326",
+  "absatz": "1",
+  "satz": "(1) Auf Antrag der für die Steuerfestsetzung zuständigen Finanzbehörde kann das Amtsgericht einen persönlichen Sicherheitsarrest anordnen, wenn er erforderlich ist, um die gefährdete Vollstreckung in das Vermögen des Pflichtigen zu sichern.",
+  "gelesen_als": [
+   "behoerde/antrag: Für die Anordnung eines persönlichen Sicherheitsarrestes einen Antrag beim Amtsgericht stellen.",
+   "behoerde/antrag: Persönlichen Sicherheitsarrest nur auf Antrag der Finanzbehörde durch das Amtsgericht anordnen lassen.",
+   "behoerde/antrag: Für einen persönlichen Sicherheitsarrest beim Amtsgericht einen Antrag mit Anspruch und Arrestgrund stellen."
+  ]
+ },
+ {
+  "nr": 28,
+  "ort": "bund/bnatschg-2009/21",
+  "absatz": "5",
+  "satz": "(5) Unbeschadet des § 30 sind die oberirdischen Gewässer einschließlich ihrer Randstreifen, Uferzonen und Auen als Lebensstätten und Biotope für natürlich vorkommende Tier- und Pflanzenarten zu erhalten.",
+  "gelesen_als": [
+   "jeder/handlung: Oberirdische Gewässer mit Randstreifen, Uferzonen und Auen als Lebensstätten und Biotope erhalten.",
+   "behoerde/handlung: Oberirdische Gewässer samt Randstreifen, Uferzonen und Auen als Lebensstätten erhalten und weiterentwickeln.",
+   "behoerde/handlung: Oberirdische Gewässer samt Randstreifen, Uferzonen und Auen als Biotope erhalten."
+  ]
+ },
+ {
+  "nr": 29,
+  "ort": "bund/bnatschg-2009/19",
+  "absatz": "4",
+  "satz": "(4) Hat eine verantwortliche Person nach dem Umweltschadensgesetz eine Schädigung geschützter Arten oder natürlicher Lebensräume verursacht, so trifft sie die erforderlichen Sanierungsmaßnahmen gemäß Anhang II Nummer 1 der Richtlinie 2004/35/EG.",
+  "gelesen_als": [
+   "unternehmen/handlung: Bei verursachter Schädigung geschützter Arten oder Lebensräume die erforderlichen Sanierungsmaßnahmen treffen.",
+   "jeder/handlung: Bei verursachter Schädigung geschützter Arten oder Lebensräume die erforderlichen Sanierungsmaßnahmen treffen.",
+   "unternehmen/handlung: Bei verursachter Schädigung geschützter Arten oder Lebensräume die erforderlichen Sanierungsmaßnahmen treffen."
+  ]
+ },
+ {
+  "nr": 30,
+  "ort": "bund/whg-2009/99a",
+  "absatz": "1",
+  "satz": "Der Eigentümer kann verlangen, dass sich der Vorkauf auf das gesamte Grundstück erstreckt, wenn ihm der weitere Verbleib des anderen Grundstücksteils in seinem Eigentum wirtschaftlich nicht zuzumuten ist.",
+  "gelesen_als": [
+   "jeder/antrag: Bei unzumutbarem Verbleib eines Restgrundstücks verlangen, dass sich der Vorkauf auf das gesamte Grundstück erstreckt."
+  ]
+ },
+ {
+  "nr": 31,
+  "ort": "bund/ao-1977/143",
+  "absatz": "1",
+  "satz": "(1) Gewerbliche Unternehmer müssen den Wareneingang gesondert aufzeichnen.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Den Wareneingang gesondert aufzeichnen, mit Tag, Lieferer, Warenbezeichnung, Preis und Belegverweis.",
+   "unternehmen/aufzeichnung: Den Wareneingang mit Pflichtangaben zu Datum, Lieferer, Ware, Preis und Beleg gesondert aufzeichnen.",
+   "unternehmen/aufzeichnung: Den Wareneingang gesondert aufzeichnen."
+  ]
+ },
+ {
+  "nr": 32,
+  "ort": "bund/estg/43a",
+  "absatz": "2",
+  "satz": "3Überträgt der Steuerpflichtige die Wirtschaftsgüter auf ein anderes Depot, hat die abgebende inländische auszahlende Stelle der übernehmenden inländischen auszahlenden Stelle die Anschaffungsdaten mitzuteilen.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Bei Depotübertrag der übernehmenden Stelle die Anschaffungsdaten mitteilen.",
+   "unternehmen/anzeige: Bei Depotübertrag der übernehmenden inländischen auszahlenden Stelle die Anschaffungsdaten mitteilen.",
+   "unternehmen/anzeige: Bei Depotübertrag der übernehmenden Stelle die Anschaffungsdaten mitteilen."
+  ]
+ },
+ {
+  "nr": 33,
+  "ort": "bund/whg-2009/88",
+  "absatz": "2",
+  "satz": "(2) Wer wasserwirtschaftliche Maßnahmen durchführt, hat der zuständigen Behörde auf deren Anordnung bei ihm vorhandene Informationen zu übermitteln und Auskünfte zu erteilen.",
+  "gelesen_als": [
+   "jeder/auskunft: Auf Anordnung der Behörde vorhandene Informationen übermitteln und Auskünfte erteilen.",
+   "jeder/auskunft: Auf behördliche Anordnung vorhandene Informationen übermitteln und Auskünfte zu wasserwirtschaftlichen Maßnahmen erteilen.",
+   "jeder/auskunft: Auf Anordnung der Behörde vorhandene Informationen übermitteln und Auskünfte erteilen."
+  ]
+ },
+ {
+  "nr": 34,
+  "ort": "bund/ao-1977/145",
+  "absatz": "1",
+  "satz": "(1) Die Buchführung muss so beschaffen sein, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann.",
+  "gelesen_als": [
+   "jeder/aufzeichnung: Buchführung so gestalten, dass ein sachverständiger Dritter zeitnah Überblick erhält und Geschäftsvorfälle nachvollziehbar sind.",
+   "unternehmen/aufzeichnung: Die Buchführung übersichtlich und nachvollziehbar führen, sodass Geschäftsvorfälle und Unternehmenslage in angemessener Zeit erkennbar sind.",
+   "jeder/aufzeichnung: Die Buchführung so gestalten, dass sie einem sachverständigen Dritten einen Überblick vermittelt."
+  ]
+ },
+ {
+  "nr": 35,
+  "ort": "bund/bbaug/227",
+  "absatz": "2",
+  "satz": "(2) Erscheint der Beteiligte, der den Antrag auf gerichtliche Entscheidung gestellt hat, in einem Termin zur mündlichen Verhandlung nicht, so kann jeder andere Beteiligte eine Entscheidung nach Lage der Akten beantragen.",
+  "gelesen_als": [
+   "jeder/antrag: Bei Ausbleiben des Antragstellers in der mündlichen Verhandlung eine Entscheidung nach Lage der Akten beantragen.",
+   "behoerde/antrag: Bei Säumnis des Antragstellers Entscheidung nach Lage der Akten beantragen.",
+   "jeder/antrag: Entscheidung nach Lage der Akten bei Säumnis des Antragstellers beantragen."
+  ]
+ },
+ {
+  "nr": 36,
+  "ort": "bund/bimschg/37g",
+  "absatz": "",
+  "satz": "Die Bundesregierung evaluiert die §§ 37a bis 37f dieses Gesetzes sowie die auf Grund dieser Regelungen erlassenen Verordnungen, insbesondere die Verordnung zur Durchführung der Regelungen der Biokraftstoffquote, die Verordnung zur Anrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Ölen auf die Treibhausgasquote, die Verordnung zur Festlegung weiterer Bestimmungen zur Treibhausgasminderung bei Kraftstoffen sowie die Biokraftstoff-Nachhaltigkeitsverordnung und legt dem Deutschen Bundestag bis zum 15. Dezember 2028 und dann alle zwei Jahre einen Erfahrungsbericht vor.",
+  "gelesen_als": [
+   "behoerde/handlung: Bericht dem Bundestag und Bundesrat übermitteln und alle zwei Jahre einen Erfahrungsbericht vorlegen.",
+   "behoerde/beteiligung: Die Regelungen zu Kraftstoffen evaluieren und dem Deutschen Bundestag regelmäßig einen Erfahrungsbericht vorlegen.",
+   "behoerde/bericht: Die Regelungen zu Kraftstoffquoten evaluieren und dem Bundestag einen Erfahrungsbericht vorlegen."
+  ]
+ },
+ {
+  "nr": 37,
+  "ort": "bund/ao-1977/316",
+  "absatz": "2",
+  "satz": "Er kann zur Abgabe der Erklärung durch ein Zwangsgeld angehalten werden; § 334 ist nicht anzuwenden.",
+  "gelesen_als": [
+   "behoerde/handlung: Der Drittschuldner kann durch Zwangsgeld zur Abgabe der Erklärung angehalten werden."
+  ]
+ },
+ {
+  "nr": 38,
+  "ort": "bund/ao-1977/318",
+  "absatz": "3",
+  "satz": "(3) Bei Pfändung eines Anspruchs, der eine unbewegliche Sache betrifft, ordnet die Vollstreckungsbehörde an, dass die Sache an einen Treuhänder herauszugeben sei, den das Amtsgericht der belegenen Sache auf Antrag der Vollstreckungsbehörde bestellt.",
+  "gelesen_als": [
+   "behoerde/antrag: Bestellung eines Treuhänders beim Amtsgericht beantragen, an den die unbewegliche Sache herauszugeben ist.",
+   "behoerde/entscheidung: Bei Pfändung eines Herausgabeanspruchs über eine unbewegliche Sache die Herausgabe an einen Treuhänder anordnen.",
+   "behoerde/antrag: Beim Amtsgericht der belegenen Sache die Bestellung eines Treuhänders beantragen."
+  ]
+ },
+ {
+  "nr": 39,
+  "ort": "bund/bbaug/9",
+  "absatz": "6",
+  "satz": "(6) Nach anderen gesetzlichen Vorschriften getroffene Festsetzungen, gemeindliche Regelungen zum Anschluss- und Benutzungszwang sowie Denkmäler nach Landesrecht sollen in den Bebauungsplan nachrichtlich übernommen werden, soweit sie zu seinem Verständnis oder für die städtebauliche Beurteilung von Baugesuchen notwendig oder zweckmäßig sind.",
+  "gelesen_als": [
+   "gemeinde/aufzeichnung: Andere Festsetzungen, Anschluss- und Benutzungszwänge sowie Denkmäler nachrichtlich in den Bebauungsplan übernehmen."
+  ]
+ },
+ {
+  "nr": 40,
+  "ort": "bund/estg/52",
+  "absatz": "22c",
+  "satz": "2Auf unwiderruflichen Antrag des jeweiligen Mitunternehmers ist § 14 Absatz 3 auch für Übertragungen oder Überführungen vor dem 17. Dezember 2020 anzuwenden.",
+  "gelesen_als": [
+   "jeder/antrag: Wer die neue Regelung auch für frühere Grundstücksübertragungen nutzen will, muss einen unwiderruflichen Antrag stellen.",
+   "unternehmen/antrag: Für Grundstücksübertragungen oder -überführungen vor dem 17. Dezember 2020 beim zuständigen Finanzamt einen unwiderruflichen Antrag stellen.",
+   "jeder/antrag: Unwiderruflich beantragen, dass die Grundstücksregelung auch für frühere Übertragungen oder Überführungen gilt."
+  ]
+ },
+ {
+  "nr": 41,
+  "ort": "bund/estg/50d",
+  "absatz": "10",
+  "satz": "5Sind Einkünfte im Sinne der Sätze 1 bis 4 einer Person zuzurechnen, die nach einem Abkommen zur Vermeidung der Doppelbesteuerung als im anderen Staat ansässig gilt, und weist der Steuerpflichtige nach, dass der andere Staat die Einkünfte besteuert, ohne die darauf entfallende deutsche Steuer anzurechnen, ist die in diesem Staat nachweislich auf diese Einkünfte festgesetzte und gezahlte und um einen entstandenen Ermäßigungsanspruch gekürzte, der deutschen Einkommensteuer entsprechende, anteilige ausländische Steuer bis zur Höhe der anteilig auf diese Einkünfte entfallenden deutschen Einkommensteuer anzurechnen.",
+  "gelesen_als": [
+   "jeder/nachweis: Für die Anrechnung ausländischer Steuer nachweisen, dass der andere Staat die Einkünfte ohne Anrechnung deutscher Steuer besteuert.",
+   "jeder/nachweis: Für die Steueranrechnung die Besteuerung ohne deutsche Anrechnung und die gezahlte Steuer im anderen Staat nachweisen.",
+   "jeder/nachweis: Für Anrechnung ausländischer Steuer nachweisen, dass der andere Staat die Einkünfte besteuert, ohne deutsche Steuer anzurechnen."
+  ]
+ },
+ {
+  "nr": 42,
+  "ort": "bund/geg/4",
+  "absatz": "3",
+  "satz": "Der Bund berichtet über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung berichten.",
+   "behoerde/bericht: Über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung berichten.",
+   "behoerde/bericht: Über die Erfüllung der Vorbildfunktion im Klimaschutzbericht der Bundesregierung berichten."
+  ]
+ },
+ {
+  "nr": 43,
+  "ort": "bund/ao-1977/144",
+  "absatz": "3",
+  "satz": "(3) Die Aufzeichnungen müssen die folgenden Angaben enthalten:\n1. den Tag des Warenausgangs oder das Datum der Rechnung,\n2. den Namen oder die Firma und die Anschrift des Abnehmers,\n3. die handelsübliche Bezeichnung der Ware,\n4. den Preis der Ware,\n5. einen Hinweis auf den Beleg.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Warenausgangsaufzeichnungen mit Tag, Abnehmer, Warenbezeichnung, Preis und Belegverweis führen."
+  ]
+ },
+ {
+  "nr": 44,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "5",
+  "satz": "(5) Die Erklärung zum Nationalpark oder Nationalen Naturmonument einschließlich ihrer Änderung ergeht im Benehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und dem Bundesministerium für Verkehr und digitale Infrastruktur.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Erklärung zum Nationalpark oder Naturmonument im Benehmen mit den Bundesministerien erlassen.",
+   "behoerde/beteiligung: Für die Erklärung oder Änderung eines Nationalparks oder Nationalen Naturmonuments das Benehmen zweier Bundesministerien einholen.",
+   "behoerde/beteiligung: Erklärung zum Nationalpark oder Nationalen Naturmonument im Benehmen mit zwei Bundesministerien erlassen."
+  ]
+ },
+ {
+  "nr": 45,
+  "ort": "bund/ao-1977/326",
+  "absatz": "2",
+  "satz": "(2) In dem Antrag hat die für die Steuerfestsetzung zuständige Finanzbehörde den Anspruch nach Art und Höhe sowie die Tatsachen anzugeben, die den Arrestgrund ergeben.",
+  "gelesen_als": [
+   "behoerde/antrag: Im Antrag auf Sicherheitsarrest Anspruch nach Art und Höhe und Arrestgrund-Tatsachen angeben.",
+   "behoerde/antrag: Im Antrag auf persönlichen Sicherheitsarrest den Anspruch nach Art und Höhe sowie die Tatsachen für den Arrestgrund angeben.",
+   "behoerde/antrag: Im Antrag auf Sicherheitsarrest Anspruch und Arrestgrund angeben."
+  ]
+ },
+ {
+  "nr": 46,
+  "ort": "bund/bimschg/37f",
+  "absatz": "2",
+  "satz": "Der Verpflichtete hat der zuständigen Stelle auf Verlangen die Auskünfte zu erteilen und die Unterlagen vorzulegen, die zur Überprüfung der Berichte erforderlich sind.",
+  "gelesen_als": [
+   "unternehmen/auskunft: Auf Verlangen Auskünfte erteilen und Unterlagen vorlegen, die zur Überprüfung der Berichte erforderlich sind.",
+   "unternehmen/auskunft: Auf Verlangen erforderliche Auskünfte erteilen und Unterlagen zur Überprüfung der Berichte vorlegen.",
+   "unternehmen/auskunft: Auf Verlangen Auskünfte erteilen und Unterlagen vorlegen, die zur Überprüfung der Berichte nötig sind."
+  ]
+ },
+ {
+  "nr": 47,
+  "ort": "bund/ao-1977/318",
+  "absatz": "3",
+  "satz": "Ist der Anspruch auf Übertragung des Eigentums gerichtet, so ist dem Treuhänder als Vertreter des Vollstreckungsschuldners aufzulassen.",
+  "gelesen_als": [
+   "jeder/handlung: Bei gepfändetem Anspruch auf Eigentumsübertragung dem Treuhänder als Vertreter des Vollstreckungsschuldners auflassen.",
+   "jeder/handlung: Bei Anspruch auf Eigentumsübertragung dem Treuhänder als Vertreter des Schuldners auflassen.",
+   "jeder/handlung: Bei Eigentumsübertragung dem Treuhänder als Vertreter des Schuldners die Auflassung erklären."
+  ]
+ },
+ {
+  "nr": 48,
+  "ort": "bund/bnatschg-2009/19",
+  "absatz": "5",
+  "satz": "Eine erhebliche Schädigung liegt dabei in der Regel nicht vor bei\n1. nachteiligen Abweichungen, die geringer sind als die natürlichen Fluktuationen, die für den betreffenden Lebensraum oder die betreffende Art als normal gelten,\n2. nachteiligen Abweichungen, die auf natürliche Ursachen zurückzuführen sind oder aber auf eine äußere Einwirkung im Zusammenhang mit der normalen Bewirtschaftung der betreffenden Gebiete, die den Aufzeichnungen über den Lebensraum oder den Dokumenten über die Erhaltungsziele oder der früheren Bewirtschaftungsweise der jeweiligen Eigentümer oder Betreiber entspricht,\n3. einer Schädigung von Arten oder Lebensräumen, die sich nachweislich ohne äußere Einwirkung in kurzer Zeit so weit regenerieren werden, dass entweder der Ausgangszustand erreicht wird oder aber allein auf Grund der Dynamik der betreffenden Art oder des Lebensraums ein Zustand erreicht wird, der im Vergleich zum Ausgangszustand als gleichwertig oder besser zu bewerten ist.",
+  "gelesen_als": [
+   "jeder/nachweis: Zum Ausschluss einer erheblichen Schädigung die kurzfristige natürliche Regeneration von Arten oder Lebensräumen nachweisen."
+  ]
+ },
+ {
+  "nr": 49,
+  "ort": "bund/ao-1977/316",
+  "absatz": "2",
+  "satz": "Der Drittschuldner haftet der Vollstreckungsbehörde für den Schaden, der aus der Nichterfüllung seiner Verpflichtung entsteht.",
+  "gelesen_als": [
+   "unternehmen/handlung: Für Schaden aus Nichterfüllung der Erklärungspflicht haften.",
+   "unternehmen/handlung: Für Schaden aus Nichterfüllung der Erklärungspflicht haften."
+  ]
+ },
+ {
+  "nr": 50,
+  "ort": "bund/geg/3",
+  "absatz": "4",
+  "satz": "Satz 1 ist jeweils mit der Maßgabe anzuwenden, dass\n1. Biomasse aus Rohstoffen mit hohem Risiko indirekter Landnutzungsänderung nach Artikel 3 der Delegierten Verordnung (EU) 2019/807 ausgenommen ist,\n2. die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung vom 2. Dezember 2021 (BGBl. I S. 5126) in der jeweils geltenden Fassung entsprechend anzuwenden sind auf\na) flüssige Biomasse,\nb) feste Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 7,5 Megawatt oder mehr und\nc) gasförmige Biomasse in einer Anlage zur Erzeugung von Wärme oder Kälte mit einer Gesamtfeuerungswärmeleistung von 2 Megawatt oder mehr,\n3. der zur Erzeugung der gasförmigen Biomasse in Vergärungsanlagen im Sinne des § 24 Absatz 1 Satz 1 und 2 des Erneuerbare-Energien-Gesetzes ab einer Leistung von 1 Megawatt, welche nach Ablauf des 31. Dezember 2023 in Betrieb genommen werden, eingesetzte Anteil von Getreidekorn oder Mais in jedem Kalenderjahr insgesamt höchstens 50 Masseprozent betragen darf; als Mais sind Ganzpflanzen, Maiskorn-Spindel-Gemisch, Körnermais und Lieschkolbenschrot anzusehen.",
+  "gelesen_als": [
+   "unternehmen/handlung: Bei flüssiger Biomasse und großen Anlagen die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung einhalten.",
+   "unternehmen/handlung: Getreidekorn und Mais in Vergärungsanlagen höchstens bis 50 Masseprozent je Kalenderjahr einsetzen.",
+   "unternehmen/handlung: Bei flüssiger Biomasse und großen Anlagen die Nachhaltigkeitsanforderungen der Biomassestrom-Nachhaltigkeitsverordnung einhalten."
+  ]
+ },
+ {
+  "nr": 51,
+  "ort": "bund/whg-2009/93",
+  "absatz": "",
+  "satz": "Die zuständige Behörde kann Eigentümer und Nutzungsberechtigte von Grundstücken und oberirdischen Gewässern verpflichten, das Durchleiten von Wasser und Abwasser sowie die Errichtung und Unterhaltung der dazu dienenden Anlagen zu dulden, soweit dies zur Entwässerung oder Bewässerung von Grundstücken, zur Wasserversorgung, zur Abwasserbeseitigung, zum Betrieb einer Stauanlage oder zum Schutz vor oder zum Ausgleich von Beeinträchtigungen des Natur- oder Wasserhaushalts durch Wassermangel erforderlich ist. § 92 Satz 2 gilt entsprechend.",
+  "gelesen_als": [
+   "jeder/handlung: Auf Verlangen Durchleiten von Wasser und Abwasser samt Anlagen dulden.",
+   "jeder/handlung: Auf behördliche Verpflichtung das Durchleiten von Wasser und Abwasser sowie dazugehörige Anlagen dulden.",
+   "jeder/handlung: Auf Verpflichtung Durchleitung von Wasser und Abwasser sowie dazugehörige Anlagen dulden."
+  ]
+ },
+ {
+  "nr": 52,
+  "ort": "bund/bbaug/235",
+  "absatz": "2",
+  "satz": "Die Gemeinde hat dem Grundbuchamt Sanierungssatzungen im Sinne des Satzes 1 in entsprechender Anwendung des ab dem 1. Januar 1998 geltenden § 143 Absatz 2 Satz 1 bis 3 unverzüglich nachträglich mitzuteilen.",
+  "gelesen_als": [
+   "gemeinde/anzeige: Dem Grundbuchamt bestimmte Sanierungssatzungen unverzüglich nachträglich mitteilen.",
+   "gemeinde/beteiligung: Bestimmte ältere Sanierungssatzungen dem Grundbuchamt unverzüglich nachträglich mitteilen.",
+   "gemeinde/anzeige: Alte Sanierungssatzungen dem Grundbuchamt nachträglich mitteilen."
+  ]
+ },
+ {
+  "nr": 53,
+  "ort": "bund/whg-2009/96",
+  "absatz": "5",
+  "satz": "(5) Ist nach § 97 die begünstigte Person entschädigungspflichtig, kann die anspruchsberechtigte Person Sicherheitsleistung verlangen.",
+  "gelesen_als": [
+   "jeder/handlung: Als entschädigungspflichtige begünstigte Person auf Verlangen der anspruchsberechtigten Person Sicherheitsleistung erbringen."
+  ]
+ },
+ {
+  "nr": 54,
+  "ort": "bund/ao-1977/324",
+  "absatz": "1",
+  "satz": "In der Arrestanordnung ist ein Geldbetrag zu bestimmen, bei dessen Hinterlegung die Vollziehung des Arrestes gehemmt und der vollzogene Arrest aufzuheben ist.",
+  "gelesen_als": [
+   "behoerde/entscheidung: In der Arrestanordnung einen Geldbetrag bestimmen, bei dessen Hinterlegung die Vollziehung gehemmt und der Arrest aufzuheben ist.",
+   "behoerde/entscheidung: In der Arrestanordnung einen Geldbetrag zur Hinterlegung bestimmen, der die Vollziehung hemmt.",
+   "behoerde/entscheidung: In der Arrestanordnung einen Geldbetrag zur Hinterlegung bestimmen, der die Vollziehung hemmt."
+  ]
+ },
+ {
+  "nr": 55,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "31",
+  "satz": "(31) § 8 Absatz 6 Satz 1 ist auf Netzanschlussbegehren nach § 8 Absatz 1 Satz 2, die nach dem Ablauf des 30. Juni 2024 und vor dem 1. Januar 2025 gestellt werden, mit der Maßgabe anzuwenden, dass die Frist zur Übermittlung der in § 8 Absatz 6 Satz 1 genannten Informationen höchstens einen Monat beträgt. § 8 Absatz 6 Satz 3 ist in den Fällen nach Satz 1 entsprechend mit einer Frist von einem Monat anzuwenden.",
+  "gelesen_als": [
+   "unternehmen/handlung: Bei Netzanschlussbegehren aus dem zweiten Halbjahr 2024 die Informationen binnen höchstens einem Monat übermitteln.",
+   "unternehmen/auskunft: Die nach dem Netzanschlussbegehren erforderlichen Informationen binnen höchstens einem Monat übermitteln."
+  ]
+ },
+ {
+  "nr": 56,
+  "ort": "bund/whg-2009/89",
+  "absatz": "1",
+  "satz": "(1) Wer in ein Gewässer Stoffe einbringt oder einleitet oder wer in anderer Weise auf ein Gewässer einwirkt und dadurch die Wasserbeschaffenheit nachteilig verändert, ist zum Ersatz des daraus einem anderen entstehenden Schadens verpflichtet.",
+  "gelesen_als": [
+   "jeder/zahlung: Schaden aus nachteiliger Veränderung der Wasserbeschaffenheit ersetzen.",
+   "jeder/zahlung: Schaden ersetzen, der durch nachteilige Veränderung der Wasserbeschaffenheit entsteht.",
+   "jeder/zahlung: Den durch nachteilige Veränderung der Wasserbeschaffenheit entstandenen Schaden ersetzen."
+  ]
+ },
+ {
+  "nr": 57,
+  "ort": "bund/bbaug/12",
+  "absatz": "3a",
+  "satz": "(3a) Wird in einem vorhabenbezogenen Bebauungsplan für den Bereich des Vorhaben- und Erschließungsplans durch Festsetzung eines Baugebiets auf Grund der Baunutzungsverordnung oder auf sonstige Weise eine bauliche oder sonstige Nutzung allgemein festgesetzt, ist unter entsprechender Anwendung des § 9 Absatz 2 festzusetzen, dass im Rahmen der festgesetzten Nutzungen nur solche Vorhaben zulässig sind, zu deren Durchführung sich der Vorhabenträger im Durchführungsvertrag verpflichtet.",
+  "gelesen_als": [
+   "gemeinde/handlung: Bei allgemeiner Nutzungsfestsetzung festsetzen, dass nur vertraglich verpflichtete Vorhaben zulässig sind."
+  ]
+ },
+ {
+  "nr": 58,
+  "ort": "bund/ao-1977/142",
+  "absatz": "1",
+  "satz": "(1) Land- und Forstwirte, die nach § 141 Absatz 1 Satz 1 Nummer 1 oder 5 zur Buchführung verpflichtet sind, haben neben den jährlichen Bestandsaufnahmen und den jährlichen Abschlüssen ein Anbauverzeichnis zu führen.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Neben Bestandsaufnahmen und Abschlüssen ein Anbauverzeichnis über die Fruchtarten der Flächen führen.",
+   "unternehmen/aufzeichnung: Buchführungspflichtige Land- und Forstwirte müssen jährlich ein Anbauverzeichnis über die bestellten Fruchtarten ihrer Flächen führen.",
+   "unternehmen/aufzeichnung: Ein Anbauverzeichnis führen und darin die Fruchtarten nachweisen."
+  ]
+ },
+ {
+  "nr": 59,
+  "ort": "bund/ao-1977/143",
+  "absatz": "2",
+  "satz": "Waren, die nach Art des Betriebs üblicherweise für den Betrieb zur Weiterveräußerung oder zum Verbrauch erworben werden, sind auch dann aufzuzeichnen, wenn sie für betriebsfremde Zwecke verwendet werden.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Betriebsübliche Waren auch dann aufzeichnen, wenn sie für betriebsfremde Zwecke verwendet werden."
+  ]
+ },
+ {
+  "nr": 60,
+  "ort": "bund/geg/4",
+  "absatz": "3",
+  "satz": "(3) Die öffentliche Hand informiert über die Erfüllung der Vorbildfunktion im Internet oder auf sonstige geeignete Weise; dies kann im Rahmen der Information der Öffentlichkeit nach den Bestimmungen des Bundes und der Länder über den Zugang zu Umweltinformationen geschehen.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Über die Erfüllung der Vorbildfunktion im Internet oder auf andere geeignete Weise informieren.",
+   "behoerde/bekanntmachung: Über die Erfüllung der Vorbildfunktion im Internet oder auf sonstige geeignete Weise informieren.",
+   "behoerde/bekanntmachung: Über die Erfüllung der Vorbildfunktion im Internet oder auf andere geeignete Weise informieren."
+  ]
+ },
+ {
+  "nr": 61,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "19",
+  "satz": "Für Anlagen, die nach dem 31. Dezember 2022 und vor dem 9. Februar 2024 einen Zuschlag erhalten haben, sind die Fristen des § 36e Absatz 1 und des § 55 Absatz 1 in der am 8. Februar 2024 geltenden Fassung des Erneuerbare-Energien-Gesetzes anwendbar, wenn der Bieter in Textform gegenüber der Bundesnetzagentur erklärt, dass diese anwendbar bleiben sollen.",
+  "gelesen_als": [
+   "unternehmen/antrag: Für Zuschläge von 2023 bis 8. Februar 2024 erklären, dass die damaligen Fristen weiter gelten sollen.",
+   "unternehmen/anzeige: Der Bundesnetzagentur erklären, wenn für ab 2023 bis Februar 2024 bezuschlagte Anlagen bisherige Fristen weiter gelten sollen."
+  ]
+ },
+ {
+  "nr": 62,
+  "ort": "bund/bbaug/229",
+  "absatz": "1",
+  "satz": "(1) Über die Berufung und die Beschwerde entscheidet das Oberlandesgericht, Senat für Baulandsachen, in der Besetzung mit zwei Richtern des Oberlandesgerichts einschließlich des Vorsitzenden und einem hauptamtlichen Richter eines Oberverwaltungsgerichts. § 220 Absatz 1 Satz 3 und Absatz 2 gilt entsprechend.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Über Berufung und Beschwerde in vorgeschriebener Besetzung entscheiden."
+  ]
+ },
+ {
+  "nr": 63,
+  "ort": "bund/bimschg/37l",
+  "absatz": "4",
+  "satz": "(4) Die Abgabenschuld des Flugkraftstoffanbieters nach Absatz 1 oder 2 entsteht mit Ablauf des 14. Februar des auf das Berichtsjahr folgenden Kalenderjahres.",
+  "gelesen_als": [
+   "unternehmen/zahlung: Festgesetzte Abgabe entrichten; Schuld entsteht mit Ablauf des 14. Februar des Folgejahres.",
+   "unternehmen/zahlung: Die festgesetzte Abgabe entrichten; Schuld entsteht mit Ablauf des 14. Februar des Folgejahres.",
+   "unternehmen/zahlung: Die festgesetzte Abgabe entrichten; Schuld entsteht mit Ablauf des 14. Februar des Folgejahres."
+  ]
+ },
+ {
+  "nr": 64,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "33",
+  "satz": "Die Bundesnetzagentur veröffentlicht jährlich unverzüglich nach dem 1. Oktober die Summe der installierten Leistung aller Flugwindenergieanlagen an Land, die an das Register als in Betrieb genommen gemeldet worden sind.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Summe der installierten Leistung der gemeldeten Flugwindenergieanlagen an Land jährlich veröffentlichen.",
+   "behoerde/bekanntmachung: Die Summe der installierten Leistung aller als in Betrieb genommen gemeldeten Flugwindenergieanlagen an Land jährlich veröffentlichen.",
+   "behoerde/bekanntmachung: Summe der installierten Leistung der gemeldeten Flugwindenergieanlagen an Land veröffentlichen."
+  ]
+ },
+ {
+  "nr": 65,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "3",
+  "satz": "(3) Erfolgt die Direktauszahlung öffentlicher Mittel auf Antrag, so ist dieser nach amtlich bestimmten Datensatz über die amtlich bestimmte Schnittstelle elektronisch zu übermitteln.",
+  "gelesen_als": [
+   "jeder/antrag: Antrag auf Direktauszahlung elektronisch im amtlich bestimmten Datensatz über die amtliche Schnittstelle übermitteln.",
+   "buerger/antrag: Antrag auf Direktauszahlung öffentlicher Mittel elektronisch nach amtlich bestimmtem Datensatz über die amtliche Schnittstelle übermitteln.",
+   "jeder/antrag: Antrag auf Direktauszahlung elektronisch im amtlichen Datensatz über die amtliche Schnittstelle übermitteln."
+  ]
+ },
+ {
+  "nr": 66,
+  "ort": "bund/ao-1977/324",
+  "absatz": "2",
+  "satz": "(2) Die Arrestanordnung ist zuzustellen.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Die begründete, unterschriebene Arrestanordnung zustellen; elektronische Form ausgeschlossen.",
+   "behoerde/beteiligung: Die begründete, unterschriebene Arrestanordnung zustellen; elektronische Form ausgeschlossen.",
+   "behoerde/entscheidung: Die Arrestanordnung begründen, vom anordnenden Bediensteten unterschreiben lassen und zustellen."
+  ]
+ },
+ {
+  "nr": 67,
+  "ort": "bund/bnatschg-2009/21",
+  "absatz": "4",
+  "satz": "(4) Die erforderlichen Kernflächen, Verbindungsflächen und Verbindungselemente sind durch Erklärung zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2, durch planungsrechtliche Festlegungen, durch langfristige vertragliche Vereinbarungen oder andere geeignete Maßnahmen rechtlich zu sichern, um den Biotopverbund dauerhaft zu gewährleisten.",
+  "gelesen_als": [
+   "behoerde/handlung: Kernflächen, Verbindungsflächen und Verbindungselemente rechtlich sichern, um den Biotopverbund dauerhaft zu gewährleisten.",
+   "behoerde/handlung: Kernflächen, Verbindungsflächen und Verbindungselemente rechtlich sichern, um den Biotopverbund dauerhaft zu gewährleisten.",
+   "behoerde/handlung: Kernflächen, Verbindungsflächen und Verbindungselemente des Biotopverbunds rechtlich sichern."
+  ]
+ },
+ {
+  "nr": 68,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "5a",
+  "satz": "Das Bundeszentralamt für Steuern speichert zu den einzelnen wirtschaftlichen Tätigkeiten, den einzelnen Betrieben sowie den einzelnen Betriebstätten des wirtschaftlich Tätigen folgende Daten:\n1. Unterscheidungsmerkmal,\n2. Wirtschafts-Identifikationsnummer des wirtschaftlich Tätigen,\n3. Firma (§§ 17 ff. des Handelsgesetzbuchs) oder Name der wirtschaftlichen Tätigkeit, des Betriebes oder der Betriebstätte,\n4. frühere Firmennamen oder Namen der wirtschaftlichen Tätigkeit, des Betriebes oder der Betriebstätte,\n5. Rechtsform,\n6. Wirtschaftszweignummer,\n7. amtlicher Gemeindeschlüssel,\n8. Anschrift der wirtschaftlichen Tätigkeit, des Betriebes oder der Betriebstätte,\n9. Registereintrag (Registergericht, Datum und Nummer der Eintragung),\n10. Datum der Eröffnung des Betriebes oder der Betriebstätte oder Zeitpunkt der Aufnahme der wirtschaftlichen Tätigkeit,\n11. Datum der Einstellung des Betriebes oder der Betriebstätte oder Zeitpunkt der Beendigung der wirtschaftlichen Tätigkeit,\n12. Datum der Löschung im Register,\n13. zuständige Finanzbehörden.",
+  "gelesen_als": [
+   "behoerde/aufzeichnung: Zu einzelnen Tätigkeiten, Betrieben und Betriebstätten die vorgesehenen Daten speichern.",
+   "behoerde/aufzeichnung: Zu einzelnen Tätigkeiten, Betrieben und Betriebstätten die vorgesehenen Daten speichern.",
+   "behoerde/handlung: Daten zu einzelnen Tätigkeiten, Betrieben und Betriebstätten speichern."
+  ]
+ },
+ {
+  "nr": 69,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "5",
+  "satz": "Andere Verwaltungsakte werden durch Bereitstellung zum Datenabruf bekannt gegeben.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Andere Verwaltungsakte durch Bereitstellung zum Datenabruf bekannt geben.",
+   "behoerde/bekanntmachung: Andere Verwaltungsakte durch Bereitstellung zum Datenabruf bekannt geben.",
+   "behoerde/bekanntmachung: Andere Verwaltungsakte im Direktauszahlungsverfahren durch Bereitstellung zum Datenabruf bekannt geben."
+  ]
+ },
+ {
+  "nr": 70,
+  "ort": "bund/whg-2009/99",
+  "absatz": "",
+  "satz": "Ein Ausgleich nach § 52 Absatz 5 und § 78a Absatz 5 Satz 4 ist in Geld zu leisten.",
+  "gelesen_als": [
+   "jeder/zahlung: Ausgleich in Geld leisten.",
+   "jeder/zahlung: Ausgleich in Geld leisten."
+  ]
+ },
+ {
+  "nr": 71,
+  "ort": "bund/whg-2009/88",
+  "absatz": "3",
+  "satz": "Dienststellen des Bundes und der Länder geben Informationen und Auskünfte unter den Voraussetzungen des Absatzes 1 Satz 1 auf Ersuchen an andere Dienststellen des Bundes und der Länder weiter.",
+  "gelesen_als": [
+   "behoerde/auskunft: Informationen und Auskünfte auf Ersuchen an andere Dienststellen von Bund und Ländern weitergeben.",
+   "behoerde/auskunft: Informationen und Auskünfte auf Ersuchen an andere Dienststellen des Bundes und der Länder weitergeben.",
+   "behoerde/bericht: Informationen und Auskünfte auf Ersuchen an andere Dienststellen von Bund und Ländern weitergeben."
+  ]
+ },
+ {
+  "nr": 72,
+  "ort": "bund/ao-1977/142",
+  "absatz": "2",
+  "satz": "(2) Bei forstwirtschaftlichen Betrieben kann auf das Führen eines Anbauverzeichnisses nach Absatz 1 verzichtet werden, wenn ein Forstbetriebswerk oder ein amtlich anerkanntes Betriebsgutachten für das jeweilige Wirtschaftsjahr vorliegt.",
+  "gelesen_als": [
+   "unternehmen/nachweis: Für den Verzicht auf das Anbauverzeichnis muss ein Forstbetriebswerk oder amtlich anerkanntes Betriebsgutachten vorliegen.",
+   "unternehmen/nachweis: Für den Verzicht auf das Anbauverzeichnis muss ein Forstbetriebswerk oder amtlich anerkanntes Betriebsgutachten vorliegen."
+  ]
+ },
+ {
+  "nr": 73,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "5",
+  "satz": "Der Verwaltungsakt wird durch die Gutschrift bekannt gegeben.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Verwaltungsakt der Direktauszahlung durch die Gutschrift bekannt geben."
+  ]
+ },
+ {
+  "nr": 74,
+  "ort": "bund/ao-1977/142",
+  "absatz": "3",
+  "satz": "(3) Bei landwirtschaftlichen Betrieben kann die zuständige Finanzbehörde von der Pflicht zur Führung eines Anbauverzeichnisses nach Absatz 1 befreien, wenn ein geeigneter Flächen- und Nutzungsnachweis für das jeweilige Wirtschaftsjahr vorliegt.",
+  "gelesen_als": [
+   "unternehmen/antrag: Befreiung vom Anbauverzeichnis nur bei geeignetem Flächen- und Nutzungsnachweis durch die Finanzbehörde.",
+   "unternehmen/nachweis: Für eine Befreiung vom Anbauverzeichnis muss ein geeigneter Flächen- und Nutzungsnachweis mit Fruchtartenangaben vorliegen.",
+   "unternehmen/nachweis: Für die Befreiung vom Anbauverzeichnis muss ein geeigneter Flächen- und Nutzungsnachweis mit Fruchtartangaben vorliegen."
+  ]
+ },
+ {
+  "nr": 75,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "3Der nicht ausgeglichene Verlust ist auf das nächste Kalenderjahr zu übertragen.",
+  "gelesen_als": [
+   "unternehmen/handlung: Nicht ausgeglichene Verluste auf das nächste Kalenderjahr übertragen.",
+   "unternehmen/handlung: Nicht ausgeglichenen Verlust auf das nächste Kalenderjahr übertragen.",
+   "unternehmen/handlung: Nicht ausgeglichenen Verlust auf das nächste Kalenderjahr übertragen."
+  ]
+ },
+ {
+  "nr": 76,
+  "ort": "bund/bbaug/12",
+  "absatz": "1",
+  "satz": "Die Begründung des Planentwurfs hat die nach § 2a erforderlichen Angaben zu enthalten.",
+  "gelesen_als": [
+   "gemeinde/aufzeichnung: In der Begründung des Planentwurfs die vorgeschriebenen Angaben aufnehmen.",
+   "gemeinde/nachweis: Der Begründung des Planentwurfs die nach § 2a erforderlichen Angaben beifügen."
+  ]
+ },
+ {
+  "nr": 77,
+  "ort": "bund/ao-1977/322",
+  "absatz": "3",
+  "satz": "(3) Die für die Vollstreckung in das unbewegliche Vermögen erforderlichen Anträge des Gläubigers stellt die Vollstreckungsbehörde.",
+  "gelesen_als": [
+   "behoerde/antrag: Für die Vollstreckung in unbewegliches Vermögen die Anträge stellen und Vorliegen der Voraussetzungen bestätigen.",
+   "behoerde/antrag: Die nötigen Anträge des Gläubigers für die Vollstreckung in unbewegliches Vermögen stellen.",
+   "behoerde/handlung: Erforderliche Anträge für die Vollstreckung in unbewegliches Vermögen stellen."
+  ]
+ },
+ {
+  "nr": 78,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "5a",
+  "satz": "Der ersten wirtschaftlichen Tätigkeit des wirtschaftlich Tätigen, seinem ersten Betrieb oder seiner ersten Betriebstätte wird vom Bundeszentralamt für Steuern hierbei das Unterscheidungsmerkmal 00001 zugeordnet.",
+  "gelesen_als": [
+   "behoerde/handlung: Der ersten Tätigkeit, dem ersten Betrieb oder der ersten Betriebstätte das Unterscheidungsmerkmal 00001 zuordnen.",
+   "behoerde/handlung: Der ersten Tätigkeit, dem ersten Betrieb oder der ersten Betriebstätte das Unterscheidungsmerkmal 00001 zuordnen.",
+   "behoerde/handlung: Der ersten wirtschaftlichen Tätigkeit, dem ersten Betrieb oder der ersten Betriebstätte das Unterscheidungsmerkmal 00001 zuordnen."
+  ]
+ },
+ {
+  "nr": 79,
+  "ort": "bund/estg/50d",
+  "absatz": "8",
+  "satz": "2Wird ein solcher Nachweis erst geführt, nachdem die Einkünfte in eine Veranlagung zur Einkommensteuer einbezogen wurden, ist der Steuerbescheid insoweit zu ändern. 3§ 175 Absatz 1 Satz 2 der Abgabenordnung ist entsprechend anzuwenden.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Steuerbescheid ändern, wenn der Nachweis erst nach Einbeziehung der Einkünfte in die Veranlagung geführt wird.",
+   "behoerde/entscheidung: Steuerbescheid ändern, wenn der Nachweis erst nach Einbeziehung der Einkünfte in die Veranlagung geführt wird.",
+   "behoerde/entscheidung: Steuerbescheid ändern, wenn der Nachweis nach der Veranlagung geführt wird."
+  ]
+ },
+ {
+  "nr": 80,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "4",
+  "satz": "(4) Geschützte Teile von Natur und Landschaft sind zu registrieren und zu kennzeichnen.",
+  "gelesen_als": [
+   "behoerde/handlung: Geschützte Teile von Natur und Landschaft registrieren und kennzeichnen.",
+   "behoerde/handlung: Geschützte Teile von Natur und Landschaft registrieren und kennzeichnen.",
+   "behoerde/handlung: Geschützte Teile von Natur und Landschaft registrieren und kennzeichnen."
+  ]
+ },
+ {
+  "nr": 81,
+  "ort": "bund/bbaug/12",
+  "absatz": "1",
+  "satz": "Für die grenzüberschreitende Beteiligung ist eine Übersetzung der Angaben vorzulegen, soweit dies nach den Vorschriften des Gesetzes über die Umweltverträglichkeitsprüfung notwendig ist.",
+  "gelesen_als": [
+   "gemeinde/nachweis: Für die grenzüberschreitende Beteiligung eine Übersetzung der Angaben vorlegen, soweit nötig.",
+   "jeder/nachweis: Für die grenzüberschreitende Beteiligung bei Bedarf eine Übersetzung der Angaben vorlegen.",
+   "gemeinde/nachweis: Für grenzüberschreitende Beteiligung eine Übersetzung der Angaben vorlegen, soweit nötig."
+  ]
+ },
+ {
+  "nr": 82,
+  "ort": "bund/ao-1977/324",
+  "absatz": "3",
+  "satz": "Die Vollziehung ist auch schon vor der Zustellung an den Arrestschuldner zulässig, sie ist jedoch ohne Wirkung, wenn die Zustellung nicht innerhalb einer Woche nach der Vollziehung und innerhalb eines Monats seit der Unterzeichnung erfolgt.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Die Arrestanordnung bei vorzeitiger Vollziehung fristgerecht an den Arrestschuldner zustellen.",
+   "behoerde/handlung: Arrest binnen eines Monats vollziehen und Zustellung binnen einer Woche nach Vollziehung bewirken.",
+   "behoerde/handlung: Die Arrestanordnung innerhalb einer Woche nach Vollziehung und innerhalb eines Monats nach Unterzeichnung zustellen."
+  ]
+ },
+ {
+  "nr": 83,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "19",
+  "satz": "Abweichend von Satz 1 sind die Fristen des § 36e Absatz 1 und des § 55 Absatz 1 in der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes anwendbar, wenn der Bieter in Textform gegenüber der Bundesnetzagentur erklärt, dass diese anwendbar bleiben sollen.",
+  "gelesen_als": [
+   "jeder/erklaerung: Wer die bisherigen Fristen behalten will, erklärt dies in Textform gegenüber der Bundesnetzagentur.",
+   "unternehmen/anzeige: Gegenüber der Bundesnetzagentur erklären, wenn für bestimmte bezuschlagte Anlagen die bisherigen Fristen anwendbar bleiben sollen.",
+   "jeder/erklaerung: Erklären, dass die Fristen der bisherigen Fassung anwendbar bleiben sollen."
+  ]
+ },
+ {
+  "nr": 84,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "36",
+  "satz": "Für Anlagen, die in einem Zuschlagsverfahren eines Gebotstermins nach dem 31. Dezember 2022 und vor dem 16. Mai 2024 einen Zuschlag erhalten haben, sind § 39j und § 55 Absatz 4 und 5a in der am 15. Mai 2024 geltenden Fassung des Erneuerbare-Energien-Gesetzes anwendbar, wenn der Bieter in Textform gegenüber der Bundesnetzagentur erklärt, dass diese anwendbar bleiben sollen.",
+  "gelesen_als": [
+   "jeder/erklaerung: Wer die bisherige Fassung behalten will, erklärt dies in Textform gegenüber der Bundesnetzagentur.",
+   "unternehmen/anzeige: Gegenüber der Bundesnetzagentur erklären, wenn für bestimmte bezuschlagte Anlagen die bisherigen Vorschriften anwendbar bleiben sollen.",
+   "jeder/erklaerung: Erklären, dass die bisherigen Regelungen zu Biomethananlagen anwendbar bleiben sollen."
+  ]
+ },
+ {
+  "nr": 85,
+  "ort": "bund/geg/10",
+  "absatz": "2",
+  "satz": "(2) Das Gebäude ist so zu errichten, dass\n1. der Gesamtenergiebedarf für Heizung, Warmwasserbereitung, Lüftung und Kühlung, bei Nichtwohngebäuden auch für eingebaute Beleuchtung, den jeweiligen Höchstwert nicht überschreitet, der sich nach § 15 oder § 18 ergibt,\n2. Energieverluste beim Heizen und Kühlen durch baulichen Wärmeschutz nach Maßgabe von § 16 oder § 19 vermieden werden und\n3. die Maßgaben der §§ 42 bis 45 entsprechend eingehalten werden.",
+  "gelesen_als": [
+   "jeder/handlung: Das Gebäude mit begrenztem Gesamtenergiebedarf, baulichem Wärmeschutz und unter Einhaltung der weiteren Maßgaben errichten.",
+   "jeder/handlung: Gebäude so errichten, dass Höchstwerte des Energiebedarfs, Wärmeschutz und weitere Maßgaben eingehalten werden.",
+   "jeder/handlung: Gebäude so errichten, dass Höchstwerte des Energiebedarfs, Wärmeschutz und weitere Maßgaben eingehalten werden."
+  ]
+ },
+ {
+  "nr": 86,
+  "ort": "bund/ao-1977/323",
+  "absatz": "",
+  "satz": "Ist nach § 322 eine Sicherungshypothek, eine Schiffshypothek oder ein Registerpfandrecht an einem Luftfahrzeug eingetragen worden, so bedarf es zur Zwangsversteigerung aus diesem Recht nur dann eines Duldungsbescheids, wenn nach der Eintragung dieses Rechts ein Eigentumswechsel eingetreten ist.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Vor Zwangsversteigerung oder Zwangsverwaltung nach einem Eigentumswechsel einen Duldungsbescheid erlassen.",
+   "behoerde/entscheidung: Bei Eigentumswechsel nach Eintragung vor Zwangsversteigerung einen Duldungsbescheid erlassen.",
+   "behoerde/entscheidung: Vor einer Zwangsversteigerung nach einem Eigentumswechsel seit Eintragung des Sicherungsrechts einen Duldungsbescheid erlassen."
+  ]
+ },
+ {
+  "nr": 87,
+  "ort": "bund/geg/9a",
+  "absatz": "",
+  "satz": "Das Bundesministerium für Wirtschaft und Energie, das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen und das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit werden die Regelungen der Teile 2, 3, 4 und 6 im Jahr 2030 im Hinblick auf ihren Beitrag zur Erreichung der Klimaschutzziele insbesondere für den Gebäudesektor und mit Blick auf das Ziel der Klimaneutralität 2045 gemäß dem Bundes-Klimaschutzgesetz vom 12. Dezember 2019 (BGBl. I S. 2513), das zuletzt durch Artikel 1 des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 235) geändert worden ist, in der jeweils geltenden Fassung evaluieren und nach Maßgabe der Ergebnisse innerhalb von sechs Monaten nach Abschluss der Evaluierung einen Vorschlag für eine Weiterentwicklung der Klimaschutzmaßnahmen im Gebäudesektor vorlegen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die gesetzlichen Regelungen im Jahr 2030 auf ihren Beitrag zu den Klimaschutzzielen evaluieren.",
+   "behoerde/handlung: Nach Abschluss der Evaluierung einen Vorschlag für eine Weiterentwicklung der Klimaschutzmaßnahmen im Gebäudesektor vorlegen.",
+   "behoerde/bericht: Regelungen im Jahr 2030 evaluieren und Vorschlag zur Weiterentwicklung der Klimaschutzmaßnahmen vorlegen."
+  ]
+ },
+ {
+  "nr": 88,
+  "ort": "bund/bimschg/37l",
+  "absatz": "3",
+  "satz": "(3) Hat ein Flugkraftstoffanbieter die nach Artikel 10 der Verordnung (EU) 2023/2405 erforderlichen Angaben nicht oder nicht ordnungsgemäß in die Unionsdatenbank nach Artikel 31a der Richtlinie (EU) 2018/2001 in der Fassung vom 13. Juni 2024 eingetragen, schätzt die nach § 37m Absatz 1 zuständige Stelle die vom Flugkraftstoffanbieter im Berichtsjahr in Verkehr gebrachten Mengen an Flugkraftstoffen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei fehlenden Eintragungen die in Verkehr gebrachten Flugkraftstoffmengen schätzen.",
+   "behoerde/entscheidung: Bei fehlenden oder fehlerhaften Eintragungen in der Unionsdatenbank die in Verkehr gebrachten Flugkraftstoffmengen schätzen.",
+   "behoerde/entscheidung: Bei fehlender Eintragung die in Verkehr gebrachten Mengen schätzen."
+  ]
+ },
+ {
+  "nr": 89,
+  "ort": "bund/ao-1977/318",
+  "absatz": "2",
+  "satz": "Die Sache wird wie eine gepfändete Sache verwertet.",
+  "gelesen_als": [
+   "behoerde/handlung: Die herausgegebene bewegliche Sache wie eine gepfändete Sache verwerten."
+  ]
+ },
+ {
+  "nr": 90,
+  "ort": "bund/estg/50d",
+  "absatz": "3",
+  "satz": "2Satz 1 findet keine Anwendung, soweit die Körperschaft, Personenvereinigung oder Vermögensmasse nachweist, dass keiner der Hauptzwecke ihrer Einschaltung die Erlangung eines steuerlichen Vorteils ist, oder wenn mit der Hauptgattung der Anteile an ihr ein wesentlicher und regelmäßiger Handel an einer anerkannten Börse stattfindet. 3§ 42 der Abgabenordnung bleibt unberührt.",
+  "gelesen_als": [
+   "unternehmen/nachweis: Für die Entlastung nachweisen, dass keiner der Hauptzwecke der Einschaltung die Erlangung eines steuerlichen Vorteils ist.",
+   "unternehmen/nachweis: Für die Steuerentlastung nachweisen, dass kein Hauptzweck ihrer Einschaltung ein steuerlicher Vorteil ist.",
+   "jeder/nachweis: Für Abkommensentlastung nachweisen, dass keiner der Hauptzwecke der Einschaltung die Erlangung eines steuerlichen Vorteils ist."
+  ]
+ },
+ {
+  "nr": 91,
+  "ort": "bund/bbaug/9",
+  "absatz": "2d",
+  "satz": "Das Verfahren zur Aufstellung eines Bebauungsplans nach diesem Absatz kann nur bis zum Ablauf des 31. Dezember 2024 förmlich eingeleitet werden.",
+  "gelesen_als": [
+   "gemeinde/handlung: Das Verfahren für einen Bebauungsplan zur Wohnraumversorgung nur bis Ende 2024 förmlich einleiten."
+  ]
+ },
+ {
+  "nr": 92,
+  "ort": "bund/bimschg/37k",
+  "absatz": "",
+  "satz": "Die nach § 37m Absatz 1 zuständige Stelle\n1. stellt sicher, dass die vom Flugkraftstoffanbieter in der Unionsdatenbank gemachten Angaben nach Artikel 10 der Verordnung (EU) 2023/2405 richtig sind;\n2. überwacht die Einhaltung der Verpflichtung nach Artikel 4 in Verbindung mit Artikel 15 Absatz 1 und mit Anhang I der Verordnung (EU) 2023/2405;\n3. stellt sicher, dass Flugkraftstoffanbieter, soweit diese ihrer Verpflichtung nach Artikel 4 in Verbindung mit Artikel 15 Absatz 1 und mit Anhang I der Verordnung (EU) 2023/2405 hinsichtlich des Anteils an nachhaltigen Flugkraftstoffen nicht nachkommen, die festgestellten Fehlmengen nach Artikel 4 Absatz 7 der Verordnung (EU) 2023/2405 zusätzlich zu ihrer Verpflichtung nach Artikel 4 in Verbindung mit Anhang I der Verordnung (EU) 2023/2405 in Verkehr bringen;\n4. bearbeitet Anträge von Flugkraftstoffanbietern über die Zuordnung zu einem anderen Mitgliedstaat gemäß Artikel 11 Absatz 8 Satz 2 der Verordnung (EU) 2023/2405.\nDie nach § 37m Absatz 1 zuständige Stelle kann die Maßnahmen treffen, die zur Erfüllung der ihr nach Satz 1 zugewiesenen Aufgaben erforderlich sind.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Angaben der Flugkraftstoffanbieter prüfen, Pflichteinhaltung überwachen, Fehlmengen nachholen lassen und Anträge bearbeiten.",
+   "behoerde/entscheidung: Die Richtigkeit der Angaben von Flugkraftstoffanbietern in der Unionsdatenbank sicherstellen.",
+   "behoerde/handlung: Die Einhaltung der Verpflichtungen der Flugkraftstoffanbieter überwachen."
+  ]
+ },
+ {
+  "nr": 93,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "4",
+  "satz": "(4) Das Bundeszentralamt für Steuern speichert zu juristischen Personen folgende Daten:\n1. Wirtschafts-Identifikationsnummer,\n2. Identifikationsmerkmale der gesetzlichen Vertreter,\n3. Firma (§§ 17ff. des Handelsgesetzbuchs),\n4. frühere Firmennamen,\n5. Rechtsform,\n6. Wirtschaftszweignummer,\n7. amtlicher Gemeindeschlüssel,\n8. Sitz gemäß § 11, insbesondere Ort der Geschäftsleitung,\n9. Datum des Gründungsaktes,\n10. Handels-, Genossenschafts- oder Vereinsregistereintrag (Registergericht einschließlich Altgericht, Datum und Nummer der Eintragung),\n11. Datum der Betriebseröffnung oder Zeitpunkt der Aufnahme der Tätigkeit,\n12. Datum der Betriebseinstellung oder Zeitpunkt der Beendigung der Tätigkeit,\n13. Zeitpunkt der Auflösung,\n14. Datum der Löschung im Register,\n15. verbundene Unternehmen,\n16. zuständige Finanzbehörden,\n17. Unterscheidungsmerkmale nach Absatz 5a.",
+  "gelesen_als": [
+   "behoerde/aufzeichnung: Zu juristischen Personen die vorgesehenen Daten speichern.",
+   "behoerde/aufzeichnung: Zu juristischen Personen die vorgesehenen Daten speichern.",
+   "behoerde/handlung: Daten zu juristischen Personen zur Wirtschafts-Identifikationsnummer speichern."
+  ]
+ },
+ {
+  "nr": 94,
+  "ort": "bund/whg-2009/90",
+  "absatz": "3",
+  "satz": "(3) Zuständige Behörde für den Vollzug dieser Vorschrift und der Vorschriften des Umweltschadensgesetzes ist, sofern nichts anderes bestimmt ist, im Hinblick auf die Schädigung der Meeresgewässer außerhalb der Küstengewässer und die unmittelbare Gefahr solcher Schäden im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels,\n1. soweit ein Zusammenhang mit Tätigkeiten nach dem Bundesberggesetz besteht, die nach § 136 des Bundesberggesetzes in Verbindung mit § 142 des Bundesberggesetzes bestimmte Behörde, sowie\n2. im Übrigen das Bundesamt für Naturschutz; es bedient sich, soweit sachdienlich, der Hilfe des Bundesamtes für Seeschifffahrt und Hydrographie sowie des Umweltbundesamtes; es kann sich der Hilfe weiterer Stellen bedienen, soweit diese zustimmen.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Soweit sachdienlich das Bundesamt für Seeschifffahrt und Hydrographie sowie das Umweltbundesamt hinzuziehen.",
+   "behoerde/beteiligung: Bei Meeresgewässerschäden, soweit sachdienlich, die Hilfe zuständiger Bundesämter in Anspruch nehmen."
+  ]
+ },
+ {
+  "nr": 95,
+  "ort": "bund/bbaug/9",
+  "absatz": "8",
+  "satz": "(8) Dem Bebauungsplan ist eine Begründung mit den Angaben nach § 2a beizufügen.",
+  "gelesen_als": [
+   "gemeinde/handlung: Dem Bebauungsplan eine Begründung mit den Angaben nach § 2a beifügen.",
+   "gemeinde/aufzeichnung: Dem Bebauungsplan eine Begründung mit den erforderlichen Angaben beifügen.",
+   "gemeinde/handlung: Dem Bebauungsplan eine Begründung mit den Angaben nach § 2a beifügen."
+  ]
+ },
+ {
+  "nr": 96,
+  "ort": "bund/whg-2009/95",
+  "absatz": "",
+  "satz": "Soweit Duldungs- oder Gestattungsverpflichtungen nach den §§ 92 bis 94 das Eigentum unzumutbar beschränken, ist eine Entschädigung zu leisten.",
+  "gelesen_als": [
+   "jeder/zahlung: Entschädigung leisten, wenn Duldungs- oder Gestattungspflichten das Eigentum unzumutbar beschränken.",
+   "jeder/zahlung: Entschädigung leisten, wenn Duldungs- oder Gestattungspflichten das Eigentum unzumutbar beschränken.",
+   "jeder/zahlung: Entschädigung leisten, wenn Duldungs- oder Gestattungspflichten das Eigentum unzumutbar beschränken."
+  ]
+ },
+ {
+  "nr": 97,
+  "ort": "bund/ao-1977/332",
+  "absatz": "1",
+  "satz": "(1) Die Zwangsmittel müssen schriftlich angedroht werden.",
+  "gelesen_als": [
+   "behoerde/handlung: Zwangsmittel schriftlich androhen und angemessene Erfüllungsfrist bestimmen.",
+   "behoerde/entscheidung: Zwangsmittel vorab schriftlich androhen, außer dies würde den Vollzug vereiteln.",
+   "behoerde/beteiligung: Zwangsmittel schriftlich androhen und angemessene Erfüllungsfrist bestimmen."
+  ]
+ },
+ {
+  "nr": 98,
+  "ort": "bund/whg-2009/97",
+  "absatz": "",
+  "satz": "Soweit sich aus diesem Gesetz nichts anderes ergibt, hat die Entschädigung zu leisten, wer unmittelbar durch den Vorgang begünstigt wird, der die Entschädigungspflicht auslöst.",
+  "gelesen_als": [
+   "jeder/zahlung: Entschädigung leisten, wenn man durch den auslösenden Vorgang unmittelbar begünstigt wird.",
+   "jeder/zahlung: Entschädigung leisten, wenn man durch den auslösenden Vorgang unmittelbar begünstigt wird.",
+   "jeder/zahlung: Entschädigung leisten, wenn man durch den auslösenden Vorgang unmittelbar begünstigt wird."
+  ]
+ },
+ {
+  "nr": 99,
+  "ort": "bund/bbaug/10a",
+  "absatz": "2",
+  "satz": "(2) Der in Kraft getretene Bebauungsplan mit der Begründung und der zusammenfassenden Erklärung soll ergänzend auch in das Internet eingestellt und über ein zentrales Internetportal des Landes zugänglich gemacht werden.",
+  "gelesen_als": [
+   "gemeinde/bekanntmachung: Bebauungsplan mit Begründung und Erklärung ins Internet einstellen und über Landesportal zugänglich machen.",
+   "gemeinde/bekanntmachung: Bebauungsplan, Begründung und zusammenfassende Erklärung im Internet und über ein Landesportal zugänglich machen.",
+   "gemeinde/bekanntmachung: Bebauungsplan mit Begründung und Erklärung ergänzend ins Internet einstellen und über Landesportal zugänglich machen."
+  ]
+ },
+ {
+  "nr": 100,
+  "ort": "bund/estg/43",
+  "absatz": "5",
+  "satz": "3Auf Antrag des Gläubigers werden Kapitalerträge im Sinne des Satzes 1 in die besondere Besteuerung von Kapitalerträgen nach § 32d einbezogen.",
+  "gelesen_als": [
+   "jeder/antrag: Einbeziehung der Kapitalerträge in die besondere Besteuerung nach Abgeltungsteuer nur auf Antrag.",
+   "jeder/antrag: Antrag stellen, um Kapitalerträge in die besondere Besteuerung einzubeziehen.",
+   "jeder/antrag: Kapitalerträge nur auf Antrag in die besondere Besteuerung von Kapitalerträgen einbeziehen lassen."
+  ]
+ },
+ {
+  "nr": 101,
+  "ort": "bund/eeg-2014/100",
+  "absatz": "18",
+  "satz": "In Ergänzung zu den Anforderungen an Gebote nach § 30 müssen Biomasse-Zusatzgebote folgende Anforderungen erfüllen:\n1. die Nummer des bereits erteilten Zuschlags ist anzugeben,\n2. die Registernummer der Anlage, auf die sich das Gebot bezieht, ist anzugeben und\n3. der Gebotswert darf weder den geltenden Höchstwert noch den Zuschlagswert des bereits erteilten Zuschlags überschreiten.",
+  "gelesen_als": [
+   "jeder/nachweis: Biomasse-Zusatzgebote müssen Nummer des Zuschlags und Registernummer der Anlage angeben und Höchst- und Zuschlagswert einhalten.",
+   "unternehmen/antrag: Bei einem Biomasse-Zusatzgebot Zuschlagsnummer und Registernummer angeben sowie Höchstwert und bisherigen Zuschlagswert nicht überschreiten.",
+   "jeder/handlung: Im Biomasse-Zusatzgebot die Nummer des erteilten Zuschlags und die Registernummer der Anlage angeben."
+  ]
+ },
+ {
+  "nr": 102,
+  "ort": "bund/whg-2009/98",
+  "absatz": "2",
+  "satz": "(2) Vor der Festsetzung des Umfangs einer Entschädigung nach Absatz 1 hat die zuständige Behörde auf eine gütliche Einigung der Beteiligten hinzuwirken, wenn einer der Beteiligten dies beantragt.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Auf Antrag vor der Festsetzung auf eine gütliche Einigung der Beteiligten hinwirken.",
+   "jeder/antrag: Beantragen, dass die Behörde vor Festsetzung der Entschädigung auf eine gütliche Einigung hinwirkt.",
+   "behoerde/beteiligung: Auf Antrag eines Beteiligten vor Festsetzung der Entschädigung auf eine gütliche Einigung hinwirken."
+  ]
+ },
+ {
+  "nr": 103,
+  "ort": "bund/whg-2009/98",
+  "absatz": "1",
+  "satz": "(1) Über Ansprüche auf Entschädigung ist gleichzeitig mit der dem Anspruch zugrunde liegenden Anordnung zu entscheiden.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Über Entschädigungsansprüche gleichzeitig mit der zugrunde liegenden Anordnung entscheiden.",
+   "behoerde/entscheidung: Über Entschädigungsansprüche gleichzeitig mit der zugrunde liegenden behördlichen Anordnung entscheiden.",
+   "behoerde/entscheidung: Über Entschädigungsansprüche gleichzeitig mit der zugrunde liegenden Anordnung entscheiden."
+  ]
+ },
+ {
+  "nr": 104,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "6Überträgt der Gläubiger der Kapitalerträge seine im Depot befindlichen Wirtschaftsgüter vollständig auf ein anderes Depot, hat die abgebende auszahlende Stelle der übernehmenden auszahlenden Stelle auf Verlangen des Gläubigers der Kapitalerträge die Höhe des nicht ausgeglichenen Verlusts mitzuteilen; eine Bescheinigung nach Satz 4 darf in diesem Fall nicht erteilt werden.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Bei vollständigem Depotübertrag auf Verlangen die Höhe des nicht ausgeglichenen Verlusts mitteilen.",
+   "unternehmen/anzeige: Bei vollständigem Depotübertrag auf Verlangen die Höhe nicht ausgeglichener Verluste der übernehmenden Stelle mitteilen.",
+   "unternehmen/anzeige: Bei vollständigem Depotübertrag auf Verlangen die Höhe des nicht ausgeglichenen Verlusts mitteilen."
+  ]
+ },
+ {
+  "nr": 105,
+  "ort": "bund/estg/43b",
+  "absatz": "1",
+  "satz": "(1) 1Auf Antrag wird die Kapitalertragsteuer für Kapitalerträge im Sinne des § 20 Absatz 1 Nummer 1, die einer Muttergesellschaft, die weder ihren Sitz noch ihre Geschäftsleitung im Inland hat, oder einer in einem anderen Mitgliedstaat der Europäischen Union gelegenen Betriebsstätte dieser Muttergesellschaft, aus Ausschüttungen einer Tochtergesellschaft zufließen, nicht erhoben; § 50d Absatz 3 gilt entsprechend.",
+  "gelesen_als": [
+   "unternehmen/antrag: Kapitalertragsteuer-Freistellung für Ausschüttungen an Muttergesellschaft nur auf Antrag.",
+   "unternehmen/antrag: Antrag stellen, damit auf Ausschüttungen einer Tochtergesellschaft keine Kapitalertragsteuer erhoben wird.",
+   "unternehmen/antrag: Befreiung vom Kapitalertragsteuerabzug nur auf Antrag erhalten."
+  ]
+ },
+ {
+  "nr": 106,
+  "ort": "bund/ao-1977/141",
+  "absatz": "3",
+  "satz": "(3) Die Buchführungspflicht geht auf denjenigen über, der den Betrieb im Ganzen zur Bewirtschaftung als Eigentümer oder Nutzungsberechtigter übernimmt.",
+  "gelesen_als": [
+   "jeder/aufzeichnung: Wer einen Betrieb im Ganzen übernimmt, übernimmt die Buchführungspflicht.",
+   "jeder/aufzeichnung: Die Buchführungspflicht des Betriebs bei Übernahme im Ganzen fortführen.",
+   "unternehmen/aufzeichnung: Bei Übernahme des Betriebs im Ganzen die bestehende Buchführungspflicht weiter erfüllen."
+  ]
+ },
+ {
+  "nr": 107,
+  "ort": "bund/ao-1977/145",
+  "absatz": "1",
+  "satz": "Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen.",
+  "gelesen_als": [
+   "jeder/handlung: Geschäftsvorfälle in Entstehung und Abwicklung nachvollziehbar halten.",
+   "unternehmen/aufzeichnung: Die Buchführung so führen, dass sich Geschäftsvorfälle in Entstehung und Abwicklung verfolgen lassen."
+  ]
+ },
+ {
+  "nr": 108,
+  "ort": "bund/bimschg/37j",
+  "absatz": "3",
+  "satz": "(3) Der Steuerlagerinhaber nach § 5 Absatz 3 des Energiesteuergesetzes hat mit der monatlichen Energiesteueranmeldung oder, sofern eine solche Anmeldung nicht erforderlich ist, monatlich dem zuständigen Hauptzollamt alle Mengen an Flugturbinenkraftstoffen und den zugehörigen Flughafen der Union zu benennen.",
+  "gelesen_als": [
+   "unternehmen/erklaerung: Monatlich alle Mengen Flugturbinenkraftstoff und den Flughafen dem Hauptzollamt benennen.",
+   "unternehmen/erklaerung: Monatlich alle Mengen an Flugturbinenkraftstoffen, den Flughafen sowie gegebenenfalls Einlagerer oder kaufmännischen Veranlasser benennen.",
+   "unternehmen/anzeige: Monatlich alle Mengen Flugturbinenkraftstoff und den zugehörigen Flughafen benennen."
+  ]
+ },
+ {
+  "nr": 109,
+  "ort": "bund/whg-2009/97",
+  "absatz": "",
+  "satz": "Ist niemand unmittelbar begünstigt, so hat das Land die Entschädigung zu leisten.",
+  "gelesen_als": [
+   "behoerde/zahlung: Entschädigung leisten, wenn niemand unmittelbar begünstigt ist.",
+   "behoerde/zahlung: Entschädigung leisten, wenn niemand unmittelbar begünstigt ist.",
+   "behoerde/zahlung: Entschädigung leisten, wenn niemand unmittelbar begünstigt ist."
+  ]
+ },
+ {
+  "nr": 110,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "5a",
+  "satz": "(5a) Bei jedem wirtschaftlich Tätigen (§ 139a Absatz 3) wird die Wirtschafts-Identifikationsnummer für jede einzelne seiner wirtschaftlichen Tätigkeiten, jeden seiner Betriebe sowie für jede seiner Betriebstätten um ein fünfstelliges Unterscheidungsmerkmal ergänzt, so dass die Tätigkeiten, Betriebe und Betriebstätten des wirtschaftlich Tätigen in Besteuerungsverfahren eindeutig identifiziert werden können.",
+  "gelesen_als": [
+   "behoerde/handlung: Wirtschafts-Identifikationsnummer für jede Tätigkeit, jeden Betrieb und jede Betriebstätte um ein fünfstelliges Unterscheidungsmerkmal ergänzen.",
+   "behoerde/handlung: Wirtschafts-Identifikationsnummer je Tätigkeit, Betrieb und Betriebstätte um Unterscheidungsmerkmal ergänzen."
+  ]
+ },
+ {
+  "nr": 111,
+  "ort": "bund/estg/43b",
+  "absatz": "2",
+  "satz": "4Weitere Voraussetzung ist, dass die Beteiligung nachweislich ununterbrochen zwölf Monate besteht.",
+  "gelesen_als": [
+   "unternehmen/nachweis: Ununterbrochenes Bestehen der Beteiligung für zwölf Monate nachweisen.",
+   "unternehmen/nachweis: Den ununterbrochenen Bestand der Beteiligung über zwölf Monate nachweisen.",
+   "unternehmen/nachweis: Ununterbrochene Beteiligung von zwölf Monaten nachweisen."
+  ]
+ },
+ {
+  "nr": 112,
+  "ort": "bund/bimschg/37g",
+  "absatz": "",
+  "satz": "Nachdem der Bericht nach Artikel 22 der Richtlinie 2009/28/EG der Europäischen Kommission vorgelegt wurde, übermittelt die Bundesregierung den Bericht nach § 64 der Biokraftstoff-Nachhaltigkeitsverordnung dem Deutschen Bundestag und dem Bundesrat.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Den Bericht nach der Biokraftstoff-Nachhaltigkeitsverordnung dem Deutschen Bundestag und dem Bundesrat übermitteln.",
+   "behoerde/bericht: Den Bericht nach der Biokraftstoff-Nachhaltigkeitsverordnung an Bundestag und Bundesrat übermitteln.",
+   "behoerde/bericht: Den Bericht nach der Biokraftstoff-Nachhaltigkeitsverordnung an Bundestag und Bundesrat übermitteln."
+  ]
+ },
+ {
+  "nr": 113,
+  "ort": "bund/ao-1977/141",
+  "absatz": "2",
+  "satz": "Die Verpflichtung endet mit dem Ablauf des Wirtschaftsjahrs, das auf das Wirtschaftsjahr folgt, in dem die Finanzbehörde feststellt, dass die Voraussetzungen nach Absatz 1 nicht mehr vorliegen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Feststellen, dass die Voraussetzungen der Buchführungspflicht nicht mehr vorliegen.",
+   "behoerde/entscheidung: Feststellen, dass die Voraussetzungen für die Buchführungspflicht nicht mehr vorliegen."
+  ]
+ },
+ {
+  "nr": 114,
+  "ort": "bund/geg/10",
+  "absatz": "1",
+  "satz": "(1) Wer ein Gebäude errichtet, hat dieses als Niedrigstenergiegebäude nach Maßgabe von Absatz 2 zu errichten.",
+  "gelesen_als": [
+   "jeder/handlung: Gebäude als Niedrigstenergiegebäude errichten und dabei Höchstwerte und Wärmeschutz einhalten.",
+   "jeder/handlung: Ein neues Gebäude als Niedrigstenergiegebäude errichten.",
+   "jeder/handlung: Gebäude als Niedrigstenergiegebäude errichten."
+  ]
+ },
+ {
+  "nr": 115,
+  "ort": "bund/ao-1977/320",
+  "absatz": "2",
+  "satz": "(2) Fehlt es an einem Amtsgericht, das nach den §§ 853 und 854 der Zivilprozessordnung zuständig wäre, so ist bei dem Amtsgericht zu hinterlegen, in dessen Bezirk die Vollstreckungsbehörde ihren Sitz hat, deren Pfändungsverfügung dem Drittschuldner zuerst zugestellt worden ist.",
+  "gelesen_als": [
+   "behoerde/handlung: Bei fehlendem zuständigem Amtsgericht beim Amtsgericht am Sitz der erstzustellenden Vollstreckungsbehörde hinterlegen.",
+   "jeder/handlung: Bei mehrfacher Pfändung ohne zuständiges Amtsgericht beim Amtsgericht am Sitz der erstzustellenden Vollstreckungsbehörde hinterlegen.",
+   "jeder/handlung: Bei fehlendem zuständigem Amtsgericht beim Amtsgericht am Sitz der zuerst zustellenden Vollstreckungsbehörde hinterlegen."
+  ]
+ },
+ {
+  "nr": 116,
+  "ort": "bund/geg/4",
+  "absatz": "2",
+  "satz": "(2) Wenn die öffentliche Hand ein Nichtwohngebäude im Sinne des Absatzes 1 Satz 1 errichtet oder einer größeren Renovierung gemäß § 3 Absatz 1 Nummer 13a unterzieht, muss sie prüfen, ob und in welchem Umfang Erträge durch die Errichtung einer im unmittelbaren räumlichen Zusammenhang mit dem Gebäude stehenden Anlage zur Erzeugung von Strom aus solarer Strahlungsenergie oder durch solarthermische Anlagen zur Wärme- und Kälteerzeugung erzielt und genutzt werden können.",
+  "gelesen_als": [
+   "behoerde/handlung: Bei Neubau oder größerer Renovierung eines Nichtwohngebäudes Erträge durch Solaranlagen prüfen.",
+   "behoerde/entscheidung: Bei Neubau oder größerer Renovierung eines öffentlichen Nichtwohngebäudes prüfen, ob Erträge aus Solaranlagen erzielt und genutzt werden können.",
+   "behoerde/entscheidung: Bei Neubau oder größerer Renovierung prüfen, ob Solarstrom- oder Solarthermieanlagen Erträge erzielen können."
+  ]
+ },
+ {
+  "nr": 117,
+  "ort": "bund/bbaug/242",
+  "absatz": "5",
+  "satz": "Die Gemeinde soll von der Erhebung des Erschließungsbeitrags ganz oder teilweise absehen, wenn dies auf Grund der örtlichen Verhältnisse, insbesondere unter Berücksichtigung des Nutzens des Kinderspielplatzes für die Allgemeinheit, geboten ist.",
+  "gelesen_als": [
+   "gemeinde/entscheidung: Prüfen und ggf. von Erschließungsbeiträgen für Kinderspielplätze ganz oder teilweise absehen.",
+   "gemeinde/entscheidung: Von der Erhebung des Erschließungsbeitrags für Kinderspielplätze ganz oder teilweise absehen, wenn geboten.",
+   "gemeinde/entscheidung: Bei Kinderspielplätzen von der Erhebung des Erschließungsbeitrags ganz oder teilweise absehen, wenn dies örtlich geboten ist."
+  ]
+ },
+ {
+  "nr": 118,
+  "ort": "bund/bbaug/235",
+  "absatz": "2",
+  "satz": "(2) Ist eine städtebauliche Sanierungsmaßnahme vor dem 1. Januar 1998 förmlich festgelegt worden und ist nach der Sanierungssatzung nur die Genehmigungspflicht nach § 144 Absatz 2 in der bis zum 31. Dezember 1997 geltenden Fassung ausgeschlossen, bedarf eine Teilung auch weiterhin der schriftlichen Genehmigung der Gemeinde.",
+  "gelesen_als": [
+   "jeder/genehmigung: Teilung in alten Sanierungsgebieten weiterhin nur mit schriftlicher Genehmigung der Gemeinde vornehmen.",
+   "jeder/genehmigung: Für eine Teilung in bestimmten älteren Sanierungsgebieten eine schriftliche Genehmigung der Gemeinde einholen.",
+   "jeder/genehmigung: Teilung eines Grundstücks in alten Sanierungsgebieten weiterhin nur mit schriftlicher Genehmigung der Gemeinde vornehmen."
+  ]
+ },
+ {
+  "nr": 119,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "4",
+  "satz": "Die Leistungsbehörde teilt der Direktauszahlungsbehörde das Ergebnis der Prüfung nach amtlich bestimmten Datensatz über die amtlich bestimmte Schnittstelle mit.",
+  "gelesen_als": [
+   "behoerde/auskunft: Prüfergebnis der Direktauszahlungsbehörde im amtlichen Datensatz über die Schnittstelle mitteilen.",
+   "behoerde/beteiligung: Das Ergebnis der Leistungsprüfung nach amtlich bestimmtem Datensatz über die amtliche Schnittstelle mitteilen.",
+   "behoerde/bericht: Das Prüfungsergebnis der Direktauszahlungsbehörde über die amtliche Schnittstelle mitteilen."
+  ]
+ },
+ {
+  "nr": 120,
+  "ort": "bund/bbaug/10",
+  "absatz": "3",
+  "satz": "In der Bekanntmachung ist darauf hinzuweisen, wo der Bebauungsplan eingesehen werden kann.",
+  "gelesen_als": [
+   "gemeinde/bekanntmachung: In der Bekanntmachung darauf hinweisen, wo der Bebauungsplan eingesehen werden kann.",
+   "gemeinde/bekanntmachung: In der Bekanntmachung darauf hinweisen, wo der Bebauungsplan eingesehen werden kann.",
+   "gemeinde/bekanntmachung: In der Bekanntmachung angeben, wo der Bebauungsplan eingesehen werden kann."
+  ]
+ },
+ {
+  "nr": 121,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "7",
+  "satz": "(7) Die in Absatz 3 aufgeführten Daten dürfen nur für die in Absatz 6 genannten Zwecke verarbeitet werden, es sei denn, eine Rechtsvorschrift sieht eine andere Verarbeitung ausdrücklich vor.",
+  "gelesen_als": [
+   "behoerde/handlung: Gespeicherte Daten nur für die genannten Zwecke verarbeiten, außer eine Rechtsvorschrift sieht anderes vor."
+  ]
+ },
+ {
+  "nr": 122,
+  "ort": "bund/bbaug/10",
+  "absatz": "1",
+  "satz": "(1) Die Gemeinde beschließt den Bebauungsplan als Satzung.",
+  "gelesen_als": [
+   "gemeinde/entscheidung: Den Bebauungsplan als Satzung beschließen.",
+   "gemeinde/entscheidung: Den Bebauungsplan als Satzung beschließen.",
+   "gemeinde/entscheidung: Den Bebauungsplan als Satzung beschließen."
+  ]
+ },
+ {
+  "nr": 123,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "2a",
+  "satz": "Die Erklärung zur Unterschutzstellung muss, sofern sich infolge der nachgeholten Handlungen eine Erforderlichkeit dafür ergibt, angepasst werden.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die Erklärung zur Unterschutzstellung anpassen, wenn dies infolge der nachgeholten Handlungen erforderlich ist.",
+   "behoerde/handlung: Erklärung zur Unterschutzstellung nach nachgeholten Handlungen bei Erforderlichkeit anpassen.",
+   "behoerde/entscheidung: Erklärung zur Unterschutzstellung anpassen, wenn die nachgeholten Handlungen dies erfordern."
+  ]
+ },
+ {
+  "nr": 124,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "6a",
+  "satz": "(6a) Die in Absatz 3 Nummer 1, 3, 5, 7, 8 und 9, in Absatz 4 Nummer 1, 3, 5, 7, 8 und 10 sowie in Absatz 5 Nummer 1, 4, 6, 8, 9 und 11 aufgeführten Daten werden bei einem Unternehmen im Sinne des Unternehmensbasisdatenregistergesetzes, das ein Nutzerkonto im Sinne des § 2 Absatz 5 des Onlinezugangsgesetzes nutzt, auch zum Nachweis der Identität als Nutzer dieses Nutzerkontos gespeichert; diese Daten dürfen auf Veranlassung des Nutzers eines Nutzerkontos elektronisch an das Nutzerkonto übermittelt werden.",
+  "gelesen_als": [
+   "behoerde/handlung: Bestimmte Unternehmensdaten auch zum Identitätsnachweis für Nutzerkonten nach Onlinezugangsgesetz speichern."
+  ]
+ },
+ {
+  "nr": 125,
+  "ort": "bund/ao-1977/318",
+  "absatz": "3",
+  "satz": "Der Treuhänder hat die Eintragung der Sicherungshypothek zu bewilligen.",
+  "gelesen_als": [
+   "dritte/handlung: Eintragung der Sicherungshypothek bewilligen.",
+   "dritte/handlung: Die Eintragung der Sicherungshypothek für die Forderung bewilligen.",
+   "dritte/handlung: Die Eintragung der Sicherungshypothek bewilligen."
+  ]
+ },
+ {
+  "nr": 126,
+  "ort": "bund/bimschg/37j",
+  "absatz": "3",
+  "satz": "In den Fällen des Absatzes 2 Satz 2 Nummer 1 und 2 sind neben den Flugturbinenkraftstoffen sowie dem Flughafen der Union der Einlagerer oder der kaufmännische Veranlasser zu benennen.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Bei Einlagerer oder kaufmännischem Veranlasser diese neben Kraftstoff und Flughafen benennen.",
+   "unternehmen/erklaerung: In bestimmten Fällen zusätzlich den Einlagerer oder kaufmännischen Veranlasser benennen.",
+   "unternehmen/erklaerung: In den Fällen des Absatzes 2 Satz 2 Nummer 1 und 2 zusätzlich Einlagerer oder kaufmännischen Veranlasser benennen."
+  ]
+ },
+ {
+  "nr": 127,
+  "ort": "bund/whg-2009/91",
+  "absatz": "",
+  "satz": "Die zuständige Behörde kann Eigentümer und Nutzungsberechtigte von Grundstücken verpflichten, die Errichtung und den Betrieb von Messanlagen sowie die Durchführung von Probebohrungen und Pumpversuchen zu dulden, soweit dies der Ermittlung gewässerkundlicher Grundlagen dient, die für die Gewässerbewirtschaftung erforderlich sind.",
+  "gelesen_als": [
+   "jeder/auskunft: Auf Verlangen Messanlagen, Probebohrungen und Pumpversuche für gewässerkundliche Zwecke dulden.",
+   "jeder/handlung: Auf behördliche Verpflichtung Messanlagen, Probebohrungen und Pumpversuche zur Ermittlung gewässerkundlicher Grundlagen dulden.",
+   "jeder/auskunft: Auf Verpflichtung Messanlagen, Probebohrungen und Pumpversuche auf dem Grundstück dulden."
+  ]
+ },
+ {
+  "nr": 128,
+  "ort": "bund/bnatschg-2009/24",
+  "absatz": "3",
+  "satz": "(3) Nationalparke sind unter Berücksichtigung ihres besonderen Schutzzwecks sowie der durch die Großräumigkeit und Besiedlung gebotenen Ausnahmen wie Naturschutzgebiete zu schützen. § 23 Absatz 3 und 4 gilt in Nationalparken entsprechend.",
+  "gelesen_als": [
+   "behoerde/handlung: Nationalparke unter Berücksichtigung ihres Schutzzwecks wie Naturschutzgebiete schützen.",
+   "behoerde/handlung: Nationalparke unter Berücksichtigung ihres Schutzzwecks und gebotener Ausnahmen wie Naturschutzgebiete schützen."
+  ]
+ },
+ {
+  "nr": 129,
+  "ort": "bund/ao-1977/143",
+  "absatz": "3",
+  "satz": "(3) Die Aufzeichnungen müssen die folgenden Angaben enthalten:\n1. den Tag des Wareneingangs oder das Datum der Rechnung,\n2. den Namen oder die Firma und die Anschrift des Lieferers,\n3. die handelsübliche Bezeichnung der Ware,\n4. den Preis der Ware,\n5. einen Hinweis auf den Beleg.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Wareneingangsaufzeichnungen mit Tag, Lieferer, Warenbezeichnung, Preis und Belegverweis führen."
+  ]
+ },
+ {
+  "nr": 130,
+  "ort": "bund/estg/50e",
+  "absatz": "5",
+  "satz": "(5) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundeszentralamt für Steuern.",
+  "gelesen_als": [
+   "behoerde/handlung: Als Verwaltungsbehörde Ordnungswidrigkeiten nach diesem Gesetz verfolgen."
+  ]
+ },
+ {
+  "nr": 131,
+  "ort": "bund/bnatschg-2009/23",
+  "absatz": "4",
+  "satz": "Von dem Verbot des Satzes 1 kann auf Antrag eine Ausnahme zugelassen werden, soweit\n1. die Schutzzwecke des Gebietes nicht beeinträchtigt werden können oder\n2. dies aus Gründen der Verkehrssicherheit oder anderer Interessen der öffentlichen Sicherheit erforderlich ist.",
+  "gelesen_als": [
+   "jeder/antrag: Ausnahme vom Beleuchtungsverbot in Naturschutzgebieten nur auf Antrag.",
+   "jeder/antrag: Für eine Ausnahme vom Verbot neuer Beleuchtungen oder beleuchteter Werbeanlagen im Naturschutzgebiet einen Antrag stellen.",
+   "jeder/antrag: Ausnahme vom Verbot neuer Beleuchtung und Werbeanlagen in Naturschutzgebieten nur auf Antrag."
+  ]
+ },
+ {
+  "nr": 132,
+  "ort": "bund/ao-1977/317",
+  "absatz": "",
+  "satz": "Der Vollstreckungsschuldner ist vorher zu hören, sofern nicht eine Bekanntgabe außerhalb des Geltungsbereichs des Gesetzes oder eine öffentliche Bekanntmachung erforderlich ist.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Vor anderer Verwertung den Vollstreckungsschuldner anhören, außer bei Bekanntgabe im Ausland oder öffentlicher Bekanntmachung.",
+   "behoerde/beteiligung: Vor der Anordnung einer anderen Verwertungsart den Vollstreckungsschuldner anhören, sofern keine Auslands- oder öffentliche Bekanntgabe erforderlich ist.",
+   "behoerde/beteiligung: Den Vollstreckungsschuldner vor anderer Verwertung der Forderung anhören."
+  ]
+ },
+ {
+  "nr": 133,
+  "ort": "bund/ao-1977/145",
+  "absatz": "2",
+  "satz": "(2) Aufzeichnungen sind so vorzunehmen, dass der Zweck, den sie für die Besteuerung erfüllen sollen, erreicht wird.",
+  "gelesen_als": [
+   "jeder/aufzeichnung: Steuerliche Aufzeichnungen so vornehmen, dass ihr Besteuerungszweck erreicht wird.",
+   "jeder/aufzeichnung: Aufzeichnungen so vornehmen, dass ihr Zweck für die Besteuerung erreicht wird.",
+   "jeder/aufzeichnung: Aufzeichnungen so vornehmen, dass ihr Zweck für die Besteuerung erreicht wird."
+  ]
+ },
+ {
+  "nr": 134,
+  "ort": "bund/whg-2009/99a",
+  "absatz": "5",
+  "satz": "(5) Die Länder können das Vorkaufsrecht auf Antrag auch zugunsten von Körperschaften und Stiftungen des öffentlichen Rechts ausüben.",
+  "gelesen_als": [
+   "behoerde/antrag: Vorkaufsrecht zugunsten öffentlich-rechtlicher Körperschaften und Stiftungen nur auf deren Antrag ausüben.",
+   "dritte/antrag: Beim Land die Ausübung des Vorkaufsrechts zu eigenen Gunsten beantragen.",
+   "behoerde/antrag: Ausübung des Vorkaufsrechts zu ihren Gunsten beim Land beantragen."
+  ]
+ },
+ {
+  "nr": 135,
+  "ort": "bund/ao-1977/322",
+  "absatz": "3",
+  "satz": "Sie hat hierbei zu bestätigen, dass die gesetzlichen Voraussetzungen für die Vollstreckung vorliegen.",
+  "gelesen_als": [
+   "behoerde/nachweis: Bei Anträgen zur Vollstreckung in das unbewegliche Vermögen bestätigen, dass die gesetzlichen Vollstreckungsvoraussetzungen vorliegen.",
+   "behoerde/antrag: Die für die Vollstreckung in unbewegliches Vermögen nötigen Anträge stellen und Voraussetzungen bestätigen.",
+   "behoerde/antrag: Die für die Vollstreckung in unbewegliches Vermögen nötigen Anträge stellen und Voraussetzungen bestätigen."
+  ]
+ },
+ {
+  "nr": 136,
+  "ort": "bund/estg/43b",
+  "absatz": "2",
+  "satz": "(2) 1Muttergesellschaft im Sinne des Absatzes 1 ist jede Gesellschaft, die\n1. die in der Anlage 2 zu diesem Gesetz bezeichneten Voraussetzungen erfüllt und\n2. nach Artikel 3 Absatz 1 Buchstabe a der Richtlinie 2011/96/EU des Rates vom 30. November 2011 über das gemeinsame Steuersystem der Mutter- und Tochtergesellschaften verschiedener Mitgliedstaaten (ABl. L 345 vom 29.12.2011, S. 8), die zuletzt durch die Richtlinie 2014/86/EU (ABl. L 219 vom 25.7.2014, S. 40) geändert worden ist, zum Zeitpunkt der Entstehung der Kapitalertragsteuer gemäß § 44 Absatz 1 Satz 2 nachweislich mindestens zu 10 Prozent unmittelbar am Kapital der Tochtergesellschaft beteiligt ist (Mindestbeteiligung).",
+  "gelesen_als": [
+   "unternehmen/nachweis: Unmittelbare Mindestbeteiligung von zehn Prozent am Kapital der Tochtergesellschaft nachweisen.",
+   "unternehmen/nachweis: Mindestbeteiligung von 10 Prozent und zwölfmonatige Beteiligungsdauer nachweisen.",
+   "unternehmen/nachweis: Mindestbeteiligung von 10 Prozent und zwölfmonatige Beteiligungsdauer nachweisen."
+  ]
+ },
+ {
+  "nr": 137,
+  "ort": "bund/bnatschg-2009/21",
+  "absatz": "5",
+  "satz": "Sie sind so weiterzuentwickeln, dass sie ihre großräumige Vernetzungsfunktion auf Dauer erfüllen können.",
+  "gelesen_als": [
+   "behoerde/handlung: Oberirdische Gewässer so weiterentwickeln, dass sie ihre Vernetzungsfunktion dauerhaft erfüllen.",
+   "behoerde/handlung: Oberirdische Gewässer so weiterentwickeln, dass sie ihre großräumige Vernetzungsfunktion dauerhaft erfüllen."
+  ]
+ },
+ {
+  "nr": 138,
+  "ort": "bund/estg/52",
+  "absatz": "22c",
+  "satz": "3Der Antrag ist bei dem Finanzamt zu stellen, das für die einheitliche und gesonderte Feststellung der Einkünfte der Mitunternehmerschaft zuständig ist.",
+  "gelesen_als": [
+   "jeder/antrag: Den Antrag beim für die einheitliche und gesonderte Feststellung zuständigen Finanzamt stellen.",
+   "jeder/antrag: Den Antrag beim für die einheitliche und gesonderte Feststellung zuständigen Finanzamt stellen.",
+   "jeder/antrag: Den Antrag beim für die Feststellung der Mitunternehmerschaft zuständigen Finanzamt stellen."
+  ]
+ },
+ {
+  "nr": 139,
+  "ort": "bund/bimschg/37l",
+  "absatz": "6",
+  "satz": "(6) Das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit und das Bundesministerium für Verkehr veröffentlichen bis zum 25. September 2026 und danach alle fünf Jahre einen Bericht entsprechend Artikel 12 Absatz 10 der Verordnung (EU) 2023/2405.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Bericht entsprechend der EU-Verordnung veröffentlichen.",
+   "behoerde/bekanntmachung: Alle fünf Jahre einen Bericht über die Flugkraftstoffregelungen veröffentlichen.",
+   "behoerde/bericht: Einen Bericht entsprechend der EU-Verordnung veröffentlichen."
+  ]
+ },
+ {
+  "nr": 140,
+  "ort": "bund/estg/43a",
+  "absatz": "4",
+  "satz": "2Werden die Wertpapiere oder Forderungen von einem Kreditinstitut, Finanzdienstleistungsinstitut oder einem Wertpapierinstitut mit der Maßgabe der Verwahrung und Verwaltung durch die das Bundesschuldbuch führende Stelle oder eine Landesschuldenverwaltung erworben, hat das Kreditinstitut, das Finanzdienstleistungsinstitut oder das Wertpapierinstitut der das Bundesschuldbuch führenden Stelle oder einer Landesschuldenverwaltung zusammen mit den im Schuldbuch einzutragenden Wertpapieren und Forderungen den Erwerbszeitpunkt und die Anschaffungsdaten sowie in Fällen des Absatzes 2 den Erwerbspreis der für einen marktmäßigen Handel bestimmten schuldbuchfähigen Wertpapiere des Bundes oder der Länder und außerdem mitzuteilen, dass es diese Wertpapiere und Forderungen erworben oder veräußert und seitdem verwahrt oder verwaltet hat.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Erwerbszeitpunkt, Anschaffungsdaten und Verwahrung mit den Wertpapieren der Schuldbuch führenden Stelle mitteilen.",
+   "unternehmen/anzeige: Bei Schuldbuchverwahrung der Schuldbuchverwaltung Erwerbszeitpunkt, Anschaffungsdaten, Erwerbspreis sowie Erwerb und Verwahrung mitteilen.",
+   "unternehmen/anzeige: Der Schuldbuchstelle Erwerbszeitpunkt, Anschaffungsdaten und Erwerbspreis mitteilen."
+  ]
+ },
+ {
+  "nr": 141,
+  "ort": "bund/bimschg/37i",
+  "absatz": "3",
+  "satz": "(3) Die nach § 37d Absatz 1 zuständige Stelle gleicht die Eintragungen nach Absatz 1 und 2 mit der Mitteilung nach § 37c Absatz 1 Satz 1 Nummer 1 und 2 ab.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Eintragungen in der Unionsdatenbank mit den Mitteilungen abgleichen.",
+   "behoerde/entscheidung: Die Eintragungen in der Unionsdatenbank mit der eingereichten Mitteilung abgleichen.",
+   "behoerde/entscheidung: Eintragungen in der Unionsdatenbank mit den Mitteilungen abgleichen."
+  ]
+ },
+ {
+  "nr": 142,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "5a",
+  "satz": "Jeder weiteren wirtschaftlichen Tätigkeit, jedem weiteren Betrieb sowie jeder weiteren Betriebstätte des wirtschaftlich Tätigen ordnet das Bundeszentralamt für Steuern auf Anforderung der zuständigen Finanzbehörde fortlaufend ein eigenes Unterscheidungsmerkmal zu.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Weiteren Tätigkeiten, Betrieben und Betriebstätten auf Anforderung der Finanzbehörde fortlaufend ein Unterscheidungsmerkmal zuordnen.",
+   "behoerde/entscheidung: Weiteren Tätigkeiten, Betrieben und Betriebstätten auf Anforderung der Finanzbehörde fortlaufend ein Unterscheidungsmerkmal zuordnen.",
+   "behoerde/handlung: Weiteren Tätigkeiten, Betrieben und Betriebstätten auf Anforderung fortlaufend eigene Unterscheidungsmerkmale zuordnen."
+  ]
+ },
+ {
+  "nr": 143,
+  "ort": "bund/bnatschg-2009/19",
+  "absatz": "5",
+  "satz": "(5) Ob Auswirkungen nach Absatz 1 erheblich sind, ist mit Bezug auf den Ausgangszustand unter Berücksichtigung der Kriterien des Anhangs I der Richtlinie 2004/35/EG zu ermitteln.",
+  "gelesen_als": [
+   "behoerde/handlung: Erheblichkeit nachteiliger Auswirkungen anhand des Ausgangszustands und der Kriterien ermitteln.",
+   "behoerde/entscheidung: Die Erheblichkeit von Auswirkungen auf Arten und Lebensräume anhand des Ausgangszustands ermitteln."
+  ]
+ },
+ {
+  "nr": 144,
+  "ort": "bund/whg-2009/97",
+  "absatz": "",
+  "satz": "Lässt sich zu einem späteren Zeitpunkt eine begünstigte Person bestimmen, hat sie die aufgewandten Entschädigungsbeträge dem Land zu erstatten.",
+  "gelesen_als": [
+   "jeder/zahlung: Aufgewandte Entschädigungsbeträge dem Land erstatten.",
+   "jeder/zahlung: Später bestimmte Begünstigte erstatten dem Land die aufgewandten Entschädigungsbeträge.",
+   "jeder/zahlung: Aufgewandte Entschädigungsbeträge dem Land erstatten."
+  ]
+ },
+ {
+  "nr": 145,
+  "ort": "bund/bbaug/11",
+  "absatz": "3",
+  "satz": "(3) Ein städtebaulicher Vertrag bedarf der Schriftform, soweit nicht durch Rechtsvorschriften eine andere Form vorgeschrieben ist.",
+  "gelesen_als": [
+   "jeder/handlung: Städtebaulichen Vertrag schriftlich schließen.",
+   "gemeinde/handlung: Einen städtebaulichen Vertrag schriftlich schließen, sofern keine andere Form vorgeschrieben ist.",
+   "gemeinde/handlung: Städtebaulichen Vertrag schriftlich abschließen."
+  ]
+ },
+ {
+  "nr": 146,
+  "ort": "bund/ao-1977/144",
+  "absatz": "1",
+  "satz": "(1) Gewerbliche Unternehmer, die nach der Art ihres Geschäftsbetriebs Waren regelmäßig an andere gewerbliche Unternehmer zur Weiterveräußerung oder zum Verbrauch als Hilfsstoffe liefern, müssen den erkennbar für diese Zwecke bestimmten Warenausgang gesondert aufzeichnen.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Warenausgang an andere Unternehmer zur Weiterveräußerung gesondert aufzeichnen, mit Tag, Abnehmer, Ware, Preis und Belegverweis.",
+   "unternehmen/aufzeichnung: Warenausgänge an gewerbliche Abnehmer mit Pflichtangaben zu Datum, Abnehmer, Ware, Preis und Beleg gesondert aufzeichnen.",
+   "unternehmen/aufzeichnung: Den für gewerbliche Weiterverwendung bestimmten Warenausgang gesondert aufzeichnen."
+  ]
+ },
+ {
+  "nr": 147,
+  "ort": "bund/bbaug/9",
+  "absatz": "6a",
+  "satz": "(6a) Festgesetzte Überschwemmungsgebiete im Sinne des § 76 Absatz 2 des Wasserhaushaltsgesetzes, Risikogebiete außerhalb von Überschwemmungsgebieten im Sinne des § 78b Absatz 1 des Wasserhaushaltsgesetzes sowie Hochwasserentstehungsgebiete im Sinne des § 78d Absatz 1 des Wasserhaushaltsgesetzes sollen nachrichtlich übernommen werden.",
+  "gelesen_als": [
+   "gemeinde/aufzeichnung: Festgesetzte Überschwemmungs-, Risiko- und Hochwasserentstehungsgebiete nachrichtlich in den Bebauungsplan übernehmen.",
+   "gemeinde/handlung: Festgesetzte Überschwemmungsgebiete und Risikogebiete nachrichtlich in den Bebauungsplan übernehmen."
+  ]
+ },
+ {
+  "nr": 148,
+  "ort": "bund/bbaug/12",
+  "absatz": "1",
+  "satz": "(1) Die Gemeinde kann durch einen vorhabenbezogenen Bebauungsplan die Zulässigkeit von Vorhaben bestimmen, wenn der Vorhabenträger auf der Grundlage eines mit der Gemeinde abgestimmten Plans zur Durchführung der Vorhaben und der Erschließungsmaßnahmen (Vorhaben- und Erschließungsplan) bereit und in der Lage ist und sich zur Durchführung innerhalb einer bestimmten Frist und zur Tragung der Planungs- und Erschließungskosten ganz oder teilweise vor dem Beschluss nach § 10 Absatz 1 verpflichtet (Durchführungsvertrag).",
+  "gelesen_als": [
+   "jeder/handlung: Sich im Durchführungsvertrag vor dem Satzungsbeschluss zur Durchführung binnen Frist und Kostentragung verpflichten.",
+   "jeder/handlung: Sich vor dem Satzungsbeschluss im Durchführungsvertrag zur fristgerechten Durchführung und Kostentragung verpflichten.",
+   "jeder/handlung: Sich im Durchführungsvertrag vor dem Satzungsbeschluss zur Durchführung innerhalb einer Frist und Kostentragung verpflichten."
+  ]
+ },
+ {
+  "nr": 149,
+  "ort": "bund/whg-2009/98",
+  "absatz": "2",
+  "satz": "Kommt eine Einigung nicht zustande, so setzt die Behörde die Entschädigung fest.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die Entschädigung festsetzen, wenn keine gütliche Einigung zustande kommt.",
+   "behoerde/entscheidung: Entschädigung festsetzen, wenn keine Einigung zustande kommt.",
+   "behoerde/entscheidung: Entschädigung festsetzen, wenn keine Einigung zustande kommt."
+  ]
+ },
+ {
+  "nr": 150,
+  "ort": "bund/ao-1977/144",
+  "absatz": "4",
+  "satz": "(4) Der Unternehmer muss über jeden Ausgang der in den Absätzen 1 und 2 genannten Waren einen Beleg erteilen, der die in Absatz 3 bezeichneten Angaben sowie seinen Namen oder die Firma und seine Anschrift enthält.",
+  "gelesen_als": [
+   "unternehmen/handlung: Über jeden aufzeichnungspflichtigen Warenausgang einen Beleg mit den vorgeschriebenen Angaben erteilen.",
+   "unternehmen/nachweis: Über jeden aufzeichnungspflichtigen Warenausgang einen Beleg mit den vorgeschriebenen Angaben sowie eigenem Namen und eigener Anschrift erteilen.",
+   "unternehmen/handlung: Über jeden Warenausgang einen Beleg mit den vorgeschriebenen Angaben erteilen."
+  ]
+ },
+ {
+  "nr": 151,
+  "ort": "bund/ao-1977/324",
+  "absatz": "2",
+  "satz": "Sie muss begründet und von dem anordnenden Bediensteten unterschrieben sein.",
+  "gelesen_als": [
+   "behoerde/handlung: Arrestanordnung zustellen, begründen und vom anordnenden Bediensteten unterschreiben lassen; elektronische Form ausgeschlossen.",
+   "behoerde/entscheidung: Die Arrestanordnung begründen, vom anordnenden Bediensteten unterschreiben lassen und zustellen; elektronische Form ist ausgeschlossen.",
+   "behoerde/entscheidung: Arrestanordnung begründet, unterschrieben und nicht elektronisch zustellen."
+  ]
+ },
+ {
+  "nr": 152,
+  "ort": "bund/ao-1977/328",
+  "absatz": "2",
+  "satz": "Das Zwangsmittel muss in einem angemessenen Verhältnis zu seinem Zweck stehen.",
+  "gelesen_als": [
+   "behoerde/handlung: Das Zwangsmittel in angemessenem Verhältnis zu seinem Zweck einsetzen."
+  ]
+ },
+ {
+  "nr": 153,
+  "ort": "bund/estg/43b",
+  "absatz": "2",
+  "satz": "5Wird dieser Beteiligungszeitraum nach dem Zeitpunkt der Entstehung der Kapitalertragsteuer gemäß § 44 Absatz 1 Satz 2 vollendet, ist die einbehaltene und abgeführte Kapitalertragsteuer nach § 50c Absatz 3 zu erstatten; das Freistellungsverfahren nach § 50c Absatz 2 ist ausgeschlossen.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Nach Vollendung der Beteiligungsfrist einbehaltene Kapitalertragsteuer erstatten.",
+   "behoerde/handlung: Einbehaltene und abgeführte Kapitalertragsteuer erstatten, wenn die Beteiligungsdauer nachträglich erfüllt wird.",
+   "behoerde/handlung: Die einbehaltene und abgeführte Kapitalertragsteuer nach Vollendung des zwölfmonatigen Beteiligungszeitraums erstatten."
+  ]
+ },
+ {
+  "nr": 154,
+  "ort": "bund/bimschg/37h",
+  "absatz": "1",
+  "satz": "(1) Die nach § 37d Absatz 1 zuständige Stelle veröffentlicht auf der Internetseite der Zollverwaltung die Summe der Treibhausgasminderungsmengen aller Verpflichteten, die den nach § 37a Absatz 4 vorgeschriebenen Prozentsatz in einem Verpflichtungsjahr überschreiten (Übererfüllung), spätestens bis zum Ablauf des 15. November des Folgejahres.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Summe der Übererfüllung aller Verpflichteten auf der Internetseite der Zollverwaltung veröffentlichen.",
+   "behoerde/bekanntmachung: Die Summe der jährlichen Übererfüllung der Treibhausgasminderungsmengen auf der Internetseite der Zollverwaltung veröffentlichen.",
+   "behoerde/bekanntmachung: Die Summe der Übererfüllungsmengen auf der Internetseite der Zollverwaltung veröffentlichen."
+  ]
+ },
+ {
+  "nr": 155,
+  "ort": "bund/bbaug/9",
+  "absatz": "6a",
+  "satz": "Noch nicht festgesetzte Überschwemmungsgebiete im Sinne des § 76 Absatz 3 des Wasserhaushaltsgesetzes sowie als Risikogebiete im Sinne des § 73 Absatz 1 Satz 1 des Wasserhaushaltsgesetzes bestimmte Gebiete sollen im Bebauungsplan vermerkt werden.",
+  "gelesen_als": [
+   "gemeinde/aufzeichnung: Noch nicht festgesetzte Überschwemmungsgebiete und bestimmte Risikogebiete im Bebauungsplan vermerken."
+  ]
+ },
+ {
+  "nr": 156,
+  "ort": "bund/ao-1977/139e",
+  "absatz": "2",
+  "satz": "(2) Die Direktauszahlung von öffentlichen Mitteln nach Absatz 1 Satz 1 erfolgt unbar auf die zum Zeitpunkt des Datenabrufs nach § 139b Absatz 3a gespeicherte Kontoverbindung.",
+  "gelesen_als": [
+   "behoerde/zahlung: Direktauszahlung unbar auf die zum Zeitpunkt des Datenabrufs gespeicherte Kontoverbindung leisten.",
+   "behoerde/handlung: Öffentliche Mittel unbar auf die zum Datenabruf gespeicherte Kontoverbindung auszahlen.",
+   "behoerde/handlung: Öffentliche Mittel unbar auf die gespeicherte Kontoverbindung auszahlen."
+  ]
+ },
+ {
+  "nr": 157,
+  "ort": "bund/bimschg/37j",
+  "absatz": "4",
+  "satz": "(4) In den Fällen des Absatzes 2 Satz 2 Nummer 3 hat der kaufmännische Veranlasser dem zuständigen Hauptzollamt monatlich die verwendeten Mengen an Wasserstoff für die Luftfahrt und den zugehörigen Flughafen der Union zu benennen.",
+  "gelesen_als": [
+   "unternehmen/erklaerung: Monatlich die verwendeten Mengen an Wasserstoff für die Luftfahrt und den zugehörigen Flughafen benennen.",
+   "unternehmen/anzeige: Monatlich verwendete Wasserstoffmengen für die Luftfahrt und den Flughafen benennen.",
+   "unternehmen/anzeige: Monatlich verwendete Wasserstoffmengen für die Luftfahrt und den Flughafen benennen."
+  ]
+ },
+ {
+  "nr": 158,
+  "ort": "bund/whg-2009/94",
+  "absatz": "2",
+  "satz": "(2) Ist eine Mitbenutzung nur bei einer Änderung der Anlage zweckmäßig, kann der Betreiber verpflichtet werden, die entsprechende Änderung nach eigener Wahl entweder selbst vorzunehmen oder zu dulden.",
+  "gelesen_als": [
+   "unternehmen/handlung: Bei nötiger Anlagenänderung diese selbst vornehmen oder dulden.",
+   "jeder/handlung: Auf Verpflichtung eine für die Mitbenutzung erforderliche Anlagenänderung nach eigener Wahl selbst vornehmen oder dulden.",
+   "unternehmen/handlung: Auf Verpflichtung die Anlagenänderung für die Mitbenutzung selbst vornehmen oder dulden."
+  ]
+ },
+ {
+  "nr": 159,
+  "ort": "bund/whg-2009/96",
+  "absatz": "1",
+  "satz": "Hat die anspruchsberechtigte Person Maßnahmen getroffen, um die Nutzungen zu steigern, und ist nachgewiesen, dass die Maßnahmen die Nutzungen nachhaltig gesteigert hätten, so ist dies zu berücksichtigen.",
+  "gelesen_als": [
+   "jeder/nachweis: Nachweisen, dass getroffene Maßnahmen die Nutzung nachhaltig gesteigert hätten, damit dies bei der Entschädigung berücksichtigt wird.",
+   "jeder/nachweis: Für die Berücksichtigung von Nutzungssteigerungen bei der Entschädigung deren nachhaltige Wirkung nachweisen."
+  ]
+ },
+ {
+  "nr": 160,
+  "ort": "bund/bimschg/37l",
+  "absatz": "1",
+  "satz": "(1) Soweit ein Flugkraftstoffanbieter seiner Verpflichtung nach Artikel 4 in Verbindung mit dem Anhang I der Verordnung (EU) 2023/2405 hinsichtlich des Anteils an nachhaltigen Flugkraftstoffen nicht nachkommt, setzt die nach § 37m Absatz 1 zuständige Stelle eine Abgabe fest für die Fehlmenge\n1. an nachhaltigen Flugkraftstoffen nach Artikel 3 Nummer 7 Buchstabe b und c der Verordnung (EU) 2023/2405 in Höhe von 4 700 Euro pro Tonne und\n2. an synthetischen Flugkraftstoffen nach Artikel 3 Nummer 7 Buchsstabe a der Verordnung (EU) 2023/2405 in Höhe von 17 000 Euro pro Tonne.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei Verfehlung der Quote nachhaltiger Flugkraftstoffe Abgabe für die Fehlmenge festsetzen.",
+   "behoerde/entscheidung: Bei Nichterfüllung des Anteils an nachhaltigen Flugkraftstoffen eine Abgabe für die Fehlmenge festsetzen.",
+   "behoerde/entscheidung: Bei Verfehlen der Quote Abgabe für die Fehlmenge festsetzen."
+  ]
+ },
+ {
+  "nr": 161,
+  "ort": "bund/bbaug/12",
+  "absatz": "2",
+  "satz": "(2) Die Gemeinde hat auf Antrag des Vorhabenträgers über die Einleitung des Bebauungsplanverfahrens nach pflichtgemäßem Ermessen zu entscheiden.",
+  "gelesen_als": [
+   "jeder/antrag: Einleitung des vorhabenbezogenen Bebauungsplanverfahrens beantragen.",
+   "gemeinde/entscheidung: Über die Einleitung des Bebauungsplanverfahrens auf Antrag nach pflichtgemäßem Ermessen entscheiden.",
+   "jeder/antrag: Die Einleitung des vorhabenbezogenen Bebauungsplanverfahrens bei der Gemeinde beantragen."
+  ]
+ },
+ {
+  "nr": 162,
+  "ort": "bund/bimschg/37l",
+  "absatz": "5",
+  "satz": "Der Flugkraftstoffanbieter ist vor der Festsetzung der Abgabe anzuhören.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Flugkraftstoffanbieter vor Festsetzung der Abgabe anhören.",
+   "behoerde/beteiligung: Den Flugkraftstoffanbieter vor der Festsetzung der Abgabe anhören.",
+   "behoerde/beteiligung: Den Flugkraftstoffanbieter vor Festsetzung der Abgabe anhören."
+  ]
+ },
+ {
+  "nr": 163,
+  "ort": "bund/bbaug/235",
+  "absatz": "4",
+  "satz": "(4) Sanierungssatzungen, die vor dem 1. Januar 2007 bekannt gemacht worden sind, sind spätestens bis zum 31. Dezember 2021 mit den Rechtswirkungen des § 162 Absatz 1 Satz 1 Nummer 4 aufzuheben, es sei denn, es ist entsprechend § 142 Absatz 3 Satz 3 oder 4 eine andere Frist für die Durchführung der Sanierung festgelegt worden.",
+  "gelesen_als": [
+   "gemeinde/handlung: Ältere Sanierungssatzungen bis Ende 2021 aufheben, sofern keine andere Frist festgelegt wurde.",
+   "gemeinde/entscheidung: Vor dem 1. Januar 2007 bekannt gemachte Sanierungssatzungen fristgerecht aufheben, sofern keine andere Frist festgelegt ist.",
+   "gemeinde/entscheidung: Sanierungssatzungen aus der Zeit vor 2007 aufheben, sofern keine andere Frist festgelegt wurde."
+  ]
+ },
+ {
+  "nr": 164,
+  "ort": "bund/geg/7",
+  "absatz": "3",
+  "satz": "(3) Wenn eine Bewertung von Baustoffen, Bauteilen und Anlagen im Hinblick auf die Anforderungen dieses Gesetzes auf Grund anerkannter Regeln der Technik nicht möglich ist, weil solche Regeln nicht vorliegen oder wesentlich von ihnen abgewichen wird, sind der nach Landesrecht zuständigen Behörde die erforderlichen Nachweise für eine anderweitige Bewertung vorzulegen.",
+  "gelesen_als": [
+   "jeder/nachweis: Fehlen anerkannte Regeln der Technik, der Behörde Nachweise für eine anderweitige Bewertung vorlegen.",
+   "jeder/nachweis: Bei fehlenden oder abweichenden Regeln der Technik der Behörde die erforderlichen Nachweise für eine anderweitige Bewertung vorlegen.",
+   "jeder/nachweis: Fehlen anerkannte Regeln, der zuständigen Behörde Nachweise für eine anderweitige Bewertung vorlegen."
+  ]
+ },
+ {
+  "nr": 165,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "5Der unwiderrufliche Antrag auf Erteilung der Bescheinigung muss bis zum 15. Dezember des laufenden Jahres der auszahlenden Stelle zugehen.",
+  "gelesen_als": [
+   "jeder/antrag: Verlustbescheinigung unwiderruflich beantragen; Antrag muss der auszahlenden Stelle zugehen.",
+   "jeder/antrag: Unwiderruflichen Antrag auf Verlustbescheinigung fristgerecht bei der auszahlenden Stelle einreichen.",
+   "jeder/antrag: Antrag auf Verlustbescheinigung unwiderruflich bis 15. Dezember bei der auszahlenden Stelle stellen."
+  ]
+ },
+ {
+  "nr": 166,
+  "ort": "bund/bimschg/37i",
+  "absatz": "2",
+  "satz": "In diesem Fall sind die Europäische Kommission und die nach § 37d Absatz 1 zuständige Stelle hierüber zu informieren.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Bei Eintragung durch beauftragte Person Kommission und zuständige Stelle darüber informieren.",
+   "unternehmen/anzeige: Bei Eintragung durch eine beauftragte Person die Europäische Kommission und die zuständige Stelle informieren.",
+   "unternehmen/anzeige: Bei Eintragung durch beauftragte Person Europäische Kommission und zuständige Stelle informieren."
+  ]
+ },
+ {
+  "nr": 167,
+  "ort": "bund/ao-1977/139c",
+  "absatz": "5",
+  "satz": "(5) Das Bundeszentralamt für Steuern speichert zu Personenvereinigungen folgende Daten:\n1. Wirtschafts-Identifikationsnummer,\n2. Identifikationsmerkmale der gesetzlichen Vertreter,\n3. Identifikationsmerkmale der Beteiligten,\n4. Firma (§§ 17ff. des Handelsgesetzbuchs) oder Name der Personenvereinigung,\n5. frühere Firmennamen oder Namen der Personenvereinigung,\n6. Rechtsform,\n7. Wirtschaftszweignummer,\n8. amtlicher Gemeindeschlüssel,\n9. Sitz gemäß § 11, insbesondere Ort der Geschäftsleitung,\n10. Datum des Gesellschaftsvertrags,\n11. Eintrag im Handels-, Partnerschafts- oder Gesellschaftsregister (Registergericht einschließlich Altgericht, Datum und Nummer der Eintragung),\n12. Datum der Betriebseröffnung oder Zeitpunkt der Aufnahme der Tätigkeit,\n13. Datum der Betriebseinstellung oder Zeitpunkt der Beendigung der Tätigkeit,\n14. Zeitpunkt der Auflösung,\n15. Zeitpunkt der Beendigung,\n16. Datum der Löschung im Register,\n17. verbundene Unternehmen,\n18. zuständige Finanzbehörden,\n19. Unterscheidungsmerkmale nach Absatz 5a.",
+  "gelesen_als": [
+   "behoerde/aufzeichnung: Zu Personenvereinigungen die vorgesehenen Daten speichern.",
+   "behoerde/aufzeichnung: Zu Personenvereinigungen die vorgesehenen Daten speichern.",
+   "behoerde/handlung: Daten zu Personenvereinigungen zur Wirtschafts-Identifikationsnummer speichern."
+  ]
+ },
+ {
+  "nr": 168,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "2a",
+  "satz": "Die zur Beseitigung der Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG erforderlichen Handlungen müssen im Rahmen eines ergänzenden Verfahrens unverzüglich nachgeholt werden.",
+  "gelesen_als": [
+   "behoerde/handlung: Bei fehlender Strategischer Umweltprüfung die erforderlichen Handlungen im ergänzenden Verfahren unverzüglich nachholen.",
+   "behoerde/handlung: Erforderliche Handlungen zur Beseitigung der Unvereinbarkeit mit der Richtlinie im ergänzenden Verfahren unverzüglich nachholen.",
+   "behoerde/handlung: Erforderliche Handlungen zur Beseitigung der Unvereinbarkeit mit der Richtlinie im ergänzenden Verfahren unverzüglich nachholen."
+  ]
+ },
+ {
+  "nr": 169,
+  "ort": "bund/bimschg/37i",
+  "absatz": "1",
+  "satz": "(1) Verpflichtete nach § 37a Absatz 1 Satz 1 haben die von ihnen in Verkehr gebrachte Menge fossilen Kraftstoffs, die von ihnen eingesetzte Menge an Erfüllungsoptionen und die Treibhausgasemissionen, die sie nach § 37c Absatz 1 Satz 1 Nummer 1 und 2 an die zuständige Stelle mitgeteilt haben, bis zum 1. Juni des auf das Verpflichtungsjahr folgenden Kalenderjahres in die Unionsdatenbank nach Artikel 31a der Richtlinie (EU) 2018/2001 einzutragen, sobald die Unionsdatenbank eingerichtet und in Betrieb ist und dies durch das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit im Bundesanzeiger bekannt gemacht wurde.",
+  "gelesen_als": [
+   "unternehmen/anzeige: Kraftstoffmengen, Erfüllungsoptionen und Treibhausgasemissionen in die Unionsdatenbank eintragen.",
+   "unternehmen/erklaerung: Kraftstoffmengen, Erfüllungsoptionen und Treibhausgasemissionen jährlich in die Unionsdatenbank eintragen.",
+   "unternehmen/bericht: Kraftstoffmengen, Erfüllungsoptionen und Treibhausgasemissionen in die Unionsdatenbank eintragen."
+  ]
+ },
+ {
+  "nr": 170,
+  "ort": "bund/bbaug/9",
+  "absatz": "5",
+  "satz": "(5) Im Bebauungsplan sollen gekennzeichnet werden:\n1. Flächen, bei deren Bebauung besondere bauliche Vorkehrungen gegen äußere Einwirkungen oder bei denen besondere bauliche Sicherungsmaßnahmen gegen Naturgewalten erforderlich sind;\n2. Flächen, unter denen der Bergbau umgeht oder die für den Abbau von Mineralien bestimmt sind;\n3. Flächen, deren Böden erheblich mit umweltgefährdenden Stoffen belastet sind.",
+  "gelesen_als": [
+   "gemeinde/aufzeichnung: Flächen mit Naturgefahren, Bergbau oder erheblicher Bodenbelastung im Bebauungsplan kennzeichnen.",
+   "gemeinde/handlung: Gefährdete oder belastete Flächen im Bebauungsplan kennzeichnen."
+  ]
+ },
+ {
+  "nr": 171,
+  "ort": "bund/whg-2009/96",
+  "absatz": "4",
+  "satz": "Ist der Grundstückseigentümer zur Sicherung seiner Existenz auf Ersatzland angewiesen und kann Ersatzland zu angemessenen Bedingungen beschafft werden, so ist ihm auf Antrag anstelle einer Entschädigung in Geld das Eigentum an einem Ersatzgrundstück zu verschaffen.",
+  "gelesen_als": [
+   "jeder/antrag: Ersatzgrundstück statt Geldentschädigung nur auf Antrag.",
+   "jeder/antrag: Zur Existenzsicherung anstelle einer Geldentschädigung die Verschaffung von Ersatzland beantragen.",
+   "jeder/handlung: Auf Antrag des Eigentümers statt Geldentschädigung das Eigentum an einem Ersatzgrundstück verschaffen."
+  ]
+ },
+ {
+  "nr": 172,
+  "ort": "bund/bnatschg-2009/21",
+  "absatz": "6",
+  "satz": "(6) Auf regionaler Ebene sind insbesondere in von der Landwirtschaft geprägten Landschaften zur Vernetzung von Biotopen erforderliche lineare und punktförmige Elemente, insbesondere Hecken und Feldraine sowie Trittsteinbiotope, zu erhalten und dort, wo sie nicht in ausreichendem Maße vorhanden sind, zu schaffen (Biotopvernetzung).",
+  "gelesen_als": [
+   "behoerde/handlung: Lineare und punktförmige Elemente wie Hecken und Feldraine erhalten und bei Mangel schaffen.",
+   "behoerde/handlung: Vernetzende Elemente wie Hecken, Feldraine und Trittsteinbiotope erhalten und bei Mangel schaffen.",
+   "behoerde/handlung: Erforderliche Hecken, Feldraine und Trittsteinbiotope in Agrarlandschaften erhalten und fehlende schaffen."
+  ]
+ },
+ {
+  "nr": 173,
+  "ort": "bund/bbaug/10",
+  "absatz": "3",
+  "satz": "(3) Die Erteilung der Genehmigung oder, soweit eine Genehmigung nicht erforderlich ist, der Beschluss des Bebauungsplans durch die Gemeinde ist ortsüblich bekannt zu machen.",
+  "gelesen_als": [
+   "gemeinde/bekanntmachung: Erteilung der Genehmigung oder Beschluss des Bebauungsplans ortsüblich bekannt machen.",
+   "gemeinde/bekanntmachung: Genehmigung oder Beschluss des Bebauungsplans samt Hinweis auf den Einsichtsort ortsüblich bekanntmachen.",
+   "gemeinde/bekanntmachung: Erteilung der Genehmigung oder Beschluss des Bebauungsplans ortsüblich bekannt machen."
+  ]
+ },
+ {
+  "nr": 174,
+  "ort": "bund/ao-1977/141",
+  "absatz": "2",
+  "satz": "(2) Die Verpflichtung nach Absatz 1 ist vom Beginn des Wirtschaftsjahrs an zu erfüllen, das auf die Bekanntgabe der Mitteilung folgt, durch die die Finanzbehörde auf den Beginn dieser Verpflichtung hingewiesen hat.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Buchführungspflicht ab Beginn des Wirtschaftsjahrs nach Bekanntgabe des Hinweises der Finanzbehörde erfüllen.",
+   "behoerde/beteiligung: Steuerpflichtigen durch Mitteilung auf den Beginn der Buchführungspflicht hinweisen.",
+   "behoerde/bekanntmachung: Dem Betrieb den Beginn der Buchführungspflicht durch Bekanntgabe einer Mitteilung anzeigen."
+  ]
+ },
+ {
+  "nr": 175,
+  "ort": "bund/geg/7",
+  "absatz": "1",
+  "satz": "(1) Das Bundesministerium für Wirtschaft und Energie kann gemeinsam mit dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen durch Bekanntmachung im Bundesanzeiger auf Veröffentlichungen sachverständiger Stellen über anerkannte Regeln der Technik hinweisen, soweit in diesem Gesetz auf solche Regeln Bezug genommen wird.",
+  "gelesen_als": [
+   "behoerde/bekanntmachung: Auf Veröffentlichungen über anerkannte Regeln der Technik im Bundesanzeiger hinweisen."
+  ]
+ },
+ {
+  "nr": 176,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "2Sie hat unter Berücksichtigung des § 20 Absatz 6 Satz 4 im Kalenderjahr negative Kapitalerträge einschließlich gezahlter Stückzinsen bis zur Höhe der positiven Kapitalerträge auszugleichen; liegt ein gemeinsamer Freistellungsauftrag im Sinne des § 44a Absatz 2 Satz 1 Nummer 1 in Verbindung mit § 20 Absatz 9 Satz 2 vor, erfolgt ein gemeinsamer Ausgleich.",
+  "gelesen_als": [
+   "unternehmen/handlung: Ausländische Steuern berücksichtigen und negative Kapitalerträge im Kalenderjahr mit positiven ausgleichen.",
+   "unternehmen/handlung: Negative Kapitalerträge einschließlich gezahlter Stückzinsen im Kalenderjahr mit positiven Kapitalerträgen ausgleichen.",
+   "unternehmen/handlung: Negative Kapitalerträge im Kalenderjahr bis zur Höhe der positiven Kapitalerträge ausgleichen."
+  ]
+ },
+ {
+  "nr": 177,
+  "ort": "bund/bnatschg-2009/24",
+  "absatz": "4",
+  "satz": "Nationale Naturmonumente sind wie Naturschutzgebiete zu schützen.",
+  "gelesen_als": [
+   "behoerde/handlung: Nationale Naturmonumente wie Naturschutzgebiete schützen.",
+   "behoerde/handlung: Nationale Naturmonumente wie Naturschutzgebiete schützen."
+  ]
+ },
+ {
+  "nr": 178,
+  "ort": "bund/ao-1977/140",
+  "absatz": "",
+  "satz": "Wer nach anderen Gesetzen als den Steuergesetzen Bücher und Aufzeichnungen zu führen hat, die für die Besteuerung von Bedeutung sind, hat die Verpflichtungen, die ihm nach den anderen Gesetzen obliegen, auch für die Besteuerung zu erfüllen.",
+  "gelesen_als": [
+   "jeder/aufzeichnung: Außersteuerliche Buchführungs- und Aufzeichnungspflichten auch für die Besteuerung erfüllen.",
+   "jeder/aufzeichnung: Außersteuerliche Buchführungs- und Aufzeichnungspflichten, die für die Besteuerung bedeutsam sind, auch für die Besteuerung erfüllen.",
+   "jeder/aufzeichnung: Buchführungspflichten aus anderen Gesetzen auch für die Besteuerung erfüllen."
+  ]
+ },
+ {
+  "nr": 179,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "7Erfährt die auszahlende Stelle nach Ablauf des Kalenderjahres von der Veränderung einer Bemessungsgrundlage oder einer zu erhebenden Kapitalertragsteuer, hat sie die entsprechende Korrektur erst zum Zeitpunkt ihrer Kenntnisnahme vorzunehmen; § 44 Absatz 5 bleibt unberührt.",
+  "gelesen_als": [
+   "unternehmen/handlung: Korrektur bei nachträglicher Änderung der Bemessungsgrundlage erst zum Zeitpunkt der Kenntnisnahme vornehmen.",
+   "unternehmen/handlung: Nachträglich bekannt gewordene Änderungen der Bemessungsgrundlage oder Kapitalertragsteuer erst bei Kenntnisnahme korrigieren.",
+   "unternehmen/handlung: Korrektur bei späterer Kenntnis erst zum Zeitpunkt der Kenntnisnahme vornehmen."
+  ]
+ },
+ {
+  "nr": 180,
+  "ort": "bund/whg-2009/96",
+  "absatz": "3",
+  "satz": "Die für die Lieferung des elektrischen Stroms erforderlichen technischen Vorkehrungen hat die entschädigungspflichtige Person auf ihre Kosten zu schaffen.",
+  "gelesen_als": [
+   "unternehmen/handlung: Technische Vorkehrungen für die Stromlieferung auf eigene Kosten schaffen.",
+   "unternehmen/handlung: Die für die Stromlieferung als Entschädigung erforderlichen technischen Vorkehrungen auf eigene Kosten schaffen.",
+   "unternehmen/handlung: Technische Vorkehrungen für die Stromlieferung als Entschädigung auf eigene Kosten schaffen."
+  ]
+ },
+ {
+  "nr": 181,
+  "ort": "bund/bnatschg-2009/21",
+  "absatz": "2",
+  "satz": "Die Länder stimmen sich hierzu untereinander ab.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Den länderübergreifenden Biotopverbund untereinander abstimmen.",
+   "behoerde/beteiligung: Sich beim länderübergreifenden Biotopverbund mit den anderen Ländern abstimmen.",
+   "behoerde/beteiligung: Den länderübergreifenden Biotopverbund untereinander abstimmen."
+  ]
+ },
+ {
+  "nr": 182,
+  "ort": "bund/ao-1977/318",
+  "absatz": "5",
+  "satz": "(5) Dem Treuhänder ist auf Antrag eine Entschädigung zu gewähren.",
+  "gelesen_als": [
+   "dritte/antrag: Entschädigung für den Treuhänder nur auf Antrag.",
+   "dritte/antrag: Eine Entschädigung als Treuhänder beantragen.",
+   "behoerde/entscheidung: Dem Treuhänder auf Antrag eine Entschädigung gewähren."
+  ]
+ },
+ {
+  "nr": 183,
+  "ort": "bund/whg-2009/92",
+  "absatz": "",
+  "satz": "Die zuständige Behörde kann Eigentümer und Nutzungsberechtigte oberirdischer Gewässer sowie der Grundstücke, deren Inanspruchnahme für die Durchführung des Vorhabens erforderlich ist, verpflichten, Gewässerveränderungen, insbesondere Vertiefungen und Verbreiterungen, zu dulden, die der Verbesserung des Wasserabflusses dienen und zur Entwässerung von Grundstücken, zur Abwasserbeseitigung oder zur besseren Ausnutzung einer Triebwerksanlage erforderlich sind.",
+  "gelesen_als": [
+   "jeder/handlung: Auf Verlangen Gewässerveränderungen zur Verbesserung des Wasserabflusses dulden.",
+   "jeder/handlung: Auf behördliche Verpflichtung Gewässerveränderungen zur Verbesserung des Wasserabflusses dulden.",
+   "jeder/handlung: Auf Verpflichtung Gewässerveränderungen zur Verbesserung des Wasserabflusses dulden."
+  ]
+ },
+ {
+  "nr": 184,
+  "ort": "bund/whg-2009/96",
+  "absatz": "3",
+  "satz": "(3) Kann auf Grund einer entschädigungspflichtigen Maßnahme die Wasserkraft eines Triebwerks nicht mehr im bisherigen Umfang verwertet werden, so kann die zuständige Behörde bestimmen, dass die Entschädigung ganz oder teilweise durch Lieferung elektrischen Stroms zu leisten ist, wenn die entschädigungspflichtige Person ein Energieversorgungsunternehmen ist und soweit ihr dies wirtschaftlich zumutbar ist.",
+  "gelesen_als": [
+   "unternehmen/handlung: Auf behördliche Bestimmung Entschädigung für beeinträchtigte Wasserkraft ganz oder teilweise durch Lieferung elektrischen Stroms leisten.",
+   "unternehmen/handlung: Auf behördliche Bestimmung eine Entschädigung für beeinträchtigte Wasserkraft durch Lieferung elektrischen Stroms leisten."
+  ]
+ },
+ {
+  "nr": 185,
+  "ort": "bund/geg/7",
+  "absatz": "5",
+  "satz": "(5) Das Bundesministerium für Wirtschaft und Energie und das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen werden dem Deutschen Bundestag bis zum 31. Dezember 2022 gemeinsam einen Bericht über die Ergebnisse von Forschungsprojekten zu Methodiken zur ökobilanziellen Bewertung von Wohn- und Nichtwohngebäuden vorlegen.",
+  "gelesen_als": [
+   "behoerde/beteiligung: Dem Deutschen Bundestag gemeinsam einen Bericht über Forschungsprojekte zur ökobilanziellen Bewertung von Gebäuden vorlegen.",
+   "behoerde/bericht: Dem Bundestag Bericht über Forschungsergebnisse zur ökobilanziellen Bewertung von Gebäuden vorlegen.",
+   "behoerde/bericht: Dem Bundestag Bericht über Forschungsergebnisse zur ökobilanziellen Bewertung von Gebäuden vorlegen."
+  ]
+ },
+ {
+  "nr": 186,
+  "ort": "bund/geg/10",
+  "absatz": "4",
+  "satz": "(4) Unbeschadet der Regelung in Absatz 2 darf eine Stromdirektheizung in ein zu errichtendes Gebäude mit Wohnungen zum Zweck der Inbetriebnahme nur eingebaut oder in diesem nur aufgestellt werden, wenn das Gebäude die Anforderungen an den baulichen Wärmeschutz nach den §§ 16 und 19 um mindestens 45 Prozent unterschreitet.",
+  "gelesen_als": [
+   "jeder/handlung: Stromdirektheizung in Neubau mit Wohnungen nur einbauen, wenn Wärmeschutz um 45 Prozent unterschritten wird.",
+   "jeder/handlung: Eine Stromdirektheizung im Wohnungsneubau nur einbauen oder aufstellen, wenn der bauliche Wärmeschutz die Anforderungen um mindestens 45 Prozent unterschreitet.",
+   "jeder/handlung: Stromdirektheizung in Neubau mit Wohnungen nur einbauen, wenn Wärmeschutz um 45 Prozent unterschritten wird."
+  ]
+ },
+ {
+  "nr": 187,
+  "ort": "bund/ao-1977/316",
+  "absatz": "1",
+  "satz": "(1) Auf Verlangen der Vollstreckungsbehörde hat ihr der Drittschuldner binnen zwei Wochen, von der Zustellung der Pfändungsverfügung an gerechnet, zu erklären:\n1. ob und inwieweit er die Forderung als begründet anerkenne und bereit sei zu zahlen,\n2. ob und welche Ansprüche andere Personen an die Forderung erheben,\n3. ob und wegen welcher Ansprüche die Forderung bereits für andere Gläubiger gepfändet sei;\n4. ob innerhalb der letzten zwölf Monate im Hinblick auf das Konto, dessen Guthaben gepfändet worden ist, nach § 907 der Zivilprozessordnung die Unpfändbarkeit des Guthabens festgesetzt worden ist, und\n5. ob es sich bei dem Konto, dessen Guthaben gepfändet worden ist, um ein Pfändungsschutzkonto im Sinne von § 850k der Zivilprozessordnung oder ein Gemeinschaftskonto im Sinne von § 850l der Zivilprozessordnung handelt; bei einem Gemeinschaftskonto ist zugleich anzugeben, ob der Schuldner nur gemeinsam mit einer anderen Person oder mehreren anderen Personen verfügungsbefugt ist.",
+  "gelesen_als": [
+   "unternehmen/auskunft: Auf Verlangen der Vollstreckungsbehörde Erklärung zu Forderung, Ansprüchen Dritter, Vorpfändungen und Kontoart abgeben.",
+   "jeder/auskunft: Auf Verlangen der Vollstreckungsbehörde über die gepfändete Forderung, fremde Ansprüche, Vorpfändungen und den Kontostatus Auskunft geben.",
+   "unternehmen/auskunft: Auf Verlangen der Vollstreckungsbehörde erklären, ob und inwieweit die Forderung anerkannt wird und weitere Angaben zur Forderung machen."
+  ]
+ },
+ {
+  "nr": 188,
+  "ort": "bund/whg-2009/94",
+  "absatz": "2",
+  "satz": "Die Kosten der Änderung trägt die zur Mitbenutzung berechtigte Person.",
+  "gelesen_als": [
+   "jeder/zahlung: Die Kosten der Anlagenänderung tragen.",
+   "jeder/zahlung: Die Kosten der Änderung tragen.",
+   "jeder/zahlung: Die Kosten einer für die Mitbenutzung erforderlichen Anlagenänderung tragen."
+  ]
+ },
+ {
+  "nr": 189,
+  "ort": "bund/estg/43a",
+  "absatz": "2",
+  "satz": "5Handelt es sich bei der abgebenden auszahlenden Stelle um ein Kreditinstitut, ein Finanzdienstleistungsinstitut oder ein Wertpapierinstitut mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des EWR-Abkommens vom 3. Januar 1994 (ABl. EG Nr. L 1 S. 3) in der jeweils geltenden Fassung oder in einem anderen Vertragsstaat nach Artikel 17 Absatz 2 Ziffer i der Richtlinie 2003/48/EG vom 3. Juni 2003 im Bereich der Besteuerung von Zinserträgen (ABl. EU Nr. L 157 S. 38), kann der Steuerpflichtige den Nachweis nur durch eine Bescheinigung des ausländischen Instituts führen; dies gilt entsprechend für eine in diesem Gebiet belegene Zweigstelle eines inländischen Kreditinstituts, Finanzdienstleistungsinstituts oder einem inländischen Wertpapierinstitut.",
+  "gelesen_als": [
+   "jeder/nachweis: Anschaffungsdaten bei ausländischer abgebender Stelle nur durch Bescheinigung des ausländischen Instituts nachweisen.",
+   "jeder/nachweis: Anschaffungsdaten bei Übertrag aus bestimmten Auslandsinstituten durch eine Bescheinigung des ausländischen Instituts nachweisen.",
+   "jeder/nachweis: Bei ausländischer abgebender Stelle Anschaffungsdaten nur durch Bescheinigung des ausländischen Instituts nachweisen."
+  ]
+ },
+ {
+  "nr": 190,
+  "ort": "bund/bimschg/37f",
+  "absatz": "2",
+  "satz": "(2) Die zuständige Stelle überprüft die Berichte.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die vorgelegten Berichte überprüfen.",
+   "behoerde/entscheidung: Die Berichte über Kraftstoffe und Energieerzeugnisse überprüfen.",
+   "behoerde/entscheidung: Die eingereichten Berichte überprüfen."
+  ]
+ },
+ {
+  "nr": 191,
+  "ort": "bund/ao-1977/144",
+  "absatz": "2",
+  "satz": "(2) Aufzuzeichnen sind auch alle Waren, die der Unternehmer\n1. auf Rechnung (auf Ziel, Kredit, Abrechnung oder Gegenrechnung), durch Tausch oder unentgeltlich liefert, oder\n2. gegen Barzahlung liefert, wenn die Ware wegen der abgenommenen Menge zu einem Preis veräußert wird, der niedriger ist als der übliche Preis für Verbraucher.",
+  "gelesen_als": [
+   "unternehmen/aufzeichnung: Auch auf Rechnung, im Tausch, unentgeltlich oder mengenbedingt verbilligt gelieferte Waren aufzeichnen.",
+   "unternehmen/aufzeichnung: Auch Lieferungen auf Rechnung, durch Tausch, unentgeltlich oder bar zu Mengenrabattpreisen aufzeichnen.",
+   "unternehmen/aufzeichnung: Auch Waren auf Ziel, durch Tausch oder unentgeltlich sowie verbilligt abgegeben aufzeichnen."
+  ]
+ },
+ {
+  "nr": 192,
+  "ort": "bund/bbaug/12",
+  "absatz": "2",
+  "satz": "Auf Antrag des Vorhabenträgers oder sofern die Gemeinde es nach Einleitung des Bebauungsplanverfahrens für erforderlich hält, informiert die Gemeinde diesen über den voraussichtlich erforderlichen Untersuchungsrahmen der Umweltprüfung nach § 2 Absatz 4 unter Beteiligung der Behörden nach § 4 Absatz 1.",
+  "gelesen_als": [
+   "gemeinde/beteiligung: Vorhabenträger über den Untersuchungsrahmen der Umweltprüfung unter Beteiligung der Behörden informieren.",
+   "gemeinde/auskunft: Den Vorhabenträger über den voraussichtlich erforderlichen Untersuchungsrahmen der Umweltprüfung informieren.",
+   "gemeinde/beteiligung: Bei der Information über den Untersuchungsrahmen der Umweltprüfung die Behörden beteiligen."
+  ]
+ },
+ {
+  "nr": 193,
+  "ort": "bund/bbaug/230",
+  "absatz": "",
+  "satz": "Über die Revision entscheidet der Bundesgerichtshof.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Über die Revision entscheiden."
+  ]
+ },
+ {
+  "nr": 194,
+  "ort": "bund/bimschg/37l",
+  "absatz": "2",
+  "satz": "(2) Soweit ein Flugkraftstoffanbieter nachweislich irreführende oder unzutreffende Informationen über die Merkmale oder den Ursprung der von ihm gemäß Artikel 9 Absatz 2 und Artikel 10 der Verordnung (EU) 2023/2405 gelieferten Kraftstoffe übermittelt hat, setzt die nach § 37m Absatz 1 zuständige Stelle eine Abgabe fest für die Menge an Kraftstoffen, in Bezug auf welche irreführende oder unzutreffende Informationen übermittelt wurden.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei irreführenden Angaben zu Kraftstoffen Abgabe für die betroffene Menge festsetzen.",
+   "behoerde/entscheidung: Bei nachweislich irreführenden oder unzutreffenden Kraftstoffinformationen eine Abgabe für die betroffene Menge festsetzen.",
+   "behoerde/entscheidung: Bei irreführenden Angaben Abgabe für die betroffene Menge festsetzen."
+  ]
+ },
+ {
+  "nr": 195,
+  "ort": "bund/ao-1977/318",
+  "absatz": "2",
+  "satz": "(2) Bei der Pfändung eines Anspruchs, der eine bewegliche Sache betrifft, ordnet die Vollstreckungsbehörde an, dass die Sache an den Vollziehungsbeamten herauszugeben sei.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Bei Pfändung eines Herausgabeanspruchs über eine bewegliche Sache die Herausgabe an den Vollziehungsbeamten anordnen.",
+   "behoerde/entscheidung: Bei Pfändung eines Anspruchs auf bewegliche Sache Herausgabe an den Vollziehungsbeamten anordnen.",
+   "behoerde/entscheidung: Bei Pfändung eines Anspruchs auf bewegliche Sache Herausgabe an den Vollziehungsbeamten anordnen."
+  ]
+ },
+ {
+  "nr": 196,
+  "ort": "bund/whg-2009/90",
+  "absatz": "2",
+  "satz": "(2) Hat eine verantwortliche Person nach dem Umweltschadensgesetz eine Schädigung eines Gewässers verursacht, so trifft sie die erforderlichen Sanierungsmaßnahmen gemäß Anhang II Nummer 1 der Richtlinie 2004/35/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden (ABl. L 143 vom 30.4.2004, S. 56), die durch die Richtlinie 2006/21/EG (ABl. L 102 vom 11.4.2006, S. 15) geändert worden ist.",
+  "gelesen_als": [
+   "jeder/handlung: Bei verursachter Gewässerschädigung die erforderlichen Sanierungsmaßnahmen durchführen.",
+   "jeder/handlung: Bei verursachter Gewässerschädigung die erforderlichen Sanierungsmaßnahmen treffen.",
+   "jeder/handlung: Bei verursachter Gewässerschädigung die erforderlichen Sanierungsmaßnahmen treffen."
+  ]
+ },
+ {
+  "nr": 197,
+  "ort": "bund/bbaug/10",
+  "absatz": "3",
+  "satz": "Der Bebauungsplan ist mit der Begründung und der zusammenfassenden Erklärung nach § 10a Absatz 1 zu jedermanns Einsicht bereitzuhalten; über den Inhalt ist auf Verlangen Auskunft zu geben.",
+  "gelesen_als": [
+   "gemeinde/bekanntmachung: Bebauungsplan mit Begründung und zusammenfassender Erklärung zur Einsicht bereithalten und auf Verlangen Auskunft geben.",
+   "gemeinde/bekanntmachung: Bebauungsplan, Begründung und zusammenfassende Erklärung zu jedermanns Einsicht bereithalten.",
+   "gemeinde/auskunft: Auf Verlangen Auskunft über den Inhalt des Bebauungsplans geben."
+  ]
+ },
+ {
+  "nr": 198,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "1",
+  "satz": "(1) Die Unterschutzstellung von Teilen von Natur und Landschaft erfolgt durch Erklärung.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Teile von Natur und Landschaft durch Erklärung unter Schutz stellen."
+  ]
+ },
+ {
+  "nr": 199,
+  "ort": "bund/bnatschg-2009/22",
+  "absatz": "3",
+  "satz": "Die einstweilige Sicherstellung ist ganz oder teilweise aufzuheben, wenn ihre Voraussetzungen nicht mehr oder nicht mehr in vollem Umfang gegeben sind.",
+  "gelesen_als": [
+   "behoerde/entscheidung: Die einstweilige Sicherstellung ganz oder teilweise aufheben, wenn ihre Voraussetzungen entfallen.",
+   "behoerde/entscheidung: Einstweilige Sicherstellung ganz oder teilweise aufheben, wenn Voraussetzungen entfallen.",
+   "behoerde/entscheidung: Einstweilige Sicherstellung ganz oder teilweise aufheben, wenn Voraussetzungen entfallen."
+  ]
+ },
+ {
+  "nr": 200,
+  "ort": "bund/bbaug/228",
+  "absatz": "2",
+  "satz": "(2) Über die Erstattung der Kosten eines Beteiligten, der zur Hauptsache keinen Antrag gestellt hat, entscheidet das Gericht auf Antrag des Beteiligten nach billigem Ermessen.",
+  "gelesen_als": [
+   "jeder/antrag: Kostenerstattung nur auf Antrag beim Gericht erhalten, wenn man zur Hauptsache keinen Antrag gestellt hat.",
+   "jeder/antrag: Die Erstattung eigener Kosten beantragen, wenn zur Hauptsache kein Antrag gestellt wurde.",
+   "behoerde/entscheidung: Auf Antrag über die Kostenerstattung eines Beteiligten ohne Hauptsacheantrag nach billigem Ermessen entscheiden."
+  ]
+ },
+ {
+  "nr": 201,
+  "ort": "bund/estg/43a",
+  "absatz": "3",
+  "satz": "(3) 1Die auszahlende Stelle hat ausländische Steuern auf Kapitalerträge nach Maßgabe des § 32d Absatz 5 zu berücksichtigen.",
+  "gelesen_als": [
+   "unternehmen/handlung: Ausländische Steuern berücksichtigen und negative Kapitalerträge mit positiven ausgleichen.",
+   "unternehmen/handlung: Ausländische Steuern berücksichtigen und negative Kapitalerträge mit positiven ausgleichen.",
+   "unternehmen/handlung: Ausländische Steuern auf Kapitalerträge beim Steuerabzug berücksichtigen."
+  ]
+ }
+]

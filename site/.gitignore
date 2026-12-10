@@ -1,0 +1,5 @@
+fixtures/daten/
+fixtures/befunde/
+out/
+.cache/
+.vercel/

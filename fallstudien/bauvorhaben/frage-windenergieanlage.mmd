@@ -1,0 +1,32 @@
+%% Frage „Wird eine Windenergieanlage über 50 m genehmigt?“. Erzeugt von pruefungen/graph/bauen.py aus dem Verweisgraphen.
+flowchart LR
+  subgraph S0["Ausgangsnormen"]
+    s0["§ 4 BImSchG"]
+    s1["§ 6 BImSchG"]
+    s2["§ 10 BImSchG"]
+    s3["§ 35 BauGB"]
+    s4["§ 7 UVPG"]
+    s5["§ 45b BNatSchG"]
+    s6["§ 6 WindBG"]
+  end
+  subgraph S1["Schritt 1: 32 Normen"]
+    d0["BImSchG: § 5, § 6, § 7, § 7a, § 8, § 8a, § 9, § 17 …"]
+    d1["BauGB: § 1, § 2, § 10, § 13, § 249"]
+    d2["BNatSchG: § 6, § 44, § 45, § 45d"]
+    d3["EEG 2023: § 36h, § 48"]
+    d4["UIG: § 8, § 9"]
+    d5["WindBG: § 2, § 5"]
+    d6["AEG: § 2b"]
+    d7["9. BImSchV: § 20"]
+    d8["ROG: § 8"]
+    d9["UVPG: § 25"]
+  end
+  S0 --> S1
+  S2(["Schritt 2: 112 Normen in 21 Gesetzen"])
+  S1 --> S2
+  S3(["Schritt 3: 243 Normen in 33 Gesetzen"])
+  S2 --> S3
+  S4(["Schritt 4: 516 Normen in 69 Gesetzen"])
+  S3 --> S4
+  H(["bis zum Abschluss nach 28 Schritten: 17468 Normen in 773 Gesetzen"])
+  S4 -.-> H

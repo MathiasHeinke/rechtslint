@@ -1,0 +1,44 @@
+{
+ "K02|bund/ao-1977/138d|bund/ao-1977/138e": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel. § 138d Abs. 2 Nr. 3 Buchst. a verlangt ein Kennzeichen im Sinne des § 138e Abs. 1; § 138e Abs. 1 bestimmt die Kennzeichen abschließend per Aufzählung und nennt § 138d nur als Ort der Verwendung.",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ },
+ "K02|bund/bimschv-13-2021/13|bund/bimschv-13-2021/66": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel. § 13 Abs. 1 verwendet „allgemein anerkannte Regeln der Technik im Sinne von § 66 Absatz 3“; § 66 Abs. 3 bestimmt sie inhaltlich (CEN-Normen) und nennt § 13 als Verwendungsort.",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ },
+ "K02|bund/kvbevo/1|bund/kvbevo/2": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel. § 1 verwendet „Leistungen im Sinne des § 2 Absatz 1 Nummer 1 bis 5“; § 2 Abs. 1 bestimmt sie per Aufzählung („liegen insbesondere vor bei“).",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ },
+ "K02|bund/berlinfg/21|bund/berlinfg/23": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel. § 21 verwendet „Einkünfte aus Berlin (West) im Sinne des § 23“; § 23 bestimmt sie per Aufzählung. Nebenbefund für Strang B: Ermäßigung je Veranlagungszeitraum ab 1990, Kandidat für erledigtes Übergangsrecht (A01).",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ },
+ "K02|bund/invzulg-1991/3|bund/invzulg-1991/5": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel. § 3 grenzt begünstigte Investitionen ab und verweist auf § 5 Abs. 2 bis 4; § 5 bemisst die Zulage nach den Fallgruppen des § 3. Wechselseitige Abgrenzung, keine Begriffsbestimmung im Kreis. Gesetz betrifft Investitionen bis 1998 (Kandidat für Strang B).",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ },
+ "K02|bund/verstromg-3/3|bund/verstromg-3/4": {
+  "stufe": "gelesen",
+  "urteil": "kein-zirkel",
+  "notiz": "Kein Zirkel, aber eine Schleife entsprechender Anwendung: § 3 Abs. 3 Satz 5 erklärt die Sätze 1 bis 4 für umgerüstete Kraftwerke im Sinne des § 4 Abs. 1 für entsprechend anwendbar, § 4 Abs. 1 erklärt § 3 Abs. 3 Satz 3 und 4 für entsprechend anwendbar. Beide Wege verweisen auf Satzteile, die nicht zurückverweisen; endlich, aber nur mit beiden Normen nebeneinander lesbar.",
+  "gelesen_von": "claude-opus-5-5 (Strang C)",
+  "datum": "2026-12-10"
+ }
+}

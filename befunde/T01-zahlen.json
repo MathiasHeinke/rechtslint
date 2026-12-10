@@ -1,0 +1,14 @@
+{
+ "code": "T01",
+ "vor_filter": 2,
+ "nach_filter": 2,
+ "gefiltert_nach_grund": {},
+ "kandidaten_in_uebergangsvorschriften": 0,
+ "kandidaten_an_bereichsgrenzen": 0,
+ "stufen": {
+  "bestaetigt": 2
+ },
+ "ebenen": {
+  "-": 2
+ }
+}

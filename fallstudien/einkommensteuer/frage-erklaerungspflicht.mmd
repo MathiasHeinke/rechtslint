@@ -1,0 +1,26 @@
+%% Frage „Muss eine Arbeitnehmerin, die eine Wohnung vermietet, eine Steuererklärung abgeben?“. Erzeugt von pruefungen/graph/bauen.py aus dem Verweisgraphen.
+flowchart LR
+  subgraph S0["Ausgangsnormen"]
+    s0["§ 46 EStG"]
+    s1["§ 25 EStG"]
+    s2["§ 149 AO"]
+  end
+  subgraph S1["Schritt 1: 40 Normen"]
+    d0["EStG: § 1, § 1a, § 2, § 9a, § 10, § 10c, § 13, § 19 …"]
+    d1["KStG: § 14, § 27, § 28, § 31, § 38"]
+    d2["AO: § 162, § 180, § 181, § 233a"]
+    d3["StBerG: § 3, § 4, § 4d"]
+    d4["AStG: § 18"]
+    d5["GewStG: § 14a"]
+    d6["UStG: § 18"]
+    d7["ZerlG: § 6"]
+  end
+  S0 --> S1
+  S2(["Schritt 2: 241 Normen in 32 Gesetzen"])
+  S1 --> S2
+  S3(["Schritt 3: 853 Normen in 119 Gesetzen"])
+  S2 --> S3
+  S4(["Schritt 4: 2229 Normen in 219 Gesetzen"])
+  S3 --> S4
+  H(["bis zum Abschluss nach 23 Schritten: 17472 Normen in 773 Gesetzen"])
+  S4 -.-> H

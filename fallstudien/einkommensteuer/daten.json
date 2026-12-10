@@ -1,0 +1,2128 @@
+{
+ "studie": "einkommensteuer",
+ "erzeugt_von": "pruefungen/graph/bauen.py",
+ "gesetze": [
+  {
+   "id": "bund/estg",
+   "abk": "EStG",
+   "titel": "Einkommensteuergesetz",
+   "normen": 247,
+   "woerter": 153116
+  },
+  {
+   "id": "bund/estdv-1955",
+   "abk": "EStDV 1955",
+   "titel": "Einkommensteuer-Durchführungsverordnung",
+   "normen": 75,
+   "woerter": 10589
+  },
+  {
+   "id": "bund/ao-1977",
+   "abk": "AO",
+   "titel": "Abgabenordnung",
+   "normen": 503,
+   "woerter": 88030
+  },
+  {
+   "id": "bund/solzg-1995",
+   "abk": "SolzG 1995",
+   "titel": "Solidaritätszuschlaggesetz 1995",
+   "normen": 6,
+   "woerter": 2659
+  }
+ ],
+ "kanten_gesetze": [
+  {
+   "von": "bund/estg",
+   "nach": "bund/ao-1977",
+   "normverweise": 181
+  },
+  {
+   "von": "bund/ao-1977",
+   "nach": "bund/estg",
+   "normverweise": 33
+  },
+  {
+   "von": "bund/solzg-1995",
+   "nach": "bund/estg",
+   "normverweise": 18
+  },
+  {
+   "von": "bund/estdv-1955",
+   "nach": "bund/ao-1977",
+   "normverweise": 17
+  },
+  {
+   "von": "bund/estg",
+   "nach": "bund/estdv-1955",
+   "normverweise": 10
+  },
+  {
+   "von": "bund/estdv-1955",
+   "nach": "bund/estg",
+   "normverweise": 8
+  },
+  {
+   "von": "bund/solzg-1995",
+   "nach": "bund/ao-1977",
+   "normverweise": 2
+  },
+  {
+   "von": "bund/ao-1977",
+   "nach": "bund/estdv-1955",
+   "normverweise": 1
+  }
+ ],
+ "verweise_ins_uebrige_bundesrecht": {
+  "gesetze": 129,
+  "je_gesetz": {
+   "bund/estg": 403,
+   "bund/estdv-1955": 17,
+   "bund/ao-1977": 332,
+   "bund/solzg-1995": 3
+  }
+ },
+ "fragen": {
+  "erklaerungspflicht": {
+   "frage": "Muss eine Arbeitnehmerin, die eine Wohnung vermietet, eine Steuererklärung abgeben?",
+   "start": [
+    "bund/estg/46",
+    "bund/estg/25",
+    "bund/ao-1977/149"
+   ],
+   "start_fehlt": [],
+   "stufen": [
+    {
+     "schritt": 1,
+     "neue_normen": 38,
+     "normen_gesamt": 38,
+     "gesetze_gesamt": 8,
+     "beispiele": [
+      "bund/ao-1977/162",
+      "bund/ao-1977/180",
+      "bund/ao-1977/181",
+      "bund/ao-1977/233a",
+      "bund/astg/18",
+      "bund/estg/1",
+      "bund/estg/1a",
+      "bund/estg/2",
+      "bund/estg/9a",
+      "bund/estg/10",
+      "bund/estg/10c",
+      "bund/estg/13"
+     ]
+    },
+    {
+     "schritt": 2,
+     "neue_normen": 203,
+     "normen_gesamt": 241,
+     "gesetze_gesamt": 32,
+     "beispiele": [
+      "bund/aktg/15",
+      "bund/aktg/291",
+      "bund/aktg/304",
+      "bund/altzertg/5a",
+      "bund/ao-1977/6",
+      "bund/ao-1977/8",
+      "bund/ao-1977/12",
+      "bund/ao-1977/13",
+      "bund/ao-1977/18",
+      "bund/ao-1977/19",
+      "bund/ao-1977/20",
+      "bund/ao-1977/21"
+     ]
+    },
+    {
+     "schritt": 3,
+     "neue_normen": 612,
+     "normen_gesamt": 853,
+     "gesetze_gesamt": 119,
+     "beispiele": []
+    },
+    {
+     "schritt": 4,
+     "neue_normen": 1376,
+     "normen_gesamt": 2229,
+     "gesetze_gesamt": 219,
+     "beispiele": []
+    },
+    {
+     "schritt": 5,
+     "neue_normen": 2289,
+     "normen_gesamt": 4518,
+     "gesetze_gesamt": 324,
+     "beispiele": []
+    },
+    {
+     "schritt": 6,
+     "neue_normen": 2743,
+     "normen_gesamt": 7261,
+     "gesetze_gesamt": 442,
+     "beispiele": []
+    },
+    {
+     "schritt": 7,
+     "neue_normen": 2486,
+     "normen_gesamt": 9747,
+     "gesetze_gesamt": 532,
+     "beispiele": []
+    },
+    {
+     "schritt": 8,
+     "neue_normen": 2328,
+     "normen_gesamt": 12075,
+     "gesetze_gesamt": 622,
+     "beispiele": []
+    },
+    {
+     "schritt": 9,
+     "neue_normen": 1680,
+     "normen_gesamt": 13755,
+     "gesetze_gesamt": 668,
+     "beispiele": []
+    },
+    {
+     "schritt": 10,
+     "neue_normen": 1213,
+     "normen_gesamt": 14968,
+     "gesetze_gesamt": 700,
+     "beispiele": []
+    },
+    {
+     "schritt": 11,
+     "neue_normen": 784,
+     "normen_gesamt": 15752,
+     "gesetze_gesamt": 730,
+     "beispiele": []
+    },
+    {
+     "schritt": 12,
+     "neue_normen": 563,
+     "normen_gesamt": 16315,
+     "gesetze_gesamt": 746,
+     "beispiele": []
+    },
+    {
+     "schritt": 13,
+     "neue_normen": 393,
+     "normen_gesamt": 16708,
+     "gesetze_gesamt": 755,
+     "beispiele": []
+    },
+    {
+     "schritt": 14,
+     "neue_normen": 274,
+     "normen_gesamt": 16982,
+     "gesetze_gesamt": 758,
+     "beispiele": []
+    },
+    {
+     "schritt": 15,
+     "neue_normen": 172,
+     "normen_gesamt": 17154,
+     "gesetze_gesamt": 764,
+     "beispiele": []
+    },
+    {
+     "schritt": 16,
+     "neue_normen": 121,
+     "normen_gesamt": 17275,
+     "gesetze_gesamt": 767,
+     "beispiele": []
+    },
+    {
+     "schritt": 17,
+     "neue_normen": 96,
+     "normen_gesamt": 17371,
+     "gesetze_gesamt": 770,
+     "beispiele": []
+    },
+    {
+     "schritt": 18,
+     "neue_normen": 43,
+     "normen_gesamt": 17414,
+     "gesetze_gesamt": 772,
+     "beispiele": []
+    },
+    {
+     "schritt": 19,
+     "neue_normen": 26,
+     "normen_gesamt": 17440,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 20,
+     "neue_normen": 16,
+     "normen_gesamt": 17456,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 21,
+     "neue_normen": 8,
+     "normen_gesamt": 17464,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 22,
+     "neue_normen": 6,
+     "normen_gesamt": 17470,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 23,
+     "neue_normen": 2,
+     "normen_gesamt": 17472,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    }
+   ],
+   "schritte_bis_abschluss": 23,
+   "normen_huelle": 17472,
+   "gesetze_huelle": 773,
+   "direkt": [
+    {
+     "id": "bund/ao-1977/162",
+     "bez": "§ 162",
+     "titel": "Schätzung von Besteuerungsgrundlagen"
+    },
+    {
+     "id": "bund/ao-1977/180",
+     "bez": "§ 180",
+     "titel": "Gesonderte Feststellung von Besteuerungsgrundlagen"
+    },
+    {
+     "id": "bund/ao-1977/181",
+     "bez": "§ 181",
+     "titel": "Verfahrensvorschriften für die gesonderte Feststellung, Feststellungsfrist, Erklärungspflicht"
+    },
+    {
+     "id": "bund/ao-1977/233a",
+     "bez": "§ 233a",
+     "titel": "Verzinsung von Steuernachforderungen und Steuererstattungen"
+    },
+    {
+     "id": "bund/astg/18",
+     "bez": "§ 18",
+     "titel": "Gesonderte Feststellung von Besteuerungsgrundlagen"
+    },
+    {
+     "id": "bund/estg/1",
+     "bez": "§ 1",
+     "titel": "Steuerpflicht"
+    },
+    {
+     "id": "bund/estg/1a",
+     "bez": "§ 1a",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/2",
+     "bez": "§ 2",
+     "titel": "Umfang der Besteuerung, Begriffsbestimmungen"
+    },
+    {
+     "id": "bund/estg/9a",
+     "bez": "§ 9a",
+     "titel": "Pauschbeträge für Werbungskosten"
+    },
+    {
+     "id": "bund/estg/10",
+     "bez": "§ 10",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/10c",
+     "bez": "§ 10c",
+     "titel": "Sonderausgaben-Pauschbetrag"
+    },
+    {
+     "id": "bund/estg/13",
+     "bez": "§ 13",
+     "titel": "Einkünfte aus Land- und Forstwirtschaft"
+    },
+    {
+     "id": "bund/estg/19",
+     "bez": "§ 19",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/24a",
+     "bez": "§ 24a",
+     "titel": "Altersentlastungsbetrag"
+    },
+    {
+     "id": "bund/estg/25",
+     "bez": "§ 25",
+     "titel": "Veranlagungszeitraum, Steuererklärungspflicht"
+    },
+    {
+     "id": "bund/estg/26",
+     "bez": "§ 26",
+     "titel": "Veranlagung von Ehegatten"
+    },
+    {
+     "id": "bund/estg/26b",
+     "bez": "§ 26b",
+     "titel": "Zusammenveranlagung von Ehegatten"
+    },
+    {
+     "id": "bund/estg/32a",
+     "bez": "§ 32a",
+     "titel": "Einkommensteuertarif"
+    },
+    {
+     "id": "bund/estg/33a",
+     "bez": "§ 33a",
+     "titel": "Außergewöhnliche Belastung in besonderen Fällen"
+    },
+    {
+     "id": "bund/estg/33b",
+     "bez": "§ 33b",
+     "titel": "Pauschbeträge für Menschen mit Behinderungen, Hinterbliebene und Pflegepersonen"
+    },
+    {
+     "id": "bund/estg/38",
+     "bez": "§ 38",
+     "titel": "Erhebung der Lohnsteuer"
+    },
+    {
+     "id": "bund/estg/39",
+     "bez": "§ 39",
+     "titel": "Lohnsteuerabzugsmerkmale"
+    },
+    {
+     "id": "bund/estg/39a",
+     "bez": "§ 39a",
+     "titel": "Freibetrag und Hinzurechnungsbetrag"
+    },
+    {
+     "id": "bund/estg/39b",
+     "bez": "§ 39b",
+     "titel": "Einbehaltung der Lohnsteuer"
+    },
+    {
+     "id": "bund/estg/39c",
+     "bez": "§ 39c",
+     "titel": "Einbehaltung der Lohnsteuer ohne Lohnsteuerabzugsmerkmale"
+    },
+    {
+     "id": "bund/estg/39f",
+     "bez": "§ 39f",
+     "titel": "Faktorverfahren anstelle Steuerklassenkombination III/V"
+    },
+    {
+     "id": "bund/estg/41",
+     "bez": "§ 41",
+     "titel": "Aufzeichnungspflichten beim Lohnsteuerabzug"
+    },
+    {
+     "id": "bund/estg/43",
+     "bez": "§ 43",
+     "titel": "Kapitalerträge mit Steuerabzug"
+    },
+    {
+     "id": "bund/estg/46",
+     "bez": "§ 46",
+     "titel": "Veranlagung bei Bezug von Einkünften aus nichtselbständiger Arbeit"
+    },
+    {
+     "id": "bund/gewstg/14a",
+     "bez": "§ 14a",
+     "titel": "Steuererklärungspflicht"
+    },
+    {
+     "id": "bund/kstg-1977/14",
+     "bez": "§ 14",
+     "titel": "Aktiengesellschaft oder Kommanditgesellschaft auf Aktien als Organgesellschaft"
+    },
+    {
+     "id": "bund/kstg-1977/27",
+     "bez": "§ 27",
+     "titel": "Nicht in das Nennkapital geleistete Einlagen"
+    },
+    {
+     "id": "bund/kstg-1977/28",
+     "bez": "§ 28",
+     "titel": "Umwandlung von Rücklagen in Nennkapital und Herabsetzung des Nennkapitals"
+    },
+    {
+     "id": "bund/kstg-1977/31",
+     "bez": "§ 31",
+     "titel": "Steuererklärungspflicht, Veranlagung und Erhebung von Körperschaftsteuer"
+    },
+    {
+     "id": "bund/kstg-1977/38",
+     "bez": "§ 38",
+     "titel": "Körperschaftsteuererhöhung"
+    },
+    {
+     "id": "bund/stberg/3",
+     "bez": "§ 3",
+     "titel": "Befugnis zu unbeschränkter Hilfeleistung in Steuersachen"
+    },
+    {
+     "id": "bund/stberg/4",
+     "bez": "§ 4",
+     "titel": "Lohnsteuerhilfevereine"
+    },
+    {
+     "id": "bund/stberg/4d",
+     "bez": "§ 4d",
+     "titel": "Spediteure; sonstige Zollvertreter"
+    },
+    {
+     "id": "bund/ustg-1980/18",
+     "bez": "§ 18",
+     "titel": "Besteuerungsverfahren"
+    },
+    {
+     "id": "bund/zerlg-1998/6",
+     "bez": "§ 6",
+     "titel": "Verfahrensrechtliche Vorschriften"
+    }
+   ]
+  },
+  "mieteinkuenfte": {
+   "frage": "Wie werden die Einkünfte aus der vermieteten Wohnung ermittelt?",
+   "start": [
+    "bund/estg/21",
+    "bund/estg/2",
+    "bund/estg/8",
+    "bund/estg/9",
+    "bund/estg/7"
+   ],
+   "start_fehlt": [],
+   "stufen": [
+    {
+     "schritt": 1,
+     "neue_normen": 31,
+     "normen_gesamt": 31,
+     "gesetze_gesamt": 6,
+     "beispiele": [
+      "bund/aktg/15",
+      "bund/bbesg/54",
+      "bund/estg/3",
+      "bund/estg/3c",
+      "bund/estg/4",
+      "bund/estg/4k",
+      "bund/estg/5",
+      "bund/estg/6",
+      "bund/estg/6e",
+      "bund/estg/7a",
+      "bund/estg/7b",
+      "bund/estg/9a"
+     ]
+    },
+    {
+     "schritt": 2,
+     "neue_normen": 263,
+     "normen_gesamt": 294,
+     "gesetze_gesamt": 60,
+     "beispiele": [
+      "bund/aktg/16",
+      "bund/aktg/17",
+      "bund/aktg/18",
+      "bund/aktg/19",
+      "bund/aktg/186",
+      "bund/aktg/291",
+      "bund/aktg/292",
+      "bund/alg/10",
+      "bund/alg/32",
+      "bund/alg/36",
+      "bund/alg/39",
+      "bund/alg/75"
+     ]
+    },
+    {
+     "schritt": 3,
+     "neue_normen": 775,
+     "normen_gesamt": 1069,
+     "gesetze_gesamt": 138,
+     "beispiele": []
+    },
+    {
+     "schritt": 4,
+     "neue_normen": 1495,
+     "normen_gesamt": 2564,
+     "gesetze_gesamt": 231,
+     "beispiele": []
+    },
+    {
+     "schritt": 5,
+     "neue_normen": 2404,
+     "normen_gesamt": 4968,
+     "gesetze_gesamt": 354,
+     "beispiele": []
+    },
+    {
+     "schritt": 6,
+     "neue_normen": 2633,
+     "normen_gesamt": 7601,
+     "gesetze_gesamt": 467,
+     "beispiele": []
+    },
+    {
+     "schritt": 7,
+     "neue_normen": 2592,
+     "normen_gesamt": 10193,
+     "gesetze_gesamt": 548,
+     "beispiele": []
+    },
+    {
+     "schritt": 8,
+     "neue_normen": 2279,
+     "normen_gesamt": 12472,
+     "gesetze_gesamt": 633,
+     "beispiele": []
+    },
+    {
+     "schritt": 9,
+     "neue_normen": 1631,
+     "normen_gesamt": 14103,
+     "gesetze_gesamt": 679,
+     "beispiele": []
+    },
+    {
+     "schritt": 10,
+     "neue_normen": 1090,
+     "normen_gesamt": 15193,
+     "gesetze_gesamt": 714,
+     "beispiele": []
+    },
+    {
+     "schritt": 11,
+     "neue_normen": 734,
+     "normen_gesamt": 15927,
+     "gesetze_gesamt": 736,
+     "beispiele": []
+    },
+    {
+     "schritt": 12,
+     "neue_normen": 476,
+     "normen_gesamt": 16403,
+     "gesetze_gesamt": 746,
+     "beispiele": []
+    },
+    {
+     "schritt": 13,
+     "neue_normen": 367,
+     "normen_gesamt": 16770,
+     "gesetze_gesamt": 754,
+     "beispiele": []
+    },
+    {
+     "schritt": 14,
+     "neue_normen": 245,
+     "normen_gesamt": 17015,
+     "gesetze_gesamt": 759,
+     "beispiele": []
+    },
+    {
+     "schritt": 15,
+     "neue_normen": 147,
+     "normen_gesamt": 17162,
+     "gesetze_gesamt": 763,
+     "beispiele": []
+    },
+    {
+     "schritt": 16,
+     "neue_normen": 104,
+     "normen_gesamt": 17266,
+     "gesetze_gesamt": 766,
+     "beispiele": []
+    },
+    {
+     "schritt": 17,
+     "neue_normen": 82,
+     "normen_gesamt": 17348,
+     "gesetze_gesamt": 768,
+     "beispiele": []
+    },
+    {
+     "schritt": 18,
+     "neue_normen": 41,
+     "normen_gesamt": 17389,
+     "gesetze_gesamt": 769,
+     "beispiele": []
+    },
+    {
+     "schritt": 19,
+     "neue_normen": 32,
+     "normen_gesamt": 17421,
+     "gesetze_gesamt": 770,
+     "beispiele": []
+    },
+    {
+     "schritt": 20,
+     "neue_normen": 21,
+     "normen_gesamt": 17442,
+     "gesetze_gesamt": 771,
+     "beispiele": []
+    },
+    {
+     "schritt": 21,
+     "neue_normen": 9,
+     "normen_gesamt": 17451,
+     "gesetze_gesamt": 772,
+     "beispiele": []
+    },
+    {
+     "schritt": 22,
+     "neue_normen": 9,
+     "normen_gesamt": 17460,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 23,
+     "neue_normen": 3,
+     "normen_gesamt": 17463,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 24,
+     "neue_normen": 4,
+     "normen_gesamt": 17467,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 25,
+     "neue_normen": 1,
+     "normen_gesamt": 17468,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    },
+    {
+     "schritt": 26,
+     "neue_normen": 2,
+     "normen_gesamt": 17470,
+     "gesetze_gesamt": 773,
+     "beispiele": []
+    }
+   ],
+   "schritte_bis_abschluss": 26,
+   "normen_huelle": 17470,
+   "gesetze_huelle": 773,
+   "direkt": [
+    {
+     "id": "bund/aktg/15",
+     "bez": "§ 15",
+     "titel": "Verbundene Unternehmen"
+    },
+    {
+     "id": "bund/bbesg/54",
+     "bez": "§ 54",
+     "titel": "Mietzuschuss"
+    },
+    {
+     "id": "bund/estg/2",
+     "bez": "§ 2",
+     "titel": "Umfang der Besteuerung, Begriffsbestimmungen"
+    },
+    {
+     "id": "bund/estg/3",
+     "bez": "§ 3",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/3c",
+     "bez": "§ 3c",
+     "titel": "Anteilige Abzüge"
+    },
+    {
+     "id": "bund/estg/4",
+     "bez": "§ 4",
+     "titel": "Gewinnbegriff im Allgemeinen"
+    },
+    {
+     "id": "bund/estg/4k",
+     "bez": "§ 4k",
+     "titel": "Betriebsausgabenabzug bei Besteuerungsinkongruenzen"
+    },
+    {
+     "id": "bund/estg/5",
+     "bez": "§ 5",
+     "titel": "Gewinn bei Kaufleuten und bei bestimmten anderen Gewerbetreibenden"
+    },
+    {
+     "id": "bund/estg/6",
+     "bez": "§ 6",
+     "titel": "Bewertung"
+    },
+    {
+     "id": "bund/estg/6e",
+     "bez": "§ 6e",
+     "titel": "Fondsetablierungskosten als Anschaffungskosten"
+    },
+    {
+     "id": "bund/estg/7a",
+     "bez": "§ 7a",
+     "titel": "Gemeinsame Vorschriften für erhöhte Absetzungen und Sonderabschreibungen"
+    },
+    {
+     "id": "bund/estg/7b",
+     "bez": "§ 7b",
+     "titel": "Sonderabschreibung für Mietwohnungsneubau"
+    },
+    {
+     "id": "bund/estg/8",
+     "bez": "§ 8",
+     "titel": "Einnahmen"
+    },
+    {
+     "id": "bund/estg/9",
+     "bez": "§ 9",
+     "titel": "Werbungskosten"
+    },
+    {
+     "id": "bund/estg/9a",
+     "bez": "§ 9a",
+     "titel": "Pauschbeträge für Werbungskosten"
+    },
+    {
+     "id": "bund/estg/10",
+     "bez": "§ 10",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/10a",
+     "bez": "§ 10a",
+     "titel": "Zusätzliche Altersvorsorge"
+    },
+    {
+     "id": "bund/estg/13",
+     "bez": "§ 13",
+     "titel": "Einkünfte aus Land- und Forstwirtschaft"
+    },
+    {
+     "id": "bund/estg/13a",
+     "bez": "§ 13a",
+     "titel": "Ermittlung des Gewinns aus Land- und Forstwirtschaft nach Durchschnittssätzen"
+    },
+    {
+     "id": "bund/estg/20",
+     "bez": "§ 20",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/22",
+     "bez": "§ 22",
+     "titel": "Arten der sonstigen Einkünfte"
+    },
+    {
+     "id": "bund/estg/24",
+     "bez": "§ 24",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/31",
+     "bez": "§ 31",
+     "titel": "Familienleistungsausgleich"
+    },
+    {
+     "id": "bund/estg/32",
+     "bez": "§ 32",
+     "titel": "Kinder, Freibeträge für Kinder"
+    },
+    {
+     "id": "bund/estg/32c",
+     "bez": "§ 32c",
+     "titel": "Tarifermäßigung bei Einkünften aus Land- und Forstwirtschaft"
+    },
+    {
+     "id": "bund/estg/32d",
+     "bez": "§ 32d",
+     "titel": "Gesonderter Steuertarif für Einkünfte aus Kapitalvermögen"
+    },
+    {
+     "id": "bund/estg/34c",
+     "bez": "§ 34c",
+     "titel": ""
+    },
+    {
+     "id": "bund/estg/40",
+     "bez": "§ 40",
+     "titel": "Pauschalierung der Lohnsteuer in besonderen Fällen"
+    },
+    {
+     "id": "bund/estg/43",
+     "bez": "§ 43",
+     "titel": "Kapitalerträge mit Steuerabzug"
+    },
+    {
+     "id": "bund/estg/70",
+     "bez": "§ 70",
+     "titel": "Festsetzung und Zahlung des Kindergeldes"
+    },
+    {
+     "id": "bund/estg/84",
+     "bez": "§ 84",
+     "titel": "Grundzulage"
+    },
+    {
+     "id": "bund/forstschausglg/3",
+     "bez": "§ 3",
+     "titel": "Steuerfreie Rücklage für die Bildung eines betrieblichen Ausgleichsfonds"
+    },
+    {
+     "id": "bund/sgb-4/17",
+     "bez": "§ 17",
+     "titel": "Verordnungsermächtigung"
+    },
+    {
+     "id": "bund/zag-2018/2",
+     "bez": "§ 2",
+     "titel": "Ausnahmen; Verordnungsermächtigung"
+    }
+   ]
+  }
+ },
+ "andockstellen": [
+  {
+   "norm": "bund/estg/3",
+   "bez": "§ 3",
+   "titel": "",
+   "treffer": 7,
+   "arten": [
+    "die länder",
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "s Beamtenversorgungsgesetzes, nach § 9 Absatz 1 Nummer 3 des Altersgeldgesetzes oder entsprechendem Landesrecht und nach § 59 des Soldatenversorgungsgesetzes in Verbindung mit § 21 des Beamtenversorgungsgesetzes"
+  },
+  {
+   "norm": "bund/estg/4h",
+   "bez": "§ 4h",
+   "titel": "Betriebsausgabenabzug für Zinsaufwendungen (Zinsschranke)",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " unmittelbar aus öffentlichen Haushalten gewährte Mittel der Europäischen Union, von Bund, Ländern, Gemeinden oder Mittel anderer öffentlich-rechtlicher Körperschaften oder einer nach § 5 Absatz 1 Nummer 2, 1"
+  },
+  {
+   "norm": "bund/estg/6b",
+   "bez": "§ 6b",
+   "titel": "Übertragung stiller Reserven bei der Veräußerung bestimmter Anlagegüter",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "hren eine Frist von zwei Jahren tritt.   Erwerber im Sinne des Satzes 1 sind Gebietskörperschaften, Gemeindeverbände, Verbände im Sinne des § 166 Absatz 4 des Baugesetzbuchs, Planungsverbände nach § 205 des B"
+  },
+  {
+   "norm": "bund/estg/7",
+   "bez": "§ 7",
+   "titel": "Absetzung für Abnutzung oder Substanzverringerung",
+   "treffer": 2,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "igatorischen Vertrags erfolgt. Als Beginn der Herstellung gilt das Datum in der nach den jeweiligen landesrechtlichen Vorschriften einzureichenden Baubeginnsanzeige. Sollten landesrechtlich im Einzelfall keine B"
+  },
+  {
+   "norm": "bund/estg/7h",
+   "bez": "§ 7h",
+   "titel": "Erhöhte Absetzungen bei Gebäuden in Sanierungsgebieten und städtebaulichen Entwicklungsbereichen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "d zu deren Durchführung sich der Eigentümer neben bestimmten Modernisierungsmaßnahmen gegenüber der Gemeinde verpflichtet hat. Der Steuerpflichtige kann die erhöhten Absetzungen im Jahr des Abschlusses der Ma"
+  },
+  {
+   "norm": "bund/estg/7i",
+   "bez": "§ 7i",
+   "titel": "Erhöhte Absetzungen bei Baudenkmalen",
+   "treffer": 4,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Bei einem im Inland belegenen Gebäude, das nach den jeweiligen landesrechtlichen Vorschriften ein Baudenkmal ist, kann der Steuerpflichtige abweichend von § 7 Absatz 4 bis 5a"
+  },
+  {
+   "norm": "bund/estg/10",
+   "bez": "§ 10",
+   "titel": "",
+   "treffer": 1,
+   "arten": [
+    "satzungen"
+   ],
+   "beispiel": "cherungsnehmers anzugeben. Auf der Grundlage des § 65a des Fünften Buches Sozialgesetzbuch nach den Satzungen der gesetzlichen Krankenkassen erbrachte Bonusleistungen gelten bis zu einer Höhe von 150 Euro pro "
+  },
+  {
+   "norm": "bund/estg/10g",
+   "bez": "§ 10g",
+   "titel": "Steuerbegünstigung für schutzwürdige Kulturgüter, die weder zur Einkunftserzielung noch zu eigenen Wohnzwecken genutzt werden",
+   "treffer": 4,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "iehen. Kulturgüter im Sinne des Satzes 1 sind 1. Gebäude oder Gebäudeteile, die nach den jeweiligen landesrechtlichen Vorschriften ein Baudenkmal sind,  2. Gebäude oder Gebäudeteile, die für sich allein nicht di"
+  },
+  {
+   "norm": "bund/estg/11a",
+   "bez": "§ 11a",
+   "titel": "Sonderbehandlung von Erhaltungsaufwand bei Gebäuden in Sanierungsgebieten und städtebaulichen Entwicklungsbereichen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "d zu deren Durchführung sich der Eigentümer neben bestimmten Modernisierungsmaßnahmen gegenüber der Gemeinde verpflichtet hat.  (2) Wird das Gebäude während des Verteilungszeitraums veräußert, ist der noch ni"
+  },
+  {
+   "norm": "bund/estg/11b",
+   "bez": "§ 11b",
+   "titel": "Sonderbehandlung von Erhaltungsaufwand bei Baudenkmalen",
+   "treffer": 2,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "ten Erhaltungsaufwand für ein im Inland belegenes Gebäude oder Gebäudeteil, das nach den jeweiligen landesrechtlichen Vorschriften ein Baudenkmal ist, auf zwei bis fünf Jahre gleichmäßig verteilen, soweit die Au"
+  },
+  {
+   "norm": "bund/estg/13",
+   "bez": "§ 13",
+   "titel": "Einkünfte aus Land- und Forstwirtschaft",
+   "treffer": 2,
+   "arten": [
+    "gemeinde",
+    "landesrecht"
+   ],
+   "beispiel": "menhang steht;  4. Einkünfte von Hauberg-, Wald-, Forst- und Laubgenossenschaften und ähnlichen Realgemeinden im Sinne des § 3 Absatz 2 des Körperschaftsteuergesetzes.    (2) Zu den Einkünften im Sinne des Ab"
+  },
+  {
+   "norm": "bund/estg/14a",
+   "bez": "§ 14a",
+   "titel": "Vergünstigungen bei der Veräußerung bestimmter land- und forstwirtschaftlicher Betriebe",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "chen Betrieb zum Zweck der Strukturverbesserung abgegeben hat und dies durch eine Bescheinigung der nach Landesrecht zuständigen Stelle nachweist.   § 16 Absatz 3 Satz 4 und 5 gilt entsprechend.  (4) Veräußert oder e"
+  },
+  {
+   "norm": "bund/estg/19",
+   "bez": "§ 19",
+   "titel": "",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "ispauschalen-Gewährungsgesetz oder vergleichbare Leistungen zum Ausgleich gestiegener Energiepreise nach Landesrecht sind als Einnahmen nach Absatz 2 zu berücksichtigen. Sie gelten nicht als Sonderzahlung im Sinne vo"
+  },
+  {
+   "norm": "bund/estg/39e",
+   "bez": "§ 39e",
+   "titel": "Verfahren zur Bildung und Anwendung der elektronischen Lohnsteuerabzugsmerkmale",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "ugsmerkmale dem Arbeitgeber zum Abruf bereitgestellt werden (Referenzdatum des Arbeitgebers).   Die nach Landesrecht für das Meldewesen zuständigen Behörden (Meldebehörden) haben dem Bundeszentralamt für Steuern unte"
+  },
+  {
+   "norm": "bund/estg/44",
+   "bez": "§ 44",
+   "titel": "Entrichtung der Kapitalertragsteuer",
+   "treffer": 1,
+   "arten": [
+    "durch satzung"
+   ],
+   "beispiel": " des Auszahlungsanspruchs bestimmt oder lässt das Gesetz eine abweichende Bestimmung der Fälligkeit durch Satzungsregelung zu, gilt als Zeitpunkt des Zufließens der Tag der Fälligkeit. Für Kapitalerträge im Sinne "
+  },
+  {
+   "norm": "bund/estg/51",
+   "bez": "§ 51",
+   "titel": "Ermächtigungen",
+   "treffer": 6,
+   "arten": [
+    "gemeinde",
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "d zu deren Durchführung sich der Eigentümer neben bestimmten Modernisierungsmaßnahmen gegenüber der Gemeinde verpflichtet hat, aufgewendet worden sind,  cc) zur Erhaltung von Gebäuden, die nach den jeweiligen"
+  },
+  {
+   "norm": "bund/estg/51a",
+   "bez": "§ 51a",
+   "titel": "Festsetzung und Erhebung von Zuschlagsteuern",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "ie Zuschlagsteuer entsprechend.  (6) Die Absätze 1 bis 5 gelten für die Kirchensteuern nach Maßgabe landesrechtlicher Vorschriften."
+  },
+  {
+   "norm": "bund/estg/52",
+   "bez": "§ 52",
+   "titel": "Anwendungsvorschriften",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "vom 21. Dezember 2020 (BGBl. I S. 3096) ist erstmals anzuwenden auf Bescheinigungen der zuständigen Gemeindebehörde, die nach dem 31. Dezember 2020 erteilt werden. § 7h Absatz 2 Satz 1 letzter Halbsatz in der"
+  },
+  {
+   "norm": "bund/estg/92a",
+   "bez": "§ 92a",
+   "titel": "Verwendung für eine selbst genutzte Wohnung",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "en festgelegt und im Bundesbaublatt veröffentlicht. Sachverständige im Sinne dieser Vorschrift sind nach Landesrecht Bauvorlageberechtigte sowie nach § 91 Absatz 1 Nummer 8 der Handwerksordnung öffentlich bestellte u"
+  },
+  {
+   "norm": "bund/estdv-1955/68",
+   "bez": "§ 68",
+   "titel": "Nutzungssatz, Betriebsgutachten, Betriebswerk",
+   "treffer": 1,
+   "arten": [
+    "die länder"
+   ],
+   "beispiel": " öffentlichen Rechts des Landes, in dem der forstwirtschaftliche Betrieb liegt, ausgesprochen wird. Die Länder bestimmen, welche Behörden oder Körperschaften des öffentlichen Rechts diese Anerkennung auszusprec"
+  },
+  {
+   "norm": "bund/estdv-1955/82g",
+   "bez": "§ 82g",
+   "titel": "Erhöhte Absetzungen von Herstellungskosten für bestimmte Baumaßnahmen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "d zu deren Durchführung sich der Eigentümer neben bestimmten Modernisierungsmaßnahmen gegenüber der Gemeinde verpflichtet hat, die für Gebäude in einem förmlich festgelegten Sanierungsgebiet oder städtebaulic"
+  },
+  {
+   "norm": "bund/estdv-1955/82i",
+   "bez": "§ 82i",
+   "titel": "Erhöhte Absetzungen von Herstellungskosten bei Baudenkmälern",
+   "treffer": 4,
+   "arten": [
+    "landesrecht",
+    "nach landesrecht"
+   ],
+   "beispiel": "(1) Bei einem Gebäude, das nach den jeweiligen landesrechtlichen Vorschriften ein Baudenkmal ist, kann der Steuerpflichtige von den Herstellungskosten für Bau"
+  },
+  {
+   "norm": "bund/ao-1977/1",
+   "bez": "§ 1",
+   "titel": "Anwendungsbereich",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "echts der Europäischen Union anwendbar.  (2) Für die Realsteuern gelten, soweit ihre Verwaltung den Gemeinden übertragen worden ist, die folgenden Vorschriften dieses Gesetzes entsprechend: 1. die Vorschrifte"
+  },
+  {
+   "norm": "bund/ao-1977/6",
+   "bez": "§ 6",
+   "titel": "Behörden, öffentliche und nicht-öffentliche Stellen, Finanzbehörden",
+   "treffer": 3,
+   "arten": [
+    "gemeinde",
+    "nach landesrecht"
+   ],
+   "beispiel": "ane der Rechtspflege und andere öffentlich-rechtlich organisierte Einrichtungen eines Landes, einer Gemeinde, eines Gemeindeverbandes oder sonstiger der Aufsicht des Landes unterstehender juristischer Persone"
+  },
+  {
+   "norm": "bund/ao-1977/19",
+   "bez": "§ 19",
+   "titel": "Steuern vom Einkommen und Vermögen natürlicher Personen",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "en Verhältnissen vor dem Wegzug zuletzt örtlich zuständig war.  (3) Gehören zum Bereich der Wohnsitzgemeinde mehrere Finanzämter und übt ein Steuerpflichtiger mit Einkünften aus Land- und Forstwirtschaft, Gew"
+  },
+  {
+   "norm": "bund/ao-1977/22",
+   "bez": "§ 22",
+   "titel": "Realsteuern",
+   "treffer": 3,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "nanzämtern obliegt, ist dafür das Finanzamt örtlich zuständig, zu dessen Bezirk die hebeberechtigte Gemeinde gehört. Gehört eine hebeberechtigte Gemeinde zu den Bezirken mehrerer Finanzämter, so ist von diese"
+  },
+  {
+   "norm": "bund/ao-1977/30",
+   "bez": "§ 30",
+   "titel": "Steuergeheimnis",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "Satzung dient, sofern die Beachtung der Vorgaben der §§ 6 und 10 bis 14 des Bundesarchivgesetzes im Landesrecht oder in der kommunalen Satzung sichergestellt ist,  3. die betroffene Person zustimmt,  4. sie der "
+  },
+  {
+   "norm": "bund/ao-1977/32h",
+   "bez": "§ 32h",
+   "titel": "Datenschutzrechtliche Aufsicht, Datenschutz-Folgenabschätzung",
+   "treffer": 2,
+   "arten": [
+    "durch landesgesetz",
+    "landesrecht"
+   ],
+   "beispiel": "mmen werden, gilt die Datenschutz-Folgenabschätzung auch für die übernehmenden Finanzbehörden.  (3) Durch Landesgesetz kann bestimmt werden, dass die oder der Bundesbeauftragte für den Datenschutz und die Informationsf"
+  },
+  {
+   "norm": "bund/ao-1977/32i",
+   "bez": "§ 32i",
+   "titel": "Gerichtlicher Rechtsschutz",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": " deren Umfang nach § 32e begrenzt wird.  (3) Hat die nach dem Bundesdatenschutzgesetz oder nach dem Landesrecht für die Aufsicht über andere öffentliche Stellen oder nicht-öffentliche Stellen zuständige Aufsicht"
+  },
+  {
+   "norm": "bund/ao-1977/32j",
+   "bez": "§ 32j",
+   "titel": "Antrag auf gerichtliche Entscheidung bei angenommener Rechtswidrigkeit eines Angemessenheitsbeschlusses der Europäischen Kommission",
+   "treffer": 1,
+   "arten": [
+    "nach landesrecht"
+   ],
+   "beispiel": "Hält der oder die Bundesbeauftragte für den Datenschutz und die Informationsfreiheit oder eine nach Landesrecht für die Kontrolle des Datenschutzes zuständige Stelle einen Angemessenheitsbeschluss der Europäisch"
+  },
+  {
+   "norm": "bund/ao-1977/54",
+   "bez": "§ 54",
+   "titel": "Kirchliche Zwecke",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "hören insbesondere die Errichtung, Ausschmückung und Unterhaltung von Gotteshäusern und kirchlichen Gemeindehäusern, die Abhaltung von Gottesdiensten, die Ausbildung von Geistlichen, die Erteilung von Religio"
+  },
+  {
+   "norm": "bund/ao-1977/93",
+   "bez": "§ 93",
+   "titel": "Auskunftspflicht der Beteiligten und anderer Personen",
+   "treffer": 2,
+   "arten": [
+    "durch landesgesetz",
+    "gemeinde"
+   ],
+   "beispiel": "ziert werden soll.  In diesen Fällen darf die Finanzbehörde oder in den Fällen des § 1 Absatz 2 die Gemeinde das Bundeszentralamt für Steuern ersuchen, bei den Kreditinstituten einzelne Daten aus den nach § 9"
+  },
+  {
+   "norm": "bund/ao-1977/117c",
+   "bez": "§ 117c",
+   "titel": "Übermittlung von Informationen einschließlich personenbezogener Daten auf Ersuchen an einen anderen Mitgliedstaat der Europäischen Union zur Verhütung von Straftaten",
+   "treffer": 1,
+   "arten": [
+    "landesrecht"
+   ],
+   "beispiel": "rsuchte mit der Steuerfahndung betraute Dienststelle der Finanzbehörde nach Maßgabe von Bundes- und Landesrecht von anderen Behörden oder privaten Parteien, die in der Bundesrepublik Deutschland ansässig sind, d"
+  },
+  {
+   "norm": "bund/ao-1977/137",
+   "bez": "§ 137",
+   "titel": "Steuerliche Erfassung von Körperschaften, Vereinigungen und Vermögensmassen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ind, haben dem nach § 20 zuständigen Finanzamt und den für die Erhebung der Realsteuern zuständigen Gemeinden die Umstände anzuzeigen, die für die steuerliche Erfassung von Bedeutung sind, insbesondere die Gr"
+  },
+  {
+   "norm": "bund/ao-1977/138",
+   "bez": "§ 138",
+   "titel": "Anzeigen über die Erwerbstätigkeit",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ichen Betrieb oder eine Betriebstätte eröffnet, hat dies nach amtlich vorgeschriebenem Vordruck der Gemeinde mitzuteilen, in der der Betrieb oder die Betriebstätte eröffnet wird; die Gemeinde unterrichtet unv"
+  },
+  {
+   "norm": "bund/ao-1977/138i",
+   "bez": "§ 138i",
+   "titel": "Information der Landesfinanzbehörden",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "gestaltungen im Sinne des § 138d Absatz 2 Steuern betroffen sind, die von Landesfinanzbehörden oder Gemeinden verwaltet werden, teilt das Bundeszentralamt für Steuern den für die Nutzer zuständigen Finanzbehö"
+  },
+  {
+   "norm": "bund/ao-1977/138j",
+   "bez": "§ 138j",
+   "titel": "Auswertung der Mitteilungen grenzüberschreitender Steuergestaltungen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "berschreitenden Steuergestaltungen Steuern betroffen sind, die ganz oder teilweise den Ländern oder Gemeinden zustehen, unterrichtet das Bundesministerium der Finanzen die obersten Finanzbehörden der Länder ü"
+  },
+  {
+   "norm": "bund/ao-1977/139b",
+   "bez": "§ 139b",
+   "titel": "Identifikationsnummer",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ifikationsnummern,  3. Familienname,  4. frühere Namen,  5. Vornamen,  6. Doktorgrad,  7. amtlicher Gemeindeschlüssel,  8. Tag und Ort der Geburt,  9. Geschlecht,  10. gegenwärtige oder letzte bekannte Anschr"
+  },
+  {
+   "norm": "bund/ao-1977/139c",
+   "bez": "§ 139c",
+   "titel": "Wirtschafts-Identifikationsnummer",
+   "treffer": 4,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": " Firmennamen oder Namen des Unternehmens,  5. Rechtsform,  6. Wirtschaftszweignummer,  7. amtlicher Gemeindeschlüssel,  8. Anschrift des Unternehmens, Firmensitz,  9. Handelsregistereintrag (Registergericht e"
+  },
+  {
+   "norm": "bund/ao-1977/184",
+   "bez": "§ 184",
+   "titel": "Festsetzung von Steuermessbeträgen",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "ehörden teilen den Inhalt des Steuermessbescheids sowie die nach Absatz 2 getroffenen Maßnahmen den Gemeinden mit, denen die Steuerfestsetzung (der Erlass des Realsteuerbescheids) obliegt. Die Mitteilungen an"
+  },
+  {
+   "norm": "bund/ao-1977/188",
+   "bez": "§ 188",
+   "titel": "Zerlegungsbescheid",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "sbescheid), der den Beteiligten bekannt zu geben ist, soweit sie betroffen sind. Die Bekanntgabe an Gemeinden erfolgt durch Bereitstellung zum Abruf nach § 122a; eine Einwilligung der Gemeinde ist nicht erfor"
+  },
+  {
+   "norm": "bund/ao-1977/241",
+   "bez": "§ 241",
+   "titel": "Art der Sicherheitsleistung",
+   "treffer": 2,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "r 2 sind 1. Schuldverschreibungen des Bundes, eines Sondervermögens des Bundes, eines Landes, einer Gemeinde oder eines Gemeindeverbands,  2. Schuldverschreibungen zwischenstaatlicher Einrichtungen, denen der"
+  },
+  {
+   "norm": "bund/ao-1977/288",
+   "bez": "§ 288",
+   "titel": "Zuziehung von Zeugen",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "schuldner beschäftigte Person gegenwärtig, so hat der Vollziehungsbeamte zwei Erwachsene oder einen Gemeinde- oder Polizeibeamten als Zeugen zuzuziehen."
+  },
+  {
+   "norm": "bund/ao-1977/298",
+   "bez": "§ 298",
+   "titel": "Versteigerung",
+   "treffer": 1,
+   "arten": [
+    "gemeinde"
+   ],
+   "beispiel": "teigert werden sollen, im Allgemeinen zu bezeichnen. Auf Ersuchen der Vollstreckungsbehörde hat ein Gemeindebediensteter oder ein Polizeibeamter der Versteigerung beizuwohnen. Die Sätze 1 und 2 gelten nicht f"
+  }
+ ],
+ "handarbeit": {},
+ "zitatpruefung": {},
+ "andockstellen_zahl": {
+  "bund/estg": 19,
+  "bund/estdv-1955": 3,
+  "bund/ao-1977": 22,
+  "bund/solzg-1995": 0
+ },
+ "p52_estg": {
+  "woerter": 14553,
+  "anteil_an_estg_woertern": 0.0951,
+  "absaetze": 99,
+  "saetze": 431,
+  "verwiesene_normen": 99,
+  "verweise_roh": 411,
+  "eingehend_normen": 10,
+  "ausnahmeformeln": 15,
+  "jahreszahlen_genannt": 756,
+  "aelteste_jahreszahl": 1912,
+  "veranlagungsjahre_genannt": {
+   "anzahl": 38,
+   "min": 1991,
+   "max": 2030,
+   "vor_2015": 6
+  },
+  "erstmals": 169,
+  "letztmals": 12,
+  "satz_max": 160
+ },
+ "ausnahmen_estg": {
+  "paragrafen": 221,
+  "mit_ausnahme": 117,
+  "ausnahmen_gesamt": 291,
+  "rueckausnahme_saetze": 11,
+  "verteilung_0_bis_10plus": {
+   "0": 104,
+   "1": 52,
+   "2": 34,
+   "3": 15,
+   "4": 4,
+   "5": 3,
+   "6": 1,
+   "8": 2,
+   "9": 1,
+   "10": 5
+  },
+  "spitze": [
+   {
+    "id": "bund/estg/3",
+    "bez": "§ 3",
+    "titel": "",
+    "ausnahmen": 17,
+    "rueckausnahmen": 0,
+    "woerter": 7256
+   },
+   {
+    "id": "bund/estg/52",
+    "bez": "§ 52",
+    "titel": "Anwendungsvorschriften",
+    "ausnahmen": 15,
+    "rueckausnahmen": 1,
+    "woerter": 14553
+   },
+   {
+    "id": "bund/estg/49",
+    "bez": "§ 49",
+    "titel": "Beschränkt steuerpflichtige Einkünfte",
+    "ausnahmen": 12,
+    "rueckausnahmen": 3,
+    "woerter": 2029
+   },
+   {
+    "id": "bund/estg/10",
+    "bez": "§ 10",
+    "titel": "",
+    "ausnahmen": 10,
+    "rueckausnahmen": 1,
+    "woerter": 3556
+   },
+   {
+    "id": "bund/estg/20",
+    "bez": "§ 20",
+    "titel": "",
+    "ausnahmen": 10,
+    "rueckausnahmen": 0,
+    "woerter": 2940
+   },
+   {
+    "id": "bund/estg/4k",
+    "bez": "§ 4k",
+    "titel": "Betriebsausgabenabzug bei Besteuerungsinkongruenzen",
+    "ausnahmen": 9,
+    "rueckausnahmen": 0,
+    "woerter": 856
+   },
+   {
+    "id": "bund/estg/6",
+    "bez": "§ 6",
+    "titel": "Bewertung",
+    "ausnahmen": 8,
+    "rueckausnahmen": 1,
+    "woerter": 3198
+   },
+   {
+    "id": "bund/estg/50d",
+    "bez": "§ 50d",
+    "titel": "Anwendung von Abkommen zur Vermeidung der Doppelbesteuerung",
+    "ausnahmen": 8,
+    "rueckausnahmen": 1,
+    "woerter": 1480
+   },
+   {
+    "id": "bund/estg/32b",
+    "bez": "§ 32b",
+    "titel": "Progressionsvorbehalt",
+    "ausnahmen": 6,
+    "rueckausnahmen": 2,
+    "woerter": 1149
+   },
+   {
+    "id": "bund/estg/4",
+    "bez": "§ 4",
+    "titel": "Gewinnbegriff im Allgemeinen",
+    "ausnahmen": 5,
+    "rueckausnahmen": 0,
+    "woerter": 2079
+   },
+   {
+    "id": "bund/estg/7",
+    "bez": "§ 7",
+    "titel": "Absetzung für Abnutzung oder Substanzverringerung",
+    "ausnahmen": 5,
+    "rueckausnahmen": 0,
+    "woerter": 1629
+   },
+   {
+    "id": "bund/estg/15",
+    "bez": "§ 15",
+    "titel": "Einkünfte aus Gewerbebetrieb",
+    "ausnahmen": 5,
+    "rueckausnahmen": 0,
+    "woerter": 902
+   },
+   {
+    "id": "bund/estg/17",
+    "bez": "§ 17",
+    "titel": "Veräußerung von Anteilen an Kapitalgesellschaften",
+    "ausnahmen": 4,
+    "rueckausnahmen": 0,
+    "woerter": 955
+   },
+   {
+    "id": "bund/estg/34c",
+    "bez": "§ 34c",
+    "titel": "",
+    "ausnahmen": 4,
+    "rueckausnahmen": 0,
+    "woerter": 668
+   },
+   {
+    "id": "bund/estg/51a",
+    "bez": "§ 51a",
+    "titel": "Festsetzung und Erhebung von Zuschlagsteuern",
+    "ausnahmen": 4,
+    "rueckausnahmen": 0,
+    "woerter": 1487
+   },
+   {
+    "id": "bund/estg/90",
+    "bez": "§ 90",
+    "titel": "Verfahren",
+    "ausnahmen": 4,
+    "rueckausnahmen": 0,
+    "woerter": 1042
+   },
+   {
+    "id": "bund/estg/2a",
+    "bez": "§ 2a",
+    "titel": "Negative Einkünfte mit Bezug zu Drittstaaten",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 743
+   },
+   {
+    "id": "bund/estg/3b",
+    "bez": "§ 3b",
+    "titel": "Steuerfreiheit von Zuschlägen für Sonntags-, Feiertags- oder Nachtarbeit",
+    "ausnahmen": 3,
+    "rueckausnahmen": 1,
+    "woerter": 219
+   },
+   {
+    "id": "bund/estg/8",
+    "bez": "§ 8",
+    "titel": "Einnahmen",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 894
+   },
+   {
+    "id": "bund/estg/9",
+    "bez": "§ 9",
+    "titel": "Werbungskosten",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 2135
+   }
+  ]
+ },
+ "ausnahmen_ao": {
+  "paragrafen": 496,
+  "mit_ausnahme": 140,
+  "ausnahmen_gesamt": 201,
+  "rueckausnahme_saetze": 15,
+  "verteilung_0_bis_10plus": {
+   "0": 356,
+   "1": 103,
+   "2": 24,
+   "3": 7,
+   "4": 3,
+   "5": 2,
+   "7": 1
+  },
+  "spitze": [
+   {
+    "id": "bund/ao-1977/152",
+    "bez": "§ 152",
+    "titel": "Verspätungszuschlag",
+    "ausnahmen": 7,
+    "rueckausnahmen": 0,
+    "woerter": 912
+   },
+   {
+    "id": "bund/ao-1977/93",
+    "bez": "§ 93",
+    "titel": "Auskunftspflicht der Beteiligten und anderer Personen",
+    "ausnahmen": 5,
+    "rueckausnahmen": 1,
+    "woerter": 1252
+   },
+   {
+    "id": "bund/ao-1977/284",
+    "bez": "§ 284",
+    "titel": "Vermögensauskunft des Vollstreckungsschuldners",
+    "ausnahmen": 5,
+    "rueckausnahmen": 1,
+    "woerter": 1124
+   },
+   {
+    "id": "bund/ao-1977/146",
+    "bez": "§ 146",
+    "titel": "Ordnungsvorschriften für die Buchführung und für Aufzeichnungen",
+    "ausnahmen": 4,
+    "rueckausnahmen": 0,
+    "woerter": 719
+   },
+   {
+    "id": "bund/ao-1977/170",
+    "bez": "§ 170",
+    "titel": "Beginn der Festsetzungsfrist",
+    "ausnahmen": 4,
+    "rueckausnahmen": 1,
+    "woerter": 479
+   },
+   {
+    "id": "bund/ao-1977/371",
+    "bez": "§ 371",
+    "titel": "Selbstanzeige bei Steuerhinterziehung",
+    "ausnahmen": 4,
+    "rueckausnahmen": 1,
+    "woerter": 617
+   },
+   {
+    "id": "bund/ao-1977/20a",
+    "bez": "§ 20a",
+    "titel": "Steuern vom Einkommen bei Bauleistungen",
+    "ausnahmen": 3,
+    "rueckausnahmen": 1,
+    "woerter": 181
+   },
+   {
+    "id": "bund/ao-1977/87a",
+    "bez": "§ 87a",
+    "titel": "Elektronische Kommunikation",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 778
+   },
+   {
+    "id": "bund/ao-1977/93c",
+    "bez": "§ 93c",
+    "titel": "Datenübermittlung durch Dritte",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 666
+   },
+   {
+    "id": "bund/ao-1977/117",
+    "bez": "§ 117",
+    "titel": "Zwischenstaatliche Rechts- und Amtshilfe in Steuersachen",
+    "ausnahmen": 3,
+    "rueckausnahmen": 1,
+    "woerter": 412
+   },
+   {
+    "id": "bund/ao-1977/122",
+    "bez": "§ 122",
+    "titel": "Bekanntgabe des Verwaltungsakts",
+    "ausnahmen": 3,
+    "rueckausnahmen": 1,
+    "woerter": 532
+   },
+   {
+    "id": "bund/ao-1977/138",
+    "bez": "§ 138",
+    "titel": "Anzeigen über die Erwerbstätigkeit",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 866
+   },
+   {
+    "id": "bund/ao-1977/361",
+    "bez": "§ 361",
+    "titel": "Aussetzung der Vollziehung",
+    "ausnahmen": 3,
+    "rueckausnahmen": 0,
+    "woerter": 304
+   },
+   {
+    "id": "bund/ao-1977/1",
+    "bez": "§ 1",
+    "titel": "Anwendungsbereich",
+    "ausnahmen": 2,
+    "rueckausnahmen": 0,
+    "woerter": 188
+   },
+   {
+    "id": "bund/ao-1977/31c",
+    "bez": "§ 31c",
+    "titel": "Verarbeitung besonderer Kategorien personenbezogener Daten durch Finanzbehörden zu statistischen Zwecken",
+    "ausnahmen": 2,
+    "rueckausnahmen": 0,
+    "woerter": 233
+   },
+   {
+    "id": "bund/ao-1977/32c",
+    "bez": "§ 32c",
+    "titel": "Auskunftsrecht der betroffenen Person",
+    "ausnahmen": 2,
+    "rueckausnahmen": 0,
+    "woerter": 392
+   },
+   {
+    "id": "bund/ao-1977/32i",
+    "bez": "§ 32i",
+    "titel": "Gerichtlicher Rechtsschutz",
+    "ausnahmen": 2,
+    "rueckausnahmen": 0,
+    "woerter": 530
+   },
+   {
+    "id": "bund/ao-1977/55",
+    "bez": "§ 55",
+    "titel": "Selbstlosigkeit",
+    "ausnahmen": 2,
+    "rueckausnahmen": 1,
+    "woerter": 397
+   },
+   {
+    "id": "bund/ao-1977/70",
+    "bez": "§ 70",
+    "titel": "Haftung des Vertretenen",
+    "ausnahmen": 2,
+    "rueckausnahmen": 0,
+    "woerter": 99
+   },
+   {
+    "id": "bund/ao-1977/82",
+    "bez": "§ 82",
+    "titel": "Ausgeschlossene Personen",
+    "ausnahmen": 2,
+    "rueckausnahmen": 1,
+    "woerter": 223
+   }
+  ]
+ },
+ "aenderungen": [
+  {
+   "gesetz": "bund/estg",
+   "quelle": "https://github.com/QuantLaw/gesetze-im-internet/commits/data/data/items/estg",
+   "erste_fassung": "2020-05-02",
+   "letzte_fassung": "2026-12-10",
+   "fassungen_im_verlauf": 164,
+   "fassungen_mit_textaenderung": 79,
+   "aendernde_rechtsakte_in_standangaben": 47,
+   "stand_erste": "Neugefasst durch Bek. v. 8.10.2009 I 3366, 3862; | zuletzt geändert durch Art. 1 G v. 25.3.2019 I 357",
+   "stand_letzte": "Neugefasst durch Bek. v. 8.10.2009 I 3366, 3862; | zuletzt geändert durch Art. 1 G v. 15.10.2026 I Nr. 307",
+   "normen_geaendert": 165,
+   "haeufigste": [
+    {
+     "norm": "bund/estg/52",
+     "bez": "§ 52",
+     "fassungen_mit_aenderung": 47
+    },
+    {
+     "norm": "bund/estg/3",
+     "bez": "§ 3",
+     "fassungen_mit_aenderung": 30
+    },
+    {
+     "norm": "bund/estg/32",
+     "bez": "§ 32",
+     "fassungen_mit_aenderung": 12
+    },
+    {
+     "norm": "bund/estg/39b",
+     "bez": "§ 39b",
+     "fassungen_mit_aenderung": 12
+    },
+    {
+     "norm": "bund/estg/46",
+     "bez": "§ 46",
+     "fassungen_mit_aenderung": 11
+    },
+    {
+     "norm": "bund/estg/66",
+     "bez": "§ 66",
+     "fassungen_mit_aenderung": 10
+    },
+    {
+     "norm": "bund/estg/9",
+     "bez": "§ 9",
+     "fassungen_mit_aenderung": 10
+    },
+    {
+     "norm": "bund/estg/50",
+     "bez": "§ 50",
+     "fassungen_mit_aenderung": 10
+    },
+    {
+     "norm": "bund/estg/20",
+     "bez": "§ 20",
+     "fassungen_mit_aenderung": 10
+    },
+    {
+     "norm": "bund/estg/10",
+     "bez": "§ 10",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/estg/4",
+     "bez": "§ 4",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/estg/32a",
+     "bez": "§ 32a",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/estg/42b",
+     "bez": "§ 42b",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/estg/41b",
+     "bez": "§ 41b",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estg/6",
+     "bez": "§ 6",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estg/50d",
+     "bez": "§ 50d",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estg/39a",
+     "bez": "§ 39a",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estg/32c",
+     "bez": "§ 32c",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estg/33a",
+     "bez": "§ 33a",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/estg/32b",
+     "bez": "§ 32b",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/estg/45a",
+     "bez": "§ 45a",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/estg/44",
+     "bez": "§ 44",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/estg/43",
+     "bez": "§ 43",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/estg/7b",
+     "bez": "§ 7b",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/estg/39",
+     "bez": "§ 39",
+     "fassungen_mit_aenderung": 6
+    }
+   ],
+   "fehlende_fassungen": 0,
+   "hinweis": "Zählt Abrufe der Konsolidierung, in denen sich der Text der Norm geändert hat. Ein Änderungsgesetz mit gestaffeltem Inkrafttreten kann mehrere Fassungen erzeugen; mehrere Gesetze am selben Tag zählen einmal. Der Verlauf beginnt mit dem ersten Commit des Zweigs data am 02.05.2020, nicht 2019."
+  },
+  {
+   "gesetz": "bund/estdv-1955",
+   "quelle": "https://github.com/QuantLaw/gesetze-im-internet/commits/data/data/items/estdv_1955",
+   "erste_fassung": "2020-05-02",
+   "letzte_fassung": "2026-05-07",
+   "fassungen_im_verlauf": 27,
+   "fassungen_mit_textaenderung": 9,
+   "aendernde_rechtsakte_in_standangaben": 8,
+   "stand_erste": "Neugefasst durch Bek. v. 10.5.2000 I 717; | zuletzt geändert durch Art. 4 G v. 18.7.2017 I 2730",
+   "stand_letzte": "Neugefasst durch Bek. v. 10.5.2000 I 717; | zuletzt geändert durch Art. 2 V v. 19.12.2025 I Nr. 372",
+   "normen_geaendert": 13,
+   "haeufigste": [
+    {
+     "norm": "bund/estdv-1955/84",
+     "bez": "§ 84",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/estdv-1955/65",
+     "bez": "§ 65",
+     "fassungen_mit_aenderung": 3
+    },
+    {
+     "norm": "bund/estdv-1955/50",
+     "bez": "§ 50",
+     "fassungen_mit_aenderung": 3
+    },
+    {
+     "norm": "bund/estdv-1955/64",
+     "bez": "§ 64",
+     "fassungen_mit_aenderung": 2
+    },
+    {
+     "norm": "bund/estdv-1955/73e",
+     "bez": "§ 73e",
+     "fassungen_mit_aenderung": 2
+    },
+    {
+     "norm": "bund/estdv-1955/52",
+     "bez": "§ 52",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/73a",
+     "bez": "§ 73a",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/8c",
+     "bez": "§ 8c",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/82g",
+     "bez": "§ 82g",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/82a",
+     "bez": "§ 82a",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/56",
+     "bez": "§ 56",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/60",
+     "bez": "§ 60",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/estdv-1955/8",
+     "bez": "§ 8",
+     "fassungen_mit_aenderung": 1
+    }
+   ],
+   "fehlende_fassungen": 1,
+   "hinweis": "Zählt Abrufe der Konsolidierung, in denen sich der Text der Norm geändert hat. Ein Änderungsgesetz mit gestaffeltem Inkrafttreten kann mehrere Fassungen erzeugen; mehrere Gesetze am selben Tag zählen einmal. Der Verlauf beginnt mit dem ersten Commit des Zweigs data am 02.05.2020, nicht 2019."
+  },
+  {
+   "gesetz": "bund/ao-1977",
+   "quelle": "https://github.com/QuantLaw/gesetze-im-internet/commits/data/data/items/ao_1977",
+   "erste_fassung": "2020-05-02",
+   "letzte_fassung": "2026-11-24",
+   "fassungen_im_verlauf": 133,
+   "fassungen_mit_textaenderung": 57,
+   "aendernde_rechtsakte_in_standangaben": 41,
+   "stand_erste": "Neugefasst durch Bek. v. 1.10.2002 I 3866; 2003 I 61; | Zuletzt geändert durch Art. 15 G v. 18.12.2018 I 2639",
+   "stand_letzte": "Neugefasst durch Bek. v. 23.1.2025 I Nr. 24; | zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 320",
+   "normen_geaendert": 293,
+   "haeufigste": [
+    {
+     "norm": "bund/ao-1977/93",
+     "bez": "§ 93",
+     "fassungen_mit_aenderung": 12
+    },
+    {
+     "norm": "bund/ao-1977/139b",
+     "bez": "§ 139b",
+     "fassungen_mit_aenderung": 12
+    },
+    {
+     "norm": "bund/ao-1977/379",
+     "bez": "§ 379",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/ao-1977/31a",
+     "bez": "§ 31a",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/ao-1977/30",
+     "bez": "§ 30",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/ao-1977/152",
+     "bez": "§ 152",
+     "fassungen_mit_aenderung": 7
+    },
+    {
+     "norm": "bund/ao-1977/138",
+     "bez": "§ 138",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/87a",
+     "bez": "§ 87a",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/147",
+     "bez": "§ 147",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/138f",
+     "bez": "§ 138f",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/52",
+     "bez": "§ 52",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/122",
+     "bez": "§ 122",
+     "fassungen_mit_aenderung": 6
+    },
+    {
+     "norm": "bund/ao-1977/31b",
+     "bez": "§ 31b",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/138a",
+     "bez": "§ 138a",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/141",
+     "bez": "§ 141",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/67a",
+     "bez": "§ 67a",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/3",
+     "bez": "§ 3",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/55",
+     "bez": "§ 55",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/58",
+     "bez": "§ 58",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/64",
+     "bez": "§ 64",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/162",
+     "bez": "§ 162",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/181",
+     "bez": "§ 181",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/117e",
+     "bez": "§ 117e",
+     "fassungen_mit_aenderung": 5
+    },
+    {
+     "norm": "bund/ao-1977/93a",
+     "bez": "§ 93a",
+     "fassungen_mit_aenderung": 4
+    },
+    {
+     "norm": "bund/ao-1977/119",
+     "bez": "§ 119",
+     "fassungen_mit_aenderung": 4
+    }
+   ],
+   "fehlende_fassungen": 0,
+   "hinweis": "Zählt Abrufe der Konsolidierung, in denen sich der Text der Norm geändert hat. Ein Änderungsgesetz mit gestaffeltem Inkrafttreten kann mehrere Fassungen erzeugen; mehrere Gesetze am selben Tag zählen einmal. Der Verlauf beginnt mit dem ersten Commit des Zweigs data am 02.05.2020, nicht 2019."
+  },
+  {
+   "gesetz": "bund/solzg-1995",
+   "quelle": "https://github.com/QuantLaw/gesetze-im-internet/commits/data/data/items/solzg_1995",
+   "erste_fassung": "2020-05-02",
+   "letzte_fassung": "2026-05-07",
+   "fassungen_im_verlauf": 23,
+   "fassungen_mit_textaenderung": 11,
+   "aendernde_rechtsakte_in_standangaben": 7,
+   "stand_erste": "Neugefasst durch durch Bek. v. 15.10.2002 I 4130; | zuletzt geändert durch Art. 5 G v. 29.11.2018 I 2210",
+   "stand_letzte": "Neugefasst durch Bek. v. 15.10.2002 I 4130; | zuletzt geändert durch Art. 4 G v. 23.12.2024 I Nr. 449",
+   "normen_geaendert": 4,
+   "haeufigste": [
+    {
+     "norm": "bund/solzg-1995/3",
+     "bez": "§ 3",
+     "fassungen_mit_aenderung": 9
+    },
+    {
+     "norm": "bund/solzg-1995/6",
+     "bez": "§ 6",
+     "fassungen_mit_aenderung": 8
+    },
+    {
+     "norm": "bund/solzg-1995/1",
+     "bez": "§ 1",
+     "fassungen_mit_aenderung": 1
+    },
+    {
+     "norm": "bund/solzg-1995/4",
+     "bez": "§ 4",
+     "fassungen_mit_aenderung": 1
+    }
+   ],
+   "fehlende_fassungen": 1,
+   "hinweis": "Zählt Abrufe der Konsolidierung, in denen sich der Text der Norm geändert hat. Ein Änderungsgesetz mit gestaffeltem Inkrafttreten kann mehrere Fassungen erzeugen; mehrere Gesetze am selben Tag zählen einmal. Der Verlauf beginnt mit dem ersten Commit des Zweigs data am 02.05.2020, nicht 2019."
+  }
+ ]
+}
