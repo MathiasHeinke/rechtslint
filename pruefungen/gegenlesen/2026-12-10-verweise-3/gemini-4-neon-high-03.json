@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 6, 7 Abs. 2, 3 Satz 2, § 8 Abs. 2, § 9 Abs. 1 bis 3, 5 bis 7",
+    "begruendung": "§ 14 Satz 2 BinSchSprFunkV 2003 erklärt ausdrücklich auch § 9 Abs. 7 derselben Verordnung für anwendbar. Dieser Absatz ist heute weggefallen, ohne dass der Text dies als historisch oder übergangsrechtlich erklärt."
+  },
+  {
+    "fall": 18,
+    "urteil": "toter_verweis",
+    "stelle": "§ 1 Absatz 3 und 5, § 2, § 3 Absatz 1 Nummer 6 und Absatz 2, § 4 Absatz 2, § 5 und § 6 Absatz 2, 3, 4 und 7 sowie des § 7",
+    "begruendung": "§ 8 Abs. 2 SchwbAwV verweist für die Ausweisausstellung unmittelbar auf die entsprechende Geltung des § 7 derselben Verordnung. Da § 7 SchwbAwV heute weggefallen ist und im Text kein Hinweis auf eine frühere Fassung steht, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 19,
+    "urteil": "toter_verweis",
+    "stelle": "§ 22a Absatz 3",
+    "begruendung": "§ 2 Abs. 3 TranspRLDV verweist ohne Nennung eines anderen Gesetzes auf „§ 22a Absatz 3“ und damit nach dem Wortlaut auf eine eigene Vorschrift der Verordnung. Eine solche Einheit existiert in der TranspRLDV nicht, und der Text liefert keine Erklärung dafür."
+  },
+  {
+    "fall": 20,
+    "urteil": "toter_verweis",
+    "stelle": "§ 2 Absatz 5 des Lebensmittel- und Futtermittelgesetzbuches",
+    "begruendung": "§ 15 Abs. 2 Nr. 3 BwHFV verweist ausdrücklich und ohne historischen Zusatz auf § 2 Abs. 5 des Lebensmittel- und Futtermittelgesetzbuches. Diese Zielstelle ist im LFGB heute weggefallen."
+  },
+  {
+    "fall": 21,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "im Falle der Absätze 6 bis 8",
+    "begruendung": "Der Text verweist in § 14 Abs. 2 Nr. 4 Buchst. c auf die Absätze 6 bis 8 des § 5a (und in Nr. 5 Buchst. c auf die Absätze 5 und 6 des § 7), nicht auf einen Absatz 6 des § 14. Der angegebene Zielort § 14 Abs. 6 UStatG 2005 ist daher nicht die gemeinte Stelle."
+  },
+  {
+    "fall": 22,
+    "urteil": "toter_verweis",
+    "stelle": "§ 2 Absatz 4, 7, 8, 9a oder 9e",
+    "begruendung": "§ 14 Abs. 1 Satz 3 KredWG verweist ausdrücklich auch auf eine Befreiung oder Ausnahme nach § 2 Abs. 8 KredWG. Da § 2 Abs. 8 KredWG heute weggefallen ist und der Wortlaut dies nicht als Altfall oder frühere Fassung kennzeichnet, geht der Teilverweis ins Leere."
+  },
+  {
+    "fall": 23,
+    "urteil": "toter_verweis",
+    "stelle": "§ 52 Abs. 15 Satz 2 oder 3 oder Abs. 21 Satz 2 des Einkommensteuergesetzes",
+    "begruendung": "§ 2 Satz 2 EigZulG verweist ohne Fassungsangabe oder historischen Vorbehalt auf § 52 Abs. 21 Satz 2 EStG. Im heutigen EStG ist § 52 Abs. 21 weggefallen."
+  },
+  {
+    "fall": 24,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§§ 42 und 48d",
+    "begruendung": "Der Verweis auf die „§§ 42 und 48d“ in § 132 Abs. 4 BBG 2009 bezieht sich aus dem Satzgefüge erkennbar nicht auf das BBG 2009, sondern auf das am Satzende genannte Hochschulrahmengesetz (zudem ausdrücklich in der bis zum 30. Dezember 2004 geltenden Fassung). Das angegebene Zielgesetz BBG 2009 ist daher unzutreffend."
+  }
+]

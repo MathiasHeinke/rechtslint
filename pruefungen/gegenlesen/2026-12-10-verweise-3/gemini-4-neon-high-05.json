@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 33,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Verfahren nach den Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung",
+    "begruendung": "Artikel 102 EGInsO existiert heute im gezeigten Bestand in Gestalt der untergliederten Vorschriften Art. 102 § 1 bis Art. 102 § 7. Dass keine ungeteilte Einheit „art-102“ geführt wird, beruht lediglich auf dieser Untergliederung und begründet keinen toten Verweis."
+  },
+  {
+    "fall": 34,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 51 Abs. 2",
+    "begruendung": "§ 57 Abs. 1 Nr. 1 WeinG 1994 ist eine Übergangsvorschrift, die ausdrücklich die Weiteranwendung bestimmter Vorschriften des Weingesetzes in der Fassung vom 27. August 1982 in der bis zum 15. Juli 1994 geltenden Fassung anordnet. Der Verweis meint erkennbar dieses frühere Recht und nicht § 51 des heutigen Weingesetzes von 1994."
+  },
+  {
+    "fall": 35,
+    "urteil": "toter_verweis",
+    "stelle": "Anordnung der schriftlichen Stimmabgabe nach § 19 oder § 19a",
+    "begruendung": "§ 6 Abs. 2 Nr. 12 BPersVWO verweist ohne Zusatz „des Gesetzes“ auf § 19 und § 19a der BPersVWO selbst. Eine Vorschrift § 19a existiert in der BPersVWO heute nicht, und nichts im Text deutet auf historisches Recht hin."
+  },
+  {
+    "fall": 36,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1587b des Bürgerlichen Gesetzbuchs",
+    "begruendung": "§ 55 BeamtVG verweist ausdrücklich auf § 1587b BGB „in der bis zum 31. August 2009 geltenden Fassung“. Es handelt sich daher erkennbar um einen gewollten Rückgriff auf früheres Recht."
+  },
+  {
+    "fall": 37,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach § 9 Abs. 2 dieses Gesetzes",
+    "begruendung": "Die Formulierung „dieses Gesetzes“ bezieht sich im Satz auf das unmittelbar zuvor genannte Stabilitätszuschlaggesetz vom 26. Juni 1973, nicht auf das EStFreigG selbst. Der geprüfte Verweis auf einen § 9 EStFreigG besteht im Text nicht."
+  },
+  {
+    "fall": 38,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "die §§ 42 und 48b",
+    "begruendung": "Die Nennung „die §§ 42 und 48b“ in § 132 Abs. 4 BBG bezieht sich nicht auf das BBG 2009, sondern gemeinsam mit den benachbarten Gliedern auf das am Satzende genannte Hochschulrahmengesetz (in der bis zum 30. Dezember 2004 geltenden Fassung). Der Verweis meint damit erkennbar ein anderes Gesetz als angegeben."
+  },
+  {
+    "fall": 39,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes existiert heute und regelt genau die im Text genannte Anerkennung ausländischer Herkunftsnachweise für Strom aus erneuerbaren Energien durch das Umweltbundesamt."
+  },
+  {
+    "fall": 40,
+    "urteil": "toter_verweis",
+    "stelle": "Nach § 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 Satz 2 und § 84 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510)",
+    "begruendung": "Die Anordnung stützt die Übertragung disziplinarrechtlicher Befugnisse unter anderem auf § 33 Abs. 5 BDG, während § 33 BDG heute nur die Absätze 1 bis 4 enthält. Die Angabe von Datum und Fundstelle ist das reguläre Vollzitat des Stammgesetzes und erklärt keinen beabsichtigten Verweis auf eine frühere Fassung."
+  }
+]

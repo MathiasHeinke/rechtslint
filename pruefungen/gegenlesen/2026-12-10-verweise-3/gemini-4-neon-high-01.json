@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 17 Absatz 1, den §§ 17a und 17b, des § 12b Absatz 1 Satz 3 Nummer 7",
+    "begruendung": "In § 11 Absatz 2 Nummer 6 ARegV fehlt für die genannten Paragraphen eine Gesetzesbezeichnung, sodass der Verweis im Wortlaut auf die ARegV selbst zeigt, während „des Windenergie-auf-See-Gesetzes“ grammatisch nur zu § 5 gehört. In der ARegV existiert jedoch kein § 17b, und nichts im Text erklärt dies."
+  },
+  {
+    "fall": 2,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "8. aus dem Neue-psychoaktive-Stoffe-Gesetz:Straftaten nach § 4 Absatz 3 Nummer 1,",
+    "begruendung": "Der Verweis auf „§ 4 Absatz 3“ steht in Nummer 8 und bezieht sich ausdrücklich auf das Neue-psychoaktive-Stoffe-Gesetz. Er meint nicht § 4 des in Nummer 6 genannten Gesetzes über die Kontrolle von Kriegswaffen (KrWaffKontrG)."
+  },
+  {
+    "fall": 3,
+    "urteil": "gewollt_historisch",
+    "stelle": "Die Bestimmungen der Artikel 1 und 2, 5 bis 7 und 9 bis 12 treten am 1. Januar 1967 in Kraft.",
+    "begruendung": "Artikel 18 ist eine historische Inkrafttretensregelung für den 1. Januar 1967 und bezeichnet die damals in Kraft getretenen Bestimmungen des Gesetzes. Dass Artikel 5 später weggefallen ist, macht diesen geschichtlichen Inkrafttretensverweis nicht zu einem toten Verweis."
+  },
+  {
+    "fall": 4,
+    "urteil": "toter_verweis",
+    "stelle": "unbeschadet der Vorschriften der Absätze 1 bis 4",
+    "begruendung": "§ 23 Absatz 6 verweist ohne einschränkenden oder historischen Hinweis auf die Absätze 1 bis 4 derselben Vorschrift. Laut aktuellem Stand fehlt jedoch ein Absatz 4, da § 23 nur die Absätze 1, 2, 3, 5 und 6 umfasst."
+  },
+  {
+    "fall": 5,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 14 | Verbot des Abbrennens von Stoppelfeldern",
+    "begruendung": "Die Angabe „§ 14“ steht in der Inhaltsübersicht der GAP-Konditionalitäten-Verordnung (GAPKondV) und bezeichnet deren eigenen § 14. Ein Verweis auf die GAPAusnV ist im Text nicht enthalten."
+  },
+  {
+    "fall": 6,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "(§§ 28d bis 28n und 28r Viertes Buch)",
+    "begruendung": "§ 174 Absatz 1 SGB VI verweist ausdrücklich auf die §§ 28d bis 28n und 28r des Vierten Buches (SGB IV). Der Verweis meint erkennbar nicht § 28d des Sechsten Buches (SGB 6)."
+  },
+  {
+    "fall": 7,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "(§§ 28d bis 28n und 28r Viertes Buch)",
+    "begruendung": "§ 174 Absatz 1 SGB VI verweist ausdrücklich auf die §§ 28d bis 28n und 28r des Vierten Buches (SGB IV). Der Verweis meint erkennbar nicht § 28r des Sechsten Buches (SGB 6)."
+  },
+  {
+    "fall": 8,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Unterabschnitt 4.1.4.1 Verpackungsanweisung P 200 mit Ausnahme des Absatzes 9 ADR/RID",
+    "begruendung": "Der Ausdruck „des Absatzes 9“ in § 13 Absatz 1 Nummer 2 bezieht sich erkennbar auf die Verpackungsanweisung P 200 in Unterabschnitt 4.1.4.1 ADR/RID. Es liegt kein Verweis auf einen Absatz 9 des § 13 GGVSEB vor."
+  }
+]

@@ -152,3 +152,33 @@ Lesart:
   nicht als Fehlerklasse; „Titel weicht ab“ ist zur Hälfte ein Widerspruch
   in der Sache.
 
+## 2026-12-10, viertes Paket: Nachlesung nach der Parserkorrektur
+
+Nach der Korrektur der Verweisauflösung (Commit `e942b50`) neu gezogen: was
+jetzt noch nur wir melden, aus den Tabellen des Abgleichs
+(`verweispaket.py bauen-aus-abgleich <ordner> nur-wir`). 68 Fälle in 9
+Paketen, derselbe Leser.
+
+| Gruppe (alle „nur wir“) | Fälle | toter Verweis | gewollt historisch | in Ordnung | kein solcher Verweis | unklar |
+| --- | --- | --- | --- | --- | --- | --- |
+| Norm weggefallen | 12 | 9 | 2 | 0 | 1 | 0 |
+| Norm fehlt | 16 | 7 | 1 | 1 | 7 | 0 |
+| Absatz fehlt | 20 | 9 | 2 | 0 | 8 | 1 |
+| Absatz fehlt, bloßer Absatzverweis | 12 | 2 | 0 | 0 | 10 | 0 |
+| Vergleichsfälle | 8 | 1 | 0 | 7 | 0 | 0 |
+
+Lesart:
+- „Norm weggefallen“ trägt (11 von 12 tot oder gewollt historisch).
+- Bei „Norm fehlt“ und „Absatz fehlt“ ist weiterhin knapp die Hälfte eine
+  Fehlauflösung. Verbliebene Muster: nachgestellter Gesetzesname („§§ 28d bis
+  28n und 28r des Vierten Buches“, „§ 2 Abs. 2 Neuntes Buch“, „… des
+  Hochschulrahmengesetzes“ am Satzende); Zeilen der Inhaltsübersicht werden
+  als Verweis in ein fremdes Gesetz gelesen; „dieser Verordnung“ und „dieses
+  Gesetzes“ nach einem zuvor genannten anderen Regelwerk; Artikel eines
+  Abkommens im Zustimmungsgesetz; „§§ 12 Abs. 2 bis 4 und 13“ als Absatz 13.
+- Der bloße Absatzverweis ohne Paragraf ist als Klasse nicht haltbar (10 von
+  12 falsch): „Absatz 3“ in Bußgeldkatalogen gehört zum vorangehenden
+  „entgegen § 26“, in anderen Fällen zu einer Richtlinie, einem Abkommen oder
+  einem EU-Anhang; „Absatz 2 und 50 Prozent“ wird als Absatz 50 gelesen.
+- Der Vergleichsfall mit Mangel ist erneut `bund/mschnausbv-2004/3`.
+

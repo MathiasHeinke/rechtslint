@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Absatz 18 Unterabsatz 3 Satz 1 der zugehörigen Spalte 2",
+    "begruendung": "Der Verweis in § 2 Nummer 11 Buchstabe a und b zeigt nicht auf einen Absatz 18 von § 2 ChemSanktionsV, sondern auf Absatz 18 der Spalte 2 zu Nummer 63 des Anhangs XVII der Verordnung (EG) Nr. 1907/2006. Die geprüfte Stelle (§ 2 Abs. 18 ChemSanktionsV) ist daher gar nicht gemeint."
+  },
+  {
+    "fall": 10,
+    "urteil": "toter_verweis",
+    "stelle": "eine in § 11 Satz 1 Nr. 2 bezeichnete Prüfung",
+    "begruendung": "Art 4 § 12 BKnEG verweist in Satz 1 und Satz 4 auf den unmittelbar vorangehenden § 11 Satz 1 Nr. 2 desselben Gesetzes, der heute als weggefallen geführt wird. Auch wenn § 12 eine Übergangsregelung bei Inkrafttreten des Gesetzes trifft, erklärt nichts im Text den Wegfall der intern in Bezug genommenen Norm oder verweist auf eine frühere Fassung."
+  },
+  {
+    "fall": 11,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+    "begruendung": "Der Verweis auf das individuelle Produktinformationsblatt nach § 7 AltZertG steht wörtlich im Text. Die Vorschrift existiert heute und regelt genau die Informationspflichten im individuellen Produktinformationsblatt für Altersvorsorge- und Basisrentenverträge."
+  },
+  {
+    "fall": 12,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+    "begruendung": "Der Verweis auf § 7 AltZertG steht wörtlich im Text und trifft die heute bestehende Vorschrift über die Informationspflichten im individuellen Produktinformationsblatt. Ein Mangel liegt nicht vor."
+  },
+  {
+    "fall": 13,
+    "urteil": "toter_verweis",
+    "stelle": "§ 4 Absatz 8 und 9 und § 5 Absatz 3, 3b und 3c",
+    "begruendung": "§ 10 Absatz 3 Satz 1 Nummer 6 KHEntgG nimmt ausdrücklich auch Zuschläge nach § 4 Absatz 8 KHEntgG in Bezug, der heute weggefallen ist. Nichts im Text erklärt diesen Wegfall oder kennzeichnet den Verweis als historisch."
+  },
+  {
+    "fall": 14,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 115, 116, 117 Absatz 1 Satz 1 erster Halbsatz, Satz 2, Absatz 2 Satz 1, § 118 Absatz 2, § 120 Absatz 1, 3 und 4 sowie § 124 der Zivilprozessordnung",
+    "begruendung": "§ 1 Absatz 2 Satz 1 EGMRKHG ordnet die entsprechende Anwendung unter anderem von § 120 Absatz 4 ZPO in der jeweils geltenden Fassung an, doch Absatz 4 ist heute weggefallen. Im Text findet sich kein Hinweis, der diesen Wegfall erklärt."
+  },
+  {
+    "fall": 15,
+    "urteil": "toter_verweis",
+    "stelle": "§ 1 Abs. 2 des Berufsbildungsgesetzes",
+    "begruendung": "§ 3 Satz 2 der Verordnung von 2004 verweist für die Befähigung zur Ausübung einer qualifizierten beruflichen Tätigkeit in der Berufsausbildung auf § 1 Abs. 2 BBiG, der im heutigen BBiG 2005 jedoch ausschließlich die Berufsausbildungsvorbereitung regelt. Die gemeinte Vorschrift existiert an dieser Stelle nicht mehr, und nichts im Text weist auf eine frühere Gesetzesfassung hin."
+  },
+  {
+    "fall": 16,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 42 Absatz 4 sowie § 3 Nummer 40 des Einkommensteuergesetzes",
+    "begruendung": "Durch die Voranstellung vor „sowie § 3 Nummer 40 des Einkommensteuergesetzes“ ohne eigenen Gesetzeszusatz (wie bei den übrigen Binnenverweisen in § 45 InvStG) meint „§ 42 Absatz 4“ erkennbar § 42 Absatz 4 des Investmentsteuergesetzes selbst. Ein Verweis auf einen § 42 des Einkommensteuergesetzes steht so nicht im Text."
+  }
+]

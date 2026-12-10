@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 41,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "in Artikel 5 Abs. 3 und Artikel 16 Abs. 1 Buchstabe a (jv) des Abkommens",
+    "begruendung": "Der Verweis bezieht sich ausdrücklich auf Artikel 5 Abs. 3 und Artikel 16 Abs. 1 Buchstabe a „des Abkommens“ (Internationales Abkommen vom 26. Oktober 1961) und nicht auf Artikel 5 des Zustimmungsgesetzes (KunstSchAbkG)."
+  },
+  {
+    "fall": 42,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "Der Verweis steht so im Text und trifft § 79 Abs. 4 des Erneuerbare-Energien-Gesetzes, der heute besteht und inhaltlich genau den Betrieb des Herkunftsnachweisregisters durch das Umweltbundesamt regelt."
+  },
+  {
+    "fall": 43,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 1 Abs. 3 Satz 1 Nr. 2 des Handelsklassengesetzes",
+    "begruendung": "Die Bußgeldvorschrift verweist ohne Hinweis auf altes Recht auf § 1 Abs. 3 Satz 1 Nr. 2 des Handelsklassengesetzes. Absatz 3 des § 1 HdlKlG ist heute weggefallen."
+  },
+  {
+    "fall": 44,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "in der Anlage Regel B-2 Absatz 3 und 5 Satz 1",
+    "begruendung": "Der Verweis auf „Absatz 3 und 5“ bezieht sich erkennbar auf die Anlage Regel B-2 des Ballastwasser-Übereinkommens und nicht auf § 21 der See-Umweltverhaltensverordnung."
+  },
+  {
+    "fall": 45,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "(§ 2 Abs. 2 Neuntes Buch)",
+    "begruendung": "Der Text verweist ausdrücklich auf „§ 2 Abs. 2 Neuntes Buch“ (SGB IX) und meint nicht § 2 des Sechsten Buches (SGB VI)."
+  },
+  {
+    "fall": 46,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "(§ 2 Abs. 2 Neuntes Buch)",
+    "begruendung": "Auch in diesem Fall lautet der Verweis im Text ausdrücklich „§ 2 Abs. 2 Neuntes Buch“ und zielt erkennbar auf das SGB IX, nicht auf § 2 des SGB VI."
+  },
+  {
+    "fall": 47,
+    "urteil": "unklar",
+    "stelle": "gemäß § 12 Abs. 1d",
+    "begruendung": "Zwar führt § 12 PKDBSa keinen nummerierten Absatz 1d, doch ist Absatz 1 mit Buchstaben (a, b, …) untergliedert und im gezeigten Auszug nach Buchstabe b abgeschnitten. Aus dem gezeigten Text lässt sich nicht sicher entscheiden, ob ein fehlender Absatz 1d oder ein bestehender Absatz 1 Buchstabe d gemeint ist."
+  },
+  {
+    "fall": 48,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 46 Absatz 3 des Gesetzes",
+    "begruendung": "Die geltende Verordnungsvorschrift verweist ohne historischen Bezug auf § 46 Absatz 3 des zugehörigen Gesetzes (SchaumwZwStG 2009). Eine Einheit § 46 existiert dort heute nicht."
+  }
+]

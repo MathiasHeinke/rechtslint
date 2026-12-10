@@ -6,7 +6,7 @@ Stichprobe und schreibt Lesepakete für ein Modell einer anderen Familie.
 Der Leser erfährt nicht, wer den Fund hat.
 
   python3 -I pruefungen/gegenlesen/verweispaket.py bauen  <zielordner>
-  python3 -I pruefungen/gegenlesen/verweispaket.py bauen-aus-abgleich <zielordner>
+  python3 -I pruefungen/gegenlesen/verweispaket.py bauen-aus-abgleich <zielordner> [nur-wir]
   python3 -I pruefungen/gegenlesen/verweispaket.py lesen  <zielordner> [--parallel 3]
   python3 -I pruefungen/gegenlesen/verweispaket.py werten <zielordner>
 """
@@ -232,11 +232,20 @@ AUSWAHL = [
 ]
 
 
-def bauen_aus_abgleich(ziel):
+# Nachlesung nach einer Parserkorrektur: was jetzt noch nur wir melden
+AUSWAHL_NUR_WIR = [
+    ('unit-missing', 'nur_wir', 'nicht-in-ihren-listen', 16),
+    ('path-missing', 'nur_wir', 'nicht-in-ihren-listen', 20),
+    ('path-missing', 'nur_wir', 'blosser-absatzverweis', 12),
+    ('repealed-target', 'nur_wir', 'nicht-in-ihren-listen', 12),
+]
+
+
+def bauen_aus_abgleich(ziel, auswahl=None):
     """Stichproben aus den Tabellen des Abgleichs (Strang A), je Seite und Grund."""
     os.makedirs(ziel, exist_ok=True)
     faelle = []
-    for datei, seite, grund, anzahl in AUSWAHL:
+    for datei, seite, grund, anzahl in auswahl or AUSWAHL:
         zeilen = [r for r in csv.DictReader(open(os.path.join(ABGLEICH, datei + '.tsv'), encoding='utf-8'), delimiter='\t')
                   if r['seite'] == seite and r['grund'].startswith(grund)]
         gewaehlt = 0
@@ -302,7 +311,7 @@ if __name__ == '__main__':
     if befehl == 'bauen':
         bauen(ziel)
     elif befehl == 'bauen-aus-abgleich':
-        bauen_aus_abgleich(ziel)
+        bauen_aus_abgleich(ziel, AUSWAHL_NUR_WIR if 'nur-wir' in sys.argv else None)
     elif befehl == 'lesen':
         lesen(ziel, int(sys.argv[sys.argv.index('--parallel') + 1]) if '--parallel' in sys.argv else 3)
     else:

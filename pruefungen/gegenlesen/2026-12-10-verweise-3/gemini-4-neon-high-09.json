@@ -1,0 +1,26 @@
+[
+  {
+    "fall": 65,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "aufgrund des Entstehens der Energiesteuer nach § 23 des Energiesteuergesetzes",
+    "begruendung": "Der Verweis auf § 23 des Energiesteuergesetzes steht wörtlich in Anlage 1 Nummer 2 Buchstabe d Doppelbuchstabe dd der EBeV 2030. Die in Bezug genommene Vorschrift existiert heute und regelt genau die Entstehung der Steuer für sonstige Energieerzeugnisse."
+  },
+  {
+    "fall": 66,
+    "urteil": "toter_verweis",
+    "stelle": "so ist nach § 25 Abs. 1 und 2, § 26 Abs. 3, 4, 6 und 7 zu verfahren.",
+    "begruendung": "§ 27a Abs. 2 GBVfg verweist ausdrücklich auch auf § 25 Abs. 2, doch enthält § 25 GBVfg heute keinen Absatz 2 mehr (sondern nur noch Absätze 1, 2a bis 2d, 3a, 3b und 4). Ein Hinweis auf historisches Recht oder eine Erklärung für den Wegfall findet sich im Text nicht."
+  },
+  {
+    "fall": 67,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes",
+    "begruendung": "Der Verweis steht wörtlich im Text des § 3 WpHG. § 32 Absatz 1 KWG besteht heute fort und regelt genau die dort angesprochene Erlaubnispflicht für Bankgeschäfte und Finanzdienstleistungen."
+  },
+  {
+    "fall": 68,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "gelten die Regelungen in den §§ 12 Abs. 2 bis 4 und 13 - mit Ausnahme des Zweitstimmrechts - entsprechend.",
+    "begruendung": "Aufgrund der Mehrzahl „§§“ verweist die Vorschrift erkennbar auf § 12 Abs. 2 bis 4 sowie auf § 13 der Satzung, nicht auf einen Absatz 13 des § 12. Der geprüfte Zielstand sucht daher fälschlicherweise einen nicht existierenden Absatz 13 in § 12 statt § 13."
+  }
+]

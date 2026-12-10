@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 49,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "d) Absatz 3 Nummer 1",
+    "begruendung": "Die Nennungen von „Absatz 3“ in § 27 Absatz 1 Nummer 10 Buchstabe d und e beziehen sich erkennbar auf den einleitend genannten § 26 („entgegen § 26“), nicht auf § 27 selbst. Die geprüfte Zielstelle § 27 GGVSee 2015 ist daher nicht gemeint."
+  },
+  {
+    "fall": 50,
+    "urteil": "toter_verweis",
+    "stelle": "Die Bestimmungen des § 3 Abs. 1 Satz 1, Abs. 2 bis 4 und des § 4 gelten entsprechend",
+    "begruendung": "§ 5 Absatz 1 VZOG verweist ausdrücklich auf § 3 Abs. 2 bis 4 VZOG, während § 3 heute nur noch die nummerierten Absätze 1 bis 3 enthält. Im Text findet sich kein Hinweis auf Übergangsrecht oder eine frühere Fassung, der den fehlenden Absatz 4 erklären würde."
+  },
+  {
+    "fall": 51,
+    "urteil": "gewollt_historisch",
+    "stelle": "bei der Vereinbarung des Pflegebudgets für das Jahr 2020 die Summe der krankenhausindividuell vereinbarten Mittel nach § 4 Absatz 8",
+    "begruendung": "§ 6a Absatz 6 KHEntgG regelt ausdrücklich die Übergangsüberführung bisheriger Mittel in das Pflegebudget für das Vereinbarungsjahr 2020. Der Verweis auf den inzwischen weggefallenen § 4 Absatz 8 bezieht sich damit erkennbar auf historisches Übergangs- bzw. Altrecht für diesen Stichtagszeitraum."
+  },
+  {
+    "fall": 52,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Nummer 1 Buchstabe a Abs. 2 und 3",
+    "begruendung": "„Abs. 2 und 3“ ist kein Selbstverweis auf § 1 BMJMaßgabenBerG, sondern bezeichnet die entsprechenden Absätze der Maßgaben in Kapitel III der Anlage I des Einigungsvertrages vom 31. August 1990. Die angegebene Zielstelle BMJMaßgabenBerG § 1 ist damit nicht gemeint."
+  },
+  {
+    "fall": 53,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Artikels 5 Absatz 1 in Verbindung mit den Absätzen 4 und 5 und Artikel 4 Absatz 1 Buchstabe a der Richtlinie 91/676/EWG",
+    "begruendung": "Der Ausdruck „Absätzen 4 und 5“ bezieht sich eindeutig auf Artikel 5 der Richtlinie 91/676/EWG und nicht auf § 3a DüngG. Die geprüfte Zielstelle DüngG § 3a ist daher erkennbar falsch zugeordnet."
+  },
+  {
+    "fall": 54,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 31c | Abweichungen nach Artikel 6 Absatz 11 der Richtlinie (EU) 2015/2193",
+    "begruendung": "Der Eintrag in der Inhaltsübersicht des Bundes-Immissionsschutzgesetzes bezeichnet erkennbar § 31c BImSchG und nicht eine Vorschrift des VerpackDG. Das angegebene Zielgesetz VerpackDG ist damit nicht gemeint."
+  },
+  {
+    "fall": 55,
+    "urteil": "toter_verweis",
+    "stelle": "dies gilt nicht für Kalendertage, für die Anspruch auf teilweises Krankengeld nach § 44 Absatz 1a besteht.",
+    "begruendung": "§ 234 Absatz 1 Satz 2 SGB V verweist für das teilweise Krankengeld ausdrücklich auf § 44 Absatz 1a SGB V, den die Quelle in § 44 (nur Absätze 1 bis 4) heute nicht führt. Nichts im gezeigten Text weist auf eine historische oder übergangsrechtliche Bezugnahme hin."
+  },
+  {
+    "fall": 56,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Die Unterschiedsbeträge nach Absatz 2 und 50 Prozent der Verminderung",
+    "begruendung": "Im Text steht kein Verweis auf einen „Absatz 50“, sondern ein Verweis auf „Absatz 2“ gefolgt von der Prozentangabe „50 Prozent der Verminderung“. Der angegebene Verweis „Absatz 2 und 50“ existiert so nicht."
+  }
+]
