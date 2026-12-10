@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 25,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "der §§ 1151 und 1153 der Reichsversicherungsordnung",
+    "begruendung": "Die Eingangsformel stützt die Verordnung ausdrücklich auf die §§ 1151 und 1153 der Reichsversicherungsordnung. Im heutigen Stand der RVO ist § 1153 nicht mehr vorhanden."
+  },
+  {
+    "fall": 26,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "den §§ 68, 68a, 154 Absatz 3 und 3a, den §§ 228b, 255d Absatz 3 und den §§ 255e, 255h und 255i des Sechsten Buches Sozialgesetzbuch",
+    "begruendung": "Die Eingangsformel nennt die genannten Vorschriften einschließlich § 228b SGB VI (in Verbindung mit § 69 Abs. 1 und § 255f SGB VI) als Ermächtigungsgrundlage der Verordnung. Im heutigen SGB VI ist § 228b nicht mehr vorhanden."
+  },
+  {
+    "fall": 27,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "des § 6 Abs. 1 Nr. 1 und Abs. 2 Satz 3 und des § 58 des Gesetzes über das Seelotswesen",
+    "begruendung": "Die Eingangsformel stützt die Verordnung unter anderem auf § 58 des Gesetzes über das Seelotswesen. Im heutigen SeelotG ist § 58 nicht mehr vorhanden."
+  },
+  {
+    "fall": 28,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund des § 18 Abs. 2 des Gesetzes über den Auswärtigen Dienst vom 30. August 1990 (BGBl. I S. 1842)",
+    "begruendung": "§ 18 Abs. 2 GAD ist im heutigen Gesetz vorhanden und enthält ausdrücklich die zum Gegenstand passende Verordnungsermächtigung für den Urlaub der in das Ausland entsandten Beamten."
+  },
+  {
+    "fall": 29,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "in Verbindung mit § 37d Absatz 2 Satz 2 bis 4 des Bundes-Immissionsschutzgesetzes",
+    "begruendung": "§ 37d Abs. 2 BImSchG ist heute vorhanden und enthält erkennbar die einschlägige Verordnungsermächtigung der Bundesregierung nach Anhörung der beteiligten Kreise. Auch wenn der gezeigte Auszug vor den Sätzen 2 bis 4 abbricht, besteht die genannte Ermächtigungsvorschrift erkennbar fort."
+  },
+  {
+    "fall": 30,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 28 Abs. 5 Satz 1 und 2 des Chemikaliengesetzes in der Fassung der Bekanntmachung vom 25. Juli 1994 (BGBl. I S. 1703) wird bekanntgemacht:",
+    "begruendung": "Der Text – eine Bekanntmachung, keine Rechtsverordnung – stützt sich ausdrücklich auf § 28 Abs. 5 Satz 1 und 2 ChemG als Grundlage. Im heutigen ChemG ist § 28 Abs. 5 weggefallen."
+  },
+  {
+    "fall": 31,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 90 Abs. 2 und des § 123 Abs. 1 des Bewertungsgesetzes in der Fassung vom 10. Dezember 1965 (Bundesgesetzbl. I S. 1861)",
+    "begruendung": "Die Eingangsformel nennt § 90 Abs. 2 BewG als Ermächtigungsgrundlage der Durchführungsverordnung. Im heutigen Bewertungsgesetz ist § 90 nicht mehr vorhanden."
+  },
+  {
+    "fall": 32,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Nach § 55 Absatz 9 des Energiesteuergesetzes vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007)",
+    "begruendung": "Der Text – eine Bekanntmachung, keine Rechtsverordnung – beruft sich ausdrücklich auf § 55 Abs. 9 EnergieStG als Grundlage. Im heutigen Energiesteuergesetz wird § 55 als weggefallen geführt."
+  }
+]

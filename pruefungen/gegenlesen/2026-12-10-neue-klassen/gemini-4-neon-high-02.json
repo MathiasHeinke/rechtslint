@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 850c Abs. 2a Satz 2 der Zivilprozessordnung",
+    "begruendung": "Die Eingangsformel stützt die Bekanntmachung ausdrücklich auf § 850c Abs. 2a Satz 2 ZPO. Im heutigen § 850c ZPO gibt es keinen Absatz 2a mehr, sondern nur die Absätze 1 bis 6."
+  },
+  {
+    "fall": 10,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 30g des Patentgesetzes und des § 3a Abs. 2 des Gebrauchsmustergesetzes",
+    "begruendung": "Die Eingangsformel nennt § 3a Abs. 2 des Gebrauchsmustergesetzes als Verordnungsermächtigung. Im heutigen Gebrauchsmustergesetz ist ein § 3a nicht mehr vorhanden."
+  },
+  {
+    "fall": 11,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund der §§ 18e Satz 3 und 18a des Wohnungsbindungsgesetzes",
+    "begruendung": "§ 18e des Wohnungsbindungsgesetzes ist im heutigen Gesetz vorhanden und ordnet die entsprechende Anwendung der §§ 18a bis 18d auf öffentliche Mittel im Bergarbeiterwohnungsbau an. Das passt unmittelbar zum Gegenstand der Bergarbeiterwohnungsbau-Zinssenkungsverordnung."
+  },
+  {
+    "fall": 12,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "des § 35 Abs. 1 und der §§ 69 und 120 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Eingangsformel nennt unter anderem § 120 des Gesetzes über die Alterssicherung der Landwirte als Verordnungsermächtigung. Im heutigen ALG wird § 120 als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 13,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "sowie des § 275b in Verbindung mit § 275a und des § 255b Absatz 2 des Sechsten Buches Sozialgesetzbuch",
+    "begruendung": "Die Eingangsformel beruft sich unter anderem auf § 275b in Verbindung mit § 275a SGB VI. Im heutigen SGB VI ist ein § 275a (ebenso wie § 275b) nicht mehr vorhanden."
+  },
+  {
+    "fall": 14,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "sowie mit § 1153 Satz 3 der Reichsversicherungsordnung in der durch § 215 Absatz 5 Satz 1 des Siebten Buches Sozialgesetzbuch bestimmten Fassung",
+    "begruendung": "Die Eingangsformel zieht § 1153 Satz 3 der Reichsversicherungsordnung als Teil der Ermächtigungskette heran. In der heutigen Konsolidierung der Reichsversicherungsordnung ist ein § 1153 nicht vorhanden."
+  },
+  {
+    "fall": 15,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund des § 1 Abs. 1 und 3, des § 2 Abs. 3, des § 3 Abs. 1 und 3 sowie des § 16 Nr. 2 Buchstabe a des Energiesicherungsgesetzes 1975",
+    "begruendung": "§ 1 EnSiG 1975 ist im heutigen Gesetz mit der Überschrift „Sicherung der Energieversorgung; Verordnungsermächtigung“ samt Absatz 1 vorhanden. Der sichtbare Wortlaut passt unmittelbar zur Elektrizitätssicherungsverordnung."
+  },
+  {
+    "fall": 16,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 35 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Verordnung stützt sich allein auf § 35 des Gesetzes über die Alterssicherung der Landwirte. Im heutigen ALG ist § 35 als weggefallen ohne Text geführt."
+  }
+]

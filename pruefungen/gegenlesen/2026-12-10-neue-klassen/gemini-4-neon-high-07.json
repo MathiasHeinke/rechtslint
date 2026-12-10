@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 47,
+    "urteil": "widerspruch",
+    "stelle": "Artikel 61 | Kostenerstattung",
+    "begruendung": "Die Inhaltsübersicht führt Artikel 61 noch mit der Überschrift „Kostenerstattung“. Im Text ist Artikel 61 jedoch weggefallen und ohne Überschrift."
+  },
+  {
+    "fall": 48,
+    "urteil": "passt",
+    "stelle": "§ 1 | Geschützte Marken und sonstige Kennzeichen",
+    "begruendung": "Inhaltsübersicht und Text stimmen bei dem geltenden § 1 in Bezeichnung und Überschrift wörtlich überein."
+  },
+  {
+    "fall": 49,
+    "urteil": "unklar",
+    "stelle": "4. Haftpflichtversicherung für Güterschäden . | § 104",
+    "begruendung": "Die Inhaltsübersicht nennt nur Abschnitte und nummerierte Unterabschnitte mit Paragraphenbereichen, nicht aber einzelne Paragraphenüberschriften. Ob die Unterabschnittsüberschrift im Text übereinstimmt, lässt sich aus dem gezeigten Auszug, der nur die Paragraphenüberschrift von § 104 enthält, nicht entscheiden."
+  },
+  {
+    "fall": 50,
+    "urteil": "widerspruch",
+    "stelle": "Anlage 12 | Bevollmächtigung eines Großkunden zur Antragstellung bei der Zulassungsbehörde mithilfe der beim Kraftfahrt-Bundesamt vorhandenen",
+    "begruendung": "Während der Zusatz „(zu § 37 Absatz 4)“ im Text rein redaktionell ist, beschränkt die Inhaltsübersicht die Überschrift sachlich auf die Bevollmächtigung „eines Großkunden“. Die Überschrift im Text enthält diese Einschränkung des Bevollmächtigtenkreises nicht und ist damit inhaltlich weiter gefasst."
+  },
+  {
+    "fall": 51,
+    "urteil": "widerspruch",
+    "stelle": "§ 120 | Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet",
+    "begruendung": "Die Inhaltsübersicht betitelt § 120 noch als „Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet“. Im Text ist die Vorschrift jedoch weggefallen."
+  },
+  {
+    "fall": 52,
+    "urteil": "widerspruch",
+    "stelle": "Streichung von Vorschriften | § 12",
+    "begruendung": "Die Inhaltsübersicht führt § 12 weiterhin mit dem Titel „Streichung von Vorschriften“. Im Text ist § 12 hingegen weggefallen und ohne Überschrift."
+  },
+  {
+    "fall": 53,
+    "urteil": "widerspruch",
+    "stelle": "",
+    "begruendung": "Der geltende § 64 („Übergangsvorschrift“) fehlt in der Inhaltsübersicht vollständig, obwohl alle vorhergehenden Vorschriften einschließlich der unmittelbaren Nachbarn §§ 61 bis 63 dort einzeln aufgeführt sind."
+  },
+  {
+    "fall": 54,
+    "urteil": "passt",
+    "stelle": "§ 1 | Heberecht",
+    "begruendung": "Inhaltsübersicht und Text stimmen bei dem geltenden § 1 in Nummerierung und Überschrift exakt überein."
+  }
+]

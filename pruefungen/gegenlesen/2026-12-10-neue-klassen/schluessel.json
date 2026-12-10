@@ -1,0 +1,742 @@
+[
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000244",
+  "ort": "bund/rav-1996/eingangsformel",
+  "roh": "§§ 1151, 1153 der Reichsversicherungsordnung",
+  "ziel": "bund/rvo/1151",
+  "ziel_absatz": null,
+  "fall": 1
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000003",
+  "ort": "bund/aelv-2014/eingangsformel",
+  "roh": "§ 35 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel": "bund/alg/35",
+  "ziel_absatz": null,
+  "fall": 2
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000168",
+  "ort": "bund/luftr-ndv/eingangsformel",
+  "roh": "Artikel 1 Nr. 15 des Zehnten Gesetzes zur Änderung des Luftverkehrsgesetzes",
+  "ziel": "bund/luftvg-ndg-10/art-1",
+  "ziel_absatz": null,
+  "fall": 3
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000012",
+  "ort": "bund/aelv-2023/eingangsformel",
+  "roh": "§ 35 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel": "bund/alg/35",
+  "ziel_absatz": null,
+  "fall": 4
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/ausbberaufhv-4/eingangsformel",
+  "roh": "§ 104 des Berufsbildungsgesetzes",
+  "ziel": "bund/bbig-2005/104",
+  "ziel_absatz": null,
+  "fall": 5
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000257",
+  "ort": "bund/rav-1998/eingangsformel",
+  "roh": "§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/255b",
+  "ziel_absatz": "1",
+  "fall": 6
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000314",
+  "ort": "bund/rwbestv-2010/eingangsformel",
+  "roh": "§ 215 Absatz 5 Satz 1 des Siebten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-7/215",
+  "ziel_absatz": "5",
+  "fall": 7
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000447",
+  "ort": "bund/versorgausglumrfaktorbek-2013/text",
+  "roh": "§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/281a",
+  "ziel_absatz": "3",
+  "fall": 8
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000202",
+  "ort": "bund/pf-ndfreigrbek-2005/text",
+  "roh": "§ 850c Abs. 2a Satz 2 der Zivilprozessordnung",
+  "ziel": "bund/zpo/850c",
+  "ziel_absatz": "2a",
+  "fall": 9
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000199",
+  "ort": "bund/patg-gebrmgav/eingangsformel",
+  "roh": "§ 3a Abs. 2 des Gebrauchsmustergesetzes",
+  "ziel": "bund/gebrmg/3a",
+  "ziel_absatz": "2",
+  "fall": 10
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/bergwozsenkv/eingangsformel",
+  "roh": "§§ 18e Satz 3 und 18a des Wohnungsbindungsgesetzes",
+  "ziel": "bund/wobindg/18e",
+  "ziel_absatz": null,
+  "fall": 11
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000097",
+  "ort": "bund/bsv-1997/eingangsformel",
+  "roh": "§ 35 Abs. 1 und der §§ 69 und 120 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel": "bund/alg/120",
+  "ziel_absatz": null,
+  "fall": 12
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000409",
+  "ort": "bund/svbezgrv-2014/eingangsformel",
+  "roh": "§ 275a und des § 255b Absatz 2 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/275a",
+  "ziel_absatz": null,
+  "fall": 13
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000331",
+  "ort": "bund/rwbestv-2014/eingangsformel",
+  "roh": "§ 1153 Satz 3 der Reichsversicherungsordnung",
+  "ziel": "bund/rvo/1153",
+  "ziel_absatz": null,
+  "fall": 14
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/eltsv/eingangsformel",
+  "roh": "§ 1 Abs. 1 und 3, des § 2 Abs. 3, des § 3 Abs. 1 und 3 sowie des § 16 Nr. 2 Buchstabe a des Energiesicherungsgesetzes 1975",
+  "ziel": "bund/ensig-1975/1",
+  "ziel_absatz": "1",
+  "fall": 15
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000013",
+  "ort": "bund/aelv-2024/eingangsformel",
+  "roh": "§ 35 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel": "bund/alg/35",
+  "ziel_absatz": null,
+  "fall": 16
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000252",
+  "ort": "bund/rav-1997/eingangsformel",
+  "roh": "§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/255b",
+  "ziel_absatz": "1",
+  "fall": 17
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000189",
+  "ort": "bund/nd-v/eingangsformel",
+  "roh": "§ 2a Satz 1 des BND-Gesetzes",
+  "ziel": "bund/bndg/2a",
+  "ziel_absatz": null,
+  "fall": 18
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/xbasisdatenv/eingangsformel",
+  "roh": "§ 12 Absatz 3 Nummer 3 des Identifikationsnummerngesetzes",
+  "ziel": "bund/idnrg/12",
+  "ziel_absatz": "3",
+  "fall": 19
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000336",
+  "ort": "bund/rwbestv-2015/eingangsformel",
+  "roh": "§ 1153 Satz 3 der Reichsversicherungsordnung",
+  "ziel": "bund/rvo/1153",
+  "ziel_absatz": null,
+  "fall": 20
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000119",
+  "ort": "bund/dechwettbabkv/eingangsformel",
+  "roh": "§ 187 Absatz 10 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen",
+  "ziel": "bund/gwb/187",
+  "ziel_absatz": "10",
+  "fall": 21
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/einbtestv/eingangsformel",
+  "roh": "§ 10 Abs. 7 des Staatsangehörigkeitsgesetzes",
+  "ziel": "bund/stag/10",
+  "ziel_absatz": "7",
+  "fall": 22
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/bbfestv-2020/eingangsformel",
+  "roh": "§ 46 Absatz 10 Satz 1 des Zweiten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-2/46",
+  "ziel_absatz": "10",
+  "fall": 23
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000063",
+  "ort": "bund/behakt-bv/eingangsformel",
+  "roh": "§ 14 Absatz 9 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit",
+  "ziel": "bund/famfg/14",
+  "ziel_absatz": "9",
+  "fall": 24
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000089",
+  "ort": "bund/bsv-1994/eingangsformel",
+  "roh": "§§ 1151 und 1153 der Reichsversicherungsordnung",
+  "ziel": "bund/rvo/1153",
+  "ziel_absatz": null,
+  "fall": 25
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000380",
+  "ort": "bund/rwbestv-2024/eingangsformel",
+  "roh": "§§ 68, 68a, 154 Absatz 3 und 3a, den §§ 228b, 255d Absatz 3 und den §§ 255e, 255h und 255i des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/228b",
+  "ziel_absatz": null,
+  "fall": 26
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000478",
+  "ort": "bund/wsvzustneuov/eingangsformel",
+  "roh": "§ 6 Abs. 1 Nr. 1 und Abs. 2 Satz 3 und des § 58 des Gesetzes über das Seelotswesen",
+  "ziel": "bund/seelotg/58",
+  "ziel_absatz": null,
+  "fall": 27
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/hurlv-2002/eingangsformel",
+  "roh": "§ 18 Abs. 2 des Gesetzes über den Auswärtigen Dienst",
+  "ziel": "bund/gad/18",
+  "ziel_absatz": "2",
+  "fall": 28
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 vergleich",
+  "id": "",
+  "ort": "bund/bimschv-37-2024/eingangsformel",
+  "roh": "§ 37d Absatz 2 Satz 2 bis 4 des Bundes-Immissionsschutzgesetzes",
+  "ziel": "bund/bimschg/37d",
+  "ziel_absatz": "2",
+  "fall": 29
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000113",
+  "ort": "bund/chemg-28bek/text",
+  "roh": "§ 28 Abs. 5 Satz 1 und 2 des Chemikaliengesetzes",
+  "ziel": "bund/chemg/28",
+  "ziel_absatz": "5",
+  "fall": 30
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000075",
+  "ort": "bund/bewg-90dv/eingangsformel",
+  "roh": "§ 90 Abs. 2 und des § 123 Abs. 1 des Bewertungsgesetzes",
+  "ziel": "bund/bewg/90",
+  "ziel_absatz": "2",
+  "fall": 31
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000131",
+  "ort": "bund/energiestg-55abs9bek/text",
+  "roh": "§ 55 Absatz 9 des Energiesteuergesetzes",
+  "ziel": "bund/energiestg/55",
+  "ziel_absatz": "9",
+  "fall": 32
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000042",
+  "ort": "bund/alkstv/eingangsformel",
+  "roh": "§ 2 Absatz 3 Nummer 3, 4, § 4 Absatz 3 Nummer 1, 3, § 5 Absatz 5 Nummer 1, 2, § 6 Absatz 4, § 7 Absatz 4, § 8 Absatz 3, § 9 Absatz 4 Nummer 1, 2, 4 bis 6, § 10 Absatz 5 Nummer 2 bis 4, § 11 Absatz 6 Nummer 4, 6, § 12 Absatz 4, § 13 Absatz 3, § 14 Absatz 5, § 15 Absatz 6 Nummer 1, § 17 Absatz 7, § 18 Absatz 8 Nummer 1, 2, § 19 Absatz 4, § 22 Absatz 5, § 23 Absatz 3, § 24 Absatz 5, § 25 Absatz 7, § 26 Absatz 3, § 27 Absatz 3 Nummer 1, 4, § 28 Absatz 4 Nummer 1 Buchstabe a, Nummer 2, § 29 Absatz 2, § 30 Absatz 4 Nummer 1, § 31 Absatz 3 Nummer 1, 3, § 32 Absatz 3 Nummer 1, 2 sowie des § 37 Nummer 1 Buchstabe b, Nummer 3, 4 des Alkoholsteuergesetzes",
+  "ziel": "bund/alkstg/25",
+  "ziel_absatz": "7",
+  "fall": 33
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000262",
+  "ort": "bund/rav-1999/eingangsformel",
+  "roh": "§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/255b",
+  "ziel_absatz": "1",
+  "fall": 34
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 fehlt",
+  "id": "V06-000305",
+  "ort": "bund/rwbestv-2009/eingangsformel",
+  "roh": "§§ 68 und 68a sowie den §§ 228b, 255e und 255g Absatz 2 des Sechsten Buches Sozialgesetzbuch",
+  "ziel": "bund/sgb-6/228b",
+  "ziel_absatz": null,
+  "fall": 35
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000272",
+  "ort": "bund/rav-2002/eingangsformel",
+  "roh": "§ 1153 Satz 3 der Reichsversicherungsordnung",
+  "ziel": "bund/rvo/1153",
+  "ziel_absatz": null,
+  "fall": 36
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000315",
+  "ort": "bund/rwbestv-2011/eingangsformel",
+  "roh": "§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel": "bund/alg/102",
+  "ziel_absatz": "4",
+  "fall": 37
+ },
+ {
+  "klasse": "V06",
+  "gruppe": "V06 weggefallen",
+  "id": "V06-000151",
+  "ort": "bund/heimsicherungsv/eingangsformel",
+  "roh": "§ 14 Abs. 4 des Heimgesetzes",
+  "ziel": "bund/heimg/14",
+  "ziel_absatz": "4",
+  "fall": 38
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 norm-fehlt-in-uebersicht",
+  "id": "T04-000267",
+  "ort": "bund/wpi-anzv/inhaltsuebersicht",
+  "ziel": "bund/wpi-anzv/anlage-23",
+  "zeile": "Anlage 23 ",
+  "fall": 39
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 norm-fehlt-in-uebersicht",
+  "id": "T04-000021",
+  "ort": "bund/amwhv/inhaltsuebersicht",
+  "ziel": "bund/amwhv/44",
+  "zeile": "§ 44 Übergangsregelung aus Anlass des Vierten Gesetzes zur Änderung arzneimittelrechtlicher und anderer Vorschriften",
+  "fall": 40
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000121",
+  "ort": "bund/gentsv-2021/inhaltsuebersicht",
+  "ziel": "bund/gentsv-2021/anlage-2",
+  "zeile": "Anlage 2 | Sicherheitsmaßnahmen für Labor- und Produktionsbereiche",
+  "fall": 41
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/urhdag/inhaltsuebersicht",
+  "ziel": "bund/urhdag/1",
+  "zeile": "§ 1 | Öffentliche Wiedergabe; Verantwortlichkeit des Diensteanbieters",
+  "fall": 42
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000185",
+  "ort": "bund/seelaufv-2023/inhaltsuebersicht",
+  "ziel": "bund/seelaufv-2023/anlage-4",
+  "zeile": "Anlage 4 | Inhalte der Schulung anleitender Seelotsinnen und Seelotsen, Basis-Schulung",
+  "fall": 43
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000040",
+  "ort": "bund/bbesg/inhaltsuebersicht",
+  "ziel": "bund/bbesg/anlage-iv",
+  "zeile": "Anlage IV | Grundgehalt",
+  "fall": 44
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/ewpbg/inhaltsuebersicht",
+  "ziel": "bund/ewpbg/1",
+  "zeile": "§ 1 | Anwendungsbereich",
+  "fall": 45
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000231",
+  "ort": "bund/ustdv-1980/inhaltsuebersicht",
+  "ziel": "bund/ustdv-1980/66",
+  "zeile": "§ 66 | Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze",
+  "fall": 46
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000126",
+  "ort": "bund/grg/inhaltsuebersicht",
+  "ziel": "bund/grg/art-61",
+  "zeile": "Artikel 61 | Kostenerstattung",
+  "fall": 47
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/markeng/inhaltsuebersicht",
+  "ziel": "bund/markeng/1",
+  "zeile": "§ 1 | Geschützte Marken und sonstige Kennzeichen",
+  "fall": 48
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000159",
+  "ort": "bund/luftvzo/inhaltsuebersicht",
+  "ziel": "bund/luftvzo/104",
+  "zeile": "4. Haftpflichtversicherung für Güterschäden . | § 104",
+  "fall": 49
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000116",
+  "ort": "bund/fzv-2023/inhaltsuebersicht",
+  "ziel": "bund/fzv-2023/anlage-12",
+  "zeile": "Anlage 12 | Bevollmächtigung eines Großkunden zur Antragstellung bei der Zulassungsbehörde mithilfe der beim Kraftfahrt-Bundesamt vorhandenen Großkundenschnittstelle",
+  "fall": 50
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000018",
+  "ort": "bund/alg/inhaltsuebersicht",
+  "ziel": "bund/alg/120",
+  "zeile": "§ 120 | Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet",
+  "fall": 51
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000132",
+  "ort": "bund/heimpersv/inhaltsuebersicht",
+  "ziel": "bund/heimpersv/12",
+  "zeile": "Streichung von Vorschriften | § 12",
+  "fall": 52
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 norm-fehlt-in-uebersicht",
+  "id": "T04-000179",
+  "ort": "bund/rennwlottg-2021/inhaltsuebersicht",
+  "ziel": "bund/rennwlottg-2021/64",
+  "zeile": "§ 64 Übergangsvorschrift",
+  "fall": 53
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/grstg-1973/inhaltsuebersicht",
+  "ziel": "bund/grstg-1973/1",
+  "zeile": "§ 1 | Heberecht",
+  "fall": 54
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000030",
+  "ort": "bund/bapostg/inhaltsuebersicht",
+  "ziel": "bund/bapostg/3",
+  "zeile": "§ 3 | Aufgaben",
+  "fall": 55
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/lngv/inhaltsuebersicht",
+  "ziel": "bund/lngv/1",
+  "zeile": "§ 1 | Anwendungsbereich",
+  "fall": 56
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 eintrag-ohne-norm",
+  "id": "T04-000049",
+  "ort": "bund/bgsneuregg/inhaltsuebersicht",
+  "ziel": "bund/bgsneuregg/13",
+  "zeile": "§ 13 | Rückkehr zum einheitlichen Verordnungsrang",
+  "fall": 57
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000135",
+  "ort": "bund/hzvng/inhaltsuebersicht",
+  "ziel": "bund/hzvng/art-1",
+  "zeile": "Artikel 1 | Gesetz zur Neuregelung der Hüttenknappschaftlichen Zusatzversicherung im Saarland (Hüttenknappschaftliches Zusatzversicherungs-Gesetz - HZvG)",
+  "fall": 58
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000143",
+  "ort": "bund/kredwg/inhaltsuebersicht",
+  "ziel": "bund/kredwg/5",
+  "zeile": "§ 5 | Elektronische Übermittlung von Verwaltungsakten; Verordnungsermächtigung",
+  "fall": 59
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000176",
+  "ort": "bund/rechkredv/inhaltsuebersicht",
+  "ziel": "bund/rechkredv/32",
+  "zeile": "§ 32 | Bestimmte Abschreibungen und Wertberichtigungen sowie Zuführungen zu Rückstellungen (Formblatt 2 Spalte Aufwendungen Nr. 7, Formblatt 3 Nr. 13), bestimmte Erträge (Formblatt 2 Spalte Erträge Nr. 6, Formblatt 3 Nr.",
+  "fall": 60
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000238",
+  "ort": "bund/weing-1994/inhaltsuebersicht",
+  "ziel": "bund/weing-1994/7d",
+  "zeile": "§ 7d | Inanspruchnahme der Genehmigung",
+  "fall": 61
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000012",
+  "ort": "bund/alg/inhaltsuebersicht",
+  "ziel": "bund/alg/27a",
+  "zeile": "§ 27a | Renten wegen Erwerbsminderung und Hinzuverdienst",
+  "fall": 62
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 norm-fehlt-in-uebersicht",
+  "id": "T04-000055",
+  "ort": "bund/bimschg/inhaltsuebersicht",
+  "ziel": "bund/bimschg/37n",
+  "zeile": "§ 37n Zahlungen und Konformitätsnachweise nach der Verordnung (EU) 2023/1805; Zuständigkeit des Umweltbundesamtes",
+  "fall": 63
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/ksg/inhaltsuebersicht",
+  "ziel": "bund/ksg/1",
+  "zeile": "§ 1 | Zweck des Gesetzes",
+  "fall": 64
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 norm-fehlt-in-uebersicht",
+  "id": "T04-000222",
+  "ort": "bund/tabakerzv/inhaltsuebersicht",
+  "ziel": "bund/tabakerzv/16a",
+  "zeile": "§ 16a Erhitzte Tabakerzeugnisse",
+  "fall": 65
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/bmg/inhaltsuebersicht",
+  "ziel": "bund/bmg/1",
+  "zeile": "§ 1 | Meldebehörden",
+  "fall": 66
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000031",
+  "ort": "bund/baup-ano/inhaltsuebersicht",
+  "ziel": "bund/baup-ano/13",
+  "zeile": "§ 13 | Umfang der Zulassung, Niederlassung",
+  "fall": 67
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000215",
+  "ort": "bund/stvollzg/inhaltsuebersicht",
+  "ziel": "bund/stvollzg/185",
+  "zeile": "| | § 185 | Auskunft an die betroffene Person, Akteneinsicht",
+  "fall": 68
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/kartringfv-2001/inhaltsuebersicht",
+  "ziel": "bund/kartringfv-2001/1",
+  "zeile": "§ 1 | Anzeigepflichten",
+  "fall": 69
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000123",
+  "ort": "bund/gewstg/inhaltsuebersicht",
+  "ziel": "bund/gewstg/8a",
+  "zeile": "| | Hinzurechnung des Gewerbeertrags bei niedriger Gewerbesteuerbelastung | § 8a",
+  "fall": 70
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000142",
+  "ort": "bund/kredwg/inhaltsuebersicht",
+  "ziel": "bund/kredwg/44b",
+  "zeile": "§ 44b | Prüfung der Inhaber bedeutender Beteiligungen",
+  "fall": 71
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000039",
+  "ort": "bund/bbesg/inhaltsuebersicht",
+  "ziel": "bund/bbesg/69",
+  "zeile": "§ 69 | Dienstkleidung, Heilfürsorge, Unterkunft für Soldaten",
+  "fall": 72
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/gewo/inhaltsuebersicht",
+  "ziel": "bund/gewo/1",
+  "zeile": "§ 1 | Grundsatz der Gewerbefreiheit",
+  "fall": 73
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 vergleich",
+  "id": "",
+  "ort": "bund/fiausbv/inhaltsuebersicht",
+  "ziel": "bund/fiausbv/1",
+  "zeile": "§ 1 | Staatliche Anerkennung des Ausbildungsberufes",
+  "fall": 74
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-leicht-ab",
+  "id": "T04-000077",
+  "ort": "bund/bndg/inhaltsuebersicht",
+  "ziel": "bund/bndg/9g",
+  "zeile": "§ 9g | Schutz von minderjährigen Personen bei Übermittlungen an ausländische Stellen oder an über- oder zwischenstaatliche Stellen",
+  "fall": 75
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 titel-weicht-ab",
+  "id": "T04-000239",
+  "ort": "bund/weing-1994/inhaltsuebersicht",
+  "ziel": "bund/weing-1994/9a",
+  "zeile": "§ 9a | Abgabe, Verwendung oder Verwertung von Wein oder Traubenmost aus nicht selbst erzeugten Weintrauben oder nicht selbst erzeugtem Traubenmost",
+  "fall": 76
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 eintrag-ohne-norm",
+  "id": "T04-000207",
+  "ort": "bund/sprengv-1/inhaltsuebersicht",
+  "ziel": "bund/sprengv-1/anlage-9",
+  "zeile": "Anlage 9 | -Anforderungen an die benannten Stellen nach § 12a Abs. 4 und § 12c Abs. 2",
+  "fall": 77
+ },
+ {
+  "klasse": "T04",
+  "gruppe": "T04 weggefallen-noch-betitelt",
+  "id": "T04-000002",
+  "ort": "bund/afrg/inhaltsuebersicht",
+  "ziel": "bund/afrg/art-11",
+  "zeile": "Artikel 11 | Änderung des Arbeitsförderungsgesetzes",
+  "fall": 78
+ }
+]

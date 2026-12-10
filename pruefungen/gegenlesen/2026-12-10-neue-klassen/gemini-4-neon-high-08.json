@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 55,
+    "urteil": "widerspruch",
+    "stelle": "§ 3 | Aufgaben",
+    "begruendung": "Die Inhaltsübersicht betitelt § 3 mit „Aufgaben“, während die Vorschrift im Text die abweichende, weiter gefasste Überschrift „Gegenstand“ trägt. Tatsächlich regelt § 3 neben den Aufgaben in Absatz 1 auch eine Begriffsbestimmung in Absatz 2 und weitere Inhalte in Absatz 3."
+  },
+  {
+    "fall": 56,
+    "urteil": "passt",
+    "stelle": "§ 1 | Anwendungsbereich",
+    "begruendung": "Inhaltsübersicht und geltender Vorschriftentext führen § 1 übereinstimmend mit der Überschrift „Anwendungsbereich“."
+  },
+  {
+    "fall": 57,
+    "urteil": "unklar",
+    "stelle": "§ 13 | Rückkehr zum einheitlichen Verordnungsrang",
+    "begruendung": "In der Inhaltsübersicht ist § 13 als Untervorschrift von Artikel 2 (Folgeänderungen) ausgewiesen, während der Auszug nur mitteilt, dass es keine Vorschrift mit der Bezeichnung „13“ im Text gibt. Ohne Einsicht in Artikel 2 lässt sich nicht entscheiden, ob die Vorschrift dort tatsächlich fehlt oder nur unter einer Bezeichnung wie Artikel 2 § 13 geführt wird."
+  },
+  {
+    "fall": 58,
+    "urteil": "widerspruch",
+    "stelle": "Artikel 1 | Gesetz zur Neuregelung der Hüttenknappschaftlichen Zusatzversicherung im Saarland (Hüttenknappschaftliches Zusatzversicherungs-Gesetz - HZvG)",
+    "begruendung": "Die Inhaltsübersicht führt Artikel 1 weiterhin mit vollständigem Gesetzestitel, obwohl Art 1 im Text ohne Überschrift als weggefallen ausgewiesen ist."
+  },
+  {
+    "fall": 59,
+    "urteil": "widerspruch",
+    "stelle": "§ 5 | Elektronische Übermittlung von Verwaltungsakten; Verordnungsermächtigung",
+    "begruendung": "Die Inhaltsübersicht beschränkt die Überschrift auf „Elektronische Übermittlung von Verwaltungsakten“, während der Text allgemeiner „Elektronische Kommunikation“ nennt. Darin liegt ein sachlicher Unterschied im bezeichneten Regelungsgegenstand und nicht bloß eine Abweichung der Schreibweise."
+  },
+  {
+    "fall": 60,
+    "urteil": "nur_schreibweise",
+    "stelle": "§ 32 | Bestimmte Abschreibungen und Wertberichtigungen sowie Zuführungen zu Rückstellungen (Formblatt 2 Spalte Aufwendungen Nr. 7, Formblatt 3 Nr. 13)",
+    "begruendung": "Die Inhaltsübersicht kürzt die sehr lange Überschrift des Textes zu „Bestimmte Abschreibungen …“ und „bestimmte Erträge“ ab, benennt über die identischen Formblatt-Verweise aber genau dieselben Posten. Ein sachlicher Widerspruch besteht nicht."
+  },
+  {
+    "fall": 61,
+    "urteil": "nur_schreibweise",
+    "stelle": "§ 7d | Inanspruchnahme der Genehmigung",
+    "begruendung": "Übersicht („Inanspruchnahme der Genehmigung“) und Text („Inanspruchnahme von Genehmigungen“) unterscheiden sich nur im Numerus und in der grammatischen Formulierung bei identischem Gegenstand."
+  },
+  {
+    "fall": 62,
+    "urteil": "nur_schreibweise",
+    "stelle": "§ 27a | Renten wegen Erwerbsminderung und Hinzuverdienst",
+    "begruendung": "Die Überschriften unterscheiden sich lediglich durch Plural („Renten“) in der Übersicht gegenüber Singular („Rente“) im Text, ohne inhaltliche Abweichung."
+  }
+]

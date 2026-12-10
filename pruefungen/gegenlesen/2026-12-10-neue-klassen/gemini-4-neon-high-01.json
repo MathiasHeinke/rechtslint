@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "der §§ 1151, 1153 der Reichsversicherungsordnung, die durch Artikel 8 Nr. 14 des Gesetzes vom 25. Juli 1991 (BGBl. I S. 1606) eingefügt worden sind,",
+    "begruendung": "Die Eingangsformel stützt die Verordnung ausdrücklich auf die §§ 1151, 1153 RVO. Im heutigen Stand der RVO existiert die Einheit 1151 samt benachbarten Einheiten nicht mehr."
+  },
+  {
+    "fall": 2,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 35 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Eingangsformel nennt § 35 ALG ausdrücklich als Ermächtigungsgrundlage der Verordnung. Im heutigen ALG wird § 35 als weggefallen und ohne Text geführt."
+  },
+  {
+    "fall": 3,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Auf Grund des § 32 des Luftverkehrsgesetzes, der durch Artikel 1 Nr. 15 des Zehnten Gesetzes zur Änderung des Luftverkehrsgesetzes",
+    "begruendung": "Ermächtigungsgrundlage ist allein § 32 LuftVG; Artikel 1 Nr. 15 des Zehnten Gesetzes zur Änderung des Luftverkehrsgesetzes wird lediglich als Änderungsnachweis für dessen Einfügung zitiert. Zudem führt das Änderungsgesetz heute eine zusammengefasste Einheit „Art 1 und 2“."
+  },
+  {
+    "fall": 4,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 35 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Eingangsformel stützt die Verordnung ausdrücklich auf § 35 ALG. Im heutigen Gesetz wird § 35 ALG als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 5,
+    "urteil": "anderer_inhalt",
+    "stelle": "Auf Grund des § 4 Absatz 1 in Verbindung mit § 104 des Berufsbildungsgesetzes vom 23. März 2005 (BGBl. I S. 931)",
+    "begruendung": "Die Verordnung wird vom Bundesministerium für Wirtschaft und Technologie im Einvernehmen mit dem BMBF zur Aufhebung der Anerkennung von Ausbildungsberufen erlassen. Der heutige § 104 BBiG („Übertragung von Zuständigkeiten“) ermächtigt dagegen die Landesregierungen zur Übertragung bestimmter landesbehördlicher Zuständigkeiten (§§ 27, 30, 32, 33, 70) und passt erkennbar nicht zum Gegenstand."
+  },
+  {
+    "fall": 6,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch, zuletzt geändert durch Artikel 1 Nr. 6 des Gesetzes vom 2. Mai 1996 (BGBl. I S. 659),",
+    "begruendung": "Die Eingangsformel nennt § 255b Abs. 1 SGB VI ausdrücklich als Ermächtigungsgrundlage. Im heutigen SGB VI wird § 255b als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 7,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "in der durch § 215 Absatz 5 Satz 1 des Siebten Buches Sozialgesetzbuch bestimmten Fassung, diese jeweils in Verbindung mit § 215 Absatz 5",
+    "begruendung": "Die Eingangsformel stützt die Verordnung ausdrücklich auf § 215 Absatz 5 SGB VII und verweist zudem auf die durch Satz 1 bestimmte Fassung. Im heutigen § 215 SGB VII ist Absatz 5 vollständig weggefallen."
+  },
+  {
+    "fall": 8,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch",
+    "begruendung": "Die Eingangsformel der Bekanntmachung stützt sich ausdrücklich auch auf § 281a Absatz 3 Satz 3 SGB VI (neben dem hier nicht dargestellten § 187 Absatz 3 Satz 2). Im heutigen SGB VI wird § 281a als weggefallen ohne Text geführt."
+  }
+]

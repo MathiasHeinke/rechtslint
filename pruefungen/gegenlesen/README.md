@@ -120,3 +120,35 @@ Lesart:
 
 Dateien in `2026-12-10-verweise-2/`: wie oben.
 
+## 2026-12-10, drittes Paket: neue Klassen V06 und T04
+
+Quelle: die Stichproben `befunde/stichproben/V06.tsv` und `T04.tsv` (je 30
+Fälle, kleinster SHA-1), dazu 8 und 10 Vergleichsfälle ohne Befund. Gebaut
+mit `klassenpaket.py`, gelesen von Gemini 4 Neon (high), 78 Fälle in 10
+Paketen. T05 ist nicht dabei: Die Klasse gibt amtliche Vermerke wörtlich
+wieder, da gibt es nichts zu beurteilen.
+
+| Gruppe | Fälle | bestätigt | anders gelesen |
+| --- | --- | --- | --- |
+| V06 Grundlage weggefallen | 21 | 20 | 1 kein solcher Verweis |
+| V06 Grundlage fehlt | 9 | 9 | |
+| V06 Vergleichsfälle | 8 | 7 ohne Mangel | 1 anderer Inhalt |
+| T04 Norm fehlt in der Übersicht | 5 | 5 | |
+| T04 weggefallen, noch betitelt | 7 | 7 | |
+| T04 Titel weicht ab | 10 | 5 | 3 nur Schreibweise, 1 passt, 1 unklar |
+| T04 Titel weicht leicht ab | 6 | 1 | 5 nur Schreibweise |
+| T04 Eintrag ohne Norm | 2 | 1 | 1 unklar |
+| T04 Vergleichsfälle | 10 | 10 ohne Mangel | |
+
+Lesart:
+- V06 trägt: 29 von 30. Der eine Fehlgriff (`bund/luftr-ndv/eingangsformel`)
+  nimmt den Artikel des Änderungsgesetzes, der die Ermächtigung eingefügt
+  hat, selbst als Ermächtigung.
+- Der V06-Vergleichsfall mit Mangel (`bund/ausbberaufhv-4/eingangsformel`
+  auf § 104 BBiG) ist wieder das Berufsbildungsgesetz von 1969, das heute
+  auf das Gesetz von 2005 trifft. Solche Fälle gehören in V05.
+- T04 trägt bei „Norm fehlt“ und „weggefallen, noch betitelt“ (12 von 12).
+  „Titel weicht leicht ab“ ist fast nur Schreibweise (5 von 6) und taugt
+  nicht als Fehlerklasse; „Titel weicht ab“ ist zur Hälfte ein Widerspruch
+  in der Sache.
+

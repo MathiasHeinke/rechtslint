@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 39,
+    "urteil": "widerspruch",
+    "stelle": "",
+    "begruendung": "Die Inhaltsübersicht führt die Anlagen 1 bis 10 auf, enthält aber keinen Eintrag für die im Text geltende Anlage 23. Damit fehlt eine geltende Vorschrift in der Übersicht, obwohl die übrigen Anlagen dort verzeichnet sind."
+  },
+  {
+    "fall": 40,
+    "urteil": "widerspruch",
+    "stelle": "",
+    "begruendung": "Die Inhaltsübersicht endet in Abschnitt 7 mit § 43 und führt den im Text geltenden § 44 nicht auf. Die Vorschrift fehlt in der Übersicht, obwohl ihr unmittelbarer Nachbar § 43 dort steht."
+  },
+  {
+    "fall": 41,
+    "urteil": "nur_schreibweise",
+    "stelle": "Anlage 2 | Sicherheitsmaßnahmen für Labor- und Produktionsbereiche",
+    "begruendung": "Gegenüber der Übersicht ergänzt die Textüberschrift nur den Bezug „(zu § 14)“ und wiederholt die Präposition „für“ („Labor- und für Produktionsbereiche“). Inhaltlich bezeichnen beide denselben Gegenstand."
+  },
+  {
+    "fall": 42,
+    "urteil": "passt",
+    "stelle": "§ 1 | Öffentliche Wiedergabe; Verantwortlichkeit des Diensteanbieters",
+    "begruendung": "Die Bezeichnung in der Inhaltsübersicht und die Überschrift des geltenden § 1 im Text stimmen wörtlich überein."
+  },
+  {
+    "fall": 43,
+    "urteil": "nur_schreibweise",
+    "stelle": "Anlage 4 | Inhalte der Schulung anleitender Seelotsinnen und Seelotsen, Basis-Schulung",
+    "begruendung": "Die Übersicht nennt „Inhalte der Schulung“, während die Textüberschrift zusätzlich „(zu § 9)“ anführt und „Inhalte für die Schulung“ formuliert. Es liegt nur eine geringfügige sprachliche Abweichung ohne inhaltlichen Unterschied vor."
+  },
+  {
+    "fall": 44,
+    "urteil": "passt",
+    "stelle": "Anlage IV | Grundgehalt",
+    "begruendung": "Die Inhaltsübersicht führt Anlage IV als „Grundgehalt“, und der Text der geltenden Anlage IV beginnt unmittelbar nach der Fundstelle mit der Überschrift „Grundgehalt“ und den entsprechenden Tabellen. Die Kopfzeile im Text nennt lediglich die Bezugsvorschriften und das Gültigkeitsdatum, sodass Übersicht und Text übereinstimmen."
+  },
+  {
+    "fall": 45,
+    "urteil": "passt",
+    "stelle": "§ 1 | Anwendungsbereich",
+    "begruendung": "Inhaltsübersicht und Text stimmen bei dem geltenden § 1 („Anwendungsbereich“) wörtlich überein."
+  },
+  {
+    "fall": 46,
+    "urteil": "widerspruch",
+    "stelle": "§ 66 | Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze",
+    "begruendung": "Die Inhaltsübersicht betitelt § 66 weiterhin als „Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze“, während die Vorschrift im Text als weggefallen geführt wird und leer ist."
+  }
+]

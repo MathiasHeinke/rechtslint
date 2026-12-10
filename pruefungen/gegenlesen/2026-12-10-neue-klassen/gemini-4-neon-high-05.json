@@ -1,0 +1,38 @@
+[
+  {
+    "fall": 33,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "§ 24 Absatz 5, § 25 Absatz 7, § 26 Absatz 3",
+    "begruendung": "Die Eingangsformel stützt die Verordnung unter anderem ausdrücklich auf § 25 Absatz 7 des Alkoholsteuergesetzes. Im heutigen § 25 AlkStG gibt es jedoch nur die Absätze 1 bis 5 und keinen Absatz 7 mehr."
+  },
+  {
+    "fall": 34,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "- des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch",
+    "begruendung": "Die Eingangsformel nennt § 255b Abs. 1 SGB VI ausdrücklich als Ermächtigungsgrundlage. Im heutigen SGB VI wird § 255b als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 35,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "– des § 69 Absatz 1 in Verbindung mit den §§ 68 und 68a sowie den §§ 228b, 255e und 255g Absatz 2 des Sechsten Buches Sozialgesetzbuch",
+    "begruendung": "Die Eingangsformel nennt § 228b SGB VI in Verbindung mit § 69 Absatz 1 SGB VI als Teil der Ermächtigungsgrundlage. Im heutigen SGB VI ist die Einheit § 228b nicht mehr vorhanden."
+  },
+  {
+    "fall": 36,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "sowie mit § 1153 Satz 3 der Reichsversicherungsordnung in der durch § 215 Abs. 5 Satz 1 des Siebten Buches Sozialgesetzbuch bestimmten Fassung",
+    "begruendung": "Die Eingangsformel führt § 1153 Satz 3 RVO im Rahmen der Ermächtigungskette in Verbindung mit § 255b Abs. 1 SGB VI und § 215 Abs. 5 SGB VII an. In der heutigen RVO ist die Einheit § 1153 nicht mehr vorhanden."
+  },
+  {
+    "fall": 37,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "und des § 105 in Verbindung mit § 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "Die Eingangsformel nennt § 102 Absatz 4 ALG in Verbindung mit § 105 ALG als Ermächtigungsgrundlage. Im heutigen ALG ist § 102 als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 38,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 14 Abs. 4 des Heimgesetzes vom 7. August 1974 (BGBl. I S. 1873)",
+    "begruendung": "Die Eingangsformel stützt die Verordnung allein auf § 14 Abs. 4 des Heimgesetzes. Im heutigen § 14 HeimG ist Absatz 4 als weggefallen ausgewiesen."
+  }
+]

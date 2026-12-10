@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 71,
+    "urteil": "widerspruch",
+    "stelle": "§ 44b | Prüfung der Inhaber bedeutender Beteiligungen",
+    "begruendung": "Die Inhaltsübersicht nennt für § 44b nur die Prüfung, während die Vorschrift im Text ausdrücklich „Auskünfte und Prüfungen“ regelt. Durch das Weglassen der Auskünfte gibt die Übersicht den Regelungsgegenstand sachlich unvollständig wieder."
+  },
+  {
+    "fall": 72,
+    "urteil": "widerspruch",
+    "stelle": "§ 69 | Dienstkleidung, Heilfürsorge, Unterkunft für Soldaten",
+    "begruendung": "Die Inhaltsübersicht führt bei § 69 zusätzlich „Heilfürsorge“ auf, die in der Überschrift im Text („Dienstkleidung und Unterkunft für Soldaten“) fehlt. Übersicht und Text widersprechen sich damit im bezeichneten Regelungsgegenstand."
+  },
+  {
+    "fall": 73,
+    "urteil": "passt",
+    "stelle": "§ 1 | Grundsatz der Gewerbefreiheit",
+    "begruendung": "Die Überschrift zu § 1 in der Inhaltsübersicht stimmt wörtlich mit der geltenden Vorschrift im Text überein."
+  },
+  {
+    "fall": 74,
+    "urteil": "passt",
+    "stelle": "§ 1 | Staatliche Anerkennung des Ausbildungsberufes",
+    "begruendung": "Die Angabe zu § 1 in der Inhaltsübersicht entspricht exakt der Überschrift der geltenden Vorschrift im Text."
+  },
+  {
+    "fall": 75,
+    "urteil": "nur_schreibweise",
+    "stelle": "§ 9g | Schutz von minderjährigen Personen bei Übermittlungen an ausländische Stellen oder an über- oder zwischenstaatliche Stellen",
+    "begruendung": "Die Inhaltsübersicht verwendet die Konjunktion „oder“, während der Text „und“ gebraucht. Da beide Formulierungen in der Überschrift dieselben beiden Empfängergruppen bezeichnen, liegt kein sachlicher Widerspruch vor."
+  },
+  {
+    "fall": 76,
+    "urteil": "widerspruch",
+    "stelle": "§ 9a | Abgabe, Verwendung oder Verwertung von Wein oder Traubenmost aus nicht selbst erzeugten Weintrauben oder nicht selbst erzeugtem Traubenmost",
+    "begruendung": "In der Inhaltsübersicht fehlt „Jungwein“ sowohl bei den betroffenen Erzeugnissen als auch beim Ausgangsstoff („nicht selbst erzeugtem Jungwein“). Die Übersicht verkürzt damit den sachlichen Anwendungsbereich der Vorschrift."
+  },
+  {
+    "fall": 77,
+    "urteil": "widerspruch",
+    "stelle": "Anlage 9 | -Anforderungen an die benannten Stellen nach § 12a Abs. 4 und § 12c Abs. 2",
+    "begruendung": "Die Inhaltsübersicht führt Anlage 9 mit vollständiger Überschrift als bestehende Anlage auf, obwohl es im Text keine Anlage 9 gibt."
+  },
+  {
+    "fall": 78,
+    "urteil": "widerspruch",
+    "stelle": "Artikel 11 | Änderung des Arbeitsförderungsgesetzes",
+    "begruendung": "Die Inhaltsübersicht betitelt Artikel 11 noch als geltende Vorschrift zur Änderung des Arbeitsförderungsgesetzes, während Artikel 11 im Text ohne Überschrift als weggefallen geführt wird."
+  }
+]

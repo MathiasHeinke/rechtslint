@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch, zuletzt geändert durch Artikel 1 Nr. 6 des Gesetzes vom 2. Mai 1996 (BGBl. I S. 659)",
+    "begruendung": "Die Eingangsformel nennt § 255b Abs. 1 SGB VI ausdrücklich als Ermächtigungsgrundlage der Bundesregierung. Im heutigen Stand des SGB VI wird § 255b jedoch als weggefallen ohne Text geführt."
+  },
+  {
+    "fall": 18,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "und auch in Verbindung mit § 2a Satz 1 des BND-Gesetzes",
+    "begruendung": "Die Eingangsformel stützt die Verordnung unter anderem auf § 8b Absatz 8 Satz 1 bis 3 BVerfSchG in Verbindung mit § 2a Satz 1 des BND-Gesetzes. Im heutigen BNDG ist eine Einheit „§ 2a“ jedoch nicht mehr vorhanden."
+  },
+  {
+    "fall": 19,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund des § 12 Absatz 3 Nummer 3 des Identifikationsnummerngesetzes vom 28. März 2021 (BGBl. I S. 591)",
+    "begruendung": "§ 12 Absatz 3 IDNrG existiert im heutigen Stand und enthält eine Verordnungsermächtigung für das zuständige Ministerium im Einvernehmen mit dem BMF und im Benehmen mit dem IT-Planungsrat. Auch wenn der Textauszug vor der Aufzählung der einzelnen Nummern abbricht, liegt die genannte Ermächtigungsvorschrift erkennbar vor."
+  },
+  {
+    "fall": 20,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "sowie mit § 1153 Satz 3 der Reichsversicherungsordnung in der durch § 215 Absatz 5 Satz 1 des Siebten Buches Sozialgesetzbuch bestimmten Fassung",
+    "begruendung": "Die Eingangsformel führt § 1153 Satz 3 der Reichsversicherungsordnung als Teil der Ermächtigungskette an. Im heutigen Stand der RVO ist ein § 1153 jedoch nicht mehr vorhanden."
+  },
+  {
+    "fall": 21,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "Auf Grund des § 187 Absatz 10 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen",
+    "begruendung": "Die Verordnung stützt sich unmittelbar auf § 187 Absatz 10 Satz 1 GWB. Im heutigen Stand des GWB ist § 187 Absatz 10 ausdrücklich als weggefallen ausgewiesen."
+  },
+  {
+    "fall": 22,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund des § 10 Abs. 7 des Staatsangehörigkeitsgesetzes",
+    "begruendung": "§ 10 Absatz 7 StAG (unter der historischen Abkürzung RuStAG geführt) ist heute vorhanden. Er ermächtigt das zuständige Bundesministerium ausdrücklich zur Regelung der Prüfungs- und Nachweismodalitäten des Einbürgerungstests."
+  },
+  {
+    "fall": 23,
+    "urteil": "grundlage_vorhanden",
+    "stelle": "Auf Grund des § 46 Absatz 10 Satz 1 des Zweiten Buches Sozialgesetzbuch – Grundsicherung für Arbeitsuchende –",
+    "begruendung": "§ 46 Absatz 10 SGB II besteht heute fort und ermächtigt das Bundesministerium für Arbeit und Soziales zum Erlass einer Rechtsverordnung zur Festlegung der landesspezifischen Werte nach Absatz 8 Satz 1. Die Ermächtigungsgrundlage passt damit unmittelbar zum Gegenstand der Verordnung."
+  },
+  {
+    "fall": 24,
+    "urteil": "grundlage_fehlt_heute",
+    "stelle": "des § 14 Absatz 9 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit",
+    "begruendung": "Die Eingangsformel nennt § 14 Absatz 9 FamFG ausdrücklich als eine der Ermächtigungsgrundlagen der Bundesregierung. Im heutigen Stand des FamFG enthält § 14 jedoch keinen Absatz 9, sondern endet mit Absatz 7."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 63,
+    "urteil": "widerspruch",
+    "stelle": "",
+    "begruendung": "§ 37n ist im Text als geltende Vorschrift mit eigener Überschrift vorhanden, fehlt aber in der Inhaltsübersicht vollständig, obwohl die unmittelbar benachbarten Vorschriften § 37m und § 38 dort aufgeführt sind."
+  },
+  {
+    "fall": 64,
+    "urteil": "passt",
+    "stelle": "§ 1 | Zweck des Gesetzes",
+    "begruendung": "Die Überschrift von § 1 in der Inhaltsübersicht stimmt wörtlich mit der Überschrift der geltenden Vorschrift im Text überein."
+  },
+  {
+    "fall": 65,
+    "urteil": "widerspruch",
+    "stelle": "",
+    "begruendung": "§ 16a gilt im Text unter der Überschrift „Erhitzte Tabakerzeugnisse“, fehlt jedoch in der Inhaltsübersicht, obwohl die benachbarten Vorschriften § 16 und § 17 dort stehen."
+  },
+  {
+    "fall": 66,
+    "urteil": "passt",
+    "stelle": "§ 1 | Meldebehörden",
+    "begruendung": "Inhaltsübersicht und geltender Text führen § 1 übereinstimmend mit der Überschrift „Meldebehörden“."
+  },
+  {
+    "fall": 67,
+    "urteil": "nur_schreibweise",
+    "stelle": "§ 13 | Umfang der Zulassung, Niederlassung",
+    "begruendung": "Gegenüber dem Text („Zulassung, Niederlassung“) enthält die Inhaltsübersicht lediglich den präzisierenden Zusatz „Umfang der“, ohne einen anderen Regelungsgegenstand zu bezeichnen oder dem Norminhalt zu widersprechen."
+  },
+  {
+    "fall": 68,
+    "urteil": "nur_schreibweise",
+    "stelle": "| | § 185 | Auskunft an die betroffene Person, Akteneinsicht",
+    "begruendung": "Beide Überschriften bezeichnen denselben Gegenstand; die Textüberschrift weist gegenüber der Übersicht lediglich ein offensichtliches Schreibversehen durch das überzählige Wort „den“ („an den die betroffene Person“) auf."
+  },
+  {
+    "fall": 69,
+    "urteil": "passt",
+    "stelle": "§ 1 | Anzeigepflichten",
+    "begruendung": "Die Überschrift von § 1 in der Inhaltsübersicht stimmt wörtlich mit der Überschrift der geltenden Vorschrift im Text überein."
+  },
+  {
+    "fall": 70,
+    "urteil": "widerspruch",
+    "stelle": "| | Hinzurechnung des Gewerbeertrags bei niedriger Gewerbesteuerbelastung | § 8a",
+    "begruendung": "Die Inhaltsübersicht führt § 8a noch mit einer inhaltlichen Überschrift, obwohl die Vorschrift im Text weggefallen ist."
+  }
+]
