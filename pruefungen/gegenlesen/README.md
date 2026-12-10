@@ -145,8 +145,10 @@ Lesart:
   nimmt den Artikel des Änderungsgesetzes, der die Ermächtigung eingefügt
   hat, selbst als Ermächtigung.
 - Der V06-Vergleichsfall mit Mangel (`bund/ausbberaufhv-4/eingangsformel`
-  auf § 104 BBiG) ist wieder das Berufsbildungsgesetz von 1969, das heute
-  auf das Gesetz von 2005 trifft. Solche Fälle gehören in V05.
+  auf § 104 BBiG) ist kein Fall 1969 gegen 2005: Die Eingangsformel von 2010
+  nennt das Berufsbildungsgesetz vom 23. März 2005. Der Inhalt von § 104 hat
+  sich innerhalb desselben Gesetzes verschoben; das erkennen wir ohne
+  Fassungsgeschichte nicht.
 - T04 trägt bei „Norm fehlt“ und „weggefallen, noch betitelt“ (12 von 12).
   „Titel weicht leicht ab“ ist fast nur Schreibweise (5 von 6) und taugt
   nicht als Fehlerklasse; „Titel weicht ab“ ist zur Hälfte ein Widerspruch
