@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 57,
+    "urteil": "toter_verweis",
+    "stelle": "in Verbindung mit § 112 des Berufsbildungsgesetzes",
+    "begruendung": "Der Text verweist ausdrücklich auf § 112 des Berufsbildungsgesetzes, ohne eine frühere Fassung oder Übergangsrecht zu benennen. Im heutigen BBiG 2005 existiert kein § 112."
+  },
+  {
+    "fall": 58,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 18 des Bundesreisekostengesetzes",
+    "begruendung": "Die Ermächtigung in Ziffer 2 verweist unmittelbar auf § 18 des Bundesreisekostengesetzes, ohne Bezug auf altes Recht. Im heutigen BRKG 2005 ist ein § 18 nicht vorhanden."
+  },
+  {
+    "fall": 59,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 14 des Dritten Überleitungsgesetzes",
+    "begruendung": "Satz 2 verweist für künftige Rechtsverordnungen auf § 14 des Dritten Überleitungsgesetzes; das Vollzitat des Stammgesetzes in Satz 1 macht dies nicht zu einer Verweisung auf eine frühere Fassung oder Übergangsrecht. Im heutigen ÜblG 3 ist § 14 nicht mehr vorhanden."
+  },
+  {
+    "fall": 60,
+    "urteil": "toter_verweis",
+    "stelle": "Bei der Anwendung der §§ 17 und 18 des Bundespolizeibeamtengesetzes",
+    "begruendung": "Die Vorschrift verweist ohne Hinweis auf eine frühere Fassung oder Altfälle auf die §§ 17 und 18 des Bundespolizeibeamtengesetzes. Im heutigen BPolBG existiert zumindest § 17 nicht mehr."
+  },
+  {
+    "fall": 61,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Anlage I Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion",
+    "begruendung": "Der Text verweist nicht auf Artikel 8 § 5 des Hauptvertrages (WWSUVtr), sondern ausdrücklich auf Anlage I Artikel 8 § 5 des Vertrages. Der geprüfte Verweis lässt Anlage I weg und sucht daher an der falschen Stelle."
+  },
+  {
+    "fall": 62,
+    "urteil": "toter_verweis",
+    "stelle": "§ 10 jedoch mit Wirkung vom 1. Juli 1962",
+    "begruendung": "Die Inkrafttretensvorschrift verweist auf § 10 derselben Verordnung, ohne dessen Wegfall zu erklären. Im heutigen Stand der StVZOAusnV 6 existiert kein § 10 mehr."
+  },
+  {
+    "fall": 63,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "des in § 14 Abs. 1 des Pfandbriefgesetzes bezeichneten Finanzierungsraums",
+    "begruendung": "§ 14 PfandBG existiert heute und regelt mit der 60-Prozent-Beleihungsgrenze genau den in Bezug genommenen Finanzierungsraum. Dass die Vorschrift keine nummerierten Absätze führt, macht den Verweis auf ihren ersten und einzigen Absatz nicht zu einem toten Verweis."
+  },
+  {
+    "fall": 64,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1587b des Bürgerlichen Gesetzbuchs",
+    "begruendung": "Der Text ordnet ausdrücklich die Geltung von § 1587b BGB „jeweils in der bis zum 31. August 2009 geltenden Fassung“ an. Der Verweis meint damit erkennbar früheres Recht für Altfälle."
+  }
+]

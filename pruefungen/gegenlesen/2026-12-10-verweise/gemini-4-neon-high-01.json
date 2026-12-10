@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 1,
+    "urteil": "toter_verweis",
+    "stelle": "Folge einer Schädigung im Sinne der §§ 81a bis 81e des Soldatenversorgungsgesetzes",
+    "begruendung": "§ 28 Absatz 2 BwHFV verweist ohne historischen oder übergangsrechtlichen Vorbehalt auf die §§ 81a bis 81e des Soldatenversorgungsgesetzes. Im heutigen SVG fehlen diese Einheiten (zwischen § 81 und § 82 ist insbesondere kein § 81e vorhanden)."
+  },
+  {
+    "fall": 2,
+    "urteil": "toter_verweis",
+    "stelle": "soweit ein Rechtsnachfolger nach § 23a Abs. 3 des Treuhandgesetzes",
+    "begruendung": "§ 56e Absatz 2 DMBilG verweist unmittelbar auf § 23a Abs. 3 des Treuhandgesetzes, ohne auf eine frühere Gesetzesfassung hinzuweisen. § 23a TreuhG besteht zwar fort, enthält heute aber nur die Absätze 1 und 2 und keinen Absatz 3."
+  },
+  {
+    "fall": 3,
+    "urteil": "toter_verweis",
+    "stelle": "Versicherungs-Holdinggesellschaften im Sinne der §§ 1b und 104a Absatz 2 Nummer 4 des Versicherungsaufsichtsgesetzes",
+    "begruendung": "§ 45 Absatz 1 Nummer 2 SAG verweist für die laufende Mitteilungspflicht auf § 104a Absatz 2 Nummer 4 des Versicherungsaufsichtsgesetzes, ohne eine frühere Fassung zu nennen. Im heutigen VAG existiert keine Einheit § 104a."
+  },
+  {
+    "fall": 4,
+    "urteil": "toter_verweis",
+    "stelle": "nach den §§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches",
+    "begruendung": "§ 1 Absatz 2 Nummer 2 VereinsGDV schreibt für die Bekanntgabe eines Vereinsverbots den Hinweis unter anderem auf § 96a StGB vor, ohne einen historischen Bezug herzustellen. Im heutigen StGB gibt es keinen § 96a."
+  },
+  {
+    "fall": 5,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 48 Absatz 4 Satz 3 des Windenergie-auf-See-Gesetzes",
+    "begruendung": "§ 44 Absatz 1 Satz 3 WindSeeV 1 erklärt anderweitige Aktualisierungspflichten nach § 48 Absatz 4 Satz 3 WindSeeG für unberührt, ohne auf altes Recht zu verweisen. § 48 WindSeeG ist heute jedoch als weggefallen geführt."
+  },
+  {
+    "fall": 6,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach näherer Bestimmung durch Rechtsverordnung (§ 30c Absatz 1 Nummer 5)",
+    "begruendung": "Der Klammerverweis in § 30a Absatz 2 StVG auf § 30c Absatz 1 Nummer 5 ist ein Binnenverweis auf die Verordnungsermächtigung im Straßenverkehrsgesetz selbst. Er meint erkennbar nicht die als Zielgesetz geprüfte LeistBeschV."
+  },
+  {
+    "fall": 7,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 110d Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes",
+    "begruendung": "§ 45 Absatz 1 Nummer 8 SAG verweist ohne Hinweis auf eine frühere Rechtslage auf § 110d Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes. Im heutigen VAG ist keine Einheit § 110d vorhanden."
+  },
+  {
+    "fall": 8,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Absatz 11 oder Absatz 12 der zugehörigen Spalte 2",
+    "begruendung": "Die Angabe „Absatz 11“ bezieht sich im Wortlaut eindeutig auf die Spalte 2 zu Nummer 78 der Spalte 1 des Anhangs XVII der Verordnung (EG) Nr. 1907/2006. Ein Verweis auf einen Absatz 11 des § 2 ChemSanktionsV liegt nicht vor."
+  }
+]

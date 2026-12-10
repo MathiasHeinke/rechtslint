@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 73,
+    "urteil": "toter_verweis",
+    "stelle": "die §§ 755, 757a, 758, 758a, 759, 761, 762",
+    "begruendung": "§ 6 Absatz 1 Nummer 1 JBeitrO erklärt für die Vollstreckung unter anderem ausdrücklich § 761 ZPO für sinngemäß anwendbar, obwohl § 761 ZPO heute als weggefallen geführt wird. Ein Hinweis auf historisches oder Übergangsrecht findet sich im Text nicht."
+  },
+  {
+    "fall": 74,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 51, 52, 52a und 53 des Waffengesetzes",
+    "begruendung": "Die Anlage nennt § 52a des Waffengesetzes ohne Verweis auf eine frühere Fassung als Gegenstand der Sachkunde, während § 52a WaffG heute als weggefallen geführt wird. Anders als beim unmittelbar folgenden Buchstaben c fehlt jede historische Fassungsangabe."
+  },
+  {
+    "fall": 75,
+    "urteil": "toter_verweis",
+    "stelle": "§ 2 Nr. 1 bis 5",
+    "begruendung": "§ 4 Absatz 2 ordnet das Eigentum an den in § 2 Nr. 1 bis 5 bezeichneten Strecken Bayern zu, doch § 2 ist heute als weggefallen geführt. Der Wortlaut enthält keinen Hinweis darauf, dass eine historische Fassung gemeint ist."
+  },
+  {
+    "fall": 76,
+    "urteil": "unklar",
+    "stelle": "§§ 3, 10 oder 18",
+    "begruendung": "Zwar gibt es keine Einzeleinheit „18“, doch ist unter den benachbarten Einheiten eine Sammeleinheit „§§ 17 bis 20a“ aufgeführt, deren Inhalt und Geltungsstatus nicht gezeigt werden. Aus dem vorgelegten Text allein lässt sich daher nicht entscheiden, ob § 18 weggefallen ist oder dort noch geregelt ist."
+  },
+  {
+    "fall": 77,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1303 Abs. 1 Satz 3 der Reichsversicherungsordnung",
+    "begruendung": "Artikel 3 regelt erkennbar Altfälle für Versicherte, die den Geltungsbereich des Gesetzes bis zum 17. März 1987 dauerhaft verlassen haben, und knüpft an die im Ausreisezeitpunkt maßgeblichen Erstattungsvorschriften von RVO, AVG und RKG an. Der Verweis zielt damit ersichtlich auf historisches Übergangsrecht."
+  },
+  {
+    "fall": 78,
+    "urteil": "unklar",
+    "stelle": "§ 106 des Bewertungsgesetzes",
+    "begruendung": "Eine Einzeleinheit „106“ fehlt zwar im BewG, jedoch weist der Stand die benachbarte Sammeleinheit „§§ 105 bis 108“ aus, ohne deren Text oder Wegfallvermerk zu zeigen. Allein anhand des gezeigten Textes ist daher nicht zu entscheiden, ob § 106 weggefallen oder noch in Kraft ist."
+  },
+  {
+    "fall": 79,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 79 Absatz 4 EEG existiert heute und regelt genau den Betrieb des Herkunftsnachweisregisters durch das Umweltbundesamt. Der Verweis in § 7 Absatz 1 trifft die Zielvorschrift vollständig."
+  },
+  {
+    "fall": 80,
+    "urteil": "gewollt_historisch",
+    "stelle": "§§ 2, 13a und 18a",
+    "begruendung": "§ 24 Absatz 2 ist selbst die Außerkrafttretensvorschrift, die bestimmt, dass die §§ 2, 13a und 18a mit Wirkung vom 18. September 1965 außer Kraft treten. Dass § 18a heute mit „(Entfällt)“ geführt wird, ist die ausdrücklich angeordnete Folge und wird im Text selbst erklärt."
+  }
+]

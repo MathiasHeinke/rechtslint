@@ -34,3 +34,47 @@ an der amtlichen Ausgabe gelesen.
 
 Dateien: `auftrag.md` (Paket mit Auftrag), `schluessel.json` (Fallnummer zu
 Vorschrift), `gemini-4-neon-high.json`, `grok-4.7.json`, `herkunft.md`, `urteile.jsonl`.
+
+## 2026-12-10, Verweise im Abgleich mit lean-german-law
+
+Anlass: Das Nachbarprojekt github.com/0hEve/lean-german-law (Kevin Gruetters,
+MIT) prüft dieselben Verweise auf demselben Korpus und kommt auf andere
+Listen. `verweispaket.py` zieht je Gruppe eine stabile Stichprobe (kleinster
+SHA-1 des Schlüssels), mischt zehn aufgelöste Verweise ohne Befund darunter
+und legt jeden Fall mit dem Wortlaut der Vorschrift und dem heutigen Stand
+des Ziels vor. Der Leser erfährt nicht, wer den Fund hat. Leser: Gemini 4
+Neon (high) über `agy`, ohne Werkzeuge, 112 Fälle in 14 Paketen.
+
+| Gruppe | Fälle | toter Verweis | gewollt historisch | in Ordnung | kein solcher Verweis | unklar |
+| --- | --- | --- | --- | --- | --- | --- |
+| beide Projekte (drei Klassen) | 18 | 14 | 2 | 0 | 0 | 2 |
+| nur lean-german-law: Norm weggefallen | 12 | 6 | 4 | 0 | 2 | 0 |
+| nur lean-german-law: Norm fehlt | 12 | 8 | 2 | 0 | 2 | 0 |
+| nur lean-german-law: Absatz fehlt | 12 | 4 | 4 | 2 | 1 | 1 |
+| nur wir: Norm weggefallen | 12 | 4 | 5 | 0 | 1 | 2 |
+| nur wir: Norm fehlt | 12 | 4 | 1 | 0 | 7 | 0 |
+| nur wir: Absatz fehlt | 12 | 4 | 0 | 0 | 8 | 0 |
+| nur wir: Absatz weggefallen | 12 | 7 | 4 | 0 | 1 | 0 |
+| Vergleichsfälle | 10 | 1 | 0 | 9 | 0 | 0 |
+
+Lesart, mit Vorsicht wegen der kleinen Stichproben:
+- Was beide Projekte finden, hält der Leser in 14 von 18 Fällen für einen
+  toten Verweis.
+- In den Gruppen „nur lean-german-law“ ist die Hälfte ein toter Verweis
+  (18 von 36). Uns entgehen dort echte Funde, etwa die Berlin-Klauseln auf
+  §§ 13 und 14 des Dritten Überleitungsgesetzes und Verweise auf §§ 81a bis
+  81e SVG, § 104a und § 110d VAG, § 160b BBG.
+- In „nur wir: Norm fehlt“ und „nur wir: Absatz fehlt“ liest der Leser 15 von
+  24 Fällen als „kein solcher Verweis“: Unser Parser ordnet den Verweis dem
+  falschen Gesetz zu. Muster: „dieses Gesetzes“ meint ein zuvor genanntes
+  anderes Gesetz, ein Verweis ohne Gesetzesnamen gehört zu einem vorher
+  genannten Gesetz, Abkommen oder EU-Anhang, „Kostenordnung“ wird auf eine
+  fremde Kostenordnung aufgelöst, und „Artikel 134 Abs. 4 und 135 Abs. 5“
+  wird als Absatz 135 gelesen.
+- Der eine Vergleichsfall mit Mangel (`bund/mschnausbv-2004/3`) ist kein
+  Lesefehler: Der Verweis meint § 1 Abs. 2 des Berufsbildungsgesetzes von
+  1969 und trifft heute das Gesetz von 2005 mit anderem Inhalt (Klasse V05).
+
+Dateien in `2026-12-10-verweise/`: `paket-NN.md`, `schluessel.json`
+(Fallnummer zu Gruppe und Schlüssel), `gemini-4-neon-high-NN.json`,
+`urteile.jsonl`.

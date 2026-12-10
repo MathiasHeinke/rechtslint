@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 49,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes zum Schuldenabkommen",
+    "begruendung": "Der Text verweist ausdrücklich auf das Ausführungsgesetz zum Schuldenabkommen und nicht bloß unbestimmt auf „das Ausführungsgesetz“. Die geprüfte Zielstelle (BinSchAbfÜbkAG) betrifft erkennbar ein anderes Gesetz."
+  },
+  {
+    "fall": 50,
+    "urteil": "gewollt_historisch",
+    "stelle": "vor Inkrafttreten des Bundes-Immissionsschutzgesetzes nach § 16 Absatz 4 der Gewerbeordnung anzuzeigen war",
+    "begruendung": "Die Vorschrift bestimmt Altanlagen und bestehende Anlagen ausdrücklich danach, ob sie vor Inkrafttreten des Bundes-Immissionsschutzgesetzes nach § 16 Absatz 4 der Gewerbeordnung anzuzeigen waren. Der Verweis meint damit erkennbar früheres Recht für Altfälle."
+  },
+  {
+    "fall": 51,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 123 der Kostenordnung",
+    "begruendung": "Der Verweis in Absatz 3 bezieht sich erkennbar auf die in Absatz 1 genannte Kostenordnung vom 25. November 1935 (Reichsgesetzbl. I S. 1371). Die als Ziel angegebene Norm (CSCGKostO) ist erkennbar ein anderes Gesetz."
+  },
+  {
+    "fall": 52,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "",
+    "begruendung": "Im gezeigten Text von § 3 kommt der genannte Verweis auf „§ 2 Absatz 5 Nummer 3“ nicht vor. Die Vorschrift verweist lediglich auf ihren eigenen Absatz 2 Satz 1."
+  },
+  {
+    "fall": 53,
+    "urteil": "gewollt_historisch",
+    "stelle": "Artikel I § 82 des Zweiten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern vom 23. Mai 1975 (Bundesgesetzbl. I S. 1173)",
+    "begruendung": "Die Berlin-Klausel zitiert ausdrücklich ein konkretes Artikelgesetz mit Datum und Fundstelle im Bundesgesetzblatt. Sie verweist damit erkennbar auf diese historische Verkündungsfassung, auch wenn Artikel I in der heutigen Konsolidierung von BesVNG 2 nicht mehr geführt wird."
+  },
+  {
+    "fall": 54,
+    "urteil": "toter_verweis",
+    "stelle": "§ 22a Absatz 3",
+    "begruendung": "Absatz 4 verweist ohne Angabe eines anderen Gesetzes auf § 22a Absatz 3, während Verweise auf das Wertpapierhandelsgesetz in den Absätzen 1 und 2 jeweils ausdrücklich benannt werden. In der Transparenzrichtlinie-Durchführungsverordnung existiert eine Einheit „22a“ jedoch nicht, und nichts im Text erklärt dies."
+  },
+  {
+    "fall": 55,
+    "urteil": "toter_verweis",
+    "stelle": "§ 14 des Dritten Überleitungsgesetzes",
+    "begruendung": "Die Berlin-Klausel verweist ohne Datum, Fundstelle oder historischen Vorbehalt auf § 14 des Dritten Überleitungsgesetzes. Diese Vorschrift ist im heutigen Stand des Gesetzes nicht mehr vorhanden, ohne dass der Text das erklärt."
+  },
+  {
+    "fall": 56,
+    "urteil": "toter_verweis",
+    "stelle": "§ 160b des Bundesbeamtengesetzes einschließlich der dazu ergangenen Übergangsvorschriften",
+    "begruendung": "Absatz 4 ordnet allgemein und ohne Bezug auf eine frühere Fassung oder auf Altfälle die sinngemäße Geltung von § 160b des Bundesbeamtengesetzes an. Im heutigen Bundesbeamtengesetz (BBG 2009) ist eine Einheit „160b“ nicht vorhanden."
+  }
+]

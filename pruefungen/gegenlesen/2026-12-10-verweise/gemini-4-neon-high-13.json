@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 97,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Artikel 134 Abs. 4 und 135 Abs. 5 und 6 des Grundgesetzes für die Bundesrepublik Deutschland",
+    "begruendung": "Der Text verweist auf Artikel 134 Abs. 4 GG (der laut Befund existiert) sowie auf Artikel 135 Abs. 5 und 6 GG, nicht auf einen Absatz 135 des Artikels 134 GG. Die geprüfte Stelle entspricht daher nicht der im Text gemeinten Vorschrift."
+  },
+  {
+    "fall": 98,
+    "urteil": "toter_verweis",
+    "stelle": "§ 13 Absatz 3 und 4",
+    "begruendung": "§ 15 Abs. 1 Satz 1 ARegV verweist ohne Übergangs- oder Fassungshinweis auf § 13 Absatz 3 und 4 ARegV. Da Absatz 4 von § 13 ARegV heute weggefallen ist, läuft der Verweis insoweit ins Leere."
+  },
+  {
+    "fall": 99,
+    "urteil": "unklar",
+    "stelle": "§ 11 Abs. 1 Nr. 6",
+    "begruendung": "Der Verweis auf § 11 Abs. 1 Nr. 6 steht zwar im Text, doch der gezeigte Auszug zu AtG § 11 Abs. 1 bricht bereits innerhalb von Nummer 1 ab. Aus dem vorgelegten Text lässt sich daher nicht feststellen, ob Nummer 6 heute noch besteht oder weggefallen ist."
+  },
+  {
+    "fall": 100,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Artikel 24 Abs. 2 des entsprechend anzuwendenden Abkommens über den Sitz des Freiwilligenprogramms der Vereinten Nationen",
+    "begruendung": "Der Verweis bezieht sich ausdrücklich auf Artikel 24 Abs. 2 des Abkommens über den Sitz des Freiwilligenprogramms der Vereinten Nationen und nicht auf einen Artikel 24 des UNSekrSitzAbkG. Die angegebene Prüfstelle liegt damit im falschen Regelwerk."
+  },
+  {
+    "fall": 101,
+    "urteil": "toter_verweis",
+    "stelle": "§ 55 Absatz 8 des Telekommunikationsgesetzes",
+    "begruendung": "Lfd. Nr. A.5 der Anlage verweist uneingeschränkt auf § 55 Absatz 8 des Telekommunikationsgesetzes. Das aktuelle TKG führt in § 55 jedoch nur die Absätze 1 bis 4 und betrifft zudem Informationsanforderungen für Verträge, ohne dass der Text eine historische Bezugnahme erkennen lässt."
+  },
+  {
+    "fall": 102,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "die §§ 60, 62 Absatz 1 Satz 1 erster Halbsatz, Absatz 2, 3 Satz 1 und 4 und Absatz 4 bis 6",
+    "begruendung": "Absatz 8 ordnet ausdrücklich die entsprechende Geltung von „Vorschriften des Vierten Buches“ (SGB IV) an. Der Verweis meint daher nicht § 62 des Fünften Buches (SGB V), sodass die geprüfte Stelle das falsche Gesetz betrifft."
+  },
+  {
+    "fall": 103,
+    "urteil": "toter_verweis",
+    "stelle": "§ 31d des Wertpapierhandelsgesetzes",
+    "begruendung": "§ 23 Abs. 2 Nr. 3 KAPrüfbV verweist ohne historischen oder Übergangshinweis auf § 31d des Wertpapierhandelsgesetzes. Eine solche Vorschrift ist im heutigen WpHG nicht vorhanden."
+  },
+  {
+    "fall": 104,
+    "urteil": "toter_verweis",
+    "stelle": "einer nach § 14 Abs. 7 erlassenen Rechtsverordnung",
+    "begruendung": "§ 21 Abs. 1 Nr. 3 HeimG verweist auf eine Rechtsverordnung nach § 14 Abs. 7 HeimG, der heute weggefallen ist. Der Text enthält keinen Hinweis auf Übergangsrecht oder eine gewollte Bezugnahme auf eine frühere Fassung."
+  }
+]

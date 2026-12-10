@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 89,
+    "urteil": "gewollt_historisch",
+    "stelle": "finden die §§ 27, 29 Abs. 1 und 2 entsprechende Anwendung.",
+    "begruendung": "§ 87a ist ausdrücklich eine Übergangsvorschrift aus Anlass der am 1. Juli 1993 in Kraft getretenen Änderungen für Altfälle (Asylanträge vor dem 1. Juli 1993). Dass § 29 heute keine nummerierten Absätze mehr führt, erklärt sich daher aus dem erkennbar historischen Bezug auf das damalige Übergangsrecht."
+  },
+  {
+    "fall": 90,
+    "urteil": "toter_verweis",
+    "stelle": "die Zustimmung zur Bestellung und zur Abberufung des Verantwortlichen Aktuars (§ 11a VAG) durch den Vorstand zu erteilen",
+    "begruendung": "§ 48 Abs. 2 Nr. 9 PKDBSa verweist als laufende Aufgabenzuweisung ohne zeitliche Einschränkung auf § 11a VAG. Im heutigen VAG 2016 gibt es keinen § 11a, und nichts im Text deutet auf Übergangs- oder Altrecht hin."
+  },
+  {
+    "fall": 91,
+    "urteil": "toter_verweis",
+    "stelle": "Die Regelungen der §§ 9 bis 13 gelten entsprechend für § 92b SVG.",
+    "begruendung": "§ 14 ordnet ohne historischen oder übergangsrechtlichen Bezug die entsprechende Anwendung der §§ 9 bis 13 auf § 92b SVG an. Eine Einheit „92b“ existiert im heutigen SVG 2025 nicht."
+  },
+  {
+    "fall": 92,
+    "urteil": "gewollt_historisch",
+    "stelle": "Die Rechnungsabschläge nach § 311a Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch",
+    "begruendung": "Die Verordnung regelt ausschließlich Arzneimittel, die im abgeschlossenen Zeitraum vom 1. November 1993 bis zum 31. Dezember 1993 abgegeben wurden. Der Verweis meint daher erkennbar den damals geltenden § 311a Abs. 1 und 2 SGB V für diese Altfälle."
+  },
+  {
+    "fall": 93,
+    "urteil": "toter_verweis",
+    "stelle": "einer vollziehbaren Anordnung nach § 47 Absatz 4 oder Absatz 9 Satz 1, § 51 Absatz 1 Satz 1 oder § 59 Absatz 2 zuwiderhandelt",
+    "begruendung": "§ 69 Abs. 2 Nr. 7 KrWG verweist als geltende Bußgeldvorschrift auf § 47 Absatz 9 Satz 1 KrWG. § 47 KrWG enthält heute jedoch nur die Absätze 1 bis 6, und nichts im Text erklärt das Fehlen eines Absatzes 9."
+  },
+  {
+    "fall": 94,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Teil VI Abschnitt B Absatz 6, Teil VII Abschnitt A Absatz 1 oder Teil VIII Abschnitt A Absatz 1 des Verifikationsanhangs zu dem Übereinkommen",
+    "begruendung": "Die Angabe „Absatz 6“ bezieht sich im Text eindeutig auf Teil VI Abschnitt B des Verifikationsanhangs zum Chemiewaffenübereinkommen und nicht auf einen Absatz 6 des § 6a CWÜAG. Der geprüfte Binnenverweis auf § 6a Abs. 6 CWÜAG existiert im Text nicht."
+  },
+  {
+    "fall": 95,
+    "urteil": "toter_verweis",
+    "stelle": "Weitergehende Schutzvorschriften, insbesondere solche des § 41a und einer auf Grund von § 54 Absatz 4d erlassenen Rechtsverordnung",
+    "begruendung": "§ 23 Abs. 4 Satz 3 BNatSchG verweist im geltenden Recht ohne historischen Vorbehalt auf § 41a dieses Gesetzes. Im BNatSchG 2009 ist ein § 41a jedoch nicht vorhanden."
+  },
+  {
+    "fall": 96,
+    "urteil": "toter_verweis",
+    "stelle": "Berechtigung zur praktischen Ausbildung von Privatflugzeugführern nach § 1 LuftPersV (zu § 88a LuftPersV)",
+    "begruendung": "§ 17 verweist in seiner Überschrift sowie in den Absätzen 1 und 2 als geltende Durchführungsbestimmung auf § 88a LuftPersV. Dieser ist jedoch als weggefallen geführt, ohne dass der Text einen historischen Bezug erkennen lässt."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 81,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 370 und 370a der Abgabenordnung",
+    "begruendung": "§ 5 StraBEG verweist zweimal ohne Fassungs- oder Übergangshinweis auf § 370a der Abgabenordnung. Eine Einheit 370a ist in der Abgabenordnung heute nicht mehr vorhanden."
+  },
+  {
+    "fall": 82,
+    "urteil": "toter_verweis",
+    "stelle": "§ 3 Absatz 1 der Verordnung über Sportboote und Wassermotorräder",
+    "begruendung": "Der Text verweist für die CE-Kennzeichnung ausdrücklich auf § 3 Absatz 1 der genannten Verordnung, ohne dies als historische Fassung auszuweisen. Die angegebene Zielvorschrift § 3 führt keinen nummerierten Absatz 1 und betrifft nach dem gezeigten Beginn grundlegende Sicherheits- und Umweltanforderungen."
+  },
+  {
+    "fall": 83,
+    "urteil": "toter_verweis",
+    "stelle": "§ 27a Abs. 1 der Handwerksordnung und § 29 Abs. 1 des Berufsbildungsgesetzes",
+    "begruendung": "§ 2 Abs. 2 verweist ohne historischen Zusatz auf eine Anrechnungsverordnung nach § 29 Abs. 1 des Berufsbildungsgesetzes. § 29 BBiG hat heute keinen nummerierten Absatz 1 und regelt zudem etwas anderes, nämlich die persönliche Eignung."
+  },
+  {
+    "fall": 84,
+    "urteil": "toter_verweis",
+    "stelle": "§ 9 dieser Verordnung",
+    "begruendung": "Der Vorspann bezeichnet § 9 der Liquiditätsverordnung im Präsens als Umsetzungsvorschrift, ohne ihn als frühere oder aufgehobene Norm auszuweisen. § 9 der Liquiditätsverordnung ist heute jedoch als weggefallen geführt."
+  },
+  {
+    "fall": 85,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1282 Abs. 1 der Reichsversicherungsordnung, § 59 Abs. 1 des Angestelltenversicherungsgesetzes und § 79 Abs. 1 des Reichsknappschaftsgesetzes",
+    "begruendung": "Die Vorschrift des Neunzehnten Rentenanpassungsgesetzes regelt eine historische Besitzschutz- und Altfallgrenze mit Bezug auf Zahlbeträge für Dezember 1963 und bisherige gesetzliche Vorschriften. Die Verweise auf RVO, AVG und RKG knüpfen erkennbar an das damalige Rentenrecht an."
+  },
+  {
+    "fall": 86,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 15 Abs. 2 des Zweiten Umstellungsergänzungsgesetzes vom 23. März 1957 (Bundesgesetzbl. I S. 285)",
+    "begruendung": "Der Text zitiert das Zweite Umstellungsergänzungsgesetz ausdrücklich mit Datum und Fundstelle im Rahmen eines historischen Rechtsübergangs zum 1. Januar 1965. Der Verweis meint daher erkennbar altes Recht."
+  },
+  {
+    "fall": 87,
+    "urteil": "toter_verweis",
+    "stelle": "die Vorschrift des § 84",
+    "begruendung": "§ 14 Abs. 3 ordnet ohne historischen oder übergangsrechtlichen Vorbehalt die Anwendung des § 84 desselben Gesetzes an. Eine Einheit 84 ist im Binnenschiffahrtsgesetz heute nicht vorhanden."
+  },
+  {
+    "fall": 88,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "",
+    "begruendung": "Der gezeigte Wortlaut von § 1 der Zollkostenverordnung enthält keinen Verweis auf die EnergieStV oder eine Anlage 3."
+  }
+]

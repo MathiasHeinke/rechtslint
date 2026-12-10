@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 105,
+    "urteil": "toter_verweis",
+    "stelle": "Satz 1 gilt nicht für kleine Weinerzeuger nach § 46 Absatz 3 des Gesetzes",
+    "begruendung": "Der Verweis auf § 46 Absatz 3 des Stammgesetzes (SchaumwZwStG) steht wörtlich im geltenden Text von § 50 Absatz 1 Satz 2 SchaumwZwStV. Im SchaumwZwStG 2009 ist eine Einheit § 46 nicht vorhanden, und nichts im Text erklärt dies oder kennzeichnet den Verweis als historisch."
+  },
+  {
+    "fall": 106,
+    "urteil": "toter_verweis",
+    "stelle": "für die nach § 23a Abs. 3 des Treuhandgesetzes auf den jeweiligen Rechtsnachfolger übergegangenen Verbindlichkeiten",
+    "begruendung": "§ 3 TreuhUntÜV verweist in den Absätzen 1 und 2 wörtlich auf § 23a Abs. 3 des Treuhandgesetzes, ohne eine frühere Fassung oder Übergangsregelung zu benennen. § 23a TreuhG enthält heute nur die nummerierten Absätze 1 und 2, keinen Absatz 3."
+  },
+  {
+    "fall": 107,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "den Beamtinnen und Beamten mit begrenzter Dienstfähigkeit (§ 45 des Bundesbeamtengesetzes)",
+    "begruendung": "Der Verweis steht wörtlich in § 2 Absatz 2 Satz 1 PostBATZV. § 45 BBG existiert heute und regelt genau die dort in Bezug genommene begrenzte Dienstfähigkeit."
+  },
+  {
+    "fall": 108,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "die aufgrund des Entstehens der Energiesteuer nach § 23 des Energiesteuergesetzes nicht als in Verkehr gebracht gelten",
+    "begruendung": "Der Verweis steht wörtlich in Anlage 1 Nummer 2 Buchstabe d Doppelbuchstabe dd EBeV 2030. § 23 EnergieStG existiert heute und regelt die Entstehung der Steuer für sonstige Energieerzeugnisse."
+  },
+  {
+    "fall": 109,
+    "urteil": "unklar",
+    "stelle": "von den §§ 26 bis 29 abweichende Regelungen zu den Kostentragungspflichten und dem bundesweiten Ausgleich",
+    "begruendung": "Zwar fehlt im KWKG 2016 eine gesonderte Einheit „§ 29“, die Quelle führt jedoch die Sammeleinheit „§§ 27a bis 29“. Da deren Inhalt oder ein Wegfallvermerk im gezeigten Stand nicht mitgeteilt ist, lässt sich allein aus dem vorgelegten Text nicht sicher entscheiden, ob diese Vorschriften weggefallen sind oder noch gelten."
+  },
+  {
+    "fall": 110,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "",
+    "begruendung": "Im gezeigten Text von § 1 PTBBGebV steht kein Verweis auf „Anlage 2 Abschnitt 4 Beschussgesetz“; Absatz 1 Nummer 6 nennt lediglich das „Beschussgesetz“ im Ganzen. Zudem betrifft die angegebene Zielstelle (§ 2 BeschG) eine andere Vorschrift."
+  },
+  {
+    "fall": 111,
+    "urteil": "gewollt_historisch",
+    "stelle": "Die Bezugsgröße im Sinne des § 18 Absatz 1 des Vierten Buches Sozialgesetzbuch beträgt im Jahr 2018",
+    "begruendung": "Die Sozialversicherungs-Rechengrößenverordnung 2018 legt ausdrücklich nur die Rechengrößen für das Kalenderjahr 2018 fest (einschließlich der Bezugsgröße Ost nach § 18 Absatz 2 SGB IV in Absatz 2). Der Verweis bezieht sich damit erkennbar auf den Rechtsstand für Altfälle des Jahres 2018, in dem § 18 SGB IV noch in Absätze untergliedert war."
+  },
+  {
+    "fall": 112,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "eine entsprechende Erlaubnis nach § 32 Absatz 1 des Kreditwesengesetzes",
+    "begruendung": "Der Verweis steht wörtlich in § 3 WpHG. § 32 Absatz 1 KWG existiert heute und regelt genau die dort genannte Erlaubnis für Bankgeschäfte und Finanzdienstleistungen."
+  }
+]

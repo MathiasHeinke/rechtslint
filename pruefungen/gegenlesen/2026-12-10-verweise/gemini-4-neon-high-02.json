@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 9,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes oder § 79 Abs. 2 des Reichsknappschaftsgesetzes",
+    "begruendung": "§ 2 des Elften Rentenanpassungsgesetzes regelt erkennbar eine historische Rentenanpassung auf Grundlage der Bemessungsgrundlage und Versicherungsfälle des Jahres 1968 sowie des Monats Dezember 1968. Der Verweis auf § 1282 Abs. 2 RVO (neben AVG und RKG) meint damit erkennbar das damalige Rentenrecht für diese Altfälle."
+  },
+  {
+    "fall": 10,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 118 Absatz 12 des Energiewirtschaftsgesetzes",
+    "begruendung": "§ 95 Abs. 1 Nr. 2 WindSeeG schützt bereits bestehende Netzanbindungskapazitäten auf vorhandenen Offshore-Anbindungsleitungen neben Zuweisungen nach der vor dem 1. Januar 2017 geltenden Fassung des EnWG. Der Verweis auf § 118 Abs. 12 EnWG (Übergangsregelungen) meint erkennbar Altfälle aufgrund früher erteilter Übergangszusagen, auch wenn Absatz 12 inzwischen weggefallen ist."
+  },
+  {
+    "fall": 11,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 1242b der Reichsversicherungsordnung",
+    "begruendung": "Die Vorschrift nennt ausdrücklich die bis zum 8. Mai 1945 geltende Fassung in Verbindung mit einer Verordnung vom 21. Juli 1939 (RGBl. I S. 1314) für Dienstzeiten vor dem 1. Januar 1940. Damit ist eindeutig historisches Recht für Altfälle gemeint."
+  },
+  {
+    "fall": 12,
+    "urteil": "toter_verweis",
+    "stelle": "§ 28b LuftVZO",
+    "begruendung": "Nummer 15 des geltenden Gebührenverzeichnisses verweist ohne historischen oder übergangsrechtlichen Vorbehalt auf § 28b LuftVZO. Eine solche Vorschrift ist in der heutigen LuftVZO nicht vorhanden."
+  },
+  {
+    "fall": 13,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 59 Absatz 4 des Waffengesetzes von 1972",
+    "begruendung": "Der Text verweist ausdrücklich auf „§ 59 Absatz 4 des Waffengesetzes von 1972“ für Inhaber entsprechender Alt-Erlaubnisse. Er meint damit erkennbar das historische Gesetz von 1972 und nicht § 59 des heutigen WaffG 2002 (Verwaltungsvorschriften)."
+  },
+  {
+    "fall": 14,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Bezüge nach den §§ 37b, 37c, 37d",
+    "begruendung": "Der Verweis auf die §§ 37b, 37c, 37d bezieht sich im Zusammenhang des Absatzes 1 erkennbar auf das dort genannte Gesetz zu Artikel 131 des Grundgesetzes und nicht auf die RTrAbwG§11Abs3DV selbst. Die geprüfte Fundstelle betrifft daher ein anderes Regelwerk als im Text gemeint."
+  },
+  {
+    "fall": 15,
+    "urteil": "toter_verweis",
+    "stelle": "(§ 304)",
+    "begruendung": "§ 232 Abs. 1 Nr. 4 LAG verweist für die Entschädigung im Währungsausgleich für Sparguthaben Vertriebener auf § 304 desselben Gesetzes. § 304 LAG ist heute weggefallen, ohne dass der Wortlaut von § 232 dies erklärt oder eine frühere Fassung in Bezug nimmt."
+  },
+  {
+    "fall": 16,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§§ 52, 53 der Kostenordnung",
+    "begruendung": "Der Verweis auf die §§ 52, 53 der Kostenordnung betrifft Gerichts- und notarielle Beurkundungsgebühren und meint erkennbar die allgemeine Kostenordnung, nicht die geprüfte CSCGKostO. Die angegebene Zielstelle gehört somit zu einem anderen Gesetz als dem im Text genannten."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 17,
+    "urteil": "gewollt_historisch",
+    "stelle": "Bei Kapitalgesellschaften im Sinn des § 19 Abs. 1 Ziff. 2 des Körperschaftsteuergesetzes",
+    "begruendung": "§ 76 StRSaarEG ist eine historische Übergangsregelung zur Einführung des deutschen Steuerrechts im Saarland ausschließlich für den Veranlagungszeitraum 1959/60. Der Verweis meint erkennbar das damals geltende Körperschaftsteuergesetz und nicht das spätere KStG 1977."
+  },
+  {
+    "fall": 18,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "Im Falle des Absatzes 2 Satz 1 ist § 563b Abs. 1 und 2 über die Haftung und über die Anrechnung der gezahlten Miete entsprechend anzuwenden.",
+    "begruendung": "Der Verweis nennt zwar kein Gesetz, meint aber nach Inhalt („Anrechnung der gezahlten Miete“, entsprechende Anwendung auf den Kleingartenpachtvertrag) und Paragrafennummer erkennbar ein anderes Gesetz als das angegebene BKleingG, in dem es keine benachbarten Einheiten gibt. Das Fehlen eines § 563b im BKleingG belegt daher keinen Verweis auf das BKleingG."
+  },
+  {
+    "fall": 19,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "durch Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes als erfüllt.",
+    "begruendung": "Der Verweis auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes steht wörtlich im Text und trifft die heute bestehende Vorschrift des § 7 AltZertG, die genau die Informationspflichten im individuellen Produktinformationsblatt regelt."
+  },
+  {
+    "fall": 20,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "bei Bereitstellung des individuellen Produktinformationsblattes nach § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes ausdrücklich auf dieses Recht",
+    "begruendung": "Auch diese zweite Nennung verweist wörtlich auf § 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes und trifft die heute geltende Vorschrift des § 7 AltZertG zum individuellen Produktinformationsblatt."
+  },
+  {
+    "fall": 21,
+    "urteil": "gewollt_historisch",
+    "stelle": "aufgrund von vor dem 30. November 1998 vereinbarten Strukturverträgen nach § 73a Fünftes Buch Sozialgesetzbuch erbracht werden",
+    "begruendung": "Artikel 14 GKV-SolG regelt ausschließlich die Gesamtvergütung der Vertragsärzte im Jahr 1999 und bezieht sich auf vor dem 30. November 1998 vereinbarte Strukturverträge. Der Verweis meint daher erkennbar historisches Recht für Altfälle."
+  },
+  {
+    "fall": 22,
+    "urteil": "toter_verweis",
+    "stelle": "zur Ausübung einer qualifizierten beruflichen Tätigkeit im Sinne von § 1 Abs. 2 des Berufsbildungsgesetzes befähigt werden",
+    "begruendung": "§ 3 MSchnAusbV 2004 verweist für die Zielsetzung der Berufsausbildung („Ausübung einer qualifizierten beruflichen Tätigkeit“) auf § 1 Abs. 2 BBiG, doch regelt § 1 Abs. 2 des heutigen BBiG 2005 stattdessen die Berufsausbildungsvorbereitung. Die in Bezug genommene Vorschrift existiert an dieser Stelle heute nicht mehr, und nichts im Text der geltenden Verordnung erklärt das."
+  },
+  {
+    "fall": 23,
+    "urteil": "toter_verweis",
+    "stelle": "gelten die §§ 12 und 13 des Personalausweisgesetzes entsprechend.",
+    "begruendung": "§ 11 eIDKG verweist im geltenden Recht ohne historische Eingrenzung auf die §§ 12 und 13 des Personalausweisgesetzes. Da § 13 PAuswG heute weggefallen ist und nichts im Text dies erklärt, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 24,
+    "urteil": "gewollt_historisch",
+    "stelle": "Einkünfte im Sinne der §§ 54 und 55 des Beamtenversorgungsgesetzes oder der §§ 55 und 55a des Soldatenversorgungsgesetzes erzielt werden",
+    "begruendung": "§ 1 VEPPGewG gewährt eine einmalige Energiepreispauschale mit festem Stichtag am 1. Dezember 2022 und Auszahlung möglichst im Dezember 2022. Der Verweis auf die §§ 55 und 55a SVG bezieht sich damit erkennbar auf den damaligen Rechtsstand für diesen abgeschlossenen Stichtags- und Altfall und nicht auf das spätere SVG 2025."
+  }
+]

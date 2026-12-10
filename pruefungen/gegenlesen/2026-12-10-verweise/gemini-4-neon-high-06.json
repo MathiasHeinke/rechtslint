@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 41,
+    "urteil": "toter_verweis",
+    "stelle": "§ 18 Absatz 7 des Elften Buches bleibt unberührt.",
+    "begruendung": "§ 278 Absatz 2 Satz 3 SGB V verweist als geltendes Recht auf § 18 Absatz 7 SGB XI, ohne dass ein historischer oder übergangsrechtlicher Bezug erkennbar ist. § 18 SGB XI weist heute jedoch nur noch die Absätze 1 bis 4 auf, sodass Absatz 7 fehlt."
+  },
+  {
+    "fall": 42,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Kapitalverwaltungsgesellschaften im Sinne des § 17 Absatz 1 des Kapitalanlagegesetzbuchs",
+    "begruendung": "Der Verweis steht wörtlich in § 35 Absatz 3 WpHG. § 17 Absatz 1 KAGB existiert heute und definiert genau den Begriff der Kapitalverwaltungsgesellschaften."
+  },
+  {
+    "fall": 43,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach den §§ 36, 58, 58a, 59, 60, 172 und 174 oder § 45 des Kreditwesengesetzes",
+    "begruendung": "Die abgeschlossene, aufsteigende Aufzählung „§§ 36, 58, 58a, 59, 60, 172 und 174“ bezeichnet nach Satzbau und Nummerierung eigene Vorschriften des SAG, während sich „des Kreditwesengesetzes“ erst auf das mit „oder“ nachgestellte „§ 45“ bezieht. Der Text verweist damit erkennbar nicht auf den weggefallenen § 58 KredWG."
+  },
+  {
+    "fall": 44,
+    "urteil": "toter_verweis",
+    "stelle": "§ 73 Absatz 3a des Verwaltungsverfahrensgesetzes gilt für Äußerungen der Kommission nach § 32b entsprechend.",
+    "begruendung": "§ 10 Absatz 2 Nummer 1 LuftVG verweist ohne zeitliche Begrenzung oder historischen Bezug auf § 73 Absatz 3a VwVfG. § 73 VwVfG enthält heute jedoch nur die Absätze 1 bis 4, sodass ein Absatz 3a nicht existiert."
+  },
+  {
+    "fall": 45,
+    "urteil": "gewollt_historisch",
+    "stelle": "Abweichend von § 18 Absatz 3a Satz 1 Nummer 2 ist die Pflegekasse bis einschließlich 30. September 2020",
+    "begruendung": "§ 147 Absatz 4 SGB XI ist eine ausdrücklich bis zum 30. September 2020 befristete Übergangs- beziehungsweise Sonderregelung für einen abgeschlossenen vergangenen Zeitraum. Der Verweis bezieht sich daher erkennbar auf die damals geltende Fassung des § 18 SGB XI für Altfälle."
+  },
+  {
+    "fall": 46,
+    "urteil": "gewollt_historisch",
+    "stelle": "bis zum 30. Juni 1998: Protokolle, die Beurkundungen in Kindschaftssachen enthalten (§ 641c ZPO)",
+    "begruendung": "Die Aufbewahrungsregelung gilt ausdrücklich nur für Altakten bis zum 30. Juni 1998 und erläutert in der Bemerkungsspalte den Bezug auf die bis dahin geltende Fassung der ZPO. Der Verweis auf § 641c ZPO meint daher bewusst altes Recht für Altfälle."
+  },
+  {
+    "fall": 47,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Ausnahmen von den Verboten des § 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes",
+    "begruendung": "Der Verweis steht so in Artikel 2 KlWalAbkG. § 44 Absatz 1 Nummer 1 BNatSchG besteht heute und enthält genau die genannten Fang- und Entnahmeverbote für besonders geschützte wild lebende Tierarten."
+  },
+  {
+    "fall": 48,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "In Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+    "begruendung": "§ 3 BSG 1999 bezieht sich ausdrücklich auf Anlage 1 des Gesetzes über die Alterssicherung der Landwirte (Festsetzung der Zuschussbeträge für 1999) und nicht auf § 1 ALG („Versicherte kraft Gesetzes“). Die angegebene Zielstelle ALG § 1 ist erkennbar eine andere Stelle als die im Text genannte Anlage 1."
+  }
+]

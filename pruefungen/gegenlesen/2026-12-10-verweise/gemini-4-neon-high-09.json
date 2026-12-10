@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 65,
+    "urteil": "toter_verweis",
+    "stelle": "nach den §§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung",
+    "begruendung": "§ 55a Abs. 1 Nr. 24 AWV verweist ohne historischen oder einschränkenden Zusatz auf die §§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung. In der heutigen SÜFV existiert jedoch kein § 5a, sodass der Verweis ins Leere geht."
+  },
+  {
+    "fall": 66,
+    "urteil": "toter_verweis",
+    "stelle": "nach § 3 Absatz 3 Satz 1 des MAD-Gesetzes",
+    "begruendung": "§ 6 Abs. 2 Satz 2 BVerfSchG verweist ohne Hinweis auf altes Recht auf § 3 Absatz 3 Satz 1 des MAD-Gesetzes. Im heutigen § 3 MADG gibt es jedoch nur die Absätze 1 und 2, keinen Absatz 3."
+  },
+  {
+    "fall": 67,
+    "urteil": "toter_verweis",
+    "stelle": "§ 48 Absatz 2 Satz 3 und Absatz 4 Satz 1 Nummer 2 oder § 57 Absatz 2, 3 und 5 des Windenergie-auf-See-Gesetzes",
+    "begruendung": "§ 22 Abs. 2 Satz 3 der Zweiten Windenergie-auf-See-Verordnung verweist ohne Hinweis auf eine frühere Fassung auf § 48 Absatz 2 Satz 3 und Absatz 4 Satz 1 Nummer 2 des Windenergie-auf-See-Gesetzes. § 48 WindSeeG ist jedoch heute als weggefallen geführt."
+  },
+  {
+    "fall": 68,
+    "urteil": "unklar",
+    "stelle": "ab dem 1. Juli 2028 die Daten nach Absatz 1 zu einer ärztlich festgestellten Teilarbeitsunfähigkeit nach § 44c des Fünften Buches",
+    "begruendung": "Im heutigen SGB V ist § 44c nicht vorhanden, doch greift § 109 Abs. 2 Satz 1 SGB IV ausdrücklich erst ab dem 1. Juli 2028. Aus dem gezeigten Text lässt sich nicht entscheiden, ob § 44c SGB V erst zu diesem künftigen Zeitpunkt in Kraft tritt oder tatsächlich fehlt."
+  },
+  {
+    "fall": 69,
+    "urteil": "toter_verweis",
+    "stelle": "§ 22 Abs. 2 Satz 2 und Abs. 4 bis 7 und § 23 Abs. 3 finden entsprechende Anwendung.",
+    "begruendung": "§ 105 Abs. 4 Satz 5 AMG ordnet ohne Bezugnahme auf eine frühere Fassung die entsprechende Anwendung von § 23 Abs. 3 an. § 23 AMG ist jedoch heute als weggefallen geführt, ohne dass der Text dies erklärt."
+  },
+  {
+    "fall": 70,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "Daten der Anwendungsfälle gemäß § 342 Absatz 2a, 2b und 2c",
+    "begruendung": "§ 342 SGB V ist heute vorhanden und der gezeigte Absatz 2b (mit Bezug auf Absatz 2a) betrifft genau die Anwendungsfälle der elektronischen Patientenakte. Absatz 2c wird im Auszug zwar nicht gesondert wiedergegeben, ein Mangel der geprüften Verweisstelle liegt jedoch nicht vor."
+  },
+  {
+    "fall": 71,
+    "urteil": "verweis_in_ordnung",
+    "stelle": "nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+    "begruendung": "§ 14 Abs. 1 Nr. 2 Buchst. b der Erneuerbare-Energien-Verordnung verweist auf § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes. Diese Vorschrift existiert heute und regelt genau die Anerkennung ausländischer Herkunftsnachweise durch das Umweltbundesamt."
+  },
+  {
+    "fall": 72,
+    "urteil": "toter_verweis",
+    "stelle": "c) § 53a Absatz 6 des Energiesteuergesetzes,",
+    "begruendung": "Die Anlage zur EnSTransV führt unter Nummer 3 Buchstabe c ohne Hinweis auf altes Recht die Steuerentlastung nach § 53a Absatz 6 des Energiesteuergesetzes auf. § 53a Absatz 6 EnergieStG ist jedoch heute als weggefallen geführt."
+  }
+]

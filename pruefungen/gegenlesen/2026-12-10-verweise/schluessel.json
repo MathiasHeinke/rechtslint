@@ -1,0 +1,1388 @@
+[
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "bwhfv",
+   "28",
+   "svg-2025",
+   "81e"
+  ],
+  "roh": "§§ 81a bis 81e des Soldatenversorgungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 1
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "dmbilg",
+   "56e",
+   "treuhg",
+   "23a",
+   "3"
+  ],
+  "roh": "§ 23a Abs. 3 des Treuhandgesetzes",
+  "ziel_absatz": "3",
+  "fall": 2
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "sag",
+   "45",
+   "vag-2016",
+   "104a"
+  ],
+  "roh": "§§ 1b und 104a Absatz 2 Nummer 4 des Versicherungsaufsichtsgesetzes",
+  "ziel_absatz": "2",
+  "fall": 3
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "vereinsgdv",
+   "1",
+   "stgb",
+   "96a"
+  ],
+  "roh": "§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches",
+  "ziel_absatz": null,
+  "fall": 4
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "windseev-1",
+   "44",
+   "windseeg",
+   "48",
+   "4"
+  ],
+  "roh": "§ 48 Absatz 4 Satz 3 des Windenergie-auf-See-Gesetzes",
+  "ziel_absatz": "4",
+  "fall": 5
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "stvg",
+   "30a",
+   "leistbeschv",
+   "30c",
+   "1"
+  ],
+  "roh": "§ 30c Absatz 1 Nummer 5",
+  "ziel_absatz": "1",
+  "fall": 6
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "sag",
+   "45",
+   "vag-2016",
+   "110d"
+  ],
+  "roh": "§ 110d Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes",
+  "ziel_absatz": "1",
+  "fall": 7
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "chemsanktionsv",
+   "2",
+   "chemsanktionsv",
+   "2",
+   "11"
+  ],
+  "roh": "Absatz 11",
+  "ziel_absatz": "11",
+  "fall": 8
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "rag-11",
+   "2",
+   "rvo",
+   "1282"
+  ],
+  "roh": "§ 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes oder § 79 Abs. 2 des Reichsknappschaftsgesetzes",
+  "ziel_absatz": "2",
+  "fall": 9
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "windseeg",
+   "95",
+   "enwg-2005",
+   "118",
+   "12"
+  ],
+  "roh": "§ 118 Absatz 12 des Energiewirtschaftsgesetzes",
+  "ziel_absatz": "12",
+  "fall": 10
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "nsverbg",
+   "23a",
+   "rvo",
+   "1242b"
+  ],
+  "roh": "§ 1242b der Reichsversicherungsordnung",
+  "ziel_absatz": null,
+  "fall": 11
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "luftkostv",
+   "anlage",
+   "luftvzo",
+   "28b"
+  ],
+  "roh": "§ 28b LuftVZO",
+  "ziel_absatz": null,
+  "fall": 12
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "krwaffkontrg",
+   "22b",
+   "waffg-2002",
+   "59",
+   "4"
+  ],
+  "roh": "§ 59 Absatz 4 des Waffengesetzes",
+  "ziel_absatz": "4",
+  "fall": 13
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "rtrabwg-11abs3dv",
+   "1",
+   "rtrabwg-11abs3dv",
+   "37b"
+  ],
+  "roh": "§§ 37b, 37c, 37d",
+  "ziel_absatz": null,
+  "fall": 14
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "lag",
+   "232",
+   "lag",
+   "304"
+  ],
+  "roh": "§ 304",
+  "ziel_absatz": null,
+  "fall": 15
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "kredinstndlg",
+   "12",
+   "cscgkosto",
+   "52"
+  ],
+  "roh": "§§ 52, 53 der Kostenordnung",
+  "ziel_absatz": null,
+  "fall": 16
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "strsaareg",
+   "76",
+   "kstg-1977",
+   "19",
+   "1"
+  ],
+  "roh": "§ 19 Abs. 1 Ziff. 2 des Körperschaftsteuergesetzes",
+  "ziel_absatz": "1",
+  "fall": 17
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "bkleingg",
+   "12",
+   "bkleingg",
+   "563b",
+   "1"
+  ],
+  "roh": "§ 563b Abs. 1 und 2",
+  "ziel_absatz": "1",
+  "fall": 18
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 19
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 7 des Altersvorsorgeverträge-Zertifizierungsgesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "wphg",
+   "63",
+   "altzertg",
+   "7"
+  ],
+  "fall": 20
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "gkv-solg",
+   "art-14",
+   "sgb-5",
+   "73a"
+  ],
+  "roh": "§ 73a Fünftes Buch Sozialgesetzbuch",
+  "ziel_absatz": null,
+  "fall": 21
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 1 Abs. 2 des Berufsbildungsgesetzes",
+  "ziel_absatz": "2",
+  "schluessel": [
+   "mschnausbv-2004",
+   "3",
+   "bbig-2005",
+   "1"
+  ],
+  "fall": 22
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "eidkg",
+   "11",
+   "pauswg",
+   "13"
+  ],
+  "roh": "§§ 12 und 13 des Personalausweisgesetzes",
+  "ziel_absatz": null,
+  "fall": 23
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "veppgewg",
+   "1",
+   "svg-2025",
+   "55a"
+  ],
+  "roh": "§§ 55 und 55a des Soldatenversorgungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 24
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "amg-1976",
+   "97",
+   "amg-1976",
+   "97",
+   "2a"
+  ],
+  "roh": "Absätze 2a bis 2c",
+  "ziel_absatz": "2a",
+  "fall": 25
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "erpb-rgschg",
+   "3",
+   "blg-3",
+   "13"
+  ],
+  "roh": "§ 13 des Dritten Überleitungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 26
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "ewgv1016-68dv",
+   "12",
+   "blg-3",
+   "14"
+  ],
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 27
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "bmvi-ws-bgebv",
+   "anlage",
+   "binschzv",
+   "12"
+  ],
+  "roh": "§ 6 Absatz 1 und 2, §§ 7, 8, 12 BinSchZV",
+  "ziel_absatz": null,
+  "fall": 28
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "gsg",
+   "art-14",
+   "khg",
+   "18b"
+  ],
+  "roh": "§ 18b des Krankenhausfinanzierungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 29
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "marpol-ndv-8",
+   "art-3",
+   "marpol-ndv-8",
+   "art-3",
+   "4"
+  ],
+  "roh": "Abs. 4 und 13",
+  "ziel_absatz": "4",
+  "fall": 30
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "bwildschv",
+   "4",
+   "hgb",
+   "43",
+   "2"
+  ],
+  "roh": "§ 43 Abs. 2 bis 4 Satz 1 und 2 des Handelsgesetzbuchs",
+  "ziel_absatz": "2",
+  "fall": 31
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "hypablv",
+   "6",
+   "hypablv",
+   "18a"
+  ],
+  "roh": "§ 18a dieses Gesetzes",
+  "ziel_absatz": null,
+  "fall": 32
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "bewg-122abs3dv",
+   "1",
+   "bewg",
+   "94"
+  ],
+  "roh": "§§ 78 bis 94 des Gesetzes",
+  "ziel_absatz": null,
+  "fall": 33
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "hkstg",
+   "4",
+   "hkstg",
+   "46",
+   "2"
+  ],
+  "roh": "§ 46 Abs. 2",
+  "ziel_absatz": "2",
+  "fall": 34
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "hfzhvzvstg",
+   "1",
+   "bewg",
+   "21",
+   "1"
+  ],
+  "roh": "§ 21 Abs. 1 des Bewertungsgesetzes",
+  "ziel_absatz": "1",
+  "fall": 35
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "luftvg",
+   "10",
+   "vwvfg",
+   "73",
+   "9"
+  ],
+  "roh": "§ 73 Abs. 9 des Verwaltungsverfahrensgesetzes",
+  "ziel_absatz": "9",
+  "fall": 36
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "sgb-14",
+   "145",
+   "sgb-14",
+   "26c"
+  ],
+  "roh": "§ 26c",
+  "ziel_absatz": null,
+  "fall": 37
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "enwg-2005",
+   "23b",
+   "kvbg",
+   "13e"
+  ],
+  "roh": "§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 38
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "fl-hg",
+   "12",
+   "lag",
+   "270a"
+  ],
+  "roh": "§§ 267 bis 270a, 275 und 277a des Lastenausgleichsgesetzes",
+  "ziel_absatz": null,
+  "fall": 39
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "fmstbg",
+   "2",
+   "fmstbg",
+   "2",
+   "1"
+  ],
+  "roh": "Absatz 1 Nummer 4",
+  "ziel_absatz": "1",
+  "fall": 40
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "sgb-5",
+   "278",
+   "sgb-11",
+   "18",
+   "7"
+  ],
+  "roh": "§ 18 Absatz 7 des Elften Buches",
+  "ziel_absatz": "7",
+  "fall": 41
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 17 Absatz 1 des Kapitalanlagegesetzbuchs",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "wphg",
+   "35",
+   "kagb",
+   "17"
+  ],
+  "fall": 42
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "sag",
+   "53",
+   "kredwg",
+   "58"
+  ],
+  "roh": "§§ 36, 58, 58a, 59, 60, 172 und 174 oder § 45 des Kreditwesengesetzes",
+  "ziel_absatz": null,
+  "fall": 43
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "luftvg",
+   "10",
+   "vwvfg",
+   "73",
+   "3a"
+  ],
+  "roh": "§ 73 Absatz 3a des Verwaltungsverfahrensgesetzes",
+  "ziel_absatz": "3a",
+  "fall": 44
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "sgb-11",
+   "147",
+   "sgb-11",
+   "18",
+   "3a"
+  ],
+  "roh": "§ 18 Absatz 3a Satz 1 Nummer 2",
+  "ziel_absatz": "3a",
+  "fall": 45
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "jaktav",
+   "anlage",
+   "zpo",
+   "641c"
+  ],
+  "roh": "§ 641c ZPO",
+  "ziel_absatz": null,
+  "fall": 46
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "klwalabkg",
+   "art-2",
+   "bnatschg-2009",
+   "44"
+  ],
+  "fall": 47
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "bsg-1999",
+   "3",
+   "alg",
+   "1"
+  ],
+  "roh": "Anlage 1 des Gesetzes über die Alterssicherung der Landwirte",
+  "ziel_absatz": null,
+  "fall": 48
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "auslwbentschg",
+   "8",
+   "binschabf-bkag",
+   "47"
+  ],
+  "roh": "§§ 34, 36 Abs. 2, § 37 Abs. 2, §§ 38, 40 bis 47 des Ausführungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 49
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "bimschv-13-2021",
+   "41",
+   "gewo",
+   "16"
+  ],
+  "roh": "§ 16 Absatz 4 der Gewerbeordnung",
+  "ziel_absatz": "4",
+  "fall": 50
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "auslschuldabkag",
+   "89",
+   "cscgkosto",
+   "123"
+  ],
+  "roh": "§ 123 der Kostenordnung",
+  "ziel_absatz": null,
+  "fall": 51
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "hdlklschwv-1986",
+   "3",
+   "hdlklschwv-1986",
+   "2",
+   "5"
+  ],
+  "roh": "§ 2 Absatz 5 Nummer 3",
+  "ziel_absatz": "5",
+  "fall": 52
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "zv",
+   "4",
+   "besvng-2",
+   "i§82"
+  ],
+  "roh": "Artikel I § 82 des Zweiten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern",
+  "ziel_absatz": null,
+  "fall": 53
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "transprldv",
+   "3",
+   "transprldv",
+   "22a",
+   "3"
+  ],
+  "roh": "§ 22a Absatz 3",
+  "ziel_absatz": "3",
+  "fall": 54
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "leuchtrausbv",
+   "11",
+   "blg-3",
+   "14"
+  ],
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 55
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "bming",
+   "20",
+   "bbg-2009",
+   "160b"
+  ],
+  "roh": "§ 160b des Bundesbeamtengesetzes",
+  "ziel_absatz": null,
+  "fall": 56
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "prfgzfrankrv",
+   "2",
+   "bbig-2005",
+   "112"
+  ],
+  "roh": "§ 112 des Berufsbildungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 57
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "delegationsano-bev",
+   "v",
+   "brkg-2005",
+   "18"
+  ],
+  "roh": "§ 18 des Bundesreisekostengesetzes",
+  "ziel_absatz": null,
+  "fall": 58
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "lasaareg",
+   "39",
+   "blg-3",
+   "14"
+  ],
+  "roh": "§ 14 des Dritten Überleitungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 59
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "hstruktg",
+   "art-7-2",
+   "bpolbg",
+   "17"
+  ],
+  "roh": "§§ 17 und 18 des Bundespolizeibeamtengesetzes",
+  "ziel_absatz": null,
+  "fall": 60
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "wwsug",
+   "art-28",
+   "wwsuvtr",
+   "art-8-5"
+  ],
+  "roh": "Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik",
+  "ziel_absatz": null,
+  "fall": 61
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "stvzoausnv-6",
+   "7",
+   "stvzoausnv-6",
+   "10"
+  ],
+  "roh": "§ 10",
+  "ziel_absatz": null,
+  "fall": 62
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "sachenrberg",
+   "73",
+   "pfandbg",
+   "14",
+   "1"
+  ],
+  "roh": "§ 14 Abs. 1 des Pfandbriefgesetzes",
+  "ziel_absatz": "1",
+  "fall": 63
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "svg-2025",
+   "71",
+   "bgb",
+   "1587b"
+  ],
+  "roh": "§ 1587b des Bürgerlichen Gesetzbuchs",
+  "ziel_absatz": null,
+  "fall": 64
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "awv-2013",
+   "55a",
+   "s-fv-2026",
+   "5a"
+  ],
+  "roh": "§§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung",
+  "ziel_absatz": null,
+  "fall": 65
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "bverfschg",
+   "6",
+   "madg-2026",
+   "3",
+   "3"
+  ],
+  "roh": "§ 3 Absatz 3 Satz 1 des MAD-Gesetzes",
+  "ziel_absatz": "3",
+  "fall": 66
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "windseev-2",
+   "22",
+   "windseeg",
+   "48",
+   "2"
+  ],
+  "roh": "§ 48 Absatz 2 Satz 3 und Absatz 4 Satz 1 Nummer 2 oder § 57 Absatz 2, 3 und 5 des Windenergie-auf-See-Gesetzes",
+  "ziel_absatz": "2",
+  "fall": 67
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "sgb-4",
+   "109",
+   "sgb-5",
+   "44c"
+  ],
+  "roh": "§ 44c des Fünften Buches",
+  "ziel_absatz": null,
+  "fall": 68
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "amg-1976",
+   "105",
+   "amg-1976",
+   "23"
+  ],
+  "roh": "§ 22 Abs. 2 Satz 2 und Abs. 4 bis 7 und § 23 Abs. 3",
+  "ziel_absatz": "3",
+  "fall": 69
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "sgb-5",
+   "349",
+   "sgb-5",
+   "342",
+   "2b"
+  ],
+  "roh": "§ 342 Absatz 2a, 2b und 2c",
+  "ziel_absatz": "2b",
+  "fall": 70
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 3 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "3",
+  "schluessel": [
+   "ausglmechv-2015",
+   "14",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 71
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "enstransv",
+   "anlage",
+   "energiestg",
+   "53a",
+   "6"
+  ],
+  "roh": "§ 53a Absatz 6 des Energiesteuergesetzes",
+  "ziel_absatz": "6",
+  "fall": 72
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "jbeitro",
+   "6",
+   "zpo",
+   "761"
+  ],
+  "roh": "§§ 735 bis 737, 739 bis 741, 743, 745 bis 748, 753 Absatz 4 bis 8, die §§ 755, 757a, 758, 758a, 759, 761, 762, 764, 765a, 766, 771 bis 776, 778, 779, 781 bis 784, 786, 788, 789, 792, 793, 802a bis 802i, 802j Absatz 1 und 3, die §§ 802k bis 827, 828 Absatz 2 und 3, die §§ 829, 830 bis 837a, 840 Absatz 1, 2 Satz 2, die §§ 841 bis 886, 899 bis 910 der Zivilprozessordnung",
+  "ziel_absatz": null,
+  "fall": 73
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "seebewachv",
+   "anlage",
+   "waffg-2002",
+   "52a"
+  ],
+  "roh": "§§ 51, 52, 52a und 53 des Waffengesetzes",
+  "ziel_absatz": null,
+  "fall": 74
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "rheinmaindonschstrg",
+   "4",
+   "rheinmaindonschstrg",
+   "2"
+  ],
+  "roh": "§ 2 Nr. 1 bis 5",
+  "ziel_absatz": null,
+  "fall": 75
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "fl-hg",
+   "23",
+   "fl-hg",
+   "18"
+  ],
+  "roh": "§§ 3, 10 oder 18",
+  "ziel_absatz": null,
+  "fall": 76
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "sozsichabk-ndabk2zabkturg",
+   "art-3",
+   "rvo",
+   "1303",
+   "1"
+  ],
+  "roh": "§ 1303 Abs. 1 Satz 3 der Reichsversicherungsordnung",
+  "ziel_absatz": "1",
+  "fall": 77
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "vstg-1974",
+   "12",
+   "bewg",
+   "106"
+  ],
+  "roh": "§ 106 des Bewertungsgesetzes",
+  "ziel_absatz": null,
+  "fall": 78
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 79 Absatz 4 des Erneuerbare-Energien-Gesetzes",
+  "ziel_absatz": "4",
+  "schluessel": [
+   "ausglmechv-2015",
+   "7",
+   "eeg-2014",
+   "79"
+  ],
+  "fall": 79
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "begdv-1",
+   "24",
+   "begdv-1",
+   "18a"
+  ],
+  "roh": "§§ 2, 13a und 18a",
+  "ziel_absatz": null,
+  "fall": 80
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "strabeg",
+   "5",
+   "ao-1977",
+   "370a"
+  ],
+  "roh": "§§ 370 und 370a der Abgabenordnung",
+  "ziel_absatz": null,
+  "fall": 81
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "binschuo-2018",
+   "33",
+   "prodsg2011v-10",
+   "3",
+   "1"
+  ],
+  "roh": "§ 3 Absatz 1 der Verordnung über Sportboote und Wassermotorräder",
+  "ziel_absatz": "1",
+  "fall": 82
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "fzglackausbv",
+   "2",
+   "bbig-2005",
+   "29",
+   "1"
+  ],
+  "roh": "§ 27a Abs. 1 der Handwerksordnung und § 29 Abs. 1 des Berufsbildungsgesetzes",
+  "ziel_absatz": "1",
+  "fall": 83
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "liqv",
+   "vorspann",
+   "liqv",
+   "9"
+  ],
+  "roh": "§ 9 dieser Verordnung",
+  "ziel_absatz": null,
+  "fall": 84
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "rag-19",
+   "13",
+   "rvo",
+   "1282"
+  ],
+  "roh": "§ 1282 Abs. 1 der Reichsversicherungsordnung, § 59 Abs. 1 des Angestelltenversicherungsgesetzes und § 79 Abs. 1 des Reichsknappschaftsgesetzes",
+  "ziel_absatz": "1",
+  "fall": 85
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "ausglfog-1965",
+   "11",
+   "uergg-2",
+   "15"
+  ],
+  "roh": "§ 15 Abs. 2 des Zweiten Umstellungsergänzungsgesetzes",
+  "ziel_absatz": "2",
+  "fall": 86
+ },
+ {
+  "gruppe": "weggefallen_beide",
+  "schluessel": [
+   "binschprg",
+   "14",
+   "binschprg",
+   "84"
+  ],
+  "roh": "§ 84",
+  "ziel_absatz": null,
+  "fall": 87
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "zollkostv",
+   "1",
+   "energiestv",
+   "3"
+  ],
+  "roh": "Anlage 3 EnergieStV",
+  "ziel_absatz": null,
+  "fall": 88
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "asylvfg-1992",
+   "87a",
+   "asylvfg-1992",
+   "29",
+   "1"
+  ],
+  "roh": "§§ 27, 29 Abs. 1 und 2",
+  "ziel_absatz": "1",
+  "fall": 89
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "pkdbsa",
+   "48",
+   "vag-2016",
+   "11a"
+  ],
+  "roh": "§ 11a VAG",
+  "ziel_absatz": null,
+  "fall": 90
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "vsorglastvteilstvtr",
+   "14",
+   "svg-2025",
+   "92b"
+  ],
+  "roh": "§ 92b SVG",
+  "ziel_absatz": null,
+  "fall": 91
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "arznrav-1993-11",
+   "1",
+   "sgb-5",
+   "311a",
+   "1"
+  ],
+  "roh": "§ 311a Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch",
+  "ziel_absatz": "1",
+  "fall": 92
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "krwg",
+   "69",
+   "krwg",
+   "47",
+   "9"
+  ],
+  "roh": "§ 47 Absatz 4 oder Absatz 9 Satz 1, § 51 Absatz 1 Satz 1 oder § 59 Absatz 2",
+  "ziel_absatz": "9",
+  "fall": 93
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "cw-ag",
+   "6a",
+   "cw-ag",
+   "6a",
+   "6"
+  ],
+  "roh": "Absatz 6",
+  "ziel_absatz": "6",
+  "fall": 94
+ },
+ {
+  "gruppe": "fehlt_nur_wir",
+  "schluessel": [
+   "bnatschg-2009",
+   "23",
+   "bnatschg-2009",
+   "41a"
+  ],
+  "roh": "§ 41a",
+  "ziel_absatz": null,
+  "fall": 95
+ },
+ {
+  "gruppe": "weggefallen_nur_sie",
+  "schluessel": [
+   "luftpersvdv-2",
+   "17",
+   "luftpersv",
+   "88a"
+  ],
+  "roh": "§ 88a LuftPersV",
+  "ziel_absatz": null,
+  "fall": 96
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "rvermvg",
+   "6",
+   "gg",
+   "art-134",
+   "135"
+  ],
+  "roh": "Artikel 134 Abs. 4 und 135 Abs. 5 und 6 des Grundgesetzes für die Bundesrepublik Deutschland",
+  "ziel_absatz": "135",
+  "fall": 97
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "aregv",
+   "15",
+   "aregv",
+   "13",
+   "4"
+  ],
+  "roh": "§ 13 Absatz 3 und 4",
+  "ziel_absatz": "4",
+  "fall": 98
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "atg",
+   "10",
+   "atg",
+   "11",
+   "1"
+  ],
+  "roh": "§ 11 Abs. 1 Nr. 6",
+  "ziel_absatz": "1",
+  "fall": 99
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "unsekrsitzabkg",
+   "art-3",
+   "unsekrsitzabkg",
+   "art-24",
+   "2"
+  ],
+  "roh": "Artikel 24 Abs. 2",
+  "ziel_absatz": "2",
+  "fall": 100
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "bnetzafreqzutbgebv",
+   "anlage",
+   "tkg-2021",
+   "55",
+   "8"
+  ],
+  "roh": "§ 55 Absatz 8 des Telekommunikationsgesetzes",
+  "ziel_absatz": "8",
+  "fall": 101
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "sgb-5",
+   "279",
+   "sgb-5",
+   "62",
+   "4"
+  ],
+  "roh": "§§ 37, 38, 40 Absatz 1 Satz 1 und 2, Absatz 2 und 3, die §§ 41, 42 Absatz 1 bis 3, § 43 Absatz 2, die §§ 58, 59 Absatz 1 bis 3, 5 und 6, die §§ 60, 62 Absatz 1 Satz 1 erster Halbsatz, Absatz 2, 3 Satz 1 und 4 und Absatz 4 bis 6, § 63 Absatz 1 und 2, 3 Satz 2 und 3, Absatz 3a bis 5, § 64 Absatz 1 und 2 Satz 2, Absatz 3 Satz 2 und 3 und die §§ 64a und 66",
+  "ziel_absatz": "4",
+  "fall": 102
+ },
+ {
+  "gruppe": "fehlt_beide",
+  "schluessel": [
+   "kapr-fbv",
+   "23",
+   "wphg",
+   "31d"
+  ],
+  "roh": "§ 31d des Wertpapierhandelsgesetzes",
+  "ziel_absatz": null,
+  "fall": 103
+ },
+ {
+  "gruppe": "absatz_weggefallen_nur_wir",
+  "schluessel": [
+   "heimg",
+   "21",
+   "heimg",
+   "14",
+   "7"
+  ],
+  "roh": "§ 14 Abs. 7",
+  "ziel_absatz": "7",
+  "fall": 104
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_wir",
+  "schluessel": [
+   "schaumwzwstv-2010",
+   "50",
+   "schaumwzwstg-2009",
+   "46",
+   "3"
+  ],
+  "roh": "§ 46 Absatz 3 des Gesetzes",
+  "ziel_absatz": "3",
+  "fall": 105
+ },
+ {
+  "gruppe": "absatz_fehlt_beide",
+  "schluessel": [
+   "treuhunt-v",
+   "3",
+   "treuhg",
+   "23a",
+   "3"
+  ],
+  "roh": "§ 23a Abs. 3 des Treuhandgesetzes",
+  "ziel_absatz": "3",
+  "fall": 106
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 45 des Bundesbeamtengesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "postbatzv",
+   "2",
+   "bbg-2009",
+   "45"
+  ],
+  "fall": 107
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 23 des Energiesteuergesetzes",
+  "ziel_absatz": null,
+  "schluessel": [
+   "ebev-2030",
+   "anlage-1",
+   "energiestg",
+   "23"
+  ],
+  "fall": 108
+ },
+ {
+  "gruppe": "weggefallen_nur_wir",
+  "schluessel": [
+   "kwkg-2016",
+   "33a",
+   "kwkg-2016",
+   "29"
+  ],
+  "roh": "§§ 26 bis 29",
+  "ziel_absatz": null,
+  "fall": 109
+ },
+ {
+  "gruppe": "fehlt_nur_sie",
+  "schluessel": [
+   "ptbbgebv",
+   "1",
+   "beschg",
+   "2"
+  ],
+  "roh": "Anlage 2 Abschnitt 4 Beschussgesetz",
+  "ziel_absatz": null,
+  "fall": 110
+ },
+ {
+  "gruppe": "absatz_fehlt_nur_sie",
+  "schluessel": [
+   "svbezgrv-2018",
+   "2",
+   "sgb-4",
+   "18",
+   "1"
+  ],
+  "roh": "§ 18 Absatz 1 des Vierten Buches Sozialgesetzbuch",
+  "ziel_absatz": "1",
+  "fall": 111
+ },
+ {
+  "gruppe": "vergleich",
+  "roh": "§ 32 Absatz 1 des Kreditwesengesetzes",
+  "ziel_absatz": "1",
+  "schluessel": [
+   "wphg",
+   "3",
+   "kredwg",
+   "32"
+  ],
+  "fall": 112
+ }
+]

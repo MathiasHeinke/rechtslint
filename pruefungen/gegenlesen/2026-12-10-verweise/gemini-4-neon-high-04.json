@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 25,
+    "urteil": "toter_verweis",
+    "stelle": "der Absätze 2a bis 2c",
+    "begruendung": "§ 97 Abs. 4 Nr. 1 AMG verweist ohne zeitliche oder sachliche Einschränkung auf die Absätze 2a bis 2c desselben Paragrafen. Da Absatz 2a nach dem gezeigten heutigen Stand weggefallen ist und nichts im Text dies erklärt, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 26,
+    "urteil": "toter_verweis",
+    "stelle": "§ 13 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1)",
+    "begruendung": "§ 3 ERPBürgschG ordnet im Präsens die Geltung des Gesetzes im Land Berlin nach Maßgabe des § 13 des Dritten Überleitungsgesetzes an, wobei Datum und Fundstelle lediglich das Vollzitat des Gesetzes bilden und kein Übergangsrecht oder Altfälle erkennen lassen. Da § 13 im Dritten Überleitungsgesetz heute nicht mehr vorhanden ist, geht der Verweis ins Leere."
+  },
+  {
+    "fall": 27,
+    "urteil": "toter_verweis",
+    "stelle": "§ 14 des Dritten Überleitungsgesetzes",
+    "begruendung": "§ 12 EWGV1016/68DV ordnet als geltende Berlin-Klausel im Präsens die Geltung der Verordnung nach § 14 des Dritten Überleitungsgesetzes an, ohne dies auf Altfälle oder früheres Recht zu beschränken. Da § 14 im Dritten Überleitungsgesetz heute nicht vorhanden ist, handelt es sich um einen toten Verweis."
+  },
+  {
+    "fall": 28,
+    "urteil": "toter_verweis",
+    "stelle": "§ 6 Absatz 1 und 2, §§ 7, 8, 12 BinSchZV",
+    "begruendung": "Nummer 7012 des Gebühren- und Auslagenverzeichnisses verweist als laufender Gebührentatbestand unter anderem auf § 12 BinSchZV. Da § 12 BinSchZV heute als weggefallen geführt wird und der Text dies nicht erklärt, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 29,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 18b des Krankenhausfinanzierungsgesetzes",
+    "begruendung": "Art. 14 Abs. 2 Satz 3 GSG schließt die Anwendung des § 18b des Krankenhausfinanzierungsgesetzes ausdrücklich nur für einen abgeschlossenen Übergangszeitraum bis zum 31. Dezember 2004 aus. Der Verweis meint damit erkennbar historisches Übergangsrecht für den damals maßgeblichen Zeitraum."
+  },
+  {
+    "fall": 30,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "gemäß den Regeln 5 Abs. 4 und 13",
+    "begruendung": "Die Stelle „gemäß den Regeln 5 Abs. 4 und 13“ verweist im Satzzusammenhang auf Regel 5 Abs. 4 und Regel 13 der Anlage VI des Internationalen Übereinkommens von 1973 (MARPOL), nicht auf Absätze des Art. 3 MARPOLÄndV 8. Ein Eigenverweis auf Absätze der Verordnung steht so nicht im Text."
+  },
+  {
+    "fall": 31,
+    "urteil": "toter_verweis",
+    "stelle": "§ 43 Abs. 2 bis 4 Satz 1 und 2 des Handelsgesetzbuchs",
+    "begruendung": "§ 4 Abs. 2 BWildSchV ordnet für laufende Aufzeichnungspflichten die sinngemäße Geltung des § 43 Abs. 2 bis 4 Satz 1 und 2 des Handelsgesetzbuchs an, ohne dass ein Übergangs- oder Altfallbezug erkennbar wäre. Da eine Einheit „43“ im heutigen Handelsgesetzbuch nicht vorhanden ist, liegt ein toter Verweis vor."
+  },
+  {
+    "fall": 32,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach den Vorschriften des Vermögensgesetzes kann durch Hinterlegung bei der gemäß § 18a dieses Gesetzes zuständigen Stelle",
+    "begruendung": "Der Ausdruck „§ 18a dieses Gesetzes“ bezieht sich erkennbar auf das unmittelbar zuvor genannte Vermögensgesetz und nicht auf die Hypothekenablöseverordnung selbst, die eine Verordnung ist. Der angegebene Verweis auf einen § 18a der HypAblV besteht daher nicht."
+  }
+]

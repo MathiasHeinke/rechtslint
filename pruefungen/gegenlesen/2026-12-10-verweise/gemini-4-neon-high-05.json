@@ -1,0 +1,50 @@
+[
+  {
+    "fall": 33,
+    "urteil": "gewollt_historisch",
+    "stelle": "§§ 78 bis 94 des Gesetzes",
+    "begruendung": "§ 1 gilt ausdrücklich nur für Einheitswerte auf Grundlage der Wertverhältnisse vom 1. Januar 1964 bei bebauten Grundstücken in Berlin (West) für Feststellungszeitpunkte vor dem 1. Januar 1994. Der Verweis auf die §§ 78 bis 94 BewG betrifft daher erkennbar historische Altfälle, sodass das Fehlen einer eigenen Einheit § 94 im heutigen BewG textlich erklärt ist."
+  },
+  {
+    "fall": 34,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§ 46 Abs. 2 des bis zum 31. Dezember 1992 geltenden Kriegsgefangenenentschädigungsgesetzes",
+    "begruendung": "Der Verweis in § 4 Abs. 1 HKStG meint erkennbar nicht § 46 HKStG, sondern ausdrücklich § 46 Abs. 2 des bis zum 31. Dezember 1992 geltenden Kriegsgefangenenentschädigungsgesetzes. Er zeigt damit auf ein anderes Gesetz als angegeben und dort zugleich auf eine ausdrücklich frühere Fassung."
+  },
+  {
+    "fall": 35,
+    "urteil": "gewollt_historisch",
+    "stelle": "§ 21 Abs. 1 des Bewertungsgesetzes",
+    "begruendung": "Die Vorschrift regelt ausschließlich eine einmalige Übergangsabweichung für die Hauptfeststellung der Einheitswerte auf den historischen Stichtag 1. Januar 1993. Der Verweis auf § 21 Abs. 1 BewG meint erkennbar das für diesen abgeschlossenen Vorgang maßgebliche alte Recht."
+  },
+  {
+    "fall": 36,
+    "urteil": "toter_verweis",
+    "stelle": "§ 73 Abs. 9 des Verwaltungsverfahrensgesetzes",
+    "begruendung": "§ 10 Abs. 2 Nr. 2 Satz 3 LuftVG verweist ohne historischen oder übergangsrechtlichen Vorbehalt auf eine Stellungnahme nach § 73 Abs. 9 VwVfG. § 73 VwVfG enthält heute jedoch nur noch die nummerierten Absätze 1 bis 4, sodass Absatz 9 nicht mehr existiert."
+  },
+  {
+    "fall": 37,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "nach dem Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung:\n1. die Hilfe zur Pflege nach § 26c",
+    "begruendung": "Der Verweis auf § 26c in § 145 Abs. 2 Nr. 1 SGB XIV meint nicht das SGB XIV, sondern ausdrücklich das im Einleitungssatz genannte Bundesversorgungsgesetz in der am 31. Dezember 2023 geltenden Fassung. Damit ist ein anderes Gesetz als angegeben gemeint (und zudem erkennbar historisches Übergangsrecht)."
+  },
+  {
+    "fall": 38,
+    "urteil": "kein_solcher_verweis",
+    "stelle": "§§ 13b, 13d, 13e, 13g und 50 des Kohleverstromungsbeendigungsgesetzes",
+    "begruendung": "Im Zusammenhang mit § 13a in Nummer 11 und § 13f in Nummer 12b sowie mangels entsprechender Buchstabenparagraphen im KVBG meinen die §§ 13b, 13d, 13e und 13g erkennbar das EnWG selbst, während sich die Gesetzesbezeichnung nur auf § 50 KVBG bezieht. Ein Verweis auf einen § 13e KVBG liegt damit der Sache nach nicht vor."
+  },
+  {
+    "fall": 39,
+    "urteil": "toter_verweis",
+    "stelle": "§§ 267 bis 270a, 275 und 277a des Lastenausgleichsgesetzes",
+    "begruendung": "§ 12 Satz 1 FlüHG ordnet ohne historischen Vorbehalt die entsprechende Anwendung unter anderem der §§ 267 bis 270a des Lastenausgleichsgesetzes an. Eine Einheit § 270a gibt es im LAG heute jedoch nicht mehr (auf § 270 folgt unmittelbar § 271), und nichts im Text erklärt diesen Wegfall."
+  },
+  {
+    "fall": 40,
+    "urteil": "toter_verweis",
+    "stelle": "Absatz 1 Nummer 4",
+    "begruendung": "§ 2 Abs. 1 FMStBG verweist ohne Nennung eines anderen Paragraphen oder Gesetzes auf „Absatz 1 Nummer 4“, was auf § 2 Abs. 1 Nr. 4 FMStBG zeigt. § 2 Abs. 1 besteht jedoch aus einem einzigen Satz ohne Nummerierung, und nichts im Text erklärt das Fehlen dieser Gliederungsstelle."
+  }
+]
