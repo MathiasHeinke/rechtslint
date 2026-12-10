@@ -1,11 +1,11 @@
 {
  "code": "V05",
- "vor_filter": 1198,
+ "vor_filter": 1268,
  "nach_filter": 384,
  "gefiltert_nach_grund": {
   "erledigtes-gesetz": 47,
   "fassung": 87,
-  "eingangsformel": 468,
+  "eingangsformel": 538,
   "uebergangsvorschrift": 162,
   "berlin-klausel": 21,
   "abgeloeste-jahresfassung": 26,

@@ -21,8 +21,8 @@ def v06(G, N, beleg):
     for v in N['verweise']:
         if v.get('grund') != 'eingangsformel' or v['art'] != 'extern':
             continue   # intern hieße: die Verordnung ermächtigt sich selbst, also ein unaufgelöster Name
-        if v['ergebnis'] not in ('weggefallen', 'fehlt'):
-            continue
+        if v['ergebnis'] not in ('weggefallen', 'fehlt') or v.get('aenderungsnachweis'):
+            continue   # „der durch Artikel 1 Nr. 15 des … eingefügt worden ist“: Änderungsnachweis, keine Grundlage
         key = (v['ziel'], v['ziel_absatz'])
         if key in gesehen:
             continue
@@ -60,6 +60,19 @@ def norm_titel(t):
     t = (t or '').translate(UML).lower()
     t = re.sub(r'\((?:weggefallen|aufgehoben)\)|\(zu (?:den )?(?:§§?|art\.?|artikel|nummer|nr\.)[^)]*\)', '', t)
     return re.sub(r'[^a-z0-9]+', '', t)
+
+
+FUELLWORT = {'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einer', 'eines', 'einem', 'einen', 'von', 'vom',
+             'und', 'oder', 'sowie', 'für', 'bei', 'beim', 'auf', 'zu', 'zum', 'zur', 'im', 'in', 'an', 'am', 'mit', 'aus',
+             'über', 'nach', 'gegen', 'durch', 'bzw', 'als'}
+
+
+def inhaltswoerter(t):
+    """Stämme der Inhaltswörter eines Titels, ohne Füllwörter, Zahl und Schreibweise („Basis-Schulung“, „Genehmigungen“)."""
+    from .namen import stamm
+    t = re.sub(r'\((?:weggefallen|aufgehoben)\)|\(zu (?:den )?(?:§§?|Art\.?|Artikel|Nummer|Nr\.)[^)]*\)', '', t or '')
+    return frozenset(stamm(w).rstrip('ns') for w in re.findall(r'[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*', t)
+                     if w.lower() not in FUELLWORT)
 
 
 def _art(k):
@@ -151,11 +164,11 @@ def t04(G, beleg_fn):
         spannen = []   # „Erster Teil | §§ 1 - 22“: Übersicht nur bis zur Gliederung, die Spanne deckt ihre Normen
         arten = {art for art, _, _, _, _ in E}
 
-        def befund(art_fehler, zeile, ziel, notiz):
+        def befund(art_fehler, zeile, ziel, notiz, grund=None):
             out.append(({'code': 'T04', 'ort': T['id'], 'absatz': None, 'zitat': zeile[:220], 'ziel': ziel,
                          'ziel_absatz': None, 'stufe': 'kandidat', 'beleg': bel, 'notiz': notiz, 'vorschlag': '',
                          'ebene': 'norm', 'treffer': art_fehler + ': ' + (ziel.rsplit('/', 1)[1] if ziel else zeile[:60])},
-                        None))
+                        grund))
         for art, nr, bis, titel, zeile in E:
             t_weg = bool(WEG.match(titel)) or bool(re.search(r'\((?:weggefallen|aufgehoben)\)\s*$', titel))
             if bis:
@@ -180,8 +193,10 @@ def t04(G, beleg_fn):
                     a, b = norm_titel(titel), norm_titel(N['titel'])
                     if a and b and a != b and not (a.startswith(b) or b.startswith(a)):
                         r = difflib.SequenceMatcher(None, a, b).ratio()
+                        # gleiche Inhaltswörter („Inanspruchnahme der Genehmigung“ / „… von Genehmigungen“): nur Schreibweise
                         befund('titel-weicht-ab' if r < 0.9 else 'titel-weicht-leicht-ab', zeile, N['id'],
-                               f'Übersicht „{titel[:70]}“, Norm „{N["titel"][:70]}“')
+                               f'Übersicht „{titel[:70]}“, Norm „{N["titel"][:70]}“',
+                               'nur-schreibweise' if inhaltswoerter(titel) == inhaltswoerter(N['titel']) else None)
         # geltende Normen, die die Übersicht nicht nennt
         nach = False
         for N in G['normen']:

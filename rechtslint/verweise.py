@@ -60,6 +60,7 @@ ALTE_FASSUNG_GENANNT = re.compile(r'(?:[Gg]esetz(?:es|s)?|[Gg]esetzbuch(?:es|s)?
 ABK_UNBEKANNT = re.compile(r'\s+([A-ZÄÖÜ][a-zäöüß]*[A-ZÄÖÜ][\wäöüß]*)(?=[\s,.;:)]|$)')
 AUSNAHME_VON = re.compile(r'\b(?:das|die|der)\s+((?:[A-ZÄÖÜ][\w\-äöüß]*\s+){0,3}[A-ZÄÖÜ]?[\w\-äöüß]*(?:[Gg]esetz|[Gg]esetzbuch|[Oo]rdnung|[Vv]erordnung))'
                           r'\s*,?\s+mit Ausnahme\s+(?:des|der|von)\s+(?:(?:den|dem|der|des)\s+)?$')
+DURCH = re.compile(r'\bdurch\s+(?:(?:die|den|das)\s+)?(?:§§?\s*|Art(?:ikel|\.)?\s*)?$')
 MONAT = r'(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)'
 # „des bis zum 31. Dezember 1992 geltenden Kriegsgefangenenentschädigungsgesetzes“, „des entsprechend anzuwendenden
 # Abkommens“: Beifügung zwischen Artikel und Name
@@ -528,6 +529,12 @@ class Leser:
                             v['absatz1_ohne_zaehlung'] = True
                     if aelter and v['ergebnis'] in ('fehlt', 'weggefallen'):
                         v['v05'] = 'aelter'
+                    elif aelter and v['ergebnis'] == 'ok' and (
+                            norm_slug.startswith(('eingangsformel', 'praeambel')) or ERMAECHTIGUNG.match(text)):
+                        # „Auf Grund des § 25 des Berufsbildungsgesetzes“ in einer Verordnung von 1996: gemeint ist das
+                        # Gesetz von 1969; dass die Neufassung von 2005 auch einen § 25 hat, belegt nichts
+                        v['v05'] = 'aelter'
+                        v['v05_ziel_vorhanden'] = True
                     if z.get('stamm'):
                         v['stammgesetz'] = True
                     if z.get('ohne_name'):
@@ -545,6 +552,10 @@ class Leser:
                 if (norm_slug.startswith(('eingangsformel', 'praeambel')) or ERMAECHTIGUNG.match(text)) and not v['historisch']:
                     v['historisch'] = True
                     v['grund'] = 'eingangsformel'
+                if DURCH.search(text, max(0, g['von'] - 40), g['von']):
+                    # „§ 32 LuftVG, der durch Artikel 1 Nr. 15 des Zehnten Gesetzes … eingefügt worden ist“:
+                    # nennt die Änderung, nicht die Ermächtigung
+                    v['aenderungsnachweis'] = True
                 out.append(v)
         self.mehrdeutig(text, out)
         out.extend(self.absatz_bezuege(N, A, text, belegt))

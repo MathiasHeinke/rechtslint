@@ -166,6 +166,7 @@ def _gesetz_befunde(G, alle_gii=frozenset()):
                 b['notiz'] = ('Vollzitat vom ' + v['v05'] + ', das Ziel ist jünger') if v['v05'] != 'aelter' else \
                     'zitierendes Gesetz ist älter als die Neufassung gleichen Namens; Ziel dort ' + (
                         'ohne Absatzzählung, der zitierte Absatz 1 stammt aus der alten Fassung' if v.get('absatz1_ohne_zaehlung')
+                        else 'vorhanden, gemeint ist aber das alte Gesetz' if v.get('v05_ziel_vorhanden')
                         else v['ergebnis'])
             if ueb:
                 b['uebergang'] = True

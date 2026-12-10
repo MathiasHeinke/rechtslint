@@ -65,16 +65,16 @@ nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/tabstg-2009	b
 nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/weing-1994	bund/weing-1994/8c	eintrag-ohne-norm (weggefallen): TOC lists § 8c [(weggefallen)]; body has no unit 8c	
 nur_sie	unser-leser-findet-es-nicht	bund/berversv-2017	bund/berversv-2017/28	eintrag-ohne-norm: TOC lists § 28 [Inkrafttreten]; body has no unit 28	
 nur_sie	unser-leser-findet-es-nicht	bund/binschuo2018anh-iii	bund/binschuo2018anh-iii/anlage-1	eintrag-ohne-norm: TOC lists Anlage 1 [Anforderungen an Kompasse und Steuerkurstransmitter]; body has no unit 1	
-gemeinsam		bund/btmg-1981	bund/btmg-1981/18a	eintrag-ohne-norm: TOC lists § 18a [Verbote]; body has no unit 18a	T04-000096
+gemeinsam		bund/btmg-1981	bund/btmg-1981/18a	eintrag-ohne-norm: TOC lists § 18a [Verbote]; body has no unit 18a	T04-000075
 nur_sie	unser-leser-findet-es-nicht	bund/hwwahlo	bund/hwwahlo/anlage-c	eintrag-ohne-norm: TOC lists Anlage C [Wahlordnung für die Wahlen der Mitglieder der Vollversammlung der Handwerkskamme]; body has no unit 	
-gemeinsam		bund/sgb-11	bund/sgb-11/92d	eintrag-ohne-norm: TOC lists § 92d [Alternative Überleitung der Pflegesätze]; body has no unit 92d	T04-000188
-gemeinsam		bund/sgb-11	bund/sgb-11/92e	eintrag-ohne-norm: TOC lists § 92e [Verfahren für die Umrechnung]; body has no unit 92e	T04-000189
-gemeinsam		bund/sgb-11	bund/sgb-11/92f	eintrag-ohne-norm: TOC lists § 92f [Pflichten der Beteiligten]; body has no unit 92f	T04-000190
+gemeinsam		bund/sgb-11	bund/sgb-11/92d	eintrag-ohne-norm: TOC lists § 92d [Alternative Überleitung der Pflegesätze]; body has no unit 92d	T04-000143
+gemeinsam		bund/sgb-11	bund/sgb-11/92e	eintrag-ohne-norm: TOC lists § 92e [Verfahren für die Umrechnung]; body has no unit 92e	T04-000144
+gemeinsam		bund/sgb-11	bund/sgb-11/92f	eintrag-ohne-norm: TOC lists § 92f [Pflichten der Beteiligten]; body has no unit 92f	T04-000145
 gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/afrg	bund/afrg/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Sozialgesetzbuch (SGB) Drittes Buch (III) - Arbeitsförderung -]	T04-000001
 gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/afrg	bund/afrg/art-11	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 11 [Änderung des Arbeitsförderungsgesetzes]	T04-000002
 gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/afrg	bund/afrg/art-82	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 82 [Aufhebung von Vorschriften]	T04-000003
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/akg	bund/akg/86	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 86 [Aufhebung von Gesetzesvorschriften]	T04-000010
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/akg	bund/akg/96	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 96 [Änderung des Einkommensteuergesetzes]	T04-000011
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/akg	bund/akg/86	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 86 [Aufhebung von Gesetzesvorschriften]	T04-000008
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/akg	bund/akg/96	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 96 [Änderung des Einkommensteuergesetzes]	T04-000009
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/amrnog	bund/amrnog/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 []; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/amrnog	bund/amrnog/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 2 []; body has no unit 2	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/amrnog	bund/amrnog/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 3 []; body has no unit 3	
@@ -105,8 +105,8 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/arbzrg	bund/arbzrg/6	ei
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/arbzrg	bund/arbzrg/7	eintrag-norm-nicht-abgedruckt: TOC lists § 7 [Abweichende Regelungen]; body has no unit 7	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/arbzrg	bund/arbzrg/8	eintrag-norm-nicht-abgedruckt: TOC lists § 8 [Gefährliche Arbeiten]; body has no unit 8	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/arbzrg	bund/arbzrg/9	eintrag-norm-nicht-abgedruckt: TOC lists § 9 [Sonn- und Feiertagsruhe]; body has no unit 9	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bbergg	bund/bbergg/174	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 174 [Änderung von Bundesgesetzen]	T04-000036
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bbergg	bund/bbergg/175	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 175 [Außerkrafttreten von Bundesrecht]	T04-000037
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bbergg	bund/bbergg/174	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 174 [Änderung von Bundesgesetzen]	T04-000028
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bbergg	bund/bbergg/175	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 175 [Außerkrafttreten von Bundesrecht]	T04-000029
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/berlinfg	bund/berlinfg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel I []; body has no unit I	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/berlinfg	bund/berlinfg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel II []; body has no unit II	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/berlinfg	bund/berlinfg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel III []; body has no unit III	
@@ -126,9 +126,9 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/besvng-2	bund/besvng-2/
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/besvng-2	bund/besvng-2/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel XI [Schlußvorschriften]; body has no unit XI	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/bgsneuregg	bund/bgsneuregg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 []; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/bgsneuregg	bund/bgsneuregg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 2 []; body has no unit 2	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bokraft-1975	bund/bokraft-1975/23	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 23 [Sitze im Gang]	T04-000084
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bpersvwo	bund/bpersvwo/49a	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 49a [Personalvertretungen bei der Deutschen Bundespost]	T04-000086
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/ebo	bund/ebo/20	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 20 [Radsatzabstand und Bogenlauf]	T04-000101
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bokraft-1975	bund/bokraft-1975/23	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 23 [Sitze im Gang]	T04-000065
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/bpersvwo	bund/bpersvwo/49a	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 49a [Personalvertretungen bei der Deutschen Bundespost]	T04-000066
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/ebo	bund/ebo/20	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 20 [Radsatzabstand und Bogenlauf]	T04-000080
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/famr-ndg	bund/famr-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 [Änderung des Bürgerlichen Gesetzbuchs]; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/famr-ndg	bund/famr-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 2 [Eherechtliche Bestimmungen]; body has no unit 2	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/famr-ndg	bund/famr-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 3 [Änderung der Zivilprozeßordnung]; body has no unit 3	
@@ -256,7 +256,7 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/fgg-rg	bund/fgg-rg/art-
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/fgg-rg	bund/fgg-rg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 99 [Änderung der Verfahrensordnung für Höfesachen]; body has no unit 99	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/fgg-rg	bund/fgg-rg/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiw	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/fgg-rg	bund/fgg-rg/art-2	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 2 [Gesetz über Gerichtskosten in Familiensachen (FamGKG)]	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/grg	bund/grg/art-61	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 61 [Kostenerstattung]	T04-000126
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/grg	bund/grg/art-61	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 61 [Kostenerstattung]	T04-000096
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 [Änderung des Fünften Buches Sozialgesetzbuch]; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 10 [Änderung der Zulassungsverordnung für Vertragszahnärzte]; body has no unit 10	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 11 [Änderung des Krankenhausfinanzierungsgesetzes]; body has no unit 11	
@@ -281,11 +281,11 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	e
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 7 [Änderung des Zweiten Gesetzes über die Krankenversicherung der Landwirte]; body has no unit 7	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 8 [Änderung des Künstlersozialversicherungsgesetzes]; body has no unit 8	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/gsg	bund/gsg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 9 [Änderung der Zulassungsverordnung für Vertragsärzte]; body has no unit 9	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/heimpersv	bund/heimpersv/12	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 12 [Streichung von Vorschriften]	T04-000132
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/hzvng	bund/hzvng/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Gesetz zur Neuregelung der Hüttenknappschaftlichen Zusatzversicherung im Saarlan	T04-000135
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/heimpersv	bund/heimpersv/12	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 12 [Streichung von Vorschriften]	T04-000100
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/hzvng	bund/hzvng/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Gesetz zur Neuregelung der Hüttenknappschaftlichen Zusatzversicherung im Saarlan	T04-000103
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/lag-ndg-14	bund/lag-ndg-14/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel I []; body has no unit I	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/lag-ndg-14	bund/lag-ndg-14/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel II []; body has no unit II	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/persbg	bund/persbg/9	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 9 [Änderung von Rechtsvorschriften]	T04-000171
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/persbg	bund/persbg/9	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 9 [Änderung von Rechtsvorschriften]	T04-000130
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 [Sozialgesetzbuch (SGB) - Elftes Buch (XI) -Soziale Pflegeversicherung]; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 10 [Zweites Gesetz zur Änderung des Gesetzes über die Entschädigung für Opfer von Ge]; body has no uni	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 11 [Arbeitssicherstellungsgesetz]; body has no unit 11	
@@ -340,7 +340,7 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 7 [Reichsversicherungsordnung]; body has no unit 7	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 8 [Arbeitsförderungsgesetz]; body has no unit 8	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/pflegevg	bund/pflegevg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 9 [Bundesversorgungsgesetz]; body has no unit 9	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/postrdv	bund/postrdv/37	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 37 [Aufhebung von Vorschriften]	T04-000173
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/postrdv	bund/postrdv/37	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 37 [Aufhebung von Vorschriften]	T04-000132
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/rdfunkauslg	bund/rdfunkauslg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 1 []; body has no unit 1	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/rdfunkauslg	bund/rdfunkauslg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 2 []; body has no unit 2	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/rdfunkauslg	bund/rdfunkauslg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel 3 []; body has no unit 3	
@@ -348,21 +348,21 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/rdfunkauslg	bund/rdfunk
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/rdfunkng	bund/rdfunkng/art-4	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 4 [Ermächtigung zur Neubekanntmachung]	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/satdsig	bund/satdsig/32	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 32 [Änderung des Bundesverfassungsschutzgesetzes]	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/satdsig	bund/satdsig/33	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 33 [Änderung des Sicherheitsüberprüfungsgesetzes]	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Sozialgesetzbuch - Neuntes Buch - (SGB IX)]	T04-000198
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-63	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 63 [Aufhebung des Schwerbehindertengesetzes und des Gesetzes über die Angleichung d	T04-000199
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-66	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 66 [Umstellung auf Euro]	T04-000200
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sozhieinog	bund/sozhieinog/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe -]	T04-000201
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sozhieinog	bund/sozhieinog/art-68	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 68 [Aufhebung von Vorschriften]	T04-000202
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-10	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 10 [-Erforderliche Angaben im Antrag auf Genehmigung des Verbringens von Explosivsto]; body has no unit	T04-000203
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-11	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 11 [-Anforderungen an das Qualitätssicherungsverfahren nach § 20 Abs. 4]; body has no unit 11	T04-000204
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-7	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 7 [-Verfahren der EG-Baumusterprüfung nach § 12a Abs. 1]; body has no unit 7	T04-000205
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-8	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 8 [-Qualitätssicherungsverfahren nach § 12b Abs. 1]; body has no unit 8	T04-000206
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-9	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 9 [-Anforderungen an die benannten Stellen nach § 12a Abs. 4 und § 12c Abs. 2]; body has no unit 9	T04-000207
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/stbdv	bund/stbdv/33	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 33 [Berufsurkunde]	T04-000210
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/verklg	bund/verklg/16	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 16 [Aufhebung von Rechtsvorschriften]	T04-000232
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-8	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 8 [Gesetz über die Gewährung eines Kindererziehungszuschlags (Kindererziehungszusch	T04-000234
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-9	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 9 [Änderung des Deutschen Richtergesetzes]	T04-000235
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-19	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 19 [Änderung anderer Vorschriften]	T04-000233
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Sozialgesetzbuch - Neuntes Buch - (SGB IX)]	T04-000151
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-63	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 63 [Aufhebung des Schwerbehindertengesetzes und des Gesetzes über die Angleichung d	T04-000152
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sgb9ua-ndg	bund/sgb9ua-ndg/art-66	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 66 [Umstellung auf Euro]	T04-000153
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sozhieinog	bund/sozhieinog/art-1	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 1 [Sozialgesetzbuch (SGB) Zwölftes Buch (XII) - Sozialhilfe -]	T04-000154
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/sozhieinog	bund/sozhieinog/art-68	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 68 [Aufhebung von Vorschriften]	T04-000155
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-10	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 10 [-Erforderliche Angaben im Antrag auf Genehmigung des Verbringens von Explosivsto]; body has no unit	T04-000156
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-11	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 11 [-Anforderungen an das Qualitätssicherungsverfahren nach § 20 Abs. 4]; body has no unit 11	T04-000157
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-7	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 7 [-Verfahren der EG-Baumusterprüfung nach § 12a Abs. 1]; body has no unit 7	T04-000158
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-8	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 8 [-Qualitätssicherungsverfahren nach § 12b Abs. 1]; body has no unit 8	T04-000159
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/sprengv-1	bund/sprengv-1/anlage-9	eintrag-norm-nicht-abgedruckt: TOC lists Anlage 9 [-Anforderungen an die benannten Stellen nach § 12a Abs. 4 und § 12c Abs. 2]; body has no unit 9	T04-000160
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/stbdv	bund/stbdv/33	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 33 [Berufsurkunde]	T04-000163
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/verklg	bund/verklg/16	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 16 [Aufhebung von Rechtsvorschriften]	T04-000177
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-8	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 8 [Gesetz über die Gewährung eines Kindererziehungszuschlags (Kindererziehungszusch	T04-000179
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-9	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 9 [Änderung des Deutschen Richtergesetzes]	T04-000180
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/vreformg	bund/vreformg/art-19	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: Artikel 19 [Änderung anderer Vorschriften]	T04-000178
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel I [Änderung des Zweiten Wohnungsbaugesetzes]; body has no unit I	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel II [Überleitungsvorschriften und Neubekanntmachung]; body has no unit II	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel III [Änderung des Gesetzes über die Gewährung von Prämien für Wohnbausparer]; body has no unit III	
@@ -371,152 +371,152 @@ nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel VI [Rückerstattung verlorener Zuschüsse]; body has no unit VI	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel VII [Änderung des Ersten Bundesmietengesetzes]; body has no unit VII	
 nur_sie	nicht-abgedruckt (kein widerspruch bei uns)	bund/wobaug2-ndg	bund/wobaug2-ndg/art-ikel	eintrag-norm-nicht-abgedruckt: TOC lists Artikel VIII [Geltung im Saarland]; body has no unit VIII	
-gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/wvg	bund/wvg/81	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 81 [Änderung des Flurbereinigungsgesetzes]	T04-000278
-gemeinsam		bund/ebo	bund/ebo/46	geltend-als-weggefallen: TOC: § 46 [(weggefallen)]; unit [Einsatz vollautomatisierter Fahrfunktionen] has 651 chars of text	T04-000100
-gemeinsam		bund/alg	bund/alg/83	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 83 [Besonderheiten für das Beitrittsgebiet]	T04-000019
-gemeinsam		bund/alg	bund/alg/102a	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 102a [Allgemeiner Rentenwert für die Zeit vom 1. Januar bis 30. Juni 2002]	T04-000014
-gemeinsam		bund/alg	bund/alg/105	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 105 [Verordnungsermächtigung]	T04-000015
-gemeinsam		bund/alg	bund/alg/114	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 114 [Beitragshöhe]	T04-000016
-gemeinsam		bund/alg	bund/alg/116	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 116 [Wiederauffüllung geminderter angleichungsdynamischer Anrechte]	T04-000017
-gemeinsam		bund/alg	bund/alg/120	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 120 [Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet]	T04-000018
+gemeinsam-andere-art	wir: weggefallen-noch-betitelt	bund/wvg	bund/wvg/81	eintrag-norm-nicht-abgedruckt: unit repealed or empty; TOC: § 81 [Änderung des Flurbereinigungsgesetzes]	T04-000217
+gemeinsam		bund/ebo	bund/ebo/46	geltend-als-weggefallen: TOC: § 46 [(weggefallen)]; unit [Einsatz vollautomatisierter Fahrfunktionen] has 651 chars of text	T04-000079
+gemeinsam		bund/alg	bund/alg/83	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 83 [Besonderheiten für das Beitrittsgebiet]	T04-000015
+gemeinsam		bund/alg	bund/alg/102a	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 102a [Allgemeiner Rentenwert für die Zeit vom 1. Januar bis 30. Juni 2002]	T04-000010
+gemeinsam		bund/alg	bund/alg/105	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 105 [Verordnungsermächtigung]	T04-000011
+gemeinsam		bund/alg	bund/alg/114	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 114 [Beitragshöhe]	T04-000012
+gemeinsam		bund/alg	bund/alg/116	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 116 [Wiederauffüllung geminderter angleichungsdynamischer Anrechte]	T04-000013
+gemeinsam		bund/alg	bund/alg/120	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 120 [Berechnung des Zuschusses zum Beitrag für das Beitrittsgebiet]	T04-000014
 nur_sie	unser-leser-findet-es-nicht	bund/asylvfg-1992	bund/asylvfg-1992/90	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 90 [Ermächtigung zur vorübergehenden Ausübung der Heilkunde]	
-gemeinsam		bund/bbesg	bund/bbesg/46	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 46 [Zulage für die Wahrnehmung eines höherwertigen Amtes]	T04-000046
+gemeinsam		bund/bbesg	bund/bbesg/46	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 46 [Zulage für die Wahrnehmung eines höherwertigen Amtes]	T04-000038
 nur_sie	unser-leser-findet-es-nicht	bund/bbhv	bund/bbhv/57	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 57 [Verwaltungsvorschriften]	
-gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/bgsneuregg	bund/bgsneuregg/13	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 13 [Rückkehr zum einheitlichen Verordnungsrang]	T04-000049
+gemeinsam-andere-art	wir: eintrag-ohne-norm	bund/bgsneuregg	bund/bgsneuregg/13	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 13 [Rückkehr zum einheitlichen Verordnungsrang]	T04-000040
 nur_sie	unser-leser-findet-es-nicht	bund/depv-2009	bund/depv-2009/28	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 28 [Übergangsvorschriften]	
 nur_sie	unser-leser-findet-es-nicht	bund/ehv-2020	bund/ehv-2020/13	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 13 [Gebühren und Auslagen]	
-gemeinsam		bund/enwg-2005	bund/enwg-2005/92	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 92 [Beitrag]	T04-000108
-gemeinsam		bund/gewstg	bund/gewstg/8a	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8a [Hinzurechnung des Gewerbeertrags bei niedriger Gewerbesteuerbelastung]	T04-000123
-gemeinsam		bund/jarbschg	bund/jarbschg/71	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 71 [Berlin-Klausel]	T04-000140
-gemeinsam		bund/kartringfv-2001	bund/kartringfv-2001/12	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 12 [Verbote und Beschränkungen bei Befall mit der Schleimkrankheit an Tomatenpflanzen]	T04-000141
-gemeinsam		bund/lag-ndg-14	bund/lag-ndg-14/10	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 10 [Beihilfen an Vertriebene im Ausland]	T04-000153
+gemeinsam		bund/enwg-2005	bund/enwg-2005/92	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 92 [Beitrag]	T04-000083
+gemeinsam		bund/gewstg	bund/gewstg/8a	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8a [Hinzurechnung des Gewerbeertrags bei niedriger Gewerbesteuerbelastung]	T04-000093
+gemeinsam		bund/jarbschg	bund/jarbschg/71	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 71 [Berlin-Klausel]	T04-000107
+gemeinsam		bund/kartringfv-2001	bund/kartringfv-2001/12	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 12 [Verbote und Beschränkungen bei Befall mit der Schleimkrankheit an Tomatenpflanzen]	T04-000108
+gemeinsam		bund/lag-ndg-14	bund/lag-ndg-14/10	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 10 [Beihilfen an Vertriebene im Ausland]	T04-000117
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-34	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 6.34 [Bestimmungen für Fahrzeuge, die nicht mit Radar fahren und das Dreitonzeichen hören	
-gemeinsam		bund/mpdg	bund/mpdg/87	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 87 [Gebühren und Auslagen; Verordnungsermächtigung]	T04-000163
-gemeinsam		bund/pbzugv	bund/pbzugv/8	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8 [Befreiung vom Nachweis der fachlichen Eignung]	T04-000169
-gemeinsam		bund/persbg	bund/persbg/8	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8 [Öffentlich-rechtliche Amtsverhältnisse]	T04-000170
+gemeinsam		bund/mpdg	bund/mpdg/87	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 87 [Gebühren und Auslagen; Verordnungsermächtigung]	T04-000125
+gemeinsam		bund/pbzugv	bund/pbzugv/8	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8 [Befreiung vom Nachweis der fachlichen Eignung]	T04-000128
+gemeinsam		bund/persbg	bund/persbg/8	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 8 [Öffentlich-rechtliche Amtsverhältnisse]	T04-000129
 nur_sie	unser-leser-findet-es-nicht	bund/pflschg-2012	bund/pflschg-2012/56	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 56 [Gebühren und Auslagen]	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/14-13	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 14.13 [Ijzendoorn und Haaften]	
-gemeinsam		bund/sgb-12	bund/sgb-12/100	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 100 [Zuständigkeit auf Grund der deutsch-schweizerischen Fürsorgevereinbarung]	T04-000196
+gemeinsam		bund/sgb-12	bund/sgb-12/100	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 100 [Zuständigkeit auf Grund der deutsch-schweizerischen Fürsorgevereinbarung]	T04-000150
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-4	bund/sgb-4/124	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 124 [Bestandsabfrage zur Erhebung der Anzahl der berücksichtigungsfähigen Kinder nach § 5	
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-4	bund/sgb-4/125	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 125 [Übergangsregelung zum Erstattungsanspruch nach § 55 Absatz 3d Satz 1 des Elften Buch	
-gemeinsam		bund/strabblpv	bund/strabblpv/25	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 25 [Berlin-Klausel]	T04-000212
-gemeinsam		bund/svwo-1997	bund/svwo-1997/29	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 29 [Wahlkennziffer und Unterrichtung der Wahlbeauftragten und der Versicherungsämter über	T04-000219
-gemeinsam		bund/svwo-1997	bund/svwo-1997/84	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 84 [Ansprüche der Gemeinden und Kreise]	T04-000220
-gemeinsam		bund/svwo-1997	bund/svwo-1997/85	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 85 [Erstattungsverfahren für Ansprüche der Gemeinden und Kreise]	T04-000221
-gemeinsam		bund/ustdv-1980	bund/ustdv-1980/66	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 66 [Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze]	T04-000231
-gemeinsam		bund/zuv-2007	bund/zuv-2007/15	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 15 [Ordnungswidrigkeiten]	T04-000280
+gemeinsam		bund/strabblpv	bund/strabblpv/25	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 25 [Berlin-Klausel]	T04-000165
+gemeinsam		bund/svwo-1997	bund/svwo-1997/29	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 29 [Wahlkennziffer und Unterrichtung der Wahlbeauftragten und der Versicherungsämter über	T04-000168
+gemeinsam		bund/svwo-1997	bund/svwo-1997/84	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 84 [Ansprüche der Gemeinden und Kreise]	T04-000169
+gemeinsam		bund/svwo-1997	bund/svwo-1997/85	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 85 [Erstattungsverfahren für Ansprüche der Gemeinden und Kreise]	T04-000170
+gemeinsam		bund/ustdv-1980	bund/ustdv-1980/66	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 66 [Aufzeichnungspflichten bei der Anwendung allgemeiner Durchschnittssätze]	T04-000176
+gemeinsam		bund/zuv-2007	bund/zuv-2007/15	weggefallen-noch-betitelt: unit repealed or empty; TOC: § 15 [Ordnungswidrigkeiten]	T04-000219
 nur_sie	unser-leser-findet-es-nicht	bund/kagb	bund/kagb/14	titel-weicht-leicht-ab: TOC [Auskunfts- und Vorlegungsersuchen, Prüfungen, Durchsuchungen und Sicherstellungen] | unit [Auskunfts- und Vorlegung	
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-22	titel-weicht-leicht-ab: TOC [Sperrung der Schiffahrt und gesperrte Wasserflächen] | unit [Sperrung der Schifffahrt und gesperrte Wasserflächen]	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/6-22	titel-weicht-leicht-ab: TOC [Sperrung der Schiffahrt und gesperrte Wasserflächen] | unit [Sperrung der Schifffahrt und gesperrte Wasserflächen]	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/7-07	titel-weicht-leicht-ab: TOC [Mindestabstände bei Beförderung bestimmter gefährlicher Güter beim Stilliegen] | unit [Mindestabstände bei Beförder	
-gemeinsam		bund/tierseuchschbmv	bund/tierseuchschbmv/36a	titel-weicht-leicht-ab: TOC [Verbringen eingeführter Waren in Lager in Freizonen, Freilager und Zollager] | unit [Verbringen eingeführter Waren 	T04-000223
-gemeinsam		bund/ustdv-1980	bund/ustdv-1980/18	titel-weicht-leicht-ab: TOC [Buchmäßiger Nachweis bei Umsätzen für die Seeschiffahrt und für die Luftfahrt] | unit [Buchmäßiger Nachweis bei Ums	T04-000228
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/akg	bund/akg/15	titel-weicht-ab: TOC [Ausgleichungsansprüche] | unit [Ausgleichsansprüche]	T04-000009
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/akg	bund/akg/102	titel-weicht-ab: TOC [Ansprüche ausländischer und staatenloser Gläubiger] | unit [Ansprüche ausländischer und staatenloser Bürger]	T04-000007
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/akg	bund/akg/103	titel-weicht-ab: TOC [Gerichtliche Verfahren über Ansprüche ausländischer und staatenloser Gläubiger] | unit [Gerichtliche Verfahren für 	T04-000008
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/alg	bund/alg/27a	titel-weicht-ab: TOC [Renten wegen Erwerbsminderung und Hinzuverdienst] | unit [Rente wegen Erwerbsminderung und Hinzuverdienst]	T04-000012
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/alg	bund/alg/95a	titel-weicht-ab: TOC [Rente wegen Erwerbsunfähigkeit und wegen Todes] | unit [Renten wegen Erwerbsunfähigkeit und wegen Todes]	T04-000013
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ao-1977	bund/ao-1977/32a	titel-weicht-ab: TOC [Informationspflicht der Finanzbehörde bei Erhebung personenbezogener Daten bei der betroffenen Person] | unit [Info	T04-000023
-gemeinsam		bund/ao-1977	bund/ao-1977/117h	titel-weicht-ab: TOC [Verpflichtung zur Informationsübermittlung ohne Ersuchen] | unit [Verpflichtung zur Übermittlung von Informationen 	T04-000022
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/asg	bund/asg/1	titel-weicht-ab: TOC [Vorrang des freien Arbeitsvertrages] | unit [Vorrang des freien Arbeitsvertrags]	T04-000025
+nur_sie	unser-leser-findet-es-nicht	bund/tierseuchschbmv	bund/tierseuchschbmv/36a	titel-weicht-leicht-ab: TOC [Verbringen eingeführter Waren in Lager in Freizonen, Freilager und Zollager] | unit [Verbringen eingeführter Waren 	
+nur_sie	unser-leser-findet-es-nicht	bund/ustdv-1980	bund/ustdv-1980/18	titel-weicht-leicht-ab: TOC [Buchmäßiger Nachweis bei Umsätzen für die Seeschiffahrt und für die Luftfahrt] | unit [Buchmäßiger Nachweis bei Ums	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/akg	bund/akg/15	titel-weicht-ab: TOC [Ausgleichungsansprüche] | unit [Ausgleichsansprüche]	T04-000007
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/akg	bund/akg/102	titel-weicht-ab: TOC [Ansprüche ausländischer und staatenloser Gläubiger] | unit [Ansprüche ausländischer und staatenloser Bürger]	T04-000006
+nur_sie	unser-leser-findet-es-nicht	bund/akg	bund/akg/103	titel-weicht-ab: TOC [Gerichtliche Verfahren über Ansprüche ausländischer und staatenloser Gläubiger] | unit [Gerichtliche Verfahren für 	
+nur_sie	unser-leser-findet-es-nicht	bund/alg	bund/alg/27a	titel-weicht-ab: TOC [Renten wegen Erwerbsminderung und Hinzuverdienst] | unit [Rente wegen Erwerbsminderung und Hinzuverdienst]	
+nur_sie	unser-leser-findet-es-nicht	bund/alg	bund/alg/95a	titel-weicht-ab: TOC [Rente wegen Erwerbsunfähigkeit und wegen Todes] | unit [Renten wegen Erwerbsunfähigkeit und wegen Todes]	
+nur_sie	unser-leser-findet-es-nicht	bund/ao-1977	bund/ao-1977/32a	titel-weicht-ab: TOC [Informationspflicht der Finanzbehörde bei Erhebung personenbezogener Daten bei der betroffenen Person] | unit [Info	
+gemeinsam		bund/ao-1977	bund/ao-1977/117h	titel-weicht-ab: TOC [Verpflichtung zur Informationsübermittlung ohne Ersuchen] | unit [Verpflichtung zur Übermittlung von Informationen 	T04-000018
+nur_sie	unser-leser-findet-es-nicht	bund/asg	bund/asg/1	titel-weicht-ab: TOC [Vorrang des freien Arbeitsvertrages] | unit [Vorrang des freien Arbeitsvertrags]	
 nur_sie	unser-leser-findet-es-nicht	bund/asylvfg-1992	bund/asylvfg-1992/82	titel-weicht-ab: TOC [Akteneinsicht im Verfahren des vorläufigen Rechtsschutzes] | unit [Akteneinsicht in Verfahren des vorläufigen Recht	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/atdeckv-1977	bund/atdeckv-1977/18	titel-weicht-ab: TOC [Deckungssumme bei mehrfachem Umfang] | unit [Deckungssumme bei mehrfachem Umgang]	T04-000026
-gemeinsam		bund/atvfv	bund/atvfv/14a	titel-weicht-ab: TOC [Zusammenfassende Darstellung; Bewertung] | unit [Zusammenfassende Darstellung, begründete Bewertung]	T04-000027
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/atdeckv-1977	bund/atdeckv-1977/18	titel-weicht-ab: TOC [Deckungssumme bei mehrfachem Umfang] | unit [Deckungssumme bei mehrfachem Umgang]	T04-000020
+gemeinsam		bund/atvfv	bund/atvfv/14a	titel-weicht-ab: TOC [Zusammenfassende Darstellung; Bewertung] | unit [Zusammenfassende Darstellung, begründete Bewertung]	T04-000021
 nur_sie	unser-leser-findet-es-nicht	bund/auslwbg	bund/auslwbg/74	titel-weicht-ab: TOC [Auslandsbonds des Deutschen Reiches und des ehemaligen Landes Preußen] | unit [Auslandsbonds des Deutschen Reichs u	
 nur_sie	unser-leser-findet-es-nicht	bund/awv-2013	bund/awv-2013/53	titel-weicht-ab: TOC [Befreiungen von der Genehmigungspflicht] | unit [Befreiung von der Genehmigungspflicht]	
 nur_sie	unser-leser-findet-es-nicht	bund/awv-2013	bund/awv-2013/66	titel-weicht-ab: TOC [Meldung von Forderungen und Verbindlichkeiten] | unit [Meldungen von Forderungen und Verbindlichkeiten]	
-gemeinsam		bund/bapostg	bund/bapostg/3	titel-weicht-ab: TOC [Aufgaben] | unit [Gegenstand]	T04-000030
-gemeinsam		bund/baup-ano	bund/baup-ano/13	titel-weicht-ab: TOC [Umfang der Zulassung, Niederlassung] | unit [Zulassung, Niederlassung]	T04-000031
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bbaug	bund/bbaug/155	titel-weicht-ab: TOC [Anrechung auf den Ausgleichsbetrag, Absehen] | unit [Anrechnung auf den Ausgleichsbetrag, Absehen]	T04-000032
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bbergg	bund/bbergg/150	titel-weicht-ab: TOC [Ausnahmen von der Bergfreiheit von Bodenschätzen] | unit [Ausnahme von der Bergfreiheit von Bodenschätzen]	T04-000035
-gemeinsam		bund/bbergg	bund/bbergg/163	titel-weicht-ab: TOC [Auflösung oder Umwandlung] | unit [Auflösung und Umwandlung]	T04-000034
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bbesg	bund/bbesg/50b	titel-weicht-ab: TOC [Vergütung für Bereitschaftsdienst und Rufbereitschaft von Sanitätsoffizieren in Bundeswehrkrankenhäusern] | unit [V	T04-000045
-gemeinsam		bund/bbesg	bund/bbesg/69	titel-weicht-ab: TOC [Dienstkleidung, Heilfürsorge, Unterkunft für Soldaten] | unit [Dienstkleidung und Unterkunft für Soldaten]	T04-000039
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/beamtvg	bund/beamtvg/69o	titel-weicht-ab: TOC [Übergangsregelung zu Unfallfürsorgeleistungen] | unit [Übergangsregelungen zu Unfallfürsorgeleistungen]	T04-000047
+gemeinsam		bund/bapostg	bund/bapostg/3	titel-weicht-ab: TOC [Aufgaben] | unit [Gegenstand]	T04-000024
+gemeinsam		bund/baup-ano	bund/baup-ano/13	titel-weicht-ab: TOC [Umfang der Zulassung, Niederlassung] | unit [Zulassung, Niederlassung]	T04-000025
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bbaug	bund/bbaug/155	titel-weicht-ab: TOC [Anrechung auf den Ausgleichsbetrag, Absehen] | unit [Anrechnung auf den Ausgleichsbetrag, Absehen]	T04-000026
+nur_sie	unser-leser-findet-es-nicht	bund/bbergg	bund/bbergg/150	titel-weicht-ab: TOC [Ausnahmen von der Bergfreiheit von Bodenschätzen] | unit [Ausnahme von der Bergfreiheit von Bodenschätzen]	
+nur_sie	unser-leser-findet-es-nicht	bund/bbergg	bund/bbergg/163	titel-weicht-ab: TOC [Auflösung oder Umwandlung] | unit [Auflösung und Umwandlung]	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bbesg	bund/bbesg/50b	titel-weicht-ab: TOC [Vergütung für Bereitschaftsdienst und Rufbereitschaft von Sanitätsoffizieren in Bundeswehrkrankenhäusern] | unit [V	T04-000037
+gemeinsam		bund/bbesg	bund/bbesg/69	titel-weicht-ab: TOC [Dienstkleidung, Heilfürsorge, Unterkunft für Soldaten] | unit [Dienstkleidung und Unterkunft für Soldaten]	T04-000031
+nur_sie	unser-leser-findet-es-nicht	bund/beamtvg	bund/beamtvg/69o	titel-weicht-ab: TOC [Übergangsregelung zu Unfallfürsorgeleistungen] | unit [Übergangsregelungen zu Unfallfürsorgeleistungen]	
 nur_sie	unser-leser-findet-es-nicht	bund/behv	bund/behv/29	titel-weicht-ab: TOC [Gültigkeit von den Kalenderjahren 2026 und 2027 zugeordneten Emissionszertifikaten] | unit [Einschränkung der Gülti	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bfsgv	bund/bfsgv/14	titel-weicht-ab: TOC [Zusätzliche Anforderungen an Telekommunikationsdienste] | unit [Zusätzliche Anforderungen Telekommunikationsdienstl	T04-000048
-gemeinsam		bund/bibubaprofprv	bund/bibubaprofprv/14	titel-weicht-ab: TOC [Zusatzqualifikation „Bilanzbuchhaltung International“] | unit [Anpassungsfortbildungsabschluss „Geprüfter Bilanzbuc	T04-000050
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bimschg	bund/bimschg/16c	titel-weicht-ab: TOC [Sondervorschriften für Wasserinfrastrukturvorhaben] | unit [Sondervorschriften für Wasserstoffinfrastrukturvorhaben	T04-000067
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bimschg	bund/bimschg/52	titel-weicht-ab: TOC [Überwachung, Einschränkung von Grundrechten] | unit [Überwachung, Einschränkungen von Grundrechten]	T04-000068
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bfsgv	bund/bfsgv/14	titel-weicht-ab: TOC [Zusätzliche Anforderungen an Telekommunikationsdienste] | unit [Zusätzliche Anforderungen Telekommunikationsdienstl	T04-000039
+gemeinsam		bund/bibubaprofprv	bund/bibubaprofprv/14	titel-weicht-ab: TOC [Zusatzqualifikation „Bilanzbuchhaltung International“] | unit [Anpassungsfortbildungsabschluss „Geprüfter Bilanzbuc	T04-000041
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bimschg	bund/bimschg/16c	titel-weicht-ab: TOC [Sondervorschriften für Wasserinfrastrukturvorhaben] | unit [Sondervorschriften für Wasserstoffinfrastrukturvorhaben	T04-000057
+nur_sie	unser-leser-findet-es-nicht	bund/bimschg	bund/bimschg/52	titel-weicht-ab: TOC [Überwachung, Einschränkung von Grundrechten] | unit [Überwachung, Einschränkungen von Grundrechten]	
 nur_sie	unser-leser-findet-es-nicht	bund/bimschv-10-2010	bund/bimschv-10-2010/9	titel-weicht-ab: TOC [Anforderungen an Pflanzenölkraftstoffe] | unit [Anforderung an Pflanzenölkraftstoffe]	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bimschv-30	bund/bimschv-30/4	titel-weicht-ab: TOC [Emissionsbezogene Anforderungen für Anlieferung, Aufbereitung, Stofftrennung, Lagerung und Transport] | unit [Emiss	T04-000069
-gemeinsam		bund/bimschv-36	bund/bimschv-36/5	titel-weicht-ab: TOC [Klimatisch abhängige Anforderungen und Prüfverfahren für beigemischte Fettsäuremethylester (FAME)] | unit [Klimatis	T04-000070
+nur_sie	unser-leser-findet-es-nicht	bund/bimschv-30	bund/bimschv-30/4	titel-weicht-ab: TOC [Emissionsbezogene Anforderungen für Anlieferung, Aufbereitung, Stofftrennung, Lagerung und Transport] | unit [Emiss	
+gemeinsam		bund/bimschv-36	bund/bimschv-36/5	titel-weicht-ab: TOC [Klimatisch abhängige Anforderungen und Prüfverfahren für beigemischte Fettsäuremethylester (FAME)] | unit [Klimatis	T04-000058
 nur_sie	unser-leser-findet-es-nicht	bund/bimschv-38-2017	bund/bimschv-38-2017/13a	titel-weicht-ab: TOC [Obergrenze für die Anrechenbarkeit abfallbasierter Biokraftstoffe] | unit [Obergrenze für die Anrechenbarkeit von a	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bimschv-9	bund/bimschv-9/21	titel-weicht-ab: TOC [Inhalt des Genehmigungsbescheides] | unit [Inhalt des Genehmigungsbescheids]	T04-000071
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/binschpersv	bund/binschpersv/80	titel-weicht-ab: TOC [Erteilung des Unionspatents nach Abschluss eines zugelassenen Ausbildungsprogramms] | unit [Erteilung des Unionspat	T04-000072
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bmg	bund/bmg/28	titel-weicht-ab: TOC [Besondere Meldepflicht für Binnenschiffer] | unit [Besondere Meldepflichten für Binnenschiffer]	T04-000073
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/7	titel-weicht-ab: TOC [Berichtigung, Löschung und Verarbeitungsbeschränkung personenbezogener Daten] | unit [Berichtigung, Löschung und Ve	T04-000076
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/9g	titel-weicht-ab: TOC [Schutz von minderjährigen Personen bei Übermittlungen an ausländische Stellen oder an über- oder zwischenstaatliche	T04-000077
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/11e	titel-weicht-ab: TOC [Übermittlung an ausländische öffentliche Stellen sowie an über- oder zwischenstaatliche Stellen] | unit [Übermittlu	T04-000074
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/44	titel-weicht-ab: TOC [Rechtstellung und Ernennung der Mitglieder des gerichtsähnlichen Kontrollorgans] | unit [Rechtsstellung und Ernennu	T04-000075
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bokraft-1975	bund/bokraft-1975/31	titel-weicht-ab: TOC [Fahrzeuge mit einer Genehmigung für den Taxen-, Mietwagenverkehr und den gebündelten Bedarfsverkehr] | unit [Fahrze	T04-000082
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bpersvwo	bund/bpersvwo/32	titel-weicht-ab: TOC [Entsprechende Anwendungen der Vorschriften über die Wahl des Personalrates] | unit [Entsprechende Anwendung der Vor	T04-000085
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/brao	bund/brao/118c	titel-weicht-ab: TOC [Anwaltsgerichtliches Verfahren gegen Leitungspersonen und Berufsausübungsgesellschaften] | unit [Anwaltsgerichtlich	T04-000092
-gemeinsam		bund/btmg-1981	bund/btmg-1981/37	titel-weicht-ab: TOC [Absehen von der Verfolgung] | unit [Absehen von der Erhebung der öffentlichen Klage]	T04-000097
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/chemg	bund/chemg/12i	titel-weicht-ab: TOC [Ergänzende Pflichten zu Kapitel III der Verordnung (EU) 2024/573] | unit [Ergänzende Pflichten zu Kapitel III der V	T04-000098
-gemeinsam		bund/dmbilg	bund/dmbilg/49	titel-weicht-ab: TOC [Festsetzung von Zwangsgeld] | unit [Festsetzung von Ordnungsgeld]	T04-000099
+nur_sie	unser-leser-findet-es-nicht	bund/bimschv-9	bund/bimschv-9/21	titel-weicht-ab: TOC [Inhalt des Genehmigungsbescheides] | unit [Inhalt des Genehmigungsbescheids]	
+nur_sie	unser-leser-findet-es-nicht	bund/binschpersv	bund/binschpersv/80	titel-weicht-ab: TOC [Erteilung des Unionspatents nach Abschluss eines zugelassenen Ausbildungsprogramms] | unit [Erteilung des Unionspat	
+nur_sie	unser-leser-findet-es-nicht	bund/bmg	bund/bmg/28	titel-weicht-ab: TOC [Besondere Meldepflicht für Binnenschiffer] | unit [Besondere Meldepflichten für Binnenschiffer]	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/7	titel-weicht-ab: TOC [Berichtigung, Löschung und Verarbeitungsbeschränkung personenbezogener Daten] | unit [Berichtigung, Löschung und Ve	T04-000060
+nur_sie	unser-leser-findet-es-nicht	bund/bndg	bund/bndg/9g	titel-weicht-ab: TOC [Schutz von minderjährigen Personen bei Übermittlungen an ausländische Stellen oder an über- oder zwischenstaatliche	
+nur_sie	unser-leser-findet-es-nicht	bund/bndg	bund/bndg/11e	titel-weicht-ab: TOC [Übermittlung an ausländische öffentliche Stellen sowie an über- oder zwischenstaatliche Stellen] | unit [Übermittlu	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/bndg	bund/bndg/44	titel-weicht-ab: TOC [Rechtstellung und Ernennung der Mitglieder des gerichtsähnlichen Kontrollorgans] | unit [Rechtsstellung und Ernennu	T04-000059
+nur_sie	unser-leser-findet-es-nicht	bund/bokraft-1975	bund/bokraft-1975/31	titel-weicht-ab: TOC [Fahrzeuge mit einer Genehmigung für den Taxen-, Mietwagenverkehr und den gebündelten Bedarfsverkehr] | unit [Fahrze	
+nur_sie	unser-leser-findet-es-nicht	bund/bpersvwo	bund/bpersvwo/32	titel-weicht-ab: TOC [Entsprechende Anwendungen der Vorschriften über die Wahl des Personalrates] | unit [Entsprechende Anwendung der Vor	
+nur_sie	unser-leser-findet-es-nicht	bund/brao	bund/brao/118c	titel-weicht-ab: TOC [Anwaltsgerichtliches Verfahren gegen Leitungspersonen und Berufsausübungsgesellschaften] | unit [Anwaltsgerichtlich	
+gemeinsam		bund/btmg-1981	bund/btmg-1981/37	titel-weicht-ab: TOC [Absehen von der Verfolgung] | unit [Absehen von der Erhebung der öffentlichen Klage]	T04-000076
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/chemg	bund/chemg/12i	titel-weicht-ab: TOC [Ergänzende Pflichten zu Kapitel III der Verordnung (EU) 2024/573] | unit [Ergänzende Pflichten zu Kapitel III der V	T04-000077
+gemeinsam		bund/dmbilg	bund/dmbilg/49	titel-weicht-ab: TOC [Festsetzung von Zwangsgeld] | unit [Festsetzung von Ordnungsgeld]	T04-000078
 nur_sie	unser-leser-findet-es-nicht	bund/eeg-2014	bund/eeg-2014/36c	titel-weicht-ab: TOC [Ausschluss von Geboten für Windenenergieanlagen an Land] | unit [Ausschluss von Geboten für Windenergieanlagen an L	
-gemeinsam		bund/energiestv	bund/energiestv/23b	titel-weicht-ab: TOC [Überprüfung der Steueranmeldung] | unit [Überprüfung von Steueranmeldungen]	T04-000102
+nur_sie	unser-leser-findet-es-nicht	bund/energiestv	bund/energiestv/23b	titel-weicht-ab: TOC [Überprüfung der Steueranmeldung] | unit [Überprüfung von Steueranmeldungen]	
 nur_sie	unser-leser-findet-es-nicht	bund/entschfinv	bund/entschfinv/32	titel-weicht-ab: TOC [Ausscheiden aus der Entschädigungseinrichtung] | unit [Zuordnung zu einer anderen Entschädigungseinrichtung, Aussch	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/envkg-2012	bund/envkg-2012/16	titel-weicht-ab: TOC [Berechtigung zum Abrechnen von Etiketten] | unit [Berechtigung zur Abrechnung von Etiketten]	T04-000103
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/enwg-2005	bund/enwg-2005/5c	titel-weicht-ab: TOC [IT-Sicherheit im Anlagen- und Netzbetrieb, Festlegungskompetenz] | unit [IT-Sicherheit im Anlagen- und im Netzbetri	T04-000107
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/enwg-2005	bund/enwg-2005/23d	titel-weicht-ab: TOC [Verordnungsermächtigung zur Transparenz der Kosten und Entgelte für den Zugang zu den Energieversorgungsnetzen] | u	T04-000105
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/enwg-2005	bund/enwg-2005/37	titel-weicht-ab: TOC [Ausnahme von der Grundversorgungspflicht; Verordnungsermächtigung] | unit [Ausnahmen von der Grundversorgungspflich	T04-000106
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/enwg-2005	bund/enwg-2005/112b	titel-weicht-ab: TOC [Berichte des Bundesministeriums für Wirtschaft und Energie sowie der Bundesnetzagentur zur Evaluierung der Wasserst	T04-000104
-gemeinsam		bund/esbo	bund/esbo/15	titel-weicht-ab: TOC [Streckenblock, Zugbeeinflussung] | unit [Zugbeeinflussung]	T04-000109
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/envkg-2012	bund/envkg-2012/16	titel-weicht-ab: TOC [Berechtigung zum Abrechnen von Etiketten] | unit [Berechtigung zur Abrechnung von Etiketten]	T04-000081
+nur_sie	unser-leser-findet-es-nicht	bund/enwg-2005	bund/enwg-2005/5c	titel-weicht-ab: TOC [IT-Sicherheit im Anlagen- und Netzbetrieb, Festlegungskompetenz] | unit [IT-Sicherheit im Anlagen- und im Netzbetri	
+nur_sie	unser-leser-findet-es-nicht	bund/enwg-2005	bund/enwg-2005/23d	titel-weicht-ab: TOC [Verordnungsermächtigung zur Transparenz der Kosten und Entgelte für den Zugang zu den Energieversorgungsnetzen] | u	
+nur_sie	unser-leser-findet-es-nicht	bund/enwg-2005	bund/enwg-2005/37	titel-weicht-ab: TOC [Ausnahme von der Grundversorgungspflicht; Verordnungsermächtigung] | unit [Ausnahmen von der Grundversorgungspflich	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/enwg-2005	bund/enwg-2005/112b	titel-weicht-ab: TOC [Berichte des Bundesministeriums für Wirtschaft und Energie sowie der Bundesnetzagentur zur Evaluierung der Wasserst	T04-000082
+gemeinsam		bund/esbo	bund/esbo/15	titel-weicht-ab: TOC [Streckenblock, Zugbeeinflussung] | unit [Zugbeeinflussung]	T04-000084
 nur_sie	unser-leser-findet-es-nicht	bund/esvg	bund/esvg/10	titel-weicht-ab: TOC [Aufhebung von Rechtsverordnungen und Maßnahmen] | unit [Aufhebung von Maßnahmen]	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/eurag	bund/eurag/34	titel-weicht-ab: TOC [Anwaltsgerichtliche Ahndung von Plfichtverletzungen, vorläufige anwaltsgerichtliche Maßnahmen] | unit [Anwaltsgeric	T04-000110
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ezulv-1976	bund/ezulv-1976/23i	titel-weicht-ab: TOC [Zulage für Tätigkeiten im militärischen Flugsicherungsbetriebsdienst und im Einsatzführungsdienst] | unit [Zulage f	T04-000111
-gemeinsam		bund/fahrlg-2018	bund/fahrlg-2018/12	titel-weicht-ab: TOC [Pflichten des Fahrlehrers, Fahrschülerausbildung] | unit [Pflichten des Fahrlehrers und Fahrlehreranwärters, Fahrsc	T04-000112
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/eurag	bund/eurag/34	titel-weicht-ab: TOC [Anwaltsgerichtliche Ahndung von Plfichtverletzungen, vorläufige anwaltsgerichtliche Maßnahmen] | unit [Anwaltsgeric	T04-000085
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ezulv-1976	bund/ezulv-1976/23i	titel-weicht-ab: TOC [Zulage für Tätigkeiten im militärischen Flugsicherungsbetriebsdienst und im Einsatzführungsdienst] | unit [Zulage f	T04-000086
+gemeinsam		bund/fahrlg-2018	bund/fahrlg-2018/12	titel-weicht-ab: TOC [Pflichten des Fahrlehrers, Fahrschülerausbildung] | unit [Pflichten des Fahrlehrers und Fahrlehreranwärters, Fahrsc	T04-000087
 nur_sie	unser-leser-findet-es-nicht	bund/famfg	bund/famfg/262	titel-weicht-ab: TOC [Verfahren nach den §§ 1382 und 1383 des Bürgerlichen Gesetzbuchs] | unit [Örtliche Zuständigkeit]	
 nur_sie	unser-leser-findet-es-nicht	bund/fev-2010	bund/fev-2010/31	titel-weicht-ab: TOC [Erteilung einer Fahrerlaubnis an Inhaber eine Fahrerlaubnis aus einem Staat außerhalb des Abkommens über den Europä	
 nur_sie	unser-leser-findet-es-nicht	bund/fev-2010	bund/fev-2010/39	titel-weicht-ab: TOC [Anordnung der Teilnahme an einem Aufbauseminar und weitere Maßnahmen bei Inhabern einer Dienstfahrerlaubnis] | unit	
-gemeinsam		bund/findag	bund/findag/10b	titel-weicht-ab: TOC [Personalgewinnungszuschlag] | unit [Personalgewinnungs- und Personalbindungsprämie]	T04-000115
+gemeinsam		bund/findag	bund/findag/10b	titel-weicht-ab: TOC [Personalgewinnungszuschlag] | unit [Personalgewinnungs- und Personalbindungsprämie]	T04-000090
 nur_sie	unser-leser-findet-es-nicht	bund/fkaustg	bund/fkaustg/3a	titel-weicht-ab: TOC [Pflichten der Kontoinhaber und Antragsteller] | unit [Pflichten der Kontoinhaber und der Antragsteller]	
 nur_sie	unser-leser-findet-es-nicht	bund/fmstfg	bund/fmstfg/14e	titel-weicht-ab: TOC [Übergangsregelungen zur Auflösung der Bundesanstalt für Finanzmarktstabilisierung; Verordnungsermächtigung] | unit 	
-gemeinsam		bund/gapkondv	bund/gapkondv/12a	titel-weicht-ab: TOC [Neuansaat, Neuanpflanzung und Rodung von Dauerkulturen] | unit [Narbenerneuerung, Wiederherstellung, Dauerkulturen]	T04-000117
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gapkondv	bund/gapkondv/13	titel-weicht-ab: TOC [Überprüfung der Genehmigung zur erstmaligen oder vertieften Entwässerung landwirtschaftlicher Flächen] | unit [Über	T04-000118
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gefstoffv-2010	bund/gefstoffv-2010/4	titel-weicht-ab: TOC [Einstufung, Kennzeichnung und Verpackung] | unit [Einstufung, Kennzeichnung, Verpackung]	T04-000119
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gentsv-2021	bund/gentsv-2021/31	titel-weicht-ab: TOC [Aufgaben des Beauftragten für die Biologische Sicherheit] | unit [Aufgaben des Beauftragten für Biologische Sicherh	T04-000120
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gewo	bund/gewo/11c	titel-weicht-ab: TOC [Übermittlung personenbezogener Daten innerhalb der Europäischen Union und des Europäischen Wirtschaftsraums bei reg	T04-000122
-gemeinsam		bund/gkrimdvdv-2020	bund/gkrimdvdv-2020/12	titel-weicht-ab: TOC [Inhalt der Module] | unit [Verteilung und Inhalt der Module]	T04-000124
-gemeinsam		bund/gntvddvcsvdv	bund/gntvddvcsvdv/81	titel-weicht-ab: TOC [Inkrafttreten] | unit [Übergangsvorschrift]	T04-000125
+gemeinsam		bund/gapkondv	bund/gapkondv/12a	titel-weicht-ab: TOC [Neuansaat, Neuanpflanzung und Rodung von Dauerkulturen] | unit [Narbenerneuerung, Wiederherstellung, Dauerkulturen]	T04-000092
+nur_sie	unser-leser-findet-es-nicht	bund/gapkondv	bund/gapkondv/13	titel-weicht-ab: TOC [Überprüfung der Genehmigung zur erstmaligen oder vertieften Entwässerung landwirtschaftlicher Flächen] | unit [Über	
+nur_sie	unser-leser-findet-es-nicht	bund/gefstoffv-2010	bund/gefstoffv-2010/4	titel-weicht-ab: TOC [Einstufung, Kennzeichnung und Verpackung] | unit [Einstufung, Kennzeichnung, Verpackung]	
+nur_sie	unser-leser-findet-es-nicht	bund/gentsv-2021	bund/gentsv-2021/31	titel-weicht-ab: TOC [Aufgaben des Beauftragten für die Biologische Sicherheit] | unit [Aufgaben des Beauftragten für Biologische Sicherh	
+nur_sie	unser-leser-findet-es-nicht	bund/gewo	bund/gewo/11c	titel-weicht-ab: TOC [Übermittlung personenbezogener Daten innerhalb der Europäischen Union und des Europäischen Wirtschaftsraums bei reg	
+gemeinsam		bund/gkrimdvdv-2020	bund/gkrimdvdv-2020/12	titel-weicht-ab: TOC [Inhalt der Module] | unit [Verteilung und Inhalt der Module]	T04-000094
+gemeinsam		bund/gntvddvcsvdv	bund/gntvddvcsvdv/81	titel-weicht-ab: TOC [Inkrafttreten] | unit [Übergangsvorschrift]	T04-000095
 nur_sie	unser-leser-findet-es-nicht	bund/gsgv-14-2016	bund/gsgv-14-2016/22	titel-weicht-ab: TOC [Straftaten und Ordnungswidrigkeiten] | unit [Ordnungswidrigkeiten]	
 nur_sie	unser-leser-findet-es-nicht	bund/gtdbwvaprv	bund/gtdbwvaprv/13	titel-weicht-ab: TOC [Lehrgänge „Allgemeine Wehrtechnik“, „Technisches Projektmanagement“ und „Wirtschaftlichkeit im Projektmanagement“] 	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gtdfmeloaufklvdv	bund/gtdfmeloaufklvdv/26	titel-weicht-ab: TOC [Lehrgang „Rechtsgrundlagen in der Praxis für den gehobenen technischen Verwaltungsdienst des Bundes im Verwendungsb	T04-000127
-gemeinsam		bund/gwb	bund/gwb/33	titel-weicht-ab: TOC [Unterlassungsanspruch, Schadensersatzpflicht] | unit [Beseitigungs- und Unterlassungsanspruch]	T04-000128
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gwb	bund/gwb/38	titel-weicht-ab: TOC [Berechnung der Umsatzerlöse und der Marktanteile und des Wertes der Gegenleistung] | unit [Berechnung der Umsatzerl	T04-000129
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gwb	bund/gwb/86	titel-weicht-ab: TOC [Gerichtliche Entscheidung bei der Vollstreckung] | unit [Gerichtliche Entscheidungen bei der Vollstreckung]	T04-000130
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/halblschv	bund/halblschv/3	titel-weicht-ab: TOC [Anmeldung der Topographie] | unit [Anmeldung der Topografie]	T04-000131
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/gtdfmeloaufklvdv	bund/gtdfmeloaufklvdv/26	titel-weicht-ab: TOC [Lehrgang „Rechtsgrundlagen in der Praxis für den gehobenen technischen Verwaltungsdienst des Bundes im Verwendungsb	T04-000097
+gemeinsam		bund/gwb	bund/gwb/33	titel-weicht-ab: TOC [Unterlassungsanspruch, Schadensersatzpflicht] | unit [Beseitigungs- und Unterlassungsanspruch]	T04-000098
+nur_sie	unser-leser-findet-es-nicht	bund/gwb	bund/gwb/38	titel-weicht-ab: TOC [Berechnung der Umsatzerlöse und der Marktanteile und des Wertes der Gegenleistung] | unit [Berechnung der Umsatzerl	
+nur_sie	unser-leser-findet-es-nicht	bund/gwb	bund/gwb/86	titel-weicht-ab: TOC [Gerichtliche Entscheidung bei der Vollstreckung] | unit [Gerichtliche Entscheidungen bei der Vollstreckung]	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/halblschv	bund/halblschv/3	titel-weicht-ab: TOC [Anmeldung der Topographie] | unit [Anmeldung der Topografie]	T04-000099
 nur_sie	unser-leser-findet-es-nicht	bund/heilvfv-2020	bund/heilvfv-2020/9	titel-weicht-ab: TOC [Krankenhausleistungen, Rehabilitationsmaßnahmen und Leistungen der Übergangspflege im Krankenhaus] | unit [Krankenh	
-gemeinsam		bund/hrg	bund/hrg/46	titel-weicht-ab: TOC [Dienstrechtliche Stellung der Professorinnen und Professoren] | unit [Dienstrechtliche Stellung der Professoren]	T04-000134
+gemeinsam		bund/hrg	bund/hrg/46	titel-weicht-ab: TOC [Dienstrechtliche Stellung der Professorinnen und Professoren] | unit [Dienstrechtliche Stellung der Professoren]	T04-000102
 nur_sie	unser-leser-findet-es-nicht	bund/htdbwvaprv	bund/htdbwvaprv/12	titel-weicht-ab: TOC [Lehrgänge „Bundeswehr und Sicherheitspolitik“, „Technisches Projektmanagement“, „Wirtschaftlichkeit im Projektmanag	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ifsg	bund/ifsg/4	titel-weicht-ab: TOC [Aufgaben des Robert Koch-Instituts] | unit [Aufgaben des Robert Koch-Institutes]	T04-000137
+nur_sie	unser-leser-findet-es-nicht	bund/ifsg	bund/ifsg/4	titel-weicht-ab: TOC [Aufgaben des Robert Koch-Instituts] | unit [Aufgaben des Robert Koch-Institutes]	
 nur_sie	unser-leser-findet-es-nicht	bund/institutsvergv-2014	bund/institutsvergv-2014/25	titel-weicht-ab: TOC [Personal- und Sachausstattung des Vergütungsbeauftragten] | unit [Personal- und Sachausstattung der Vergütungsbeauf	
-gemeinsam		bund/jarbschg	bund/jarbschg/48	titel-weicht-ab: TOC [Aushang über Arbeitszeit und Pausen] | unit [Information über Arbeitszeit und Pausen]	T04-000139
+gemeinsam		bund/jarbschg	bund/jarbschg/48	titel-weicht-ab: TOC [Aushang über Arbeitszeit und Pausen] | unit [Information über Arbeitszeit und Pausen]	T04-000106
 nur_sie	unser-leser-findet-es-nicht	bund/kaffeestv-2010	bund/kaffeestv-2010/20a	titel-weicht-ab: TOC [Herstellung von Kaffee außerhalb des Steuerlagers] | unit [Herstellung von Kaffee außerhalb eines Steuerlagers]	
 nur_sie	unser-leser-findet-es-nicht	bund/kaffeestv-2010	bund/kaffeestv-2010/22	titel-weicht-ab: TOC [Anmeldung des Kaffees und der kaffeehaltigen Waren] | unit [Anmeldung des Kaffees und der kaffeehatligen Waren]	
 nur_sie	unser-leser-findet-es-nicht	bund/kaffeestv-2010	bund/kaffeestv-2010/28	titel-weicht-ab: TOC [Unregelmäßigkeiten während der Beförderung von Kaffee und kaffeehaltigen Waren des zollrechtlich freien Verkehrs] |	
 nur_sie	unser-leser-findet-es-nicht	bund/kagb	bund/kagb/272g	titel-weicht-ab: TOC [Abwicklung eines geschlossenen Masterfonds] | unit [Abwicklung des geschlossenen Masterfonds]	
 nur_sie	unser-leser-findet-es-nicht	bund/kapausstv-2016	bund/kapausstv-2016/19c	titel-weicht-ab: TOC [Zusammen bei der Bundesanstalt einzureichende Unterlagen] | unit [Zusammen bei der Bundesanstalt einzureichende For	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/kredwg	bund/kredwg/4	titel-weicht-ab: TOC [Entscheidungen der Bundesanstalt für Finanzdienstleistungsaufsicht] | unit [Entscheidung der Bundesanstalt für Fina	T04-000145
-gemeinsam		bund/kredwg	bund/kredwg/5	titel-weicht-ab: TOC [Elektronische Übermittlung von Verwaltungsakten; Verordnungsermächtigung] | unit [Elektronische Kommunikation; Vero	T04-000143
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/kredwg	bund/kredwg/25j	titel-weicht-ab: TOC [Zeitpunkt der Identitätsprüfung] | unit [Zeitpunkt der Identitätsüberprüfung]	T04-000144
-gemeinsam		bund/kredwg	bund/kredwg/44b	titel-weicht-ab: TOC [Prüfung der Inhaber bedeutender Beteiligungen] | unit [Auskünfte und Prüfungen bei Inhabern bedeutender Beteiligung	T04-000142
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/kredwg	bund/kredwg/64n	titel-weicht-ab: TOC [Übergangsvorschrift zum Gesetz zur Novellierung des Finanzanlagenvermittler- und Vermögensanlagenrechts] | unit [Üb	T04-000146
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/krwaffkontrg	bund/krwaffkontrg/22b	titel-weicht-ab: TOC [Verletzungen von Ordnungsvorschriften] | unit [Verletzung von Ordnungsvorschriften]	T04-000149
-gemeinsam		bund/krwaffkontrg	bund/krwaffkontrg/28	titel-weicht-ab: TOC [(Berlin-Klausel)] | unit [Gebühren]	T04-000148
+nur_sie	unser-leser-findet-es-nicht	bund/kredwg	bund/kredwg/4	titel-weicht-ab: TOC [Entscheidungen der Bundesanstalt für Finanzdienstleistungsaufsicht] | unit [Entscheidung der Bundesanstalt für Fina	
+gemeinsam		bund/kredwg	bund/kredwg/5	titel-weicht-ab: TOC [Elektronische Übermittlung von Verwaltungsakten; Verordnungsermächtigung] | unit [Elektronische Kommunikation; Vero	T04-000110
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/kredwg	bund/kredwg/25j	titel-weicht-ab: TOC [Zeitpunkt der Identitätsprüfung] | unit [Zeitpunkt der Identitätsüberprüfung]	T04-000111
+gemeinsam		bund/kredwg	bund/kredwg/44b	titel-weicht-ab: TOC [Prüfung der Inhaber bedeutender Beteiligungen] | unit [Auskünfte und Prüfungen bei Inhabern bedeutender Beteiligung	T04-000109
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/kredwg	bund/kredwg/64n	titel-weicht-ab: TOC [Übergangsvorschrift zum Gesetz zur Novellierung des Finanzanlagenvermittler- und Vermögensanlagenrechts] | unit [Üb	T04-000112
+nur_sie	unser-leser-findet-es-nicht	bund/krwaffkontrg	bund/krwaffkontrg/22b	titel-weicht-ab: TOC [Verletzungen von Ordnungsvorschriften] | unit [Verletzung von Ordnungsvorschriften]	
+gemeinsam		bund/krwaffkontrg	bund/krwaffkontrg/28	titel-weicht-ab: TOC [(Berlin-Klausel)] | unit [Gebühren]	T04-000114
 nur_sie	unser-leser-findet-es-nicht	bund/kwkg-2016	bund/kwkg-2016/26	titel-weicht-ab: TOC [Finanzierung der Zuschlagzahlungen] | unit [Finanzierung der Zuschlagszahlungen]	
 nur_sie	unser-leser-findet-es-nicht	bund/kwkg-2016	bund/kwkg-2016/27	titel-weicht-ab: TOC [Begrenzung der Höhe der Zuschlagszahlungen] | unit [Begrenzung der Zuschlagszahlungen]	
 nur_sie	unser-leser-findet-es-nicht	bund/kwkg-2016	bund/kwkg-2016/33a	titel-weicht-ab: TOC [Verordnungsermächtigungen zur Ausschreibung der Zuschlagzahlung für KWK-Anlagen] | unit [Verordnungsermächtigungen 	
-gemeinsam		bund/luftbo	bund/luftbo/46	titel-weicht-ab: TOC [Betriebsstoffvorräte] | unit [Betriebsstoffmengen]	T04-000154
-gemeinsam		bund/luftbodv-4	bund/luftbodv-4/3	titel-weicht-ab: TOC [Gasreserve] | unit [Betriebsstoffreserve (zu § 3 LuftBO)]	T04-000156
-gemeinsam		bund/luftbodv-4	bund/luftbodv-4/10	titel-weicht-ab: TOC [Körbe] | unit [Ballonkörbe und Luftschiffgondeln (zu § 19 LuftBO)]	T04-000155
+gemeinsam		bund/luftbo	bund/luftbo/46	titel-weicht-ab: TOC [Betriebsstoffvorräte] | unit [Betriebsstoffmengen]	T04-000118
+gemeinsam		bund/luftbodv-4	bund/luftbodv-4/3	titel-weicht-ab: TOC [Gasreserve] | unit [Betriebsstoffreserve (zu § 3 LuftBO)]	T04-000120
+gemeinsam		bund/luftbodv-4	bund/luftbodv-4/10	titel-weicht-ab: TOC [Körbe] | unit [Ballonkörbe und Luftschiffgondeln (zu § 19 LuftBO)]	T04-000119
 nur_sie	unser-leser-findet-es-nicht	bund/luftpersv	bund/luftpersv/117	titel-weicht-ab: TOC [Alleinflüge zum Erwerb, zur Erweiterung oder zur Erneuerung eines Luftfahrerscheins oder einer Berechtigung] | unit	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/mbpolvdvdv	bund/mbpolvdvdv/1a	titel-weicht-ab: TOC [Allgemeine Voraussetzung für die Zulässigkeit von Abweichungen aus Anlas der COVID-19-Pandemie] | unit [Allgemeine 	T04-000161
+nur_sie	unser-leser-findet-es-nicht	bund/mbpolvdvdv	bund/mbpolvdvdv/1a	titel-weicht-ab: TOC [Allgemeine Voraussetzung für die Zulässigkeit von Abweichungen aus Anlas der COVID-19-Pandemie] | unit [Allgemeine 	
 nur_sie	unser-leser-findet-es-nicht	bund/messbg	bund/messbg/30	titel-weicht-ab: TOC [Wirtschaftliche Vertretbarkeit der Ausstattung einer Messstelle mit intelligenten Messsystemen und Steuerungseinric	
 nur_sie	unser-leser-findet-es-nicht	bund/messbg	bund/messbg/67b	titel-weicht-ab: TOC [Messwertverarbeitung zu Zwecken des Aggregationsverantwortlichen; Übermittlungspflicht; Löschung der Anonymisierung	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/mitbestgwo-2-2002	bund/mitbestgwo-2-2002/103	titel-weicht-ab: TOC [Stimmabgabe bei der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer] | unit [Stimmabgabe bei der Wahl der Aufsich	T04-000162
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/mitbestgwo-2-2002	bund/mitbestgwo-2-2002/103	titel-weicht-ab: TOC [Stimmabgabe bei der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer] | unit [Stimmabgabe bei der Wahl der Aufsich	T04-000124
 nur_sie	unser-leser-findet-es-nicht	bund/mntzolldvdv	bund/mntzolldvdv/17	titel-weicht-ab: TOC [Bestehen des schriftlichen Teils und Rangfolge] | unit [Bestehen des schriftlichen Teils des Auswahlverfahrens und 	
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/3-15	titel-weicht-ab: TOC [Bezeichnung der Fahrzeuge in Fahrt, die zur Beförderung von mehr als 12 Fahrgästen zugelassen sind und deren Schiff	
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-26	titel-weicht-ab: TOC [Durchfahren der Bootsschleusen und Bootsgassen] | unit [Durchfahrt der Bootsschleusen und Bootsgassen]	
@@ -526,18 +526,18 @@ nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-32	titel-weicht-ab: TOC [Radarfahrt] | unit [Mit Radar fahrende Fahrzeuge]	
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/6-33	titel-weicht-ab: TOC [Schallzeichen für Fahrzeuge, die nicht mit Radar fahren] | unit [Nicht mit Radar fahrende Fahrzeuge]	
 nur_sie	unser-leser-findet-es-nicht	bund/moselschpv-1997	bund/moselschpv-1997/8-12	titel-weicht-ab: TOC [Sicherheit an Bord der Fahrzeuge, die Flüssigerdgas (LNG) als Brennstoff nutzen] | unit [Sicherheit an Bord von Fah	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/mtdfmeloaufklvdv	bund/mtdfmeloaufklvdv/35	titel-weicht-ab: TOC [Lehrgang „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst des Bundes im Verwendungsb	T04-000164
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/neuglv	bund/neuglv/38	titel-weicht-ab: TOC [Ermittlung und Feststellung des Briefabstimmungsergebnisses bei weniger als 50 eingegangenen Stimmbriefen] | unit [	T04-000165
-gemeinsam		bund/owig-1968	bund/owig-1968/87	titel-weicht-ab: TOC [Anordnung von Einziehung] | unit [Anordnung der Einziehung]	T04-000166
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/mtdfmeloaufklvdv	bund/mtdfmeloaufklvdv/35	titel-weicht-ab: TOC [Lehrgang „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst des Bundes im Verwendungsb	T04-000126
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/neuglv	bund/neuglv/38	titel-weicht-ab: TOC [Ermittlung und Feststellung des Briefabstimmungsergebnisses bei weniger als 50 eingegangenen Stimmbriefen] | unit [	T04-000127
+nur_sie	unser-leser-findet-es-nicht	bund/owig-1968	bund/owig-1968/87	titel-weicht-ab: TOC [Anordnung von Einziehung] | unit [Anordnung der Einziehung]	
 nur_sie	unser-leser-findet-es-nicht	bund/passv-2007	bund/passv-2007/1	titel-weicht-ab: TOC [Zweck der Verordnung; Anwendungsbereich] | unit [Zweck dieser Verordnung; Anwendungsbereich]	
 nur_sie	unser-leser-findet-es-nicht	bund/pflschg-2012	bund/pflschg-2012/62	titel-weicht-ab: TOC [Befugte Zollstellen] | unit [Befugte Zolldienststellen]	
-gemeinsam		bund/psychthg-2020	bund/psychthg-2020/27	titel-weicht-ab: TOC [Abschluss begonnener Ausbildungen] | unit [Abschluss von Ausbildungen]	T04-000175
+gemeinsam		bund/psychthg-2020	bund/psychthg-2020/27	titel-weicht-ab: TOC [Abschluss begonnener Ausbildungen] | unit [Abschluss von Ausbildungen]	T04-000134
 nur_sie	unser-leser-findet-es-nicht	bund/r-g	bund/r-g/21	titel-weicht-ab: TOC [Zeiten der freiwilligen Versicherung] | unit [Zeiten der freiwilligen Rentenversicherung]	
 nur_sie	unser-leser-findet-es-nicht	bund/rdfunkng	bund/rdfunkng/art-1	titel-weicht-ab: TOC [Staatsvertrag zwischen der Bundesrepublik Deutschland und den Ländern über die Überleitung von Rechten und Pflichte	
 nur_sie	unser-leser-findet-es-nicht	bund/rdfunkng	bund/rdfunkng/art-3	titel-weicht-ab: TOC [Aufhebung des Statuts des Senders RIAS Berlin vom 1. Januar 1973] | unit [Aufhebung des RIAS Berlin Statuts]	
-gemeinsam		bund/rechkredv	bund/rechkredv/32	titel-weicht-ab: TOC [Bestimmte Abschreibungen und Wertberichtigungen sowie Zuführungen zu Rückstellungen (Formblatt 2 Spalte Aufwendunge	T04-000176
-gemeinsam		bund/rechkredv	bund/rechkredv/33	titel-weicht-ab: TOC [Bestimmte Abschreibungen und Wertberichtigungen (Formblatt 2 Spalte Aufwendungen Nr. 8, Formblatt 3 Nr. 15), bestim	T04-000177
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/rechpensv	bund/rechpensv/5	titel-weicht-ab: TOC [Anwendung von Bestimmungen der Verordnung über die Rechnungslegung von Versicherungsunternehmen zur Bilanz und Gewi	T04-000178
+gemeinsam		bund/rechkredv	bund/rechkredv/32	titel-weicht-ab: TOC [Bestimmte Abschreibungen und Wertberichtigungen sowie Zuführungen zu Rückstellungen (Formblatt 2 Spalte Aufwendunge	T04-000135
+gemeinsam		bund/rechkredv	bund/rechkredv/33	titel-weicht-ab: TOC [Bestimmte Abschreibungen und Wertberichtigungen (Formblatt 2 Spalte Aufwendungen Nr. 8, Formblatt 3 Nr. 15), bestim	T04-000136
+nur_sie	unser-leser-findet-es-nicht	bund/rechpensv	bund/rechpensv/5	titel-weicht-ab: TOC [Anwendung von Bestimmungen der Verordnung über die Rechnungslegung von Versicherungsunternehmen zur Bilanz und Gewi	
 nur_sie	unser-leser-findet-es-nicht	bund/regmog	bund/regmog/art-21	titel-weicht-ab: TOC [Übergangsregelung zur Verwendung der Identifikationsnummer nach § 139b der Abgabenordnung für die Pilotierung des D	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpersv-2023	bund/rheinschpersv-2023/10-03	titel-weicht-ab: TOC [Gültigkeit und Ausstellung der Befähigungszeugnisse für die Einstiegs- und die Betriebsebene] | unit [Gültigkeit un	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpersv-2023	bund/rheinschpersv-2023/13-03	titel-weicht-ab: TOC [Besondere Berechtigung für das Befahren von Wasserstraßen, die als Binnenwasserstraßenabschnitte mit besonderen Ris	
@@ -551,62 +551,62 @@ nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/8-
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/9-10	titel-weicht-ab: TOC [Bezeichnung und Fahrregeln von Mehrzweckfahrzeugen der Bundeswehr zwischen den Schleusen Iffezheim und der Spyck'sc	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/15-04	titel-weicht-ab: TOC [Sammlung und Behandlung an Bord] | unit [Sammlung und Behandlung der Abfälle an Bord]	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/15-08	titel-weicht-ab: TOC [Bilgenentölungsboote] | unit [Sammlung, Abgabe und Annahme von Abfällen aus dem Ladungsbereich]	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/s-g	bund/s-g/10	titel-weicht-ab: TOC [Erweitere Sicherheitsüberprüfung mit Sicherheitsermittlungen] | unit [Erweiterte Sicherheitsüberprüfung mit Sicherh	T04-000180
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/s-g	bund/s-g/27	titel-weicht-ab: TOC [Abschluss der Sicherheitsüberprüfung, Weitergabe sicherheitsrelevanter Erkenntnisse] | unit [Abschluss der Sicherhe	T04-000181
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/s-g	bund/s-g/10	titel-weicht-ab: TOC [Erweitere Sicherheitsüberprüfung mit Sicherheitsermittlungen] | unit [Erweiterte Sicherheitsüberprüfung mit Sicherh	T04-000138
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/s-g	bund/s-g/27	titel-weicht-ab: TOC [Abschluss der Sicherheitsüberprüfung, Weitergabe sicherheitsrelevanter Erkenntnisse] | unit [Abschluss der Sicherhe	T04-000139
 nur_sie	unser-leser-findet-es-nicht	bund/sag	bund/sag/49g	titel-weicht-ab: TOC [Ausnahmen für eine Zentralorganisation und für CRR-Kreditinstitute, die einer Zentralorganisation ständig zugeordne	
 nur_sie	unser-leser-findet-es-nicht	bund/schaumwzwstv-2010	bund/schaumwzwstv-2010/50	titel-weicht-ab: TOC [Verfahren für die Beförderung von Wein unter Steueraussetzung in andere, aus anderen oder über andere Mitgliedstaat	
-gemeinsam		bund/schwbav-1988	bund/schwbav-1988/28a	titel-weicht-ab: TOC [Leistungen an Integrationsprojekte] | unit [Leistungen an Inklusionsbetriebe]	T04-000182
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/schwbav-1988	bund/schwbav-1988/43	titel-weicht-ab: TOC [Vorschlagsrecht des Beirates] | unit [Vorschlagsrecht des Beirats]	T04-000183
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/seag	bund/seag/13	titel-weicht-ab: TOC [Gläubigerschütz] | unit [Gläubigerschutz]	T04-000184
+gemeinsam		bund/schwbav-1988	bund/schwbav-1988/28a	titel-weicht-ab: TOC [Leistungen an Integrationsprojekte] | unit [Leistungen an Inklusionsbetriebe]	T04-000140
+nur_sie	unser-leser-findet-es-nicht	bund/schwbav-1988	bund/schwbav-1988/43	titel-weicht-ab: TOC [Vorschlagsrecht des Beirates] | unit [Vorschlagsrecht des Beirats]	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/seag	bund/seag/13	titel-weicht-ab: TOC [Gläubigerschütz] | unit [Gläubigerschutz]	T04-000141
 nur_sie	unser-leser-findet-es-nicht	bund/see-bv	bund/see-bv/10	titel-weicht-ab: TOC [Berufseingangsprüfung und berufsrechtliche Akkreditierung] | unit [Berufseingangsprüfungen und berufsrechtliche Akk	
 nur_sie	unser-leser-findet-es-nicht	bund/see-bv	bund/see-bv/27	titel-weicht-ab: TOC [Ersatzausstellung, inhaltsgleiche Bescheinigungen und Umtausch] | unit [Ersatzausstellungen, inhaltsgleiche Beschei	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/sg	bund/sg/44	titel-weicht-ab: TOC [Eintritt und Versetzung in den Ruhestand] | unit [Eintritt oder Versetzung in den Ruhestand]	T04-000187
+nur_sie	unser-leser-findet-es-nicht	bund/sg	bund/sg/44	titel-weicht-ab: TOC [Eintritt und Versetzung in den Ruhestand] | unit [Eintritt oder Versetzung in den Ruhestand]	
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-1	bund/sgb-1/1	titel-weicht-ab: TOC [Aufgaben des Sozialgesetzbuches] | unit [Aufgaben des Sozialgesetzbuchs]	
-gemeinsam		bund/sgb-11	bund/sgb-11/7b	titel-weicht-ab: TOC [Personalbemessung in vollstationären Pflegeeinrichtungen] | unit [Pflicht zum Beratungsangebot und Beratungsgutsche	T04-000191
-gemeinsam		bund/sgb-12	bund/sgb-12/32	titel-weicht-ab: TOC [Beiträge für die Kranken- und Pflegeversicherung] | unit [Bedarfe für eine Kranken- und Pflegeversicherung]	T04-000192
-gemeinsam		bund/sgb-12	bund/sgb-12/32a	titel-weicht-ab: TOC [Zeitliche Zuordnung von Beiträgen] | unit [Zeitliche Zuordnung und Zahlung von Beiträgen für eine Kranken- und Pfle	T04-000193
-gemeinsam		bund/sgb-12	bund/sgb-12/92	titel-weicht-ab: TOC [Anrechnung bei behinderten Menschen] | unit [Beschränkung des Einkommenseinsatzes auf die häusliche Ersparnis]	T04-000194
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/sgb-12	bund/sgb-12/136a	titel-weicht-ab: TOC [Erstattung des Barbetrages durch den Bund ab dem Jahr 2020] | unit [Erstattung des Barbetrags durch den Bund ab dem	T04-000195
+gemeinsam		bund/sgb-11	bund/sgb-11/7b	titel-weicht-ab: TOC [Personalbemessung in vollstationären Pflegeeinrichtungen] | unit [Pflicht zum Beratungsangebot und Beratungsgutsche	T04-000146
+gemeinsam		bund/sgb-12	bund/sgb-12/32	titel-weicht-ab: TOC [Beiträge für die Kranken- und Pflegeversicherung] | unit [Bedarfe für eine Kranken- und Pflegeversicherung]	T04-000147
+gemeinsam		bund/sgb-12	bund/sgb-12/32a	titel-weicht-ab: TOC [Zeitliche Zuordnung von Beiträgen] | unit [Zeitliche Zuordnung und Zahlung von Beiträgen für eine Kranken- und Pfle	T04-000148
+gemeinsam		bund/sgb-12	bund/sgb-12/92	titel-weicht-ab: TOC [Anrechnung bei behinderten Menschen] | unit [Beschränkung des Einkommenseinsatzes auf die häusliche Ersparnis]	T04-000149
+nur_sie	unser-leser-findet-es-nicht	bund/sgb-12	bund/sgb-12/136a	titel-weicht-ab: TOC [Erstattung des Barbetrages durch den Bund ab dem Jahr 2020] | unit [Erstattung des Barbetrags durch den Bund ab dem	
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-4	bund/sgb-4/106	titel-weicht-ab: TOC [Elektronischer Antrag des Arbeitgebers auf Ausstellung einer Bescheinigung über die anzuwendenden Rechtsvorschrifte	
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-6	bund/sgb-6/76c	titel-weicht-ab: TOC [Zuschläge oder Abschläge bei Rentensplitting] | unit [Zuschläge oder Abschläge beim Rentensplitting]	
 nur_sie	unser-leser-findet-es-nicht	bund/sgb-6	bund/sgb-6/183	titel-weicht-ab: TOC [Erhöhung und Minderung der Beiträge beim Versorgungsausgleich] | unit [Erhöhung und Minderung der Beiträge bei Vers	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/sgb-7	bund/sgb-7/148	titel-weicht-ab: TOC [Dienstrechtliche Vorschriften der Unfallversicherung Bund und Bahn] | unit [Dienstrechtliche Vorschriften für die U	T04-000197
+nur_sie	unser-leser-findet-es-nicht	bund/sgb-7	bund/sgb-7/148	titel-weicht-ab: TOC [Dienstrechtliche Vorschriften der Unfallversicherung Bund und Bahn] | unit [Dienstrechtliche Vorschriften für die U	
 nur_sie	unser-leser-findet-es-nicht	bund/solvv-2014	bund/solvv-2014/7	titel-weicht-ab: TOC [IRB-Ansatz-Eignungsbeurteilung für interne Ratingsysteme] | unit [IRB-Ansatz-Eignungsbeurteilungen für interne Rati	
-gemeinsam		bund/stvollzg	bund/stvollzg/93	titel-weicht-ab: TOC [Ersatz für Aufwendungen] | unit [Ersatz von Aufwendungen]	T04-000213
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/stvollzg	bund/stvollzg/184	titel-weicht-ab: TOC [Berichtigung, Löschung, Einschränkung der Verarbeitung] | unit [Berichtigung, Löschung und Einschränkung der Verarb	T04-000214
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/stvollzg	bund/stvollzg/185	titel-weicht-ab: TOC [Auskunft an die betroffene Person, Akteneinsicht] | unit [Auskunft an den die betroffene Person, Akteneinsicht]	T04-000215
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/svg-2025	bund/svg-2025/68	titel-weicht-ab: TOC [Zusammentreffen von Versorgungsbezügen mit Erwerbs- und Erwerbsersatzeinkommen] | unit [Zusammentreffen von Versorg	T04-000217
-gemeinsam		bund/svwo-1997	bund/svwo-1997/46	titel-weicht-ab: TOC [Räume zur Stimmabgabe bei der Briefwahl der Vertreterversammlungen oder der Verwaltungsräte] | unit [Behandlung der	T04-000218
+nur_sie	unser-leser-findet-es-nicht	bund/stvollzg	bund/stvollzg/93	titel-weicht-ab: TOC [Ersatz für Aufwendungen] | unit [Ersatz von Aufwendungen]	
+nur_sie	unser-leser-findet-es-nicht	bund/stvollzg	bund/stvollzg/184	titel-weicht-ab: TOC [Berichtigung, Löschung, Einschränkung der Verarbeitung] | unit [Berichtigung, Löschung und Einschränkung der Verarb	
+nur_sie	unser-leser-findet-es-nicht	bund/stvollzg	bund/stvollzg/185	titel-weicht-ab: TOC [Auskunft an die betroffene Person, Akteneinsicht] | unit [Auskunft an den die betroffene Person, Akteneinsicht]	
+nur_sie	unser-leser-findet-es-nicht	bund/svg-2025	bund/svg-2025/68	titel-weicht-ab: TOC [Zusammentreffen von Versorgungsbezügen mit Erwerbs- und Erwerbsersatzeinkommen] | unit [Zusammentreffen von Versorg	
+gemeinsam		bund/svwo-1997	bund/svwo-1997/46	titel-weicht-ab: TOC [Räume zur Stimmabgabe bei der Briefwahl der Vertreterversammlungen oder der Verwaltungsräte] | unit [Behandlung der	T04-000167
 nur_sie	unser-leser-findet-es-nicht	bund/tierschtrv-2009	bund/tierschtrv-2009/23	titel-weicht-ab: TOC [Aufheben von Vorschriften] | unit [Anwendungsbestimmungen]	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ustdv-1980	bund/ustdv-1980/64	titel-weicht-ab: TOC [Aufzeichnung im Falle der Einfuhr] | unit [Aufzeichnung im Fall der Einfuhr]	T04-000229
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/ustdv-1980	bund/ustdv-1980/68	titel-weicht-ab: TOC [Befreiung von der Führung des Steuerhefts] | unit [Befreiung von der Führung des Steuerheftes]	T04-000230
+nur_sie	unser-leser-findet-es-nicht	bund/ustdv-1980	bund/ustdv-1980/64	titel-weicht-ab: TOC [Aufzeichnung im Falle der Einfuhr] | unit [Aufzeichnung im Fall der Einfuhr]	
+nur_sie	unser-leser-findet-es-nicht	bund/ustdv-1980	bund/ustdv-1980/68	titel-weicht-ab: TOC [Befreiung von der Führung des Steuerhefts] | unit [Befreiung von der Führung des Steuerheftes]	
 nur_sie	unser-leser-findet-es-nicht	bund/vermanlg	bund/vermanlg/19	titel-weicht-ab: TOC [Auskunftspflicht gegenüber der Bundesanstalt] | unit [Auskunftspflichten gegenüber der Bundesanstalt]	
 nur_sie	unser-leser-findet-es-nicht	bund/vgv-2016	bund/vgv-2016/41	titel-weicht-ab: TOC [Elektronische Bereitstellung von Vergabeunterlagen] | unit [Elektronische Bereitstellung der Vergabeunterlagen]	
-gemeinsam		bund/vschwkrschv	bund/vschwkrschv/15	titel-weicht-ab: TOC [Schlussbestimmungen] | unit [Ordnungswidrigkeiten]	T04-000236
+gemeinsam		bund/vschwkrschv	bund/vschwkrschv/15	titel-weicht-ab: TOC [Schlussbestimmungen] | unit [Ordnungswidrigkeiten]	T04-000181
 nur_sie	unser-leser-findet-es-nicht	bund/vvg-2008	bund/vvg-2008/155	titel-weicht-ab: TOC [Jährliche Unterrichtung] | unit [Standmitteilung]	
 nur_sie	unser-leser-findet-es-nicht	bund/vwdg	bund/vwdg/14	titel-weicht-ab: TOC [Sperrung] | unit [Einschränkung der Verarbeitung]	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/wehrpflg	bund/wehrpflg/34	titel-weicht-ab: TOC [Rechtsmittel gegen die Entscheidungen des Verwaltungsgerichts] | unit [Rechtsmittel gegen Entscheidungen des Verwal	T04-000237
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/weing-1994	bund/weing-1994/6a	titel-weicht-ab: TOC [Umwandlung bestehender Pflanzrechte] | unit [Umwandlung bestehender Pflanzungsrechte]	T04-000240
-gemeinsam		bund/weing-1994	bund/weing-1994/7d	titel-weicht-ab: TOC [Inanspruchnahme der Genehmigung] | unit [Inanspruchnahme von Genehmigungen]	T04-000238
-gemeinsam		bund/weing-1994	bund/weing-1994/9a	titel-weicht-ab: TOC [Abgabe, Verwendung oder Verwertung von Wein oder Traubenmost aus nicht selbst erzeugten Weintrauben oder nicht selb	T04-000239
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/weinv-1995	bund/weinv-1995/15	titel-weicht-ab: TOC [Erhöhung des natürlichen Alkoholgehalts] | unit [Erhöhung des natürlichen Alkoholgehaltes (zu § 15 Nummer 1, 3 bis 	T04-000245
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/weinv-1995	bund/weinv-1995/20	titel-weicht-ab: TOC [Herstellen von Landwein außerhalb des Landweingebiets (zu § 22 Absatz 2 Nummer 2 des Weingesetzes)] | unit [Herstel	T04-000246
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/weinv-1995	bund/weinv-1995/31	titel-weicht-ab: TOC [Weine für religiöse Zwecke] | unit [Wein für religiöse Zwecke (zu § 24 Absatz 2 des Weingesetzes)]	T04-000247
-gemeinsam		bund/weinv-1995	bund/weinv-1995/46	titel-weicht-ab: TOC [Angabe des Alkoholgehalts bei weinhaltigen Getränken, aromatisiertem Wein, aromatisierten weinhaltigen Getränken un	T04-000242
-gemeinsam		bund/weinv-1995	bund/weinv-1995/46a	titel-weicht-ab: TOC [Zusatzstoffangaben; Angabe bei erhöhtem Koffeingehalt] | unit [Kennzeichnung in deutscher Sprache (zu § 24 Absatz 2	T04-000243
-gemeinsam		bund/weinv-1995	bund/weinv-1995/46b	titel-weicht-ab: TOC [Zutaten, die allergische oder andere Unverträglichkeitsreaktionen auslösen können] | unit [Zutaten und Verarbeitung	T04-000244
+nur_sie	unser-leser-findet-es-nicht	bund/wehrpflg	bund/wehrpflg/34	titel-weicht-ab: TOC [Rechtsmittel gegen die Entscheidungen des Verwaltungsgerichts] | unit [Rechtsmittel gegen Entscheidungen des Verwal	
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/weing-1994	bund/weing-1994/6a	titel-weicht-ab: TOC [Umwandlung bestehender Pflanzrechte] | unit [Umwandlung bestehender Pflanzungsrechte]	T04-000183
+nur_sie	unser-leser-findet-es-nicht	bund/weing-1994	bund/weing-1994/7d	titel-weicht-ab: TOC [Inanspruchnahme der Genehmigung] | unit [Inanspruchnahme von Genehmigungen]	
+gemeinsam		bund/weing-1994	bund/weing-1994/9a	titel-weicht-ab: TOC [Abgabe, Verwendung oder Verwertung von Wein oder Traubenmost aus nicht selbst erzeugten Weintrauben oder nicht selb	T04-000182
+nur_sie	unser-leser-findet-es-nicht	bund/weinv-1995	bund/weinv-1995/15	titel-weicht-ab: TOC [Erhöhung des natürlichen Alkoholgehalts] | unit [Erhöhung des natürlichen Alkoholgehaltes (zu § 15 Nummer 1, 3 bis 	
+nur_sie	unser-leser-findet-es-nicht	bund/weinv-1995	bund/weinv-1995/20	titel-weicht-ab: TOC [Herstellen von Landwein außerhalb des Landweingebiets (zu § 22 Absatz 2 Nummer 2 des Weingesetzes)] | unit [Herstel	
+nur_sie	unser-leser-findet-es-nicht	bund/weinv-1995	bund/weinv-1995/31	titel-weicht-ab: TOC [Weine für religiöse Zwecke] | unit [Wein für religiöse Zwecke (zu § 24 Absatz 2 des Weingesetzes)]	
+gemeinsam		bund/weinv-1995	bund/weinv-1995/46	titel-weicht-ab: TOC [Angabe des Alkoholgehalts bei weinhaltigen Getränken, aromatisiertem Wein, aromatisierten weinhaltigen Getränken un	T04-000185
+gemeinsam		bund/weinv-1995	bund/weinv-1995/46a	titel-weicht-ab: TOC [Zusatzstoffangaben; Angabe bei erhöhtem Koffeingehalt] | unit [Kennzeichnung in deutscher Sprache (zu § 24 Absatz 2	T04-000186
+gemeinsam		bund/weinv-1995	bund/weinv-1995/46b	titel-weicht-ab: TOC [Zutaten, die allergische oder andere Unverträglichkeitsreaktionen auslösen können] | unit [Zutaten und Verarbeitung	T04-000187
 nur_sie	unser-leser-findet-es-nicht	bund/whg-2009	bund/whg-2009/61f	titel-weicht-ab: TOC [Abweichung von Emissionsgrenzwerten im Falle einer Krise] | unit [Abweichungen von Emissionsgrenzwerten im Falle ei	
 nur_sie	unser-leser-findet-es-nicht	bund/windseeg	bund/windseeg/67	titel-weicht-ab: TOC [Verhältnis der Planfeststellung und Plangenehmigung zu den Ausschreibungen] | unit [Verhältnis der Planfeststellung	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/wipro	bund/wipro/132	titel-weicht-ab: TOC [Verbot verwechselungsfähiger Berufsbezeichnungen; Siegelimitate] | unit [Verbot verwechslungsfähiger Berufsbezeichn	T04-000248
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/wipro	bund/wipro/133	titel-weicht-ab: TOC [Schutz der Bezeichnungen „Wirtschaftsprüfungsgesellschaft“ und „Buchprüfungsgesellschaft“] | unit [Schutz der Bezei	T04-000249
-gemeinsam		bund/wmvo	bund/wmvo/5	titel-weicht-ab: TOC [Mitwirkungsrechte des Werkstattrats] | unit [Mitwirkung und Mitbestimmung]	T04-000250
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/wipro	bund/wipro/132	titel-weicht-ab: TOC [Verbot verwechselungsfähiger Berufsbezeichnungen; Siegelimitate] | unit [Verbot verwechslungsfähiger Berufsbezeichn	T04-000188
+nur_sie	unser-leser-findet-es-nicht	bund/wipro	bund/wipro/133	titel-weicht-ab: TOC [Schutz der Bezeichnungen „Wirtschaftsprüfungsgesellschaft“ und „Buchprüfungsgesellschaft“] | unit [Schutz der Bezei	
+gemeinsam		bund/wmvo	bund/wmvo/5	titel-weicht-ab: TOC [Mitwirkungsrechte des Werkstattrats] | unit [Mitwirkung und Mitbestimmung]	T04-000189
 nur_sie	unser-leser-findet-es-nicht	bund/wphg	bund/wphg/31	titel-weicht-ab: TOC [Verordnungsermächtigung betreffend Unterrichtung und Nachweise nach den Artikeln 4a und 10 der Verordnung (EU) Nr. 	
 nur_sie	unser-leser-findet-es-nicht	bund/wphg	bund/wphg/65b	titel-weicht-ab: TOC [Veräußerungen nachrangiger berücksichtigungsfähiger Verbindlichkeiten und relevanter Kapitalinstrumente an Privatku	
 nur_sie	unser-leser-findet-es-nicht	bund/wphg	bund/wphg/130a	titel-weicht-ab: TOC [Anwendungsbestimmung für § 32 Absatz 1 Satz 1] | unit [Anwendungsbestimmung für § 32a Absatz 1 Satz 1]	
 nur_sie	unser-leser-findet-es-nicht	bund/wphg	bund/wphg/142	titel-weicht-ab: TOC [Übergangsvorschrift zum Schwarmfinanzierung-Begleitgesetz] | unit [Übergangsvorschriften für das Schwarmfinanzierun	
 nur_sie	unser-leser-findet-es-nicht	bund/wsg-2020	bund/wsg-2020/7	titel-weicht-ab: TOC [Anpassung des Wehrsolds] | unit [Anpassung des Wehrsoldes]	
 nur_sie	unser-leser-findet-es-nicht	bund/zag-2018	bund/zag-2018/57a	titel-weicht-ab: TOC [Voraussetzungen für die Beantragung der Teilnahme an Zahlungssystemen; Verordnungsermächtigung] | unit [Voraussetzu	
-gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/zpo	bund/zpo/859	titel-weicht-ab: TOC [Pfändung von Gesamthandanteilen] | unit [Pfändung von Gesamthandsanteilen]	T04-000279
+gemeinsam-andere-art	wir: titel-weicht-leicht-ab	bund/zpo	bund/zpo/859	titel-weicht-ab: TOC [Pfändung von Gesamthandanteilen] | unit [Pfändung von Gesamthandsanteilen]	T04-000218
 nur_sie	wir vergleichen keine praefixe	bund/asg	bund/asg/29	titel-prefix: TOC [Ausbildungsveranstaltungen, Ausbildungsveranstaltungen] | unit [Ausbildungsveranstaltungen]	
 nur_sie	wir vergleichen keine praefixe	bund/asrg-1995	bund/asrg-1995/art-1	titel-prefix: TOC [Gesetz über die Alterssicherung der Landwirte] | unit [Gesetz über die Alterssicherung der Landwirte (ALG)]	
 nur_sie	wir vergleichen keine praefixe	bund/atvfv	bund/atvfv/17	titel-prefix: TOC [Zustellung durch öffentliche Bekanntmachung] | unit [Zustellung durch öffentliche Bekanntmachung und Auslegung des 	
@@ -808,109 +808,101 @@ nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/stgb	bund/stg
 nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/stgb	bund/stgb/220a	norm-fehlt-in-uebersicht (weggefallen): § 220a [(weggefallen)] not in the TOC	
 nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/stpo	bund/stpo/440	norm-fehlt-in-uebersicht (weggefallen): (XXXX) §§ 440 bis 442 [(weggefallen)] not in the TOC	
 nur_sie	weggefallene norm, ohne eintrag (bei uns kein befund)	bund/zpo	bund/zpo/960	norm-fehlt-in-uebersicht (weggefallen): (XXXX) §§ 960 bis 1024 [(weggefallen)] not in the TOC	
-gemeinsam		bund/amwhv	bund/amwhv/31a	norm-fehlt-in-uebersicht: § 31a [Verbringen von Arzneimitteln nach § 73 Absatz 3a des Arzneimittelgesetzes] not in the TOC	T04-000020
-gemeinsam		bund/amwhv	bund/amwhv/44	norm-fehlt-in-uebersicht: § 44 [Übergangsregelung aus Anlass des Vierten Gesetzes zur Änderung arzneimittelrecht] not in the TOC	T04-000021
-gemeinsam		bund/apobetro-1987	bund/apobetro-1987/25a	norm-fehlt-in-uebersicht: § 25a [Abwehr von bedrohlichen übertragbaren Krankheiten] not in the TOC	T04-000024
-gemeinsam		bund/azrg	bund/azrg/34a	norm-fehlt-in-uebersicht: § 34a [Datenschutzrechtliche Kontrolle] not in the TOC	T04-000028
-gemeinsam		bund/b-rszulv	bund/b-rszulv/48a	norm-fehlt-in-uebersicht: § 48a [Veröffentlichung eines Basisprospekts] not in the TOC	T04-000029
-gemeinsam		bund/bbergg	bund/bbergg/171a	norm-fehlt-in-uebersicht: § 171a [Übergangsvorschrift] not in the TOC	T04-000033
-gemeinsam		bund/bbesg	bund/bbesg/69a	norm-fehlt-in-uebersicht: § 69a [Heilfürsorge für Soldaten] not in the TOC	T04-000038
+gemeinsam		bund/amwhv	bund/amwhv/31a	norm-fehlt-in-uebersicht: § 31a [Verbringen von Arzneimitteln nach § 73 Absatz 3a des Arzneimittelgesetzes] not in the TOC	T04-000016
+gemeinsam		bund/amwhv	bund/amwhv/44	norm-fehlt-in-uebersicht: § 44 [Übergangsregelung aus Anlass des Vierten Gesetzes zur Änderung arzneimittelrecht] not in the TOC	T04-000017
+gemeinsam		bund/apobetro-1987	bund/apobetro-1987/25a	norm-fehlt-in-uebersicht: § 25a [Abwehr von bedrohlichen übertragbaren Krankheiten] not in the TOC	T04-000019
+gemeinsam		bund/azrg	bund/azrg/34a	norm-fehlt-in-uebersicht: § 34a [Datenschutzrechtliche Kontrolle] not in the TOC	T04-000022
+gemeinsam		bund/b-rszulv	bund/b-rszulv/48a	norm-fehlt-in-uebersicht: § 48a [Veröffentlichung eines Basisprospekts] not in the TOC	T04-000023
+gemeinsam		bund/bbergg	bund/bbergg/171a	norm-fehlt-in-uebersicht: § 171a [Übergangsvorschrift] not in the TOC	T04-000027
+gemeinsam		bund/bbesg	bund/bbesg/69a	norm-fehlt-in-uebersicht: § 69a [Heilfürsorge für Soldaten] not in the TOC	T04-000030
 nur_sie	unser-leser-findet-es-nicht	bund/gwg-2017	bund/gwg-2017/28a	norm-fehlt-in-uebersicht: § 28a [Unterrichtung des Deutschen Bundestages] not in the TOC	
-gemeinsam		bund/hkrndv	bund/hkrndv/42a	norm-fehlt-in-uebersicht: § 42a [Begutachtungspflichten bei im Herkunftsnachweisregister registrierten hocheffizi] not in the TOC	T04-000133
-gemeinsam		bund/ifsg	bund/ifsg/14a	norm-fehlt-in-uebersicht: § 14a [Interoperabilität; Verordnungsermächtigung] not in the TOC	T04-000136
-gemeinsam		bund/jarbschg	bund/jarbschg/1a	norm-fehlt-in-uebersicht: § 1a [Formvorgaben] not in the TOC	T04-000138
-gemeinsam		bund/krwaffkontrg	bund/krwaffkontrg/12a	norm-fehlt-in-uebersicht: § 12a [Besondere Meldepflichten] not in the TOC	T04-000147
+gemeinsam		bund/hkrndv	bund/hkrndv/42a	norm-fehlt-in-uebersicht: § 42a [Begutachtungspflichten bei im Herkunftsnachweisregister registrierten hocheffizi] not in the TOC	T04-000101
+gemeinsam		bund/ifsg	bund/ifsg/14a	norm-fehlt-in-uebersicht: § 14a [Interoperabilität; Verordnungsermächtigung] not in the TOC	T04-000104
+gemeinsam		bund/jarbschg	bund/jarbschg/1a	norm-fehlt-in-uebersicht: § 1a [Formvorgaben] not in the TOC	T04-000105
+gemeinsam		bund/krwaffkontrg	bund/krwaffkontrg/12a	norm-fehlt-in-uebersicht: § 12a [Besondere Meldepflichten] not in the TOC	T04-000113
 nur_sie	unser-leser-findet-es-nicht	bund/krwg	bund/krwg/35a	norm-fehlt-in-uebersicht: § 35a [Projektmanager] not in the TOC	
-gemeinsam		bund/pstg	bund/pstg/17a	norm-fehlt-in-uebersicht: § 17a [Umwandlung einer Lebenspartnerschaft in eine Ehe und ihre Beurkundung] not in the TOC	T04-000174
-gemeinsam		bund/rennwlottg-2021	bund/rennwlottg-2021/64	norm-fehlt-in-uebersicht: § 64 [Übergangsvorschrift] not in the TOC	T04-000179
+gemeinsam		bund/pstg	bund/pstg/17a	norm-fehlt-in-uebersicht: § 17a [Umwandlung einer Lebenspartnerschaft in eine Ehe und ihre Beurkundung] not in the TOC	T04-000133
+gemeinsam		bund/rennwlottg-2021	bund/rennwlottg-2021/64	norm-fehlt-in-uebersicht: § 64 [Übergangsvorschrift] not in the TOC	T04-000137
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/9-12	norm-fehlt-in-uebersicht: § 9.12 [Boven-Rijn und Waal] not in the TOC	
 nur_sie	unser-leser-findet-es-nicht	bund/rheinschpv-1994	bund/rheinschpv-1994/9-13	norm-fehlt-in-uebersicht: § 9.13 [Pannerdensch Kanaal, Neder-Rijn und Lek] not in the TOC	
-gemeinsam		bund/stbdv	bund/stbdv/35	norm-fehlt-in-uebersicht: § 35 [Berufsurkunde] not in the TOC	T04-000209
-gemeinsam		bund/stberg	bund/stberg/157c	norm-fehlt-in-uebersicht: § 157c [Anwendungsvorschrift zu § 36 Absatz 2] not in the TOC	T04-000211
-gemeinsam		bund/tabakerzv	bund/tabakerzv/16a	norm-fehlt-in-uebersicht: § 16a [Erhitzte Tabakerzeugnisse] not in the TOC	T04-000222
-gemeinsam		bund/uag	bund/uag/10a	norm-fehlt-in-uebersicht: § 10a [Ausländische Unterlagen und Nachweise; Verfahren] not in the TOC	T04-000227
+gemeinsam		bund/stbdv	bund/stbdv/35	norm-fehlt-in-uebersicht: § 35 [Berufsurkunde] not in the TOC	T04-000162
+gemeinsam		bund/stberg	bund/stberg/157c	norm-fehlt-in-uebersicht: § 157c [Anwendungsvorschrift zu § 36 Absatz 2] not in the TOC	T04-000164
+gemeinsam		bund/tabakerzv	bund/tabakerzv/16a	norm-fehlt-in-uebersicht: § 16a [Erhitzte Tabakerzeugnisse] not in the TOC	T04-000171
+gemeinsam		bund/uag	bund/uag/10a	norm-fehlt-in-uebersicht: § 10a [Ausländische Unterlagen und Nachweise; Verfahren] not in the TOC	T04-000175
 nur_sie	unser-leser-findet-es-nicht	bund/whg-2009	bund/whg-2009/anlage-3	norm-fehlt-in-uebersicht: Anlage 3 [(zu § 70a Absatz 1 Satz 1 Nummer 1, Absatz 2 Satz 1 und Absatz 7)] not in the TOC	
 nur_wir	norm-fehlt-in-uebersicht	bund/agozv-2018	bund/agozv-2018/anlage-1		T04-000004
 nur_wir	norm-fehlt-in-uebersicht	bund/agozv-2018	bund/agozv-2018/anlage-2		T04-000005
-nur_wir	titel-weicht-leicht-ab	bund/agozv-2018	bund/agozv-2018/anlage-3		T04-000006
-nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-iv		T04-000040
-nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-ix		T04-000041
-nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-v		T04-000042
-nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-vi		T04-000043
-nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-viii		T04-000044
-nur_wir	geltend-als-weggefallen	bund/bimschg	bund/bimschg/65		T04-000051
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/12a		T04-000052
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/29c		T04-000053
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/31m		T04-000054
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/37n		T04-000055
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/52c		T04-000056
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/58f		T04-000057
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/64a		T04-000058
-nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/7a		T04-000059
-nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/31a		T04-000060
-nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/31b		T04-000061
-nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/52a		T04-000062
-nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/52b		T04-000063
-nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/58e		T04-000064
-nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-1		T04-000078
-nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-3		T04-000079
-nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-4		T04-000080
-nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-5		T04-000081
-nur_wir	titel-weicht-leicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-3b		T04-000083
-nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/29a		T04-000087
-nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/29b		T04-000088
-nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/30a		T04-000089
-nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/30b		T04-000090
-nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/44a		T04-000091
-nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/137		T04-000093
-nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/141		T04-000094
-nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/142		T04-000095
-nur_wir	norm-fehlt-in-uebersicht	bund/fahrlg2018dv	bund/fahrlg2018dv/anlage-1-1		T04-000113
-nur_wir	norm-fehlt-in-uebersicht	bund/fahrlg2018dv	bund/fahrlg2018dv/anlage-1-2		T04-000114
-nur_wir	titel-weicht-leicht-ab	bund/fzv-2023	bund/fzv-2023/anlage-12		T04-000116
-nur_wir	titel-weicht-leicht-ab	bund/gentsv-2021	bund/gentsv-2021/anlage-2		T04-000121
-nur_wir	norm-fehlt-in-uebersicht	bund/ksg	bund/ksg/anlage-2		T04-000150
-nur_wir	norm-fehlt-in-uebersicht	bund/ksg	bund/ksg/anlage-3		T04-000151
-nur_wir	titel-weicht-ab	bund/kvbg	bund/kvbg/anlage-2		T04-000152
-nur_wir	norm-fehlt-in-uebersicht	bund/luftpersvdv-2	bund/luftpersvdv-2/12		T04-000157
-nur_wir	titel-weicht-ab	bund/luftvzo	bund/luftvzo/103		T04-000158
-nur_wir	titel-weicht-ab	bund/luftvzo	bund/luftvzo/104		T04-000159
-nur_wir	titel-weicht-leicht-ab	bund/luftvzo	bund/luftvzo/101		T04-000160
-nur_wir	titel-weicht-ab	bund/pbv	bund/pbv/anlage-5		T04-000167
-nur_wir	titel-weicht-ab	bund/pbv	bund/pbv/anlage-6		T04-000168
-nur_wir	titel-weicht-ab	bund/pflbeschv	bund/pflbeschv/anlage-2		T04-000172
-nur_wir	titel-weicht-leicht-ab	bund/seelaufv-2023	bund/seelaufv-2023/anlage-4		T04-000185
-nur_wir	titel-weicht-ab	bund/seespbootv	bund/seespbootv/anlage-4		T04-000186
-nur_wir	titel-weicht-ab	bund/sprengv-1	bund/sprengv-1/anlage-5		T04-000208
-nur_wir	eintrag-ohne-norm	bund/svg-2025	bund/svg-2025/anlage-i		T04-000216
-nur_wir	norm-fehlt-in-uebersicht	bund/tollwv-1991	bund/tollwv-1991/15		T04-000224
-nur_wir	norm-fehlt-in-uebersicht	bund/tollwv-1991	bund/tollwv-1991/15a		T04-000225
-nur_wir	titel-weicht-ab	bund/trinkwv-2023	bund/trinkwv-2023/anlage-3		T04-000226
-nur_wir	geltend-als-weggefallen	bund/weinv-1995	bund/weinv-1995/1		T04-000241
-nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/22		T04-000251
-nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/26		T04-000252
-nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/33		T04-000253
-nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/39		T04-000254
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-11		T04-000255
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-12		T04-000256
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-13		T04-000257
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-14		T04-000258
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-15		T04-000259
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-16		T04-000260
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-17		T04-000261
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-18		T04-000262
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-19		T04-000263
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-20		T04-000264
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-21		T04-000265
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-22		T04-000266
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-23		T04-000267
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-24		T04-000268
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-25		T04-000269
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-26		T04-000270
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-27		T04-000271
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-28		T04-000272
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-29		T04-000273
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-30		T04-000274
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-31		T04-000275
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-32		T04-000276
-nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-33		T04-000277
+nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-iv		T04-000032
+nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-ix		T04-000033
+nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-v		T04-000034
+nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-vi		T04-000035
+nur_wir	titel-weicht-ab	bund/bbesg	bund/bbesg/anlage-viii		T04-000036
+nur_wir	geltend-als-weggefallen	bund/bimschg	bund/bimschg/65		T04-000042
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/12a		T04-000043
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/29c		T04-000044
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/31m		T04-000045
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/37n		T04-000046
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/52c		T04-000047
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/58f		T04-000048
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/64a		T04-000049
+nur_wir	norm-fehlt-in-uebersicht	bund/bimschg	bund/bimschg/7a		T04-000050
+nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/31a		T04-000051
+nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/31b		T04-000052
+nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/52a		T04-000053
+nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/52b		T04-000054
+nur_wir	titel-weicht-ab	bund/bimschg	bund/bimschg/58e		T04-000055
+nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-1		T04-000061
+nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-3		T04-000062
+nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-4		T04-000063
+nur_wir	titel-weicht-ab	bund/bokraft-1975	bund/bokraft-1975/anlage-5		T04-000064
+nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/29a		T04-000067
+nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/29b		T04-000068
+nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/30a		T04-000069
+nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/30b		T04-000070
+nur_wir	norm-fehlt-in-uebersicht	bund/br-g	bund/br-g/44a		T04-000071
+nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/137		T04-000072
+nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/141		T04-000073
+nur_wir	norm-fehlt-in-uebersicht	bund/brrg	bund/brrg/142		T04-000074
+nur_wir	norm-fehlt-in-uebersicht	bund/fahrlg2018dv	bund/fahrlg2018dv/anlage-1-1		T04-000088
+nur_wir	norm-fehlt-in-uebersicht	bund/fahrlg2018dv	bund/fahrlg2018dv/anlage-1-2		T04-000089
+nur_wir	titel-weicht-leicht-ab	bund/fzv-2023	bund/fzv-2023/anlage-12		T04-000091
+nur_wir	norm-fehlt-in-uebersicht	bund/ksg	bund/ksg/anlage-2		T04-000115
+nur_wir	norm-fehlt-in-uebersicht	bund/ksg	bund/ksg/anlage-3		T04-000116
+nur_wir	norm-fehlt-in-uebersicht	bund/luftpersvdv-2	bund/luftpersvdv-2/12		T04-000121
+nur_wir	titel-weicht-ab	bund/luftvzo	bund/luftvzo/103		T04-000122
+nur_wir	titel-weicht-ab	bund/luftvzo	bund/luftvzo/104		T04-000123
+nur_wir	titel-weicht-ab	bund/pflbeschv	bund/pflbeschv/anlage-2		T04-000131
+nur_wir	titel-weicht-ab	bund/seespbootv	bund/seespbootv/anlage-4		T04-000142
+nur_wir	titel-weicht-ab	bund/sprengv-1	bund/sprengv-1/anlage-5		T04-000161
+nur_wir	eintrag-ohne-norm	bund/svg-2025	bund/svg-2025/anlage-i		T04-000166
+nur_wir	norm-fehlt-in-uebersicht	bund/tollwv-1991	bund/tollwv-1991/15		T04-000172
+nur_wir	norm-fehlt-in-uebersicht	bund/tollwv-1991	bund/tollwv-1991/15a		T04-000173
+nur_wir	titel-weicht-ab	bund/trinkwv-2023	bund/trinkwv-2023/anlage-3		T04-000174
+nur_wir	geltend-als-weggefallen	bund/weinv-1995	bund/weinv-1995/1		T04-000184
+nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/22		T04-000190
+nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/26		T04-000191
+nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/33		T04-000192
+nur_wir	titel-weicht-ab	bund/wospraug	bund/wospraug/39		T04-000193
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-11		T04-000194
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-12		T04-000195
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-13		T04-000196
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-14		T04-000197
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-15		T04-000198
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-16		T04-000199
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-17		T04-000200
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-18		T04-000201
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-19		T04-000202
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-20		T04-000203
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-21		T04-000204
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-22		T04-000205
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-23		T04-000206
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-24		T04-000207
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-25		T04-000208
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-26		T04-000209
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-27		T04-000210
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-28		T04-000211
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-29		T04-000212
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-30		T04-000213
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-31		T04-000214
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-32		T04-000215
+nur_wir	norm-fehlt-in-uebersicht	bund/wpi-anzv	bund/wpi-anzv/anlage-33		T04-000216
