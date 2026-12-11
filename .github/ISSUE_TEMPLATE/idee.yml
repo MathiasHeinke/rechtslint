@@ -1,0 +1,28 @@
+name: Idee für Seite, Regel oder Werkzeug
+description: Eine Prüfregel, die fehlt, eine Ansicht, die man braucht, ein Fehler der Seite, ein Land mit frei verwendbaren Texten.
+title: "Idee: "
+labels: ["idee", "eingang"]
+body:
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Worum geht es?
+      options:
+        - Seite
+        - Prüfregel
+        - Werkzeug oder Schnittstelle
+        - Daten oder Quellen
+        - Etwas anderes
+    validations:
+      required: true
+  - type: textarea
+    id: idee
+    attributes:
+      label: Die Idee
+    validations:
+      required: true
+  - type: textarea
+    id: nutzen
+    attributes:
+      label: Wem hilft das?
+      description: Ein Beispiel genügt.

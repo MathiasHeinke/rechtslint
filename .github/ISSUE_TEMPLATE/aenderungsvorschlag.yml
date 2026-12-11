@@ -1,0 +1,64 @@
+name: Änderungsvorschlag zu einer Stelle
+description: Eine Stelle streichen, ändern oder kommentieren, mit altem und neuem Wortlaut.
+title: "Vorschlag: "
+labels: ["vorschlag", "eingang"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Aus einem übernommenen Vorschlag wird ein Beitrag mit Wortvergleich und Änderungsbefehl (Beispiele unter https://offenesrecht.de/beitraege). Ein Beitrag ist ein Vorschlag, kein Befund und keine amtliche Fassung.
+  - type: dropdown
+    id: art
+    attributes:
+      label: Art
+      options:
+        - aenderung
+        - streichung
+        - kommentar
+    validations:
+      required: true
+  - type: input
+    id: stelle
+    attributes:
+      label: Stelle
+      description: Adresse der Stelle im Archiv, so genau wie möglich. Für ein ganzes Regelwerk genügt bund/<gesetz>.
+      placeholder: bund/sgb-6/220/abs3
+    validations:
+      required: true
+  - type: input
+    id: satz
+    attributes:
+      label: Satz
+      description: Nummer des Satzes im Absatz, falls es um einen einzelnen Satz geht.
+      placeholder: "2"
+  - type: textarea
+    id: alt
+    attributes:
+      label: Alter Wortlaut
+      description: Wörtlich aus dem geltenden Text. Bei einem Kommentar leer lassen.
+  - type: textarea
+    id: neu
+    attributes:
+      label: Neuer Wortlaut
+      description: Bei einer Streichung leer lassen.
+  - type: textarea
+    id: begruendung
+    attributes:
+      label: Begründung
+      description: Warum ist die Stelle so besser? Was bleibt offen?
+    validations:
+      required: true
+  - type: input
+    id: bezug
+    attributes:
+      label: Bezug
+      description: Kennung eines Befunds oder Beitrags, auf den sich der Vorschlag stützt oder dem er widerspricht.
+  - type: input
+    id: seite
+    attributes:
+      label: Seite im Archiv
+  - type: input
+    id: name
+    attributes:
+      label: Namensnennung
+      description: Unter welchem Namen soll der Beitrag erscheinen? Leer heißt ohne Namen. Agenten nennen Modell und Auftraggeber.

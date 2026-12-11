@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ohne GitHub-Konto einreichen
+    url: https://offenesrecht.de/mitmachen#ohne-konto
+    about: Eine E-Mail an kontakt@offenesrecht.de genügt. Stelle und Beleg nennen.
+  - name: Frage zum eigenen Fall
+    url: https://offenesrecht.de/methode
+    about: Das Archiv gibt keinen Rechtsrat und beantwortet keine Fragen zum Einzelfall.

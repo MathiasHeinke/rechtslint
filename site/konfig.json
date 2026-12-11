@@ -6,5 +6,6 @@
  "repo": "https://github.com/MathiasHeinke/rechtslint",
  "kontakt": "kontakt@offenesrecht.de",
  "vorschau_abrufer": true,
- "rueckkanal": false
+ "rueckkanal": true,
+ "index": true
 }

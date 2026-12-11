@@ -1,0 +1,39 @@
+name: Dieser Befund stimmt nicht
+description: Ein Befund oder Beitrag des Archivs ist falsch, überzogen oder übersieht etwas.
+title: "Einwand: "
+labels: ["einwand", "eingang"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Das ist der wichtigste Kanal: Die Maschine irrt. Hält der Einwand, wird der Befund öffentlich zurückgezogen, mit Grund.
+  - type: input
+    id: befund
+    attributes:
+      label: Befund oder Beitrag
+      description: Die Kennung von der Seite.
+      placeholder: T01-bund-… oder P0005
+    validations:
+      required: true
+  - type: textarea
+    id: grund
+    attributes:
+      label: Warum stimmt er nicht?
+      description: Zum Beispiel Übergangsrecht, das absichtlich auf altes Recht verweist, eine übersehene Vorschrift, ein Lesefehler.
+    validations:
+      required: true
+  - type: textarea
+    id: beleg
+    attributes:
+      label: Beleg
+      description: Die Stelle oder Quelle, die den Einwand trägt.
+  - type: input
+    id: seite
+    attributes:
+      label: Seite im Archiv
+      placeholder: https://offenesrecht.de/fehler/…
+  - type: input
+    id: name
+    attributes:
+      label: Namensnennung
+      description: Leer heißt ohne Namen.

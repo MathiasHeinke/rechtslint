@@ -124,7 +124,7 @@ verlinken, kann eine Suchmaschine deshalb ohne Inhalt als bloße Adresse führen
 
 ## Mitmachen (Rückkanal)
 
-Schalter: `"rueckkanal": true` in `konfig.json`; aus, bis Mathias ihn freigibt. Für eine Vorschau baut
+Schalter: `"rueckkanal": true` in `konfig.json`, eingeschaltet seit 11.12.2026 (Mathias). Für eine Vorschau baut
 `bau.py --rueckkanal` ihn auch bei ausgeschaltetem Schalter. Ohne ihn gibt es weder `/mitmachen` noch
 Repo-Link oder Meldeknöpfe.
 
@@ -197,7 +197,17 @@ cd site/mcp/http && npx -y vercel@latest deploy --prod --yes
 Der Test ruft jedes Werkzeug über echtes JSON-RPC auf. Die eingehenden Verweise rechnet der Server
 beim ersten Aufruf einmal aus (rund 4 s) und legt sie in `site/.cache/` ab.
 
-## Vor einer Veröffentlichung
+## Suchmaschinen
 
-Alle Seiten tragen `noindex`, der Header `X-Robots-Tag` steht in `vercel.json`. `/impressum` hat
-Lücken für Anbieter und Kontakt. Beides bleibt, bis die Seite unter eigener Adresse freigegeben ist.
+Schalter `"index"` in `konfig.json`, eingeschaltet seit 11.12.2026 (Mathias). Aus: jede Seite trägt
+`noindex`, `X-Robots-Tag` steht in `vercel.json`, `robots.txt` sperrt alles außer den Vorschau-Abrufern.
+
+Ein:
+
+- `robots.txt` lässt alle zu und nennt `/sitemap.xml` (Verzeichnis über `sitemaps/<n>.xml`, je 40.000 Adressen).
+- Im Index stehen Start, Übersichten, Gesetze, Vorschriften, Beiträge und Befunde der Stufen gelesen und
+  bestätigt. Ungeprüfte Kandidaten, verworfene Befunde und weggefallene Vorschriften ohne Wortlaut tragen
+  `noindex, follow` und fehlen in der Sitemap: Eine Suchmaschine soll keinen ungeprüften Treffer als Fehler zeigen.
+- Markdown, JSON und `/api/` bleiben abrufbar, tragen aber `X-Robots-Tag: noindex`; im Index zählt die HTML-Seite.
+- Gesetze und Vorschriften tragen strukturierte Daten (`Legislation`, `BreadcrumbList`), die Startseite `WebSite`.
+- Die Beschreibung einer Vorschrift ist der Anfang ihres Wortlauts.

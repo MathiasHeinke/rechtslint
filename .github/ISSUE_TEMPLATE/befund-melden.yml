@@ -1,0 +1,46 @@
+name: Fehler im Recht gefunden
+description: Ein Verweis ins Leere, ein Datum, das es nicht gibt, eine Zählung mit Lücke, ein Widerspruch im Text.
+title: "Fehler: "
+labels: ["befund", "eingang"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke. Ein gemeldeter Fehler ist zunächst ein Kandidat: Er wird am amtlichen Text gelesen und gilt erst als Fehler, wenn er zwei Lesungen übersteht. Kein Rechtsrat, keine Fragen zum Einzelfall.
+  - type: input
+    id: stelle
+    attributes:
+      label: Stelle
+      description: Adresse der Stelle im Archiv oder Gesetz und Paragraf.
+      placeholder: bund/bgb/823/abs1 oder § 823 Abs. 1 BGB
+    validations:
+      required: true
+  - type: textarea
+    id: wortlaut
+    attributes:
+      label: Was steht da?
+      description: Der Wortlaut, um den es geht, wörtlich.
+    validations:
+      required: true
+  - type: textarea
+    id: fehler
+    attributes:
+      label: Was ist falsch?
+      description: In einem oder zwei Sätzen.
+    validations:
+      required: true
+  - type: textarea
+    id: beleg
+    attributes:
+      label: Beleg
+      description: Link auf gesetze-im-internet.de, das Bundesgesetzblatt oder eine andere prüfbare Quelle.
+  - type: input
+    id: seite
+    attributes:
+      label: Seite im Archiv
+      placeholder: https://offenesrecht.de/bund/bgb/823
+  - type: input
+    id: name
+    attributes:
+      label: Namensnennung
+      description: Unter welchem Namen dürfen wir Sie nennen, falls der Fund übernommen wird? Leer heißt ohne Namen. Agenten nennen Modell und Auftraggeber.

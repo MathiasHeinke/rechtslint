@@ -55,6 +55,32 @@ import kawerau  # noqa: E402
 KARTE = json.load(open(os.path.join(HIER, 'vorlagen', 'karte.json')))
 
 E = html.escape
+# Suchmaschinen: mit "index": true in konfig.json offen (Sitemap, index/follow). Aus: jede Seite noindex, robots.txt sperrt.
+INDEX = bool(KONFIG.get('index'))
+if INDEX:
+    VERSION += '+i'
+NICHT_INDEX = set()  # Adressen, die auch bei offener Seite noindex tragen und in keiner Sitemap stehen
+
+
+def zeile(text, n=155):
+    """Fließtext auf eine Beschreibungszeile gekürzt, am Wortende."""
+    t = re.sub(r'\s+', ' ', re.sub(r'[\x00-\x1f\ue000-\uf8ff]', ' ', text)).strip()
+    return t if len(t) <= n else t[:n].rsplit(' ', 1)[0].rstrip(',;:(–-') + ' …'
+
+
+def norm_leer(n):
+    """Weggefallene Vorschrift ohne Wortlaut: bleibt lesbar, steht aber nicht im Suchindex."""
+    return n.get('status') == 'weggefallen' and not ''.join(a['text'] for a in n['absaetze']).strip('()weggefalen -')
+
+
+def krumen_ld(teile):
+    """[(name, pfad)] -> BreadcrumbList"""
+    return {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': nm, 'item': BASIS + pf} for i, (nm, pf) in enumerate(teile)]}
+
+
+def ld_html(ld):
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>\n' if ld else ''
 EBENEN = {'bund': 'Bund', 'st': 'Sachsen-Anhalt'}
 LAENDER = {'bw': 'Baden-Württemberg', 'by': 'Bayern', 'be': 'Berlin', 'bb': 'Brandenburg', 'hb': 'Bremen', 'hh': 'Hamburg',
            'he': 'Hessen', 'mv': 'Mecklenburg-Vorpommern', 'ni': 'Niedersachsen', 'nw': 'Nordrhein-Westfalen',
@@ -199,7 +225,10 @@ def issue_url(vorlage, titel='', **felder):
     return f'{REPO}/issues/new?' + urllib.parse.urlencode({'template': vorlage + '.yml', **({'title': titel} if titel else {}), **felder})
 
 
-def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True, html_klasse='', head='', rahmen=True, fuss='', og_titel='', bild=''):
+def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True, html_klasse='', head='', rahmen=True, fuss='', og_titel='', bild='', index=True, ld=None):
+    if not index:
+        NICHT_INDEX.add(url)
+    robots = 'index, follow, max-image-preview:large' if INDEX and index else ('noindex, follow' if INDEX else 'noindex, nofollow')
     bild = bild or ('start' if url == '/' else OG_BILD.get(aktiv, 'seite'))
     karte = (f'<link rel="canonical" href="{BASIS}{E(url)}">\n<meta property="og:type" content="{"website" if url == "/" else "article"}">\n'
              f'<meta property="og:site_name" content="{E(NAME)}">\n<meta property="og:locale" content="de_DE">\n'
@@ -216,12 +245,12 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True,
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="{robots}">
 <title>{E(titel)} · {E(NAME)}</title>
 <meta name="description" content="{E(beschreibung or titel)}">
 {karte}<link rel="stylesheet" href="/statisch/app.css">
 {head}{alt}
-<link rel="icon" href="/statisch/favicon.svg">
+{ld_html(ld)}<link rel="icon" href="/statisch/favicon.svg">
 <script>try{{var t=localStorage.getItem('thema');if(t)document.documentElement.setAttribute('data-thema',t)}}catch(e){{}}</script>
 </head>
 <body>
@@ -711,7 +740,14 @@ def baue_gesetz(gid):
 </aside>
 </div>'''
         schreibe(nid + '.html', seite(f'{n["bez"]} {L["abk"]} {n.get("titel") or ""}'.strip(), inhalt, url='/' + nid, md='/' + nid + '.md',
-                                      beschreibung=f'{L["abk"]} {n["bez"]} {n.get("titel") or ""} – Text, Verweise und Befunde', aktiv=ebene))
+                                      beschreibung=zeile(f'{n["bez"]} {L["abk"]}{" " + n["titel"] if n.get("titel") else ""}: ' + ' '.join(a['text'] for a in n['absaetze']))
+                                      if not norm_leer(n) and any(a['text'].strip() for a in n['absaetze']) else f'{L["abk"]} {n["bez"]} {n.get("titel") or ""} – Text, Verweise und Befunde',
+                                      aktiv=ebene, index=not norm_leer(n),
+                                      ld=[{'@context': 'https://schema.org', '@type': 'Legislation', 'name': f'{n["bez"]} {L["abk"]} {n.get("titel") or ""}'.strip(),
+                                           'legislationIdentifier': f'{L["abk"]} {n["bez"]}', 'legislationJurisdiction': 'DE' if ebene == 'bund' else 'DE-' + ebene.upper(),
+                                           'inLanguage': 'de', 'url': f'{BASIS}/{nid}', **({'sameAs': amtlich} if str(amtlich or '').startswith('http') else {}),
+                                           'isPartOf': {'@type': 'Legislation', 'name': L['titel'], 'alternateName': L['abk'], 'url': f'{BASIS}/{gid}'}},
+                                          krumen_ld([(EBENEN.get(ebene, ebene), '/' + ebene), (L['abk'], '/' + gid), (n['bez'], '/' + nid)])]))
         # Markdown
         if not kopiere_md(nid):
             md = [f'---\nkennung: {nid}\ntitel: "{n["bez"]} {(n.get("titel") or "").replace(chr(34), chr(39))}"\ngesetz: "{L["abk"]} – {L["titel"].replace(chr(34), chr(39))}"\n'
@@ -841,7 +877,10 @@ def baue_gesetz(gid):
 {"".join(teile)}
 {bef_box}'''
     schreibe(gid + '/index.html', seite(f'{L["abk"]} – {L["titel"]}', inhalt, url='/' + gid, md='/' + gid + '.md',
-                                         beschreibung=f'{L["titel"]} ({L["abk"]}): Gliederung, Normen, Verweise, Befunde', aktiv=ebene))
+                                         beschreibung=zeile(f'{L["titel"]} ({L["abk"]}): {zahl(len(L["normen"]))} Vorschriften im Wortlaut, jede Stelle mit Adresse, Verweise geprüft, Befunde mit Beleg.', 200), aktiv=ebene,
+                                         ld=[{'@context': 'https://schema.org', '@type': 'Legislation', 'name': L['titel'], 'alternateName': L['abk'], 'legislationIdentifier': L['abk'],
+                                              'legislationJurisdiction': 'DE' if ebene == 'bund' else 'DE-' + ebene.upper(), 'inLanguage': 'de', 'url': f'{BASIS}/{gid}'},
+                                             krumen_ld([(EBENEN.get(ebene, ebene), '/' + ebene), (L['abk'], '/' + gid)])]))
     # Markdown und JSON des Gesetzes
     if not kopiere_md(gid):
         md = [f'---\nkennung: {gid}\nabk: "{L["abk"]}"\ntitel: "{L["titel"].replace(chr(34), chr(39))}"\nausfertigung: {L.get("ausfertigung") or ""}\n'
@@ -1124,7 +1163,10 @@ START_FUSS = ('<p>Erdbild: NASA Blue Marble Next Generation (gemeinfrei). Lände
               'Schrift: Barlow (SIL Open Font License 1.1). <a href="/start/LIZENZEN.txt">Lizenztexte</a></p>\n')
 start_seite = seite('Das geltende Recht, gelesen wie Quellcode', start_inhalt, url='/', md='/index.md', html_klasse='startneu', head=START_KOPF, rahmen=False, fuss=START_FUSS,
                     og_titel=f'Deutschland, gebaut aus {zahl(bund["gesetze"])} Gesetzen und Verordnungen',
-                    beschreibung=f'Jede Säule ist ein Regelwerk des Bundes. {zahl(bund["normen"])} Vorschriften, gelesen wie Quellcode: jede Stelle mit Adresse, jeder Verweis geprüft, jeder Fund mit Beleg.')
+                    beschreibung=f'Jede Säule ist ein Regelwerk des Bundes. {zahl(bund["normen"])} Vorschriften, gelesen wie Quellcode: jede Stelle mit Adresse, jeder Verweis geprüft, jeder Fund mit Beleg.',
+                    ld=[{'@context': 'https://schema.org', '@type': 'WebSite', 'name': NAME, 'url': BASIS + '/', 'inLanguage': 'de',
+                         'description': f'Lesearchiv des geltenden Bundesrechts: {zahl(bund["gesetze"])} Gesetze und Verordnungen mit {zahl(bund["normen"])} Vorschriften, jede Stelle mit Adresse, Verweise geprüft, Befunde mit Beleg.',
+                         'publisher': {'@type': 'Organization', 'name': 'FYN Labs LLC', 'url': BASIS + '/impressum'}}])
 START_NEU = KONFIG.get('startseite') == 'neu' and bool(_bund_g)
 
 
@@ -1193,7 +1235,8 @@ inhalt = f'''{pfad_html([("/", "de"), (None, "fehler")])}
 <p class="untertitel">Befunde nach Fehlercode. Ein Befund durchläuft vier Stufen: <span class="stufe stufe-kandidat">ungeprüfter Kandidat</span> <span class="stufe stufe-gelesen">gelesen</span> <span class="stufe stufe-bestaetigt">bestätigt</span> <span class="stufe stufe-verworfen">verworfen</span>. Als Fehler gilt nur, was bestätigt ist.</p>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Bedeutung</th><th class="r">Befunde</th><th class="r opt">bestätigt</th></tr></thead><tbody>{zeilen}</tbody></table></div>
 <p class="leise" style="margin-top:14px">Widerlegte Funde bleiben mit Grund und Datum sichtbar: <a href="/fehler/zurueckgezogen">Zurückgezogen · {zahl(len(zurueckgezogen))}</a>. Unbestimmte Rechtsbegriffe und Ermessen sind keine Fehler und stehen unter <a href="/auslegung">Auslegung</a>.</p>'''
-schreibe('fehler/index.html', seite('Fehler', inhalt, url='/fehler', md='/fehler.md', aktiv='fehler'))
+schreibe('fehler/index.html', seite('Fehler', inhalt, url='/fehler', md='/fehler.md', aktiv='fehler',
+                                   beschreibung='Befunde im geltenden Recht nach Fehlercode, vom Verweis auf eine weggefallene Norm bis zum unmöglichen Datum. Als Fehler gilt nur, was zwei Lesungen bestanden hat.'))
 schreibe('fehler.md', '# Fehler\n\nStufen: kandidat (Maschine), gelesen (eine Lesung), bestaetigt (zwei Lesungen, zweite aus anderer Modellfamilie), verworfen.\n\n'
          + '\n'.join(f'- [{c}](fehler/{c}.md) {t}: {s} ({sum(code_stufe[c].values())} Befunde)' for c, (t, s) in CODES.items() if c not in MESSGROESSE)
          + f'\n- [Zurückgezogen](fehler/zurueckgezogen.md): {len(zurueckgezogen)}\n')
@@ -1221,7 +1264,8 @@ inhalt = f'''{pfad_html([("/", "de"), (None, "auslegung")])}
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Bedeutung</th><th class="r">Normen</th></tr></thead><tbody>{a_zeilen}</tbody></table></div>
 <h2>Gesetze mit den meisten Stellen</h2>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Gesetz</th><th class="opt">Titel</th><th class="r">Stellen</th></tr></thead><tbody>{g_zeilen}</tbody></table></div>'''
-schreibe('auslegung/index.html', seite('Auslegung', inhalt, url='/auslegung', md='/auslegung.md', aktiv='auslegung'))
+schreibe('auslegung/index.html', seite('Auslegung', inhalt, url='/auslegung', md='/auslegung.md', aktiv='auslegung',
+                                      beschreibung='Messgrößen, keine Fehler: Stellen, an denen das Gesetz die Entscheidung an Behörden und Gerichte weitergibt.'))
 schreibe('auslegung.md', '# Auslegung\n\nMessgrößen, keine Fehler: wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt (Stufe L4).\n\n'
          + '\n'.join(f'- [{c}](auslegung/{c}.md) {CODES[c][0]}: {CODES[c][1]}' for c in sorted(MESSGROESSE))
          + '\n\n## Gesetze mit den meisten Stellen\n\n' + '\n'.join(f'- [{gesetze[g]["abk"]}]({g}.md): {k}' for g, k in mess_ges.most_common(25)) + '\n')
@@ -1239,7 +1283,7 @@ for c, (t, s) in CODES.items():
 <p class="untertitel">{E(s)}</p>
 <p class="leise zahl">{zahl(len(bs) - n_verw)} {"Normen" if c in MESSGROESSE else "Befunde"} · {zahl(len(vorne) - n_verw)} davon gelesen oder bestätigt{f" · {zahl(n_verw)} gelesen und verworfen" if n_verw else ""}{E(aussortiert_text(c))}</p>
 {f'<div class="tab-huelle"><table class="tabelle"><thead><tr><th>Befund</th><th>Ort</th><th class="opt">Zitat</th><th>Stufe</th></tr></thead><tbody>{"".join(befund_zeile(b) for b in bs)}</tbody></table></div>' if bs else leer}'''
-    schreibe(f'{ber}/{c}.html', seite(f'{c} {t}', inhalt, url=f'/{ber}/{c}', md=f'/{ber}/{c}.md', aktiv=ber))
+    schreibe(f'{ber}/{c}.html', seite(f'{c} {t}', inhalt, url=f'/{ber}/{c}', md=f'/{ber}/{c}.md', aktiv=ber, beschreibung=zeile(f'{c} {t}: {CODES.get(c, (t, t))[1]}', 200)))
     schreibe(f'{ber}/{c}.md', f'# {c} {t}\n\n{s}\n\n' + '\n'.join(f'- [{b["id"]}]({b["id"]}.md) {b["ort"]} · {b["stufe"]} · {b.get("zitat", "")}' for b in bs) + '\n')
 
 for b in befunde:
@@ -1293,7 +1337,7 @@ for b in befunde:
 </div>'''
     # Vorschaukarte: was gefunden wurde und auf welcher Stufe es steht; ein verworfener Fund nennt nur seine Stufe
     _was = '' if akt == 'verworfen' else f'{CODES.get(c, (c,))[0]}' + (f': „{b["treffer"]}“' if b.get('treffer') else '') + '. '
-    schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber,
+    schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber, index=akt in ('bestaetigt', 'gelesen'),
                                             beschreibung=f'{_was}{"Messgröße, kein Fehler" if c in MESSGROESSE else "Stufe"}: {STUFE_NAME.get(akt, akt)} ({STUFE_LANG.get(akt, "")}).'))
     schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nstelle: {b["ort"] + "/" + bst if bst else b["ort"]}\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\n{'zweitfund: ' + b['zweitfund'] + chr(10) if b.get('zweitfund') else ''}beleg: {b.get("beleg", "")}\n---\n\n'
              f'# {b["id"]} {CODES.get(c, (c,))[0]}\n\nOrt: [{ortl}]({relpfad(f"{ber}/" + b["id"], b["ort"])})\n\n> {b.get("zitat", "")}\n\n'
@@ -1459,7 +1503,8 @@ inhalt = f'''{pfad_html([("/", "de"), (None, "beitraege")])}
 <h1>Beiträge</h1>
 <p class="untertitel">Kommentare, Änderungen und Streichungen, jeweils an einer Stelle mit fester Adresse: Ausgangswortlaut, neuer Wortlaut, Begründung und Urheber. Ein Beitrag ist ein Urteil, kein Befund. Maschinelle Beiträge nennen Auftraggeber, Betreiber und Modell.</p>
 {"".join(karten)}'''
-schreibe('beitraege/index.html', seite('Beiträge', inhalt, url='/beitraege', md='/beitraege.md', aktiv='beitraege'))
+schreibe('beitraege/index.html', seite('Beiträge', inhalt, url='/beitraege', md='/beitraege.md', aktiv='beitraege',
+                                      beschreibung='Änderungsvorschläge, Streichungen und Kommentare zu einzelnen Stellen, mit Wortvergleich und Änderungsbefehl. Vorschläge, keine amtliche Fassung.'))
 schreibe('beitraege.md', '# Beiträge\n\nKommentare, Änderungen und Streichungen je Stelle. Ein Beitrag ist ein Urteil, kein Befund.\n\n'
          + '\n'.join(f'- [{p["id"]}](beitraege/{p["id"]}.md) {ART_ETIKETT.get(p.get("art"), "")}: {p["titel"]} (`{p["stelle"]}`)' for p in patches) + '\n')
 for p in patches:
@@ -1625,7 +1670,8 @@ inhalt = f'''{pfad_html([("/", "de"), (None, "verflechtung")])}
 <section><h2>Gesetze mit den meisten Abhängigkeiten</h2>{tz(r3, ("Gesetz", "Gesetze"))}</section>
 <section><h2>Längste Normen</h2>{tz(r4, ("Norm", "Wörter"))}</section>
 </div>'''
-schreibe('verflechtung.html', seite('Verflechtung', inhalt, url='/verflechtung', md='/verflechtung.md', aktiv='verflechtung'))
+schreibe('verflechtung.html', seite('Verflechtung', inhalt, url='/verflechtung', md='/verflechtung.md', aktiv='verflechtung',
+                                   beschreibung='Wie die Gesetze und Verordnungen des Bundes aufeinander verweisen.'))
 schreibe('verflechtung.md', '# Verflechtung\n\n## Am meisten zitiert\n\n' + '\n'.join(f'- [{norm_label(i)}]({i}.md): {len(s)}' for i, s in top_zit)
          + '\n\n## Die meisten Abhängigkeiten\n\n' + '\n'.join(f'- [{norm_label(i)}]({i}.md): {k}' for i, k in top_raus)
          + '\n\n## Längste Normen\n\n' + '\n'.join(f'- [{norm_label(i)}]({i}.md): {k} Wörter' for i, k in lang) + '\n')
@@ -1679,7 +1725,8 @@ methode = f'''<h1>Methode und Grenzen</h1>
 <h2>Karte</h2>
 <p>Ländergrenzen nach Natural Earth (gemeinfrei), vereinfacht.</p>
 </div>'''
-schreibe('methode.html', seite('Methode und Grenzen', pfad_html([("/", "de"), (None, "methode")]) + methode, url='/methode', md='/methode.md', aktiv='methode', breit=False))
+schreibe('methode.html', seite('Methode und Grenzen', pfad_html([("/", "de"), (None, "methode")]) + methode, url='/methode', md='/methode.md', aktiv='methode', breit=False,
+                                beschreibung='Wie das Archiv entsteht, was Linker und Lint prüfen, was die Stufen Kandidat, gelesen, bestätigt und verworfen bedeuten und wo die Grenzen liegen.'))
 schreibe('methode.md', re.sub(r'<[^>]+>', '', methode.replace('<h1>', '# ').replace('<h2>', '\n## ').replace('<li>', '- ').replace('</p>', '\n').replace('&lt;', '<').replace('&gt;', '>')))
 # ============================================================ Mitmachen: der Rückkanal
 # Sammelstelle sind die Issues des öffentlichen Repos; jeder Weg führt dorthin. Die Formulare liegen in .github/ISSUE_TEMPLATE,
@@ -1738,6 +1785,8 @@ imp = '''<h1>Impressum</h1>
 <p>Die Seite liegt bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA. Beim Aufruf verarbeitet Vercel technisch nötige Daten wie IP-Adresse, Zeitpunkt, aufgerufene Adresse und Browserkennung, um die Seite auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt im sicheren Betrieb der Seite. Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework, dem Vercel beigetreten ist, und auf Standardvertragsklauseln.</p>
 <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>
 </div>'''
+if RUECKKANAL:
+    imp = imp.replace('Es gibt keine Konten und keine Formulare.', 'Es gibt keine Konten und keine eigenen Formulare. Einreichungen laufen über GitHub, dort gelten die Bedingungen von GitHub, oder per E-Mail; E-Mails verarbeiten wir nur, um die Einreichung zu bearbeiten und zu beantworten.')
 schreibe('impressum.html', seite('Impressum', pfad_html([("/", "de"), (None, "impressum")]) + imp, url='/impressum', breit=False))
 
 # ------------------------------------------------------------ Lese-API /api/v1 (statische JSON-Dateien)
@@ -1803,7 +1852,8 @@ api_html = f'''<h1>API</h1>
 <h2>Grenzen</h2>
 <p>Die API liest nur. Kommentieren, Ändern und Bewerten mit Konto kommen in der nächsten Stufe. Der Text ist die nichtamtliche Konsolidierung; amtlich ist das Bundesgesetzblatt.</p>
 </div>'''
-schreibe('api.html', seite('API', pfad_html([("/", "de"), (None, "api")]) + api_html, url='/api', md='/api.md', aktiv='api', breit=False))
+schreibe('api.html', seite('API', pfad_html([("/", "de"), (None, "api")]) + api_html, url='/api', md='/api.md', aktiv='api', breit=False,
+                            beschreibung='Jede Seite als Markdown und JSON unter derselben Adresse, dazu ein MCP-Server für Agenten: Adressschema und Beispiele.'))
 schreibe('api.md', html.unescape(re.sub(r'<[^>]+>', '', api_html.replace('<h1>', '# ').replace('<h2', '\n## <h2').replace('<tr>', '\n- ').replace('</td><td>', ': ').replace('</p>', '\n').replace('<pre>', '\n```\n').replace('</pre>', '\n```\n'))))
 
 # ------------------------------------------------------------ Agenten, Auslieferung
@@ -1834,17 +1884,27 @@ schreibe('llms.txt', f'''# {NAME}
 - [Beiträge](/beitraege.md)
 {'- [Law as Code](/lean.md)' + chr(10) if K else ''}- [API](/api.md)
 - [Methode und Grenzen](/methode.md)
+{'- [Mitmachen](/mitmachen): Fehler melden, einem Befund widersprechen, eine Stelle besser fassen; Sammelstelle sind die Issues unter ' + REPO + chr(10) if RUECKKANAL else ''}{'- [Sitemap](/sitemap.xml): alle Seiten im Suchindex' + chr(10) if INDEX else ''}
+## Zitieren
+
+- Eine Vorschrift mit ihrer Adresse nennen, etwa `{BASIS}/bund/bgb/823`; eine Stelle mit `#abs1`.
+- Stand der Texte: {fmt_datum(bund.get("stand", "")) if bund.get("stand") else "siehe Angabe an jeder Vorschrift"}. Maßgeblich bleibt das Bundesgesetzblatt.
+- Bei Befunden immer die Stufe mitnennen. Ein Kandidat ist ungeprüft und kein Fehler; als Fehler gilt nur `bestaetigt`.
 ''')
 schreibe('.vercelignore', '.bau.json\n.inhalte.json\n.env*\n.gitignore\n')
 # Suchmaschinen bleiben gesperrt. Mit "vorschau_abrufer": true in konfig.json dürfen nur die Abrufer herein, die beim Teilen
 # eines Links die Vorschaukarte holen; ohne den Schalter gibt es bei X, LinkedIn und anderen keine Karte.
 ABRUFER = ['Twitterbot', 'facebookexternalhit', 'Facebot', 'LinkedInBot', 'WhatsApp', 'Slackbot-LinkExpanding', 'Slackbot', 'TelegramBot', 'Discordbot']
-schreibe('robots.txt', (''.join(f'User-agent: {a}\n' for a in ABRUFER) + 'Allow: /\n\n' if KONFIG.get('vorschau_abrufer') else '') + 'User-agent: *\nDisallow: /\n')
+schreibe('robots.txt', f'User-agent: *\nAllow: /\n\nSitemap: {BASIS}/sitemap.xml\n' if INDEX else
+         (''.join(f'User-agent: {a}\n' for a in ABRUFER) + 'Allow: /\n\n' if KONFIG.get('vorschau_abrufer') else '') + 'User-agent: *\nDisallow: /\n')
+# Markdown, JSON und die API bleiben abrufbar (Agenten), stehen aber nicht im Suchindex: dort zählt die HTML-Seite.
+_ROH = [{'key': 'X-Robots-Tag', 'value': 'noindex'}]
 VERCEL_KOPF = [
-        {'source': '/(.*)', 'headers': [{'key': 'X-Robots-Tag', 'value': 'noindex, nofollow'}, {'key': 'X-Content-Type-Options', 'value': 'nosniff'},
+        {'source': '/(.*)', 'headers': ([] if INDEX else [{'key': 'X-Robots-Tag', 'value': 'noindex, nofollow'}]) + [{'key': 'X-Content-Type-Options', 'value': 'nosniff'},
                                         {'key': 'Referrer-Policy', 'value': 'no-referrer'}, {'key': 'Permissions-Policy', 'value': 'interest-cohort=(), browsing-topics=()'},
                                         {'key': 'Content-Security-Policy', 'value': "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"}]},
-        {'source': '/(.*)\\.md', 'headers': [{'key': 'Content-Type', 'value': 'text/markdown; charset=utf-8'}]},
+        {'source': '/(.*)\\.md', 'headers': [{'key': 'Content-Type', 'value': 'text/markdown; charset=utf-8'}] + (_ROH if INDEX else [])},
+        *([{'source': '/(.*)\\.json', 'headers': _ROH}, {'source': '/api/(.*)', 'headers': _ROH}] if INDEX else []),
         {'source': '/llms.txt', 'headers': [{'key': 'Content-Type', 'value': 'text/plain; charset=utf-8'}]},
         {'source': '/statisch/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=600, stale-while-revalidate=86400'}]},
         {'source': '/api/(.*)', 'headers': [{'key': 'Access-Control-Allow-Origin', 'value': '*'}]},
@@ -1863,11 +1923,28 @@ for n in os.listdir(os.path.join(HIER, 'statisch')):
 
 # Veraltete Dateien (z. B. umbenannte Befunde) nicht löschen, sondern aus out/ nach .cache/veraltet/ verschieben.
 if not nur:
-    for rel in INHALTE:
+    for rel in list(INHALTE):
         teile = rel.split('/')
         kand = '/'.join(teile[2:4]).removesuffix('.json') if teile[:2] == ['api', 'v1'] else '/'.join(teile[:2]).removesuffix('.md')
         if len(teile) >= 2 and kand in unveraendert:
             AKTUELL.add(rel)
+    if INDEX:  # Sitemap: jede HTML-Seite, die index trägt; je Datei höchstens 40.000 Adressen
+        NICHT_INDEX.update('/' + nid for nid, v in normen.items() if norm_leer(v[1]))
+        adressen = []
+        for rel in AKTUELL:
+            if not rel.endswith('.html') or rel.startswith(('statisch/', 'start/')):
+                continue
+            u = '/' + rel.removesuffix('.html').removesuffix('index').rstrip('/')
+            if u not in NICHT_INDEX:
+                adressen.append((u.count('/') if u != '/' else 0, u, time.strftime('%Y-%m-%d', time.localtime(os.path.getmtime(os.path.join(OUT, rel))))))
+        adressen.sort()
+        teile_s = [adressen[i:i + 40000] for i in range(0, len(adressen), 40000)]
+        for i, teil in enumerate(teile_s, 1):
+            schreibe(f'sitemaps/{i}.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+                f'<url><loc>{BASIS}{E(urllib.parse.quote(u, safe="/"))}</loc><lastmod>{d}</lastmod></url>\n' for _, u, d in teil) + '</urlset>\n')
+        schreibe('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+            f'<sitemap><loc>{BASIS}/sitemaps/{i}.xml</loc><lastmod>{time.strftime("%Y-%m-%d")}</lastmod></sitemap>\n' for i in range(1, len(teile_s) + 1)) + '</sitemapindex>\n')
+        print(f'Sitemap: {len(adressen)} Adressen in {len(teile_s)} Dateien, {len(NICHT_INDEX)} ohne Index')
     fest = {'vercel.json', '.bau.json', '.inhalte.json', '.vercelignore', '.env.local', '.gitignore'}
     veraltet = 0
     ziel_v = os.path.join(HIER, '.cache', 'veraltet', time.strftime('%Y%m%d-%H%M%S'))
