@@ -211,3 +211,5 @@ Ein:
 - Markdown, JSON und `/api/` bleiben abrufbar, tragen aber `X-Robots-Tag: noindex`; im Index zählt die HTML-Seite.
 - Gesetze und Vorschriften tragen strukturierte Daten (`Legislation`, `BreadcrumbList`), die Startseite `WebSite`.
 - Die Beschreibung einer Vorschrift ist der Anfang ihres Wortlauts.
+- `bestaetigung` in `konfig.json`: Meta-Tags der Startseite für den Inhabernachweis bei Google Search Console
+  und Bing Webmaster. Nicht entfernen, sonst verfällt die Bestätigung.

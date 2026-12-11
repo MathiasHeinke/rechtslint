@@ -7,5 +7,9 @@
  "kontakt": "kontakt@offenesrecht.de",
  "vorschau_abrufer": true,
  "rueckkanal": true,
- "index": true
+ "index": true,
+ "bestaetigung": {
+  "google-site-verification": "ALnlYPFe1dq6CkSl113Ey2TSo71EXugIxmCd_uOO92s",
+  "msvalidate.01": "3E03CDD4D4825227A17161B0FE93B6FA"
+ }
 }

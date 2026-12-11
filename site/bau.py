@@ -229,6 +229,8 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True,
     if not index:
         NICHT_INDEX.add(url)
     robots = 'index, follow, max-image-preview:large' if INDEX and index else ('noindex, follow' if INDEX else 'noindex, nofollow')
+    if url == '/':  # Inhabernachweis für Search Console und Bing Webmaster, nur auf der Startseite
+        head = ''.join(f'<meta name="{E(k)}" content="{E(v)}">\n' for k, v in (KONFIG.get('bestaetigung') or {}).items()) + head
     bild = bild or ('start' if url == '/' else OG_BILD.get(aktiv, 'seite'))
     karte = (f'<link rel="canonical" href="{BASIS}{E(url)}">\n<meta property="og:type" content="{"website" if url == "/" else "article"}">\n'
              f'<meta property="og:site_name" content="{E(NAME)}">\n<meta property="og:locale" content="de_DE">\n'
