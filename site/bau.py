@@ -1057,7 +1057,7 @@ inhalt = f'''<div class="start">
 <h2>Befunde nach Code</h2>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Befund</th><th class="r">Kandidat</th><th class="r">gelesen</th><th class="r">bestätigt</th></tr></thead><tbody>{code_zeilen}</tbody></table></div>
 {einstiege_html}'''
-# Neue Startseite (site/startseite.py, Szene in site/start/): live erst mit "startseite": "neu" in konfig.json
+# Neue Startseite (site/startseite.py, Szene in site/start/): live mit "startseite": "neu" in konfig.json
 import startseite  # noqa: E402
 _stufe_g = collections.defaultdict(collections.Counter)
 for b in befunde:

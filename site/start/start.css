@@ -164,6 +164,9 @@ a.kachel:hover { background: var(--surface); }
 .trichter a:nth-child(2) b { color: var(--gold); }
 .trichter a:nth-child(3) b { color: var(--rot-hell); }
 .trichter a:nth-child(3) { background: linear-gradient(90deg, rgba(221, 0, 0, .2) var(--b), transparent var(--b)); }
+.trichter a:nth-child(1) { --b: 100%; }
+.trichter a:nth-child(2) { --b: 62%; }
+.trichter a:nth-child(3) { --b: 34%; }
 .trichter a > span { font-size: 15.5px; line-height: 1.4; color: var(--ink-2); }
 .fund { display: block; margin-top: 22px; padding: 18px 22px 20px; background: var(--surface); border-left: 3px solid var(--rot); color: var(--ink); text-decoration: none; max-width: 860px; }
 .fund:hover { background: #141418; }

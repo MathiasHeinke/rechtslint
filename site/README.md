@@ -60,8 +60,10 @@ Quelle in `FREMD` in `startseite.py`. Die Dateien der Szene liegen in `start/`.
     python3 site/dienen.py 4322 site/.cache/start-vorschau            # lokal ansehen
 
 Der Vorschau-Ordner enthält nur die Startseite; seine `vercel.json` leitet alles andere auf
-offenesrecht.de. Live geht die Seite erst mit `"startseite": "neu"` in `konfig.json`, sonst bleibt die
-bisherige Startseite. Ohne WebGL, bei reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
+offenesrecht.de. Live ist die Seite über `"startseite": "neu"` in `konfig.json` (gesetzt seit 11.12.2026);
+ohne den Schalter baut `bau.py` wieder die frühere Startseite. Die Vorschau hat keine Sicherheitsrichtlinie,
+die Produktion schon (`style-src 'self'`): keine `style`-Attribute im HTML der Startseite, Werte gehören in
+`start.css`. Ohne WebGL, bei reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
 
 Fremdes Material in `start/`: Erdbild NASA Blue Marble Next Generation (gemeinfrei), three.js 0.187 (MIT,
 mit esbuild zu `three.min.js` gebündelt), Schrift Barlow (SIL OFL 1.1). Ländergrenzen wie in der Karte.

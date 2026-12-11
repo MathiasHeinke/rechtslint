@@ -260,9 +260,9 @@ def baue(k):
 <h2>Ein Linker und Lint für Gesetze.</h2>
 <p class="sek-text">Wie ein Linter prüft das Archiv, ob Verweise ins Leere gehen, ob es ein Datum gibt und ob die Zählung stimmt. Was die Maschine findet, ist ein Kandidat. Als Fehler gilt erst, was zwei Lesungen übersteht, die zweite von einem fremden Modell.</p>
 <div class="trichter">
-<a href="/fehler" style="--b:100%"><b>{_z(st["kandidat"])}</b><span>Kandidaten: maschinell gefunden, noch nicht gelesen</span></a>
-<a href="/fehler" style="--b:62%"><b>{_z(st["gelesen"])}</b><span>gelesen: eine Lesung am amtlichen Text hat den Fund gehalten</span></a>
-<a href="/fehler" style="--b:34%"><b>{_z(st["bestaetigt"])}</b><span>bestätigt: zwei Lesungen, zwei Modellfamilien</span></a>
+<a href="/fehler"><b>{_z(st["kandidat"])}</b><span>Kandidaten: maschinell gefunden, noch nicht gelesen</span></a>
+<a href="/fehler"><b>{_z(st["gelesen"])}</b><span>gelesen: eine Lesung am amtlichen Text hat den Fund gehalten</span></a>
+<a href="/fehler"><b>{_z(st["bestaetigt"])}</b><span>bestätigt: zwei Lesungen, zwei Modellfamilien</span></a>
 </div>
 {beispiel}
 <p class="quelle">Quelle: eigene Prüfung, <a href="/methode">Methode und Grenzen</a>. Gezählt sind die Fehlerklassen; die {zahl(k["mess"])} Kandidaten der <a href="/auslegung">Messgrößen zur Auslegung</a> und maschinell aussortierte Funde zählen nicht mit. Zurückgezogene Funde stehen <a href="/fehler/zurueckgezogen">öffentlich mit Grund</a>. Stand {E(stand)}.</p>
