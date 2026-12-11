@@ -138,12 +138,39 @@ void main(){
   const saeulen = new T.InstancedMesh(sg, new T.MeshPhongMaterial({ flatShading: true, shininess: 100, specular: 0x9a7a18, emissive: 0x1f1604 }), N);
   saeulen.frustumCulled = false; DE.add(saeulen);
   const fuss = [], dreh = [], farbe = [], spaet = new Float32Array(N);
+  // Viertel: Sachgebiete des Fundstellennachweises A, drei Goldtöne im Wechsel, grau ohne Zuordnung
+  const V = D.viertel, ton = {}, vName = {};
+  V.forEach((v, j) => { ton[v.h] = v.h ? [0xffcc00, 0xe6a700, 0xffdd66][j % 3] : 0x7d745c; vName[v.h] = v.kurz; });
+  const schilder = document.getElementById('schilder');
+  schilder.innerHTML = V.map((v, j) => `<button type="button" class="schild${v.h ? '' : ' grau'}" data-v="${j}" tabindex="-1" title="${esc(v.kurz)}"><i>${v.h || '–'}</i><b>${esc(v.kurz)}</b><span>${de.format(v.n)}</span></button>`).join('');
+  const schild = [...schilder.children], schildOrt = V.map(v => ort(v.x, v.y, H0 + .011)), sv = new T.Vector3();
+  // Schilder weichen einander aus: große Viertel zuerst, wer nicht mit Namen passt, zeigt nur seine Nummer
+  const rang = V.map((_, j) => j).sort((a, b) => V[b].n - V[a].n), kurz = V.map(() => false), sx = [], sy = [];
+  let mass = null;
+  const messen = () => { mass = schild.map(e => { const k = e.classList.contains('kurz'); e.classList.remove('kurz'); const w = e.offsetWidth; e.classList.add('kurz'); const m = { w, k: e.offsetWidth, h: e.offsetHeight }; e.classList.toggle('kurz', k); return m; }); };
+  addEventListener('resize', () => { mass = null; });
+  function schilderStellen() {
+    const b = C.clientWidth, h = C.clientHeight;
+    if (!mass) messen();
+    const voll = [];
+    if (!info.hidden && info.offsetWidth) { const r = info.getBoundingClientRect(), o = B.getBoundingClientRect(); voll.push([r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top]); }
+    for (let j = 0; j < schild.length; j++) { sv.copy(schildOrt[j]).project(K); sx[j] = (sv.x + 1) / 2 * b; sy[j] = (1 - sv.y) / 2 * h; }
+    // erst jede Nummer an ihren Platz, dann darf ein Name nur dorthin wachsen, wo er keine Nummer und keinen Namen verdeckt
+    const feld = schild.map((_, j) => [sx[j] - mass[j].k / 2, sy[j] - mass[j].h / 2, sx[j] + mass[j].k / 2, sy[j] + mass[j].h / 2]);
+    for (const j of rang) {
+      const m = mass[j], luft = kurz[j] ? 7 : 1, x0 = sx[j] - m.w / 2 - luft, x1 = sx[j] + m.w / 2 + luft, y0 = sy[j] - m.h / 2 - luft, y1 = sy[j] + m.h / 2 + luft;
+      const lang = voll.concat(feld.filter((_, i) => i !== j)).every(r => x1 < r[0] || x0 > r[2] || y1 < r[1] || y0 > r[3]);
+      if (lang === kurz[j]) { kurz[j] = !lang; schild[j].classList.toggle('kurz', !lang); }
+      if (lang) feld[j] = [x0 + luft, y0 + luft, x1 - luft, y1 - luft];
+      schild[j].style.transform = `translate(${sx[j].toFixed(1)}px, ${sy[j].toFixed(1)}px) translate(-50%, -50%)`;
+    }
+  }
   const m4 = new T.Matrix4(), ma = new T.Vector3(), q0 = new T.Quaternion();
   const cx = km.w / 2, cy = km.h / 2, weit = Math.hypot(cx, cy);
   for (let i = 0; i < N; i++) {
     const p = ort(G.x[i], G.y[i], H0); fuss.push(p);
     dreh.push(new T.Quaternion().setFromUnitVectors(Y, p.clone().normalize()).multiply(q0.setFromAxisAngle(Y, (i * 2.399) % 6.283).clone()));
-    const f = new T.Color(G.l[i] + G.b[i] > 0 ? 0xe3000f : 0xffcc00).multiplyScalar(.7 + .3 * ((i * 7919) % 100) / 100);
+    const f = new T.Color(G.l[i] + G.b[i] > 0 ? 0xe3000f : ton[G.h[i]]).multiplyScalar(.7 + .3 * ((i * 7919) % 100) / 100);
     farbe.push(f); saeulen.setColorAt(i, f);
     spaet[i] = Math.hypot(G.x[i] - cx, G.y[i] - cy) / weit;
   }
@@ -155,7 +182,7 @@ void main(){
   const nord = Y.clone().addScaledVector(oben, -oben.y).normalize(), ost = new T.Vector3().crossVectors(nord, oben).normalize();
   const pose = (az, el, d) => ziel.clone()
     .addScaledVector(nord, -Math.cos(el) * Math.cos(az) * d).addScaledVector(ost, Math.cos(el) * Math.sin(az) * d).addScaledVector(oben, Math.sin(el) * d);
-  const nah = () => mobil.matches ? .45 : .27;
+  const nah = () => mobil.matches ? .39 : .27;
   let az = -.12, el = 36 * RAD, dist = nah(), azZ = az, elZ = el, distZ = dist;
   const endPos = pose(az, el, dist), endDir = endPos.clone().normalize(), rEnd = endPos.length();
   const startDir = sonne.clone().multiplyScalar(-.5).addScaledVector(ebene, .5).addScaledVector(w, .72).normalize();
@@ -171,12 +198,17 @@ void main(){
     bahnMat.opacity = .3 * smooth(3, 30, r);
     return r;
   }
+  let schub = 0;  // offene Tafel rechts: die Karte rückt am Schreibtisch ein Stück nach links
+  function ausschnitt() {
+    const b = B.clientWidth, h = B.clientHeight;
+    if (mobil.matches) K.setViewOffset(b, h, 0, -h * .082, b, h); else K.setViewOffset(b, h, -b * (.15 - schub), -h * .055, b, h);
+    K.updateProjectionMatrix();
+  }
   function groesse() {
     const b = B.clientWidth, h = B.clientHeight;
     R.setSize(b, h, false);
     K.aspect = b / h; K.fov = mobil.matches ? 50 : 40;
-    if (mobil.matches) K.setViewOffset(b, h, 0, -h * .07, b, h); else K.setViewOffset(b, h, -b * .15, -h * .03, b, h);
-    K.updateProjectionMatrix();
+    ausschnitt();
   }
   new ResizeObserver(groesse).observe(B); groesse();
 
@@ -205,7 +237,7 @@ void main(){
     if (h?.art === 'g') faerbeSaeule(h.i); else if (modus === 'laender') faerbeLaender();
     C.style.cursor = h ? 'pointer' : '';
     if (!h) { tipp.hidden = true; return; }
-    tipp.innerHTML = h.art === 'g' ? `<b>${esc(G.abk[h.i])}</b> · ${de.format(G.n[h.i])} Vorschriften`
+    tipp.innerHTML = h.art === 'g' ? `<b>${esc(G.abk[h.i])}</b> · ${de.format(G.n[h.i])} Vorschriften · ${esc(vName[G.h[h.i]])}`
       : `<b>${esc(laender[h.i].name)}</b> · ${laender[h.i].kz === 'st' ? 'Prototyp' : 'noch nicht erfasst'}`;
     tipp.hidden = false;
   }
@@ -217,8 +249,19 @@ void main(){
     info.innerHTML = `${zu}<p class="info-kopf">Regelwerk des Bundes</p><p class="info-abk">${esc(G.abk[i])}</p><h3>${esc(G.titel[i])}</h3><dl>`
       + zeile('Vorschriften', de.format(G.n[i])) + zeile('Verweise', de.format(G.v[i]))
       + zeile('Befunde, Kandidaten', de.format(G.k[i])) + zeile('gelesen · bestätigt', `${G.l[i]} · ${G.b[i]}`, G.l[i] + G.b[i] > 0)
-      + zeile('Pflichten, Kandidaten', de.format(G.p[i])) + `</dl><a class="auf" href="/bund/${encodeURI(G.id[i])}">Gesetz öffnen →</a>`;
-    info.hidden = false;
+      + zeile('Pflichten, Kandidaten', de.format(G.p[i]))
+      + `<div class="sg"><dt>Sachgebiet</dt><dd>${esc(vName[G.h[i]])}${G.f[i] ? ` · FNA ${esc(G.f[i])}` : G.h[i] ? ' · genähert' : ''}</dd></div>`
+      + `</dl><a class="auf" href="/bund/${encodeURI(G.id[i])}">Gesetz öffnen →</a>`;
+    info.hidden = false; B.classList.add('wahl');
+  }
+  function zeigeViertel(j) {
+    const v = V[j], alt = gewaehlt; gewaehlt = -1; faerbeSaeule(alt);
+    info.className = 'info';
+    info.innerHTML = `${zu}<p class="info-kopf">${v.h ? 'Sachgebiet ' + v.h : 'Noch ohne Sachgebiet'}</p><p class="info-abk">${esc(v.kurz)}</p>`
+      + `<h3>${v.h ? esc(v.name) : 'Für diese Regelwerke fand der automatische Abgleich mit dem Fundstellennachweis A keinen Eintrag.'}</h3>`
+      + `<dl>${zeile('Regelwerke', de.format(v.n))}${zeile('Vorschriften', de.format(v.normen))}</dl><ol>`
+      + v.top.map(i => `<li><button type="button" data-i="${i}">${esc(G.abk[i])}<span>${de.format(G.n[i])}</span></button></li>`).join('') + '</ol>';
+    info.hidden = false; B.classList.add('wahl');
   }
   function zeigeLand(li) {
     const L = laender[li], st = L.kz === 'st';
@@ -226,25 +269,25 @@ void main(){
     info.innerHTML = `${zu}<p class="info-kopf">Land</p><p class="info-abk">${esc(L.name)}</p>` + (st
       ? `<h3>Prototyp für das Landesrecht</h3><dl>${zeile('Regelwerke', de.format(D.st.gesetze))}${zeile('Vorschriften', de.format(D.st.normen))}</dl><a class="auf" href="/st">Landesrecht öffnen →</a>`
       : `<p class="txt">Landesrecht noch nicht erfasst. Das Bundesrecht gilt hier wie überall.</p><a class="auf" href="/bund">Bundesrecht öffnen →</a>`);
-    info.hidden = false;
+    info.hidden = false; B.classList.add('wahl');
   }
   function zeigeVorgabe() {
     const alt = gewaehlt; gewaehlt = -1; faerbeSaeule(alt);
-    info.className = 'info vor';
+    info.className = 'info vor'; B.classList.remove('wahl');
     if (modus === 'laender') {
       info.innerHTML = `<p class="info-kopf">16 Länder</p><p class="txt">Sachsen-Anhalt ist der Prototyp. Die übrigen 15 Länder sind noch nicht erfasst.</p><a class="auf" href="/st">Sachsen-Anhalt öffnen →</a>`;
     } else {
-      const top = [...G.n.keys()].sort((a, b) => G.n[b] - G.n[a]).slice(0, 6);
-      info.innerHTML = '<p class="info-kopf">Die höchsten Säulen</p><ol>' + top.map(i => `<li><button type="button" data-i="${i}">${esc(G.abk[i])}<span>${de.format(G.n[i])}</span></button></li>`).join('') + '</ol>';
+      info.innerHTML = '<p class="info-kopf">Die Viertel</p><ol class="schluessel">' + V.map((v, j) => `<li><button type="button" data-v="${j}" data-nr="${v.h || '–'}">${esc(v.kurz)}<span>${de.format(v.n)}</span></button></li>`).join('') + '</ol>';
     }
     info.hidden = false;
   }
   info.addEventListener('click', e => {
-    const k = e.target.closest('[data-i]');
-    if (k) zeigeGesetz(+k.dataset.i); else if (e.target.closest('.zu')) zeigeVorgabe();
+    const k = e.target.closest('[data-i]'), v = e.target.closest('[data-v]');
+    if (k) zeigeGesetz(+k.dataset.i); else if (v) zeigeViertel(+v.dataset.v); else if (e.target.closest('.zu')) zeigeVorgabe();
   });
+  schilder.addEventListener('click', e => { const v = e.target.closest('[data-v]'); if (v && frei) zeigeViertel(+v.dataset.v); });
   B.querySelectorAll('[data-modus]').forEach(k => k.addEventListener('click', () => {
-    modus = k.dataset.modus; ruht = false; schweben(null);
+    modus = k.dataset.modus; ruht = false; schweben(null); B.classList.toggle('laenderan', modus === 'laender');
     B.querySelectorAll('[data-modus]').forEach(x => x.setAttribute('aria-pressed', x === k));
     faerbeLaender(); zeigeVorgabe();
   }));
@@ -324,6 +367,9 @@ void main(){
       if (alle) { ruht = true; saeulen.computeBoundingSphere(); }
     }
     if (frei && zeiger && !zieht) { const h = treffer(zeiger.x, zeiger.y); if (h?.art !== schwebt?.art || h?.i !== schwebt?.i) schweben(h); }
+    const schubZ = fertig && !mobil.matches && B.classList.contains('wahl') ? .065 : 0;
+    if (Math.abs(schubZ - schub) > .0004) { schub += (schubZ - schub) * .09; ausschnitt(); }
+    if (fertig && modus === 'bund') schilderStellen();
     if (schwebt && zeiger) { const r = B.getBoundingClientRect(); tipp.style.left = zeiger.x - r.left + 'px'; tipp.style.top = zeiger.y - r.top + 'px'; }
     R.render(S, K);
   }

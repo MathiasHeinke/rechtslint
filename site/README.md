@@ -66,6 +66,18 @@ bisherige Startseite. Ohne WebGL, bei reduzierter Bewegung und auf schwachen Ger
 Fremdes Material in `start/`: Erdbild NASA Blue Marble Next Generation (gemeinfrei), three.js 0.187 (MIT,
 mit esbuild zu `three.min.js` gebündelt), Schrift Barlow (SIL OFL 1.1). Ländergrenzen wie in der Karte.
 
+### Viertel nach Sachgebiet
+
+Die Säulen stehen nach den neun Hauptsachgebieten des Fundstellennachweises A (FNA) in Vierteln. Die Zuordnung liegt in
+`vorlagen/sachgebiete.json` und entsteht mit `werkzeug/sachgebiete.py` aus dem amtlichen PDF von recht.bund.de
+(braucht `pymupdf`): Abgleich über Ausfertigungsdatum und Titel, dann über das Abkürzungsregister, zuletzt eine Näherung
+über Regelwerke derselben Abkürzungsfamilie (in der Datei getrennt als `naeherung`). Was offen bleibt, steht auf der
+Karte als eigenes graues Viertel „Ohne Zuordnung“. Die Zahlen dazu nennt die Quellenzeile der Sektion 01. Bei einem
+neuen Jahrgang des FNA das Skript neu laufen lassen und `stand` in der Vorlage nachziehen.
+
+Fremdes Material (three.js, Schrift, Erdbild) trägt seine Lizenztexte in der Auslieferung: Kopf in `start/three.min.js`,
+`start/schrift/OFL.txt`, Sammeldatei `start/LIZENZEN.txt`, verlinkt im Seitenfuß.
+
 ## Karte
 
 `site/vorlagen/karte.json` stammt aus Natural Earth (gemeinfrei, admin-1, 1:10m). Neu erzeugen:

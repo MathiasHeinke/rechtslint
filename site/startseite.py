@@ -12,9 +12,15 @@ E = html.escape
 FREMD = {
     'einwohner': (83467117, 'Statistisches Bundesamt, Bevölkerungsfortschreibung auf Grundlage des Zensus 2022, Stand 31.12.2025',
                   'https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/Tabellen/zensus-geschlecht-staatsangehoerigkeit-2025.html'),
-    'wohnungen': (251937, 'Statistisches Bundesamt, fertiggestellte Wohnungen im Jahr 2024',
-                  'https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Bauen/_inhalt.html'),
+    'wohnungen': (206586, 'Statistisches Bundesamt, Baufertigstellungen im Hochbau, Wohnungen insgesamt 2025',
+                  'https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Bauen/Tabellen/baufertigstellungen.html'),
+    'genehmigt': (238063, 'Statistisches Bundesamt, Baugenehmigungen im Hochbau, Wohnungen insgesamt 2025',
+                  'https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Bauen/Tabellen/baugenehmigungen.html'),
+    'gemeinden': (10754, 'Statistisches Bundesamt, Gemeindeverzeichnis, Gemeinden am 31.12.2024',
+                  'https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/08-gemeinden-einwohner-groessen.html'),
 }
+# Viertel der Karte: Hauptsachgebiete des Fundstellennachweises A (vorlagen/sachgebiete.json), 0 = ohne Zuordnung
+OHNE = {'name': 'Ohne Zuordnung', 'kurz': 'Ohne Zuordnung'}
 # Lage der Karte (site/werkzeug/karte.py): x = (lon - LON0) * cos(51,2°) * S, y = (LAT0 - lat) * S
 LON0, LAT0, KOS = 5.87, 55.06, math.cos(math.radians(51.2))
 
@@ -87,6 +93,36 @@ def _gitter(laender, n, cache):
     return pts, d
 
 
+def _viertel(pts, gruppen, d):
+    """Teilt die Gitterpunkte in zusammenhängende Blöcke (rekursive Zweiteilung entlang der längeren Seite),
+    lässt zwischen den Blöcken eine Gasse und gibt je Gruppe genau so viele Punkte zurück, wie sie Regelwerke hat."""
+    aus = {}
+
+    def duenn(P, n):
+        weg = set(sorted(range(len(P)), key=lambda i: hashlib.md5(f'{P[i][0]}|{P[i][1]}'.encode()).hexdigest())[:len(P) - n])
+        return [p for i, p in enumerate(P) if i not in weg]
+
+    def teile(P, gr):
+        if len(gr) == 1:
+            aus[gr[0][0]] = duenn(P, gr[0][1])
+            return
+        need = sum(n for _, n in gr)
+        i, nl = min(((j, sum(n for _, n in gr[:j])) for j in range(1, len(gr))), key=lambda t: abs(t[1] - need / 2))
+        a = 0 if max(p[0] for p in P) - min(p[0] for p in P) >= max(p[1] for p in P) - min(p[1] for p in P) else 1
+        P = sorted(P, key=lambda p: (p[a], p[1 - a]))
+        c = min(len(P) - 1, round(len(P) * nl / need))
+        mitte = (P[c - 1][a] + P[c][a]) / 2
+        L, R = [p for p in P if p[a] < mitte - d * .72], [p for p in P if p[a] > mitte + d * .72]
+        if len(L) < nl or len(R) < need - nl:  # Gasse passt nicht: ohne Gasse teilen
+            c = nl + round((len(P) - need) * nl / need)
+            L, R = P[:c], P[c:]
+        teile(L, gr[:i])
+        teile(R, gr[i:])
+
+    teile(list(pts), [g for g in gruppen if g[1]])
+    return aus
+
+
 def _z(n, cls='z'):
     """Zahl, die beim Erscheinen hochzählt; ohne Skript steht der echte Wert da."""
     return f'<span class="{cls}" data-z="{n}">{zahl(n)}</span>'
@@ -96,24 +132,44 @@ def baue(k):
     """k: dict mit bund, st, stellen, verweise, stufen (Counter), gesetze (Liste), pflichten, karte, laender_namen,
     beitraege, stand, beispiel (Befund oder None), cache, einstiege (HTML)."""
     bund, pf = k['bund'], k['pflichten']
-    gs = sorted(k['gesetze'], key=lambda g: hashlib.md5(g['id'].encode()).hexdigest())
+    sg = k['sachgebiete']
+    for g in k['gesetze']:
+        g['fna'] = sg['fna'].get(g['id'], '')
+        g['h'] = int((g['fna'] or sg['naeherung'].get(g['id'], '0'))[0])
     laender = [{'kz': L['kz'], 'name': L['name'], 'ringe': _ringe(L['d']), 'mitte': json.loads(L['mitte']) if isinstance(L['mitte'], str) else L['mitte']} for L in k['karte']['laender']]
-    pts, abstand = _gitter(laender, len(gs), k['cache'])
+    roh, abstand = _gitter(laender, round(len(k['gesetze']) * 1.13), k['cache'])
+    je = {h: sorted((g for g in k['gesetze'] if g['h'] == h), key=lambda g: (-g['normen'], g['id'])) for h in range(10)}
+    bloecke = _viertel(roh, [(h, len(je[h])) for h in (1, 2, 3, 4, 5, 6, 7, 8, 9, 0)], abstand)
+    gs, pts, viertel = [], [], []
+    for h in (1, 2, 3, 4, 5, 6, 7, 8, 9, 0):
+        if not je[h]:
+            continue
+        P = bloecke[h]
+        mx, my = sum(p[0] for p in P) / len(P), sum(p[1] for p in P) / len(P)
+        P = sorted(P, key=lambda p: (p[0] - mx) ** 2 + (p[1] - my) ** 2)  # die höchsten Säulen in die Mitte des Viertels
+        geb = sg['gebiete'].get(str(h), OHNE)
+        viertel.append({'h': h, 'name': geb['name'], 'kurz': geb['kurz'], 'x': round(mx, 1), 'y': round(my, 1), 'n': len(je[h]),
+                        'normen': sum(g['normen'] for g in je[h]), 'top': list(range(len(gs), len(gs) + min(5, len(je[h]))))})
+        gs += je[h]
+        pts += P
+    n_ohne, n_nah = len(je[0]), sum(1 for g in gs if g['h'] and not g['fna'])
     szene = {
         'karte': {'w': k['karte']['w'], 'h': k['karte']['h'], 'lon0': LON0, 'lat0': LAT0, 'kos': round(KOS, 5),
                   's': round(k['karte']['w'] / ((15.04 - LON0) * KOS), 3), 'abstand': round(abstand, 3)},
         'laender': [{'kz': L['kz'], 'name': L['name'], 'ringe': [[c for p in r for c in p] for r in L['ringe']]} for L in laender],
-        'st': k['st'],
+        'st': k['st'], 'viertel': viertel,
         'g': {'id': [g['id'].split('/', 1)[1] for g in gs], 'abk': [g['abk'] for g in gs],
               'titel': [g['titel'] if len(g['titel']) <= 96 else g['titel'][:93].rstrip() + ' …' for g in gs],
               'n': [g['normen'] for g in gs], 'v': [g['verweise'] for g in gs],
               'k': [g['kandidat'] for g in gs], 'l': [g['gelesen'] for g in gs], 'b': [g['bestaetigt'] for g in gs],
-              'p': [g['pflichten'] for g in gs],
+              'p': [g['pflichten'] for g in gs], 'h': [g['h'] for g in gs], 'f': [g['fna'] for g in gs],
               'x': [p[0] for p in pts], 'y': [p[1] for p in pts], 'land': [p[2] for p in pts]},
     }
     stand = k['stand']
     ein, ein_q, ein_u = FREMD['einwohner']
     wo, wo_q, wo_u = FREMD['wohnungen']
+    ge, ge_q, ge_u = FREMD['genehmigt']
+    gm, gm_q, gm_u = FREMD['gemeinden']
     st = k['stufen']
 
     # Ersatzbild: Deutschland als Punktraster, steht sofort und bleibt ohne WebGL
@@ -125,9 +181,11 @@ def baue(k):
               f'<clipPath id="land">{pfade}</clipPath></defs>'
               f'<rect width="{kw}" height="{kh}" fill="url(#raster)" clip-path="url(#land)" class="ersatz-raster"/><g class="ersatz-linie">{linien}</g></svg>')
 
-    werte = ''.join(f'<div><dt>{E(n)}</dt><dd>{_z(v)}</dd></div>' for n, v in (
-        ('Einwohner', ein), ('Regelwerke des Bundes', bund['gesetze']), ('Vorschriften', bund['normen']),
-        ('Verweise', bund['verweise']), ('Pflichten, Kandidaten', pf['zeilen']), ('Befunde, gelesen', st['gelesen'] + st['bestaetigt'])))
+    werte = ''.join(f'<div><dt>{E(n)}</dt><dd>{v}</dd></div>' for n, v in (
+        ('Einwohner', _z(ein)), ('Regelwerke des Bundes', _z(bund['gesetze'])), ('Vorschriften', _z(bund['normen'])),
+        ('Verweise', _z(bund['verweise'])), ('Pflichten, Kandidaten', _z(pf['zeilen'])),
+        ('Befunde, gelesen · bestätigt', f'{_z(st["gelesen"])}<i> · </i>{_z(st["bestaetigt"])}')))
+    viertel_liste = ''.join(f'<li><b><i>{v["h"] or "–"}</i>{E(v["kurz"])}</b><span>{zahl(v["n"])} Regelwerke · {zahl(v["normen"])} Vorschriften</span></li>' for v in viertel)
 
     b = k['beispiel']
     beispiel = ''
@@ -142,14 +200,14 @@ def baue(k):
         bau_sek = f'''<section class="sek" id="bauen">
 <p class="sek-nr"><span>04</span> Ein Beispiel</p>
 <h2>{_z(wo, "z-kopf")} neue Wohnungen. Ein Baugesetzbuch. 16 Bauordnungen.</h2>
-<p class="sek-text">So viele Wohnungen wurden 2024 in Deutschland fertig. Der Bund regelt mit dem Baugesetzbuch, wo gebaut werden darf. Wie gebaut werden muss, steht in 16 Bauordnungen der Länder. Das Baugesetzbuch liest dieses Archiv schon, die Bauordnungen noch nicht.</p>
+<p class="sek-text">So viele Wohnungen wurden 2025 in Deutschland fertig. Der Bund regelt mit dem Baugesetzbuch, wo gebaut werden darf. Wie gebaut werden muss, steht in 16 Bauordnungen der Länder. Das Baugesetzbuch liest dieses Archiv schon, die Bauordnungen noch nicht.</p>
 <div class="zahlen">
+<div class="kachel"><b>{_z(ge)}</b><span>Wohnungen wurden 2025 genehmigt</span></div>
 <a class="kachel" href="/{E(bau["id"])}"><b>{_z(bau["normen"])}</b><span>Vorschriften im Baugesetzbuch</span></a>
-<a class="kachel" href="/{E(bau["id"])}"><b>{_z(bau["verweise"])}</b><span>Verweise aus dem Baugesetzbuch</span></a>
 <div class="kachel"><b>{_z(bau["pflichten"])}</b><span>Zeilen im Pflichteninventar, ungeprüfte Kandidaten</span></div>
 <div class="kachel leer"><b>0 <small>von 16</small></b><span>Landesbauordnungen erfasst</span></div>
 </div>
-<p class="quelle">Wohnungen: <a href="{E(wo_u)}" rel="noopener">{E(wo_q)}</a>. Übrige Zahlen: eigene Auswertung, Stand {E(stand)}.</p>
+<p class="quelle">Fertiggestellt: <a href="{E(wo_u)}" rel="noopener">{E(wo_q)}</a>. Genehmigt: <a href="{E(ge_u)}" rel="noopener">{E(ge_q)}</a>. Übrige Zahlen: eigene Auswertung, Stand {E(stand)}.</p>
 </section>'''
 
     st_name = 'Sachsen-Anhalt'
@@ -170,12 +228,13 @@ def baue(k):
 <div class="pult">
 <div class="schalter" role="group" aria-label="Ansicht der Karte"><button type="button" data-modus="bund" aria-pressed="true">Bund</button><button type="button" data-modus="laender" aria-pressed="false">Länder</button><span class="zoom"><button type="button" data-zoom="1" aria-label="Näher">+</button><button type="button" data-zoom="-1" aria-label="Weiter weg">−</button></span></div>
 <dl class="werte">{werte}</dl>
-<p class="legende"><span class="punkt gold"></span>Regelwerk <span class="punkt rot"></span>mit gelesenem oder bestätigtem Befund <span class="leg-rest">· Die Lage der Säulen hat keine Bedeutung.</span></p>
+<p class="legende"><span class="punkt gold"></span>Regelwerk <span class="punkt rot"></span>mit gelesenem oder bestätigtem Befund <span class="leg-rest">· Viertel: Sachgebiete nach dem Fundstellennachweis A, automatisch zugeordnet. <span class="punkt grau"></span>{zahl(n_ohne)} ohne Zuordnung.</span></p>
 </div>
 <aside class="info" id="info" hidden aria-live="polite"></aside>
 <div class="tipp" id="tipp" hidden></div>
 <button class="skip" id="skip" type="button" hidden>Flug überspringen</button>
-<p class="buehne-quelle">Einwohner: <a href="{E(ein_u)}" rel="noopener">Statistisches Bundesamt, 31.12.2025</a></p>
+<p class="buehne-quelle">Einwohner: <a href="{E(ein_u)}" rel="noopener">Statistisches Bundesamt, 31.12.2025</a> · Sachgebiete: <a href="{E(sg["url"])}" rel="noopener">Fundstellennachweis A, {E(sg["stand"])}</a></p>
+<div class="schilder" id="schilder" aria-hidden="true"></div>
 </section>
 
 <div class="farben" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -190,21 +249,23 @@ def baue(k):
 <a class="kachel" href="/methode#stellen"><b>{_z(k["stellen"])}</b><span>Stellen mit fester Adresse</span></a>
 <a class="kachel" href="/verflechtung"><b>{_z(bund["verweise"])}</b><span>erkannte Verweise</span></a>
 </div>
+<h3 class="zwischen">Neun Sachgebiete, neun Viertel</h3>
+<ul class="viertel-liste">{viertel_liste}</ul>
 <p class="adresse"><span>bund</span>/<span>bgb</span>/<span>823</span>/<span>abs1</span><a href="/bund/bgb/823#abs1">So sieht eine Adresse aus: § 823 Absatz 1 BGB →</a></p>
-<p class="quelle">Quelle: eigene Auswertung der Konsolidierung von gesetze-im-internet.de, {zahl(bund["woerter"])} Wörter. Stand {E(stand)}.</p>
+<p class="quelle">Quelle: eigene Auswertung der Konsolidierung von gesetze-im-internet.de, {zahl(bund["woerter"])} Wörter. Stand {E(stand)}. Sachgebiete: <a href="{E(sg["url"])}" rel="noopener">Fundstellennachweis A</a>, abgeschlossen am {E(sg["stand"])}, automatisch zugeordnet: {zahl(len(gs) - n_ohne - n_nah)} Regelwerke über Datum, Titel oder Abkürzung, {zahl(n_nah)} genähert über verwandte Regelwerke, {zahl(n_ohne)} ohne Zuordnung.</p>
 </section>
 
 <section class="sek" id="pruefung">
 <p class="sek-nr"><span>02</span> Die Prüfung</p>
 <h2>Ein Linker und Lint für Gesetze.</h2>
-<p class="sek-text">Wie ein Compiler prüft das Archiv, ob Verweise ins Leere gehen, ob es ein Datum gibt und ob die Zählung stimmt. Was die Maschine findet, ist ein Kandidat. Als Fehler gilt erst, was zwei Lesungen übersteht, die zweite von einem fremden Modell.</p>
+<p class="sek-text">Wie ein Linter prüft das Archiv, ob Verweise ins Leere gehen, ob es ein Datum gibt und ob die Zählung stimmt. Was die Maschine findet, ist ein Kandidat. Als Fehler gilt erst, was zwei Lesungen übersteht, die zweite von einem fremden Modell.</p>
 <div class="trichter">
 <a href="/fehler" style="--b:100%"><b>{_z(st["kandidat"])}</b><span>Kandidaten: maschinell gefunden, noch nicht gelesen</span></a>
 <a href="/fehler" style="--b:62%"><b>{_z(st["gelesen"])}</b><span>gelesen: eine Lesung am amtlichen Text hat den Fund gehalten</span></a>
 <a href="/fehler" style="--b:34%"><b>{_z(st["bestaetigt"])}</b><span>bestätigt: zwei Lesungen, zwei Modellfamilien</span></a>
 </div>
 {beispiel}
-<p class="quelle">Quelle: eigene Prüfung, <a href="/methode">Methode und Grenzen</a>. Zurückgezogene Funde stehen <a href="/fehler/zurueckgezogen">öffentlich mit Grund</a>. Stand {E(stand)}.</p>
+<p class="quelle">Quelle: eigene Prüfung, <a href="/methode">Methode und Grenzen</a>. Gezählt sind die Fehlerklassen; die {zahl(k["mess"])} Kandidaten der <a href="/auslegung">Messgrößen zur Auslegung</a> und maschinell aussortierte Funde zählen nicht mit. Zurückgezogene Funde stehen <a href="/fehler/zurueckgezogen">öffentlich mit Grund</a>. Stand {E(stand)}.</p>
 </section>
 
 <section class="sek" id="pflichten">
@@ -226,9 +287,9 @@ def baue(k):
 <section class="sek" id="laender">
 <p class="sek-nr"><span>05</span> Die Karte</p>
 <h2>Der Bund ist erfasst. 15 Länder stehen aus.</h2>
-<p class="sek-text">Landesrecht liegt in den Portalen der Länder, jedes mit eigenen Regeln für die Nutzung. Ein Land kommt dazu, sobald seine Texte frei verwendbar sind. Sachsen-Anhalt ist der Prototyp.</p>
+<p class="sek-text">Landesrecht liegt in den Portalen der Länder, jedes mit eigenen Regeln für die Nutzung. Ein Land kommt dazu, sobald seine Texte frei verwendbar sind. Sachsen-Anhalt ist der Prototyp. Unter den Ländern setzen {_z(gm)} Gemeinden eigenes Recht, vom Bebauungsplan bis zur Gebührensatzung. Davon ist hier noch nichts erfasst.</p>
 <div class="chips"><a class="chip da bund" href="/bund"><b>Bund</b><span>{zahl(bund["normen"])} Vorschriften</span></a>{chips}</div>
-<p class="quelle">Stand {E(stand)}.</p>
+<p class="quelle">Gemeinden: <a href="{E(gm_u)}" rel="noopener">{E(gm_q)}</a>. Stand {E(stand)}.</p>
 </section>
 
 <section class="sek mission" id="mission">

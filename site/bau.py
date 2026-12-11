@@ -1088,10 +1088,13 @@ start_inhalt, szene_json = startseite.baue({
     'verweise': verweise_gesamt, 'stufen': st_bef, 'gesetze': _bund_g, 'pflichten': _pfl, 'karte': KARTE, 'laender_namen': LAENDER, 'beitraege': len(patches),
     'stand': time.strftime('%d.%m.%Y', time.localtime(os.path.getmtime(_idx))) if os.path.exists(_idx) else time.strftime('%d.%m.%Y'),
     'beispiel': ({'stufe': _bsp['stufe'], 'url': burl(_bsp), 'treffer': _bsp['treffer'], 'ort': norm_label(_bsp['ort']) + (' Absatz ' + _bsp['absatz'] if _bsp.get('absatz') else '')} if _bsp else None),
-    'bau': _bau, 'cache': os.path.join(HIER, '.cache', 'startgitter.json'), 'einstiege': einstiege_html}) if _bund_g else ('', '{}')
+    'bau': _bau, 'cache': os.path.join(HIER, '.cache', 'startgitter.json'), 'einstiege': einstiege_html,
+    'mess': sum(1 for b in befunde if b['code'] in MESSGROESSE and b['stufe'] == 'kandidat'),
+    'sachgebiete': json.load(open(os.path.join(HIER, 'vorlagen', 'sachgebiete.json'), encoding='utf-8'))}) if _bund_g else ('', '{}')
 START_KOPF = ('<link rel="stylesheet" href="/start/start.css">\n<link rel="preload" href="/start/schrift/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
               '<meta name="theme-color" content="#060607">\n')
-START_FUSS = '<p>Erdbild: NASA Blue Marble (gemeinfrei). Ländergrenzen: Natural Earth (gemeinfrei). 3D: three.js (MIT). Schrift: Barlow (OFL).</p>\n'
+START_FUSS = ('<p>Erdbild: NASA Blue Marble Next Generation (gemeinfrei). Ländergrenzen: Natural Earth (gemeinfrei). 3D: three.js (MIT-Lizenz). '
+              'Schrift: Barlow (SIL Open Font License 1.1). <a href="/start/LIZENZEN.txt">Lizenztexte</a></p>\n')
 start_seite = seite('Das geltende Recht, gelesen wie Quellcode', start_inhalt, url='/', md='/index.md', html_klasse='startneu', head=START_KOPF, rahmen=False, fuss=START_FUSS,
                     beschreibung='Das deutsche Bundesrecht als lesbarer, verlinkter und geprüfter Quelltext: jede Stelle mit Adresse, jeder Fund mit Beleg.')
 START_NEU = KONFIG.get('startseite') == 'neu' and bool(_bund_g)
