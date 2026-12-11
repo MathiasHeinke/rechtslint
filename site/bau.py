@@ -23,6 +23,7 @@ ap.add_argument('--daten', default='')
 ap.add_argument('--befunde', default='')
 ap.add_argument('--ohne-nachbar', action='store_true', help='ohne Inhalte aus nachbar/lean4germanlaw bauen')
 ap.add_argument('--aus', default='', help='anderer Ausgabeordner statt site/out')
+ap.add_argument('--start-vorschau', default='', help='neue Startseite als eigene kleine Seite in diesen Ordner bauen (Vercel-Vorschau)')
 args = ap.parse_args()
 if args.aus:
     OUT = os.path.abspath(args.aus)
@@ -183,14 +184,14 @@ ICON_MD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 ICON_EXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 
 
-def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True):
+def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True, html_klasse='', head='', rahmen=True, fuss=''):
     nav = [('/bund', 'Bund', 'bund')] + ([('/lean', 'Law as Code', 'lean')] if K else []) + [
         ('/fehler', 'Fehler', 'fehler'), ('/auslegung', 'Auslegung', 'auslegung'), ('/beitraege', 'Beiträge', 'beitraege'),
         ('/api', 'API', 'api'), ('/methode', 'Methode', 'methode')]
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if aktiv == k else ""}>{n}</a>' for h, n, k in nav)
     alt = f'<link rel="alternate" type="text/markdown" href="{E(md)}">' if md else ''
     return f'''<!doctype html>
-<html lang="de">
+<html lang="de"{f' class="{html_klasse}"' if html_klasse else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -198,7 +199,7 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True)
 <title>{E(titel)} · {E(NAME)}</title>
 <meta name="description" content="{E(beschreibung or titel)}">
 <link rel="stylesheet" href="/statisch/app.css">
-{alt}
+{head}{alt}
 <link rel="icon" href="/statisch/favicon.svg">
 <script>try{{var t=localStorage.getItem('thema');if(t)document.documentElement.setAttribute('data-thema',t)}}catch(e){{}}</script>
 </head>
@@ -211,13 +212,13 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True)
 <button class="suchknopf" type="button" data-suche aria-label="Suchen">{ICON_SUCHE}<span class="lbl">Gesetz oder Paragraf</span><kbd>/</kbd></button>
 <button class="knopf-icon" type="button" id="thema" aria-label="Ansicht wechseln">{ICON_THEMA}</button>
 </div></div></header>
-<main id="inhalt" class="rahmen{'' if breit else ' schmal'}">
+<main id="inhalt"{(' class="rahmen' + ('' if breit else ' schmal') + '"') if rahmen else ''}>
 {inhalt}
 </main>
 <footer class="fuss"><div class="fuss-innen">
 <p>Text: nichtamtliche Konsolidierung von gesetze-im-internet.de; amtlich ist das Bundesgesetzblatt. Kein Rechtsrat.</p>
 <p><a href="/methode">Methode und Grenzen</a> · <a href="/llms.txt">Für Agenten</a> · <a href="/impressum">Impressum</a></p>
-</div></footer>
+{fuss}</div></footer>
 <script src="/statisch/app.js" defer></script>
 </body>
 </html>
@@ -1018,6 +1019,12 @@ code_zeilen = ''.join(
     f'<td class="r">{zahl(code_stufe[c]["kandidat"]) if code_stufe[c]["kandidat"] else "–"}</td><td class="r">{zahl(code_stufe[c]["gelesen"]) if code_stufe[c]["gelesen"] else "–"}</td>'
     f'<td class="r">{zahl(code_stufe[c]["bestaetigt"]) if code_stufe[c]["bestaetigt"] else "–"}</td></tr>'
     for c in CODES if code_stufe.get(c) and c not in MESSGROESSE)
+einstiege_html = '''<div class="einstiege">
+<a class="einstieg" href="/beitraege"><span class="mono">/beitraege</span><h3>Beiträge</h3><p>Kommentare, Änderungen und Streichungen je Stelle, mit Wortvergleich und Änderungsbefehl.</p></a>
+<a class="einstieg" href="/verflechtung"><span class="mono">/verflechtung</span><h3>Verflechtung</h3><p>Welche Normen am meisten zitiert werden und wo das Recht sich selbst verknotet.</p></a>
+<a class="einstieg" href="/auslegung"><span class="mono">/auslegung</span><h3>Auslegung</h3><p>Wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt.</p></a>
+<a class="einstieg" href="/api"><span class="mono">/api</span><h3>API und MCP</h3><p>Jedes Gesetz, jede Norm und jede Stelle als JSON; ein MCP-Server für Agenten.</p></a>
+</div>'''
 inhalt = f'''<div class="start">
 <div>
 <h1>Das geltende Recht, gelesen wie Quellcode.</h1>
@@ -1049,14 +1056,72 @@ inhalt = f'''<div class="start">
 </div>
 <h2>Befunde nach Code</h2>
 <div class="tab-huelle"><table class="tabelle"><thead><tr><th>Code</th><th>Befund</th><th class="r">Kandidat</th><th class="r">gelesen</th><th class="r">bestätigt</th></tr></thead><tbody>{code_zeilen}</tbody></table></div>
-<div class="einstiege">
-<a class="einstieg" href="/beitraege"><span class="mono">/beitraege</span><h3>Beiträge</h3><p>Kommentare, Änderungen und Streichungen je Stelle, mit Wortvergleich und Änderungsbefehl.</p></a>
-<a class="einstieg" href="/verflechtung"><span class="mono">/verflechtung</span><h3>Verflechtung</h3><p>Welche Normen am meisten zitiert werden und wo das Recht sich selbst verknotet.</p></a>
-<a class="einstieg" href="/auslegung"><span class="mono">/auslegung</span><h3>Auslegung</h3><p>Wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt.</p></a>
-<a class="einstieg" href="/api"><span class="mono">/api</span><h3>API und MCP</h3><p>Jedes Gesetz, jede Norm und jede Stelle als JSON; ein MCP-Server für Agenten.</p></a>
-</div>'''
-schreibe('index.html', seite('Das geltende Recht, gelesen wie Quellcode', inhalt, url='/', md='/index.md',
-                             beschreibung='Lesearchiv des deutschen Rechts mit verlinkten Verweisen und Befunden nach Fehlercode.'))
+{einstiege_html}'''
+# Neue Startseite (site/startseite.py, Szene in site/start/): live erst mit "startseite": "neu" in konfig.json
+import startseite  # noqa: E402
+_stufe_g = collections.defaultdict(collections.Counter)
+for b in befunde:
+    if b['code'] not in MESSGROESSE:
+        _stufe_g[gesetz_von(b['ort'])][b['stufe']] += 1
+_wurzel = os.path.dirname(HIER)
+_pfl, _pfl_g = {'zeilen': 0, 'privat': 0, 'staat': 0, 'abgelaufen': 0, 'papier': 0}, {}
+_tsv = os.path.join(_wurzel, 'pruefungen', 'pflichten', 'bund', 'zaehlung.tsv')
+if os.path.exists(_tsv):
+    _zeilen = [z.split('\t') for z in open(_tsv, encoding='utf-8').read().splitlines()]
+    _sp = {n: i for i, n in enumerate(_zeilen[0])}
+    for z in _zeilen[1:]:
+        _pfl_g[z[_sp['gesetz']]] = int(z[_sp['zeilen']])
+        for f in ('zeilen', 'privat', 'staat'):
+            _pfl[f] += int(z[_sp[f]])
+    _ueb = open(os.path.join(_wurzel, 'pruefungen', 'pflichten', 'bund', 'uebersicht.md'), encoding='utf-8').read()
+    for f, muster in (('abgelaufen', r'([\d.]+) Zeilen nennen eine datierte Frist'), ('papier', r'ohne genannten elektronischen Weg: ([\d.]+)')):
+        m = re.search(muster, _ueb)
+        _pfl[f] = int(m.group(1).replace('.', '')) if m else 0
+_bund_g = [{'id': L['id'], 'abk': L['abk'], 'titel': L['titel'], 'normen': len(L['normen']), 'verweise': sum(len(n.get('verweise', [])) for n in L['normen']),
+            'kandidat': _stufe_g[L['id']]['kandidat'], 'gelesen': _stufe_g[L['id']]['gelesen'], 'bestaetigt': _stufe_g[L['id']]['bestaetigt'],
+            'pflichten': _pfl_g.get(L['id'], 0)} for L in gesetze.values() if L['_ebene'] == 'bund']
+_bsp = next((b for b in befunde if b['code'] == 'T01' and b.get('treffer') == '31. Juni 2025'), None)
+_bau = next((g for g in _bund_g if g['id'] == 'bund/bbaug'), None)
+_idx = os.path.join(DATEN, 'bund-index.json')
+start_inhalt, szene_json = startseite.baue({
+    'bund': bund, 'st': ebene_stats('st') if 'st' in ebenen_da else {'gesetze': 0, 'normen': 0}, 'stellen': stellen_gesamt['absatz'] + stellen_gesamt['nummer'],
+    'verweise': verweise_gesamt, 'stufen': st_bef, 'gesetze': _bund_g, 'pflichten': _pfl, 'karte': KARTE, 'laender_namen': LAENDER, 'beitraege': len(patches),
+    'stand': time.strftime('%d.%m.%Y', time.localtime(os.path.getmtime(_idx))) if os.path.exists(_idx) else time.strftime('%d.%m.%Y'),
+    'beispiel': ({'stufe': _bsp['stufe'], 'url': burl(_bsp), 'treffer': _bsp['treffer'], 'ort': norm_label(_bsp['ort']) + (' Absatz ' + _bsp['absatz'] if _bsp.get('absatz') else '')} if _bsp else None),
+    'bau': _bau, 'cache': os.path.join(HIER, '.cache', 'startgitter.json'), 'einstiege': einstiege_html}) if _bund_g else ('', '{}')
+START_KOPF = ('<link rel="stylesheet" href="/start/start.css">\n<link rel="preload" href="/start/schrift/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+              '<meta name="theme-color" content="#060607">\n')
+START_FUSS = '<p>Erdbild: NASA Blue Marble (gemeinfrei). Ländergrenzen: Natural Earth (gemeinfrei). 3D: three.js (MIT). Schrift: Barlow (OFL).</p>\n'
+start_seite = seite('Das geltende Recht, gelesen wie Quellcode', start_inhalt, url='/', md='/index.md', html_klasse='startneu', head=START_KOPF, rahmen=False, fuss=START_FUSS,
+                    beschreibung='Das deutsche Bundesrecht als lesbarer, verlinkter und geprüfter Quelltext: jede Stelle mit Adresse, jeder Fund mit Beleg.')
+START_NEU = KONFIG.get('startseite') == 'neu' and bool(_bund_g)
+
+
+def start_dateien(ziel):
+    """Szene, Stil, Schrift und Erdbild der neuen Startseite nach ziel/start kopieren."""
+    for d, _, fs in os.walk(os.path.join(HIER, 'start')):
+        for fn in fs:
+            if not fn.startswith('.'):
+                z = os.path.join(ziel, 'start', os.path.relpath(os.path.join(d, fn), os.path.join(HIER, 'start')))
+                os.makedirs(os.path.dirname(z), exist_ok=True)
+                shutil.copyfile(os.path.join(d, fn), z)
+    open(os.path.join(ziel, 'start', 'szene.json'), 'w', encoding='utf-8').write(szene_json)
+
+
+if START_NEU:
+    schreibe('index.html', start_seite)
+    start_dateien(OUT)
+else:
+    schreibe('index.html', seite('Das geltende Recht, gelesen wie Quellcode', inhalt, url='/', md='/index.md',
+                                 beschreibung='Lesearchiv des deutschen Rechts mit verlinkten Verweisen und Befunden nach Fehlercode.'))
+if args.start_vorschau and _bund_g:  # eigene kleine Seite: alles andere holt Vercel von der Live-Seite
+    _v = os.path.abspath(args.start_vorschau)
+    os.makedirs(os.path.join(_v, 'statisch'), exist_ok=True)
+    open(os.path.join(_v, 'index.html'), 'w', encoding='utf-8').write(start_seite)
+    start_dateien(_v)
+    for n in os.listdir(os.path.join(HIER, 'statisch')):
+        shutil.copyfile(os.path.join(HIER, 'statisch', n), os.path.join(_v, 'statisch', n))
+    json.dump({'cleanUrls': True, 'rewrites': [{'source': '/:pfad(.*)', 'destination': 'https://offenesrecht.de/:pfad'}]}, open(os.path.join(_v, 'vercel.json'), 'w'), indent=1)
 schreibe('index.md', f'''# {NAME}
 
 Lesearchiv des geltenden deutschen Rechts. Jede Seite gibt es als Markdown unter derselben Adresse mit `.md`.
@@ -1728,7 +1793,7 @@ if not nur:
     for d, _, fs in os.walk(OUT):
         for fn in fs:
             rel = os.path.relpath(os.path.join(d, fn), OUT)
-            if rel in AKTUELL or rel in fest or rel.startswith('statisch/') or rel.startswith('.vercel/'):
+            if rel in AKTUELL or rel in fest or rel.startswith('statisch/') or rel.startswith('.vercel/') or (START_NEU and rel.startswith('start/')):
                 continue
             os.makedirs(os.path.dirname(os.path.join(ziel_v, rel)), exist_ok=True)
             os.replace(os.path.join(d, fn), os.path.join(ziel_v, rel))

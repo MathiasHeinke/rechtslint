@@ -49,6 +49,23 @@ cd site/out && npx -y vercel@latest deploy --archive=tgz --yes
 `--archive=tgz` ist nötig, weil die CLI sonst höchstens 15.000 Dateien annimmt. `.vercelignore`
 hält Bauzustand und `.env.local` aus dem Upload heraus.
 
+## Neue Startseite (Vorschau)
+
+`startseite.py` baut die Startseite mit der 3D-Szene: Flug aus dem Sonnensystem zur Erde, Deutschland
+aus einer Säule je Regelwerk des Bundes, darunter die Zahlen-Sektionen. Alle Zahlen kommen beim Bau aus
+den Dateien (`daten/bund-index.json`, `befunde/`, `pruefungen/pflichten/bund/`), fremde Zahlen stehen mit
+Quelle in `FREMD` in `startseite.py`. Die Dateien der Szene liegen in `start/`.
+
+    python3 site/bau.py --start-vorschau site/.cache/start-vorschau   # eigener kleiner Ordner
+    python3 site/dienen.py 4322 site/.cache/start-vorschau            # lokal ansehen
+
+Der Vorschau-Ordner enthält nur die Startseite; seine `vercel.json` leitet alles andere auf
+offenesrecht.de. Live geht die Seite erst mit `"startseite": "neu"` in `konfig.json`, sonst bleibt die
+bisherige Startseite. Ohne WebGL, bei reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
+
+Fremdes Material in `start/`: Erdbild NASA Blue Marble Next Generation (gemeinfrei), three.js 0.187 (MIT,
+mit esbuild zu `three.min.js` gebündelt), Schrift Barlow (SIL OFL 1.1). Ländergrenzen wie in der Karte.
+
 ## Karte
 
 `site/vorlagen/karte.json` stammt aus Natural Earth (gemeinfrei, admin-1, 1:10m). Neu erzeugen:

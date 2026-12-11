@@ -1,10 +1,12 @@
 """Lokaler Vorschauserver für site/out/ mit denselben Adressregeln wie vercel.json (cleanUrls).
 
-  python3 -I site/dienen.py [port]
+  python3 -I site/dienen.py [port] [ordner]
 """
 import re, http.server, os, sys, urllib.parse
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
+if len(sys.argv) > 2:  # anderer Ordner, etwa die Vorschau der Startseite
+    OUT = os.path.abspath(sys.argv[2])
 TYPEN = {'.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json',
          '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript'}
 
