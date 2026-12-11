@@ -1321,6 +1321,9 @@ def aenderungsbefehl(p):
     st_text = ' '.join(ab['text'] for ai, ab in enumerate(n['absaetze']) if not p['schluessel'] or stellen_von(n)[ai] == p['schluessel'])
     mehrdeutig = any(st_text.count(x or vor or '') > k for (x, y, vor), (toks, k) in zusammen.items() if (x or vor))
     zusatz = '\n[Prüfen: Das Bezugswort steht in der Stelle öfter als geändert; Satz oder Nummer genauer angeben.]' if mehrdeutig else ''
+    if not p.get('satz') and not p.get('nummer') and p['schluessel'].startswith('abs') and any(re.search(r'[a-zäöüß)][.;:] [A-ZÄÖÜ]', x or '') for x, *_ in br):
+        # Änderung über eine Satzgrenze: Neufassung der Stelle statt Wortersetzung
+        return f'{" ".join(ort)} wird wie folgt gefasst:\n„({p["schluessel"][3:]}) {p["neu"]}“'
     if len(zusammen) == 1:
         (x, y, vor), (toks, k) = next(iter(zusammen.items()))
         return f'In {" ".join(ort)} {_satz(x, y, vor, k > 1)}.' + zusatz
@@ -1554,6 +1557,8 @@ methode = f'''<h1>Methode und Grenzen</h1>
 <li><span class="stufe stufe-bestaetigt">bestätigt</span> zweimal gelesen, die zweite Lesung von einer anderen Modellfamilie. Nur das gilt öffentlich als Fehler.</li>
 <li><span class="stufe stufe-verworfen">verworfen</span> gelesen und kein Fehler. Zurückgezogene Funde stehen <a href="/fehler/zurueckgezogen">öffentlich mit Grund</a>.</li>
 </ul>
+<h2 id="pflichten">Pflichteninventar</h2>
+<p>Eine Lesung durch ein Sprachmodell hat im Bundesrecht 196.807 Zeilen mit Pflichten und Verfahrensschritten gefunden. In einer fremden Stichprobe (120 Zufallszeilen, Gemini 4 Neon) hielten zwei von drei als klare Pflicht stand, jede siebte nicht. 626 Zeilen nennen eine Frist, die seit 2015 oder länger abgelaufen ist. Das sind Kandidaten für die Rechtsbereinigung, keine Streichliste: Eine abgelaufene Frist kann weiter Rechtsfolgen tragen. Die Einzelzeilen stehen nicht auf dieser Seite; erste Vorschläge daraus stehen unter <a href="/beitraege">Beiträge</a> (<a href="/beitraege/P0005">P0005</a>, <a href="/beitraege/P0006">P0006</a>). Zählung und Verfahren: <a href="https://github.com/MathiasHeinke/rechtslint/blob/main/pruefungen/pflichten/bund/uebersicht.md" rel="noopener">Übersicht im Repository</a>.</p>
 <h2>Was nicht geprüft wird</h2>
 <ul>
 <li>Ob eine Norm nötig, gerecht oder zeitgemäß ist. Solche Urteile stehen nur unter <a href="/beitraege">Beiträge</a>, getrennt von den Befunden.</li>
