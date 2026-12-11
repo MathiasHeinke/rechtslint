@@ -156,7 +156,7 @@ def baue(k):
     szene = {
         'karte': {'w': k['karte']['w'], 'h': k['karte']['h'], 'lon0': LON0, 'lat0': LAT0, 'kos': round(KOS, 5),
                   's': round(k['karte']['w'] / ((15.04 - LON0) * KOS), 3), 'abstand': round(abstand, 3)},
-        'laender': [{'kz': L['kz'], 'name': L['name'], 'ringe': [[c for p in r for c in p] for r in L['ringe']]} for L in laender],
+        'laender': [{'kz': L['kz'], 'name': L['name'], 'm': [round(L['mitte'][0], 1), round(L['mitte'][1], 1)], 'ringe': [[c for p in r for c in p] for r in L['ringe']]} for L in laender],
         'st': k['st'], 'viertel': viertel, 'mit': bool(k.get('repo')),
         'funde': {g: [{f: x[f] for f in ('url', 'treffer', 'was', 'ort')} for x in k.get('funde', []) if x['g'] == g] for g in sorted({x['g'] for x in k.get('funde', [])})},
         'g': {'id': [g['id'].split('/', 1)[1] for g in gs], 'abk': [g['abk'] for g in gs],
@@ -243,15 +243,17 @@ def baue(k):
 <p class="knoepfe"><a class="k-gold" href="/bund">Bundesrecht öffnen</a><a class="k-linie" href="#bestand">Die Zahlen</a></p>
 </div>
 <div class="pult">
-<div class="schalter" role="group" aria-label="Ansicht der Karte"><button type="button" data-modus="bund" aria-pressed="true">Bund</button><button type="button" data-modus="laender" aria-pressed="false">Länder</button><span class="zoom"><button type="button" data-zoom="1" aria-label="Näher">+</button><button type="button" data-zoom="-1" aria-label="Weiter weg">−</button></span></div>
+<div class="schalter" role="group" aria-label="Ebene der Karte: Bund oder Länder"><span class="schalter-wort" aria-hidden="true">Ebene</span><button type="button" data-modus="bund" aria-pressed="true">Bund</button><button type="button" data-modus="laender" aria-pressed="false">Länder</button><span class="zoom"><button type="button" data-zoom="1" aria-label="Näher">+</button><button type="button" data-zoom="-1" aria-label="Weiter weg">−</button></span></div>
 <dl class="werte">{werte}</dl>
 <p class="legende"><span class="punkt gold"></span>Regelwerk <span class="punkt rot"></span>mit gelesenem oder bestätigtem Befund <span class="leg-rest">· Viertel: Sachgebiete nach dem Fundstellennachweis A, automatisch zugeordnet. <span class="punkt grau"></span>{zahl(n_ohne)} ohne Zuordnung.</span></p>
+<p class="legende land"><span class="punkt gold"></span>Sachsen-Anhalt: Prototyp <span class="punkt grau"></span>15 Länder noch nicht erfasst <span class="leg-rest">· Das Bundesrecht gilt in allen 16.</span></p>
 </div>
 <aside class="info" id="info" hidden aria-live="polite"></aside>
 <div class="tipp" id="tipp" hidden></div>
 <button class="skip" id="skip" type="button" hidden>Flug überspringen</button>
 <p class="buehne-quelle">Einwohner: <a href="{E(ein_u)}" rel="noopener">Statistisches Bundesamt, 31.12.2025</a> · Sachgebiete: <a href="{E(sg["url"])}" rel="noopener">Fundstellennachweis A, {E(sg["stand"])}</a></p>
 <div class="schilder" id="schilder" aria-hidden="true"></div>
+<div class="schilder land" id="landschilder" aria-hidden="true"></div>
 </section>
 
 <div class="farben" aria-hidden="true"><i></i><i></i><i></i></div>

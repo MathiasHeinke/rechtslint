@@ -66,6 +66,11 @@ Startseite, Werte gehören in `start.css`. Live ist die Seite über `"startseite
 (gesetzt seit 11.12.2026); ohne den Schalter baut `bau.py` wieder die frühere Startseite. Ohne WebGL, bei
 reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
 
+Einstieg: Nach dem Flug steht zuerst die Länder-Ansicht (16 Länder mit Grenzen und Schildern, Sachsen-Anhalt
+als Prototyp in Gold), nach 2,6 Sekunden schaltet die Karte einmal selbst auf den Bund um und die Säulen
+wachsen. Wer vorher selbst schaltet oder ein Land anklickt, behält seine Wahl. Beim Bund liegen keine
+Ländergrenzen unter den Säulen: Die Viertel sind Sachgebiete, keine Regionen. Ein tiefer Link beginnt beim Bund.
+
 Tiefe Links: `/#bgb` wählt die Säule des Regelwerks, `/#viertel-4` ein Viertel. Die Infotafel steht dann
 sofort, der Flug ist kurz und endet auf der Säule; bestätigte Funde des Regelwerks stehen oben in der Tafel
 (`/#lngg` zeigt den „31. Juni 2025“). Die Tafel schreibt ihre Adresse in die Zeile des Browsers und hat einen

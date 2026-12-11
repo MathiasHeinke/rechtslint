@@ -127,20 +127,38 @@ void main(){
   // ---- Deutschland: Länderplatten, Grenzen, je Regelwerk eine Säule
   const DE = new T.Group(); DE.visible = false; S.add(DE);
   const H0 = 1.0016;
-  const linMat = new T.LineBasicMaterial({ color: 0xffcc00, transparent: true, opacity: 0 });
-  const landMeshes = [];
+  const linMat = new T.LineBasicMaterial({ color: 0xffcc00, transparent: true, opacity: 0 });    // Umriss Deutschlands
+  const innenMat = new T.LineBasicMaterial({ color: 0xffe58a, transparent: true, opacity: 0 });  // Grenzen zwischen den Ländern, nur in der Länder-Ansicht
+  const landMeshes = [], kanten = new Map();
+  // vier gedeckte Töne, Nachbarn nie gleich; Sachsen-Anhalt als Prototyp in Gold
+  const TON = [0x33302a, 0x4a4433, 0x3f3a2d, 0x5a523c], TON_NR = { ni: 0, sh: 1, hh: 2, mv: 2, bb: 1, be: 3, hb: 2, nw: 1, he: 2, th: 1, sn: 0, by: 3, bw: 0, rp: 3, sl: 1 };
+  const drin = (p, ring) => { let d = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const a = ring[i], b = ring[j]; if ((a.y > p.y) !== (b.y > p.y) && p.x < (b.x - a.x) * (p.y - a.y) / (b.y - a.y) + a.x) d = !d; } return d; };
   const laender = D.laender.map((L, li) => {
+    const st = L.kz === 'st';
     const mat = new T.MeshPhongMaterial({ color: 0x0c0c0f, shininess: 20, transparent: true, opacity: 0, side: T.DoubleSide });
-    for (const ring of L.ringe) {
-      const pts = []; for (let i = 0; i < ring.length; i += 2) pts.push(new T.Vector2(ring[i], -ring[i + 1]));
-      const geo = new T.ShapeGeometry(new T.Shape(pts)), pos = geo.attributes.position;
+    const ringe = L.ringe.map(r => { const pts = []; for (let i = 0; i < r.length; i += 2) pts.push(new T.Vector2(r[i], -r[i + 1])); return pts; });
+    const gross = ringe.reduce((a, b) => b.length > a.length ? b : a);
+    const loch = ringe.filter(r => r !== gross && drin(r[0], gross));  // ein anderes Land liegt darin
+    for (const pts of ringe) {
+      for (let i = 0; i < pts.length; i++) {
+        const a = pts[i], b = pts[(i + 1) % pts.length], ka = a.x.toFixed(2) + ',' + a.y.toFixed(2), kb = b.x.toFixed(2) + ',' + b.y.toFixed(2), k = ka < kb ? ka + '|' + kb : kb + '|' + ka, e = kanten.get(k);
+        if (e) e.n++; else kanten.set(k, { a, b, n: 1 });
+      }
+      if (loch.includes(pts)) continue;
+      const form = new T.Shape(pts);
+      if (pts === gross) for (const l of loch) form.holes.push(new T.Path(l));
+      const geo = new T.ShapeGeometry(form), pos = geo.attributes.position;
       for (let i = 0; i < pos.count; i++) { const v = ort(pos.getX(i), -pos.getY(i), H0); pos.setXYZ(i, v.x, v.y, v.z); }
       geo.computeVertexNormals();
       const m = new T.Mesh(geo, mat); m.userData.land = li; DE.add(m); landMeshes.push(m);
-      DE.add(new T.LineLoop(new T.BufferGeometry().setFromPoints(pts.map(p => ort(p.x, -p.y, H0 + .00025))), linMat));
     }
-    return { ...L, mat };
+    const ton = new T.Color(st ? 0xd9ad00 : TON[TON_NR[L.kz] ?? 0]);
+    return { ...L, mat, ton, hell: st ? ton : ton.clone().multiplyScalar(1.55), glut: new T.Color(st ? 0x5a4600 : 0x000000), gross: gross.length };
   });
+  for (const [innen, mat] of [[false, linMat], [true, innenMat]]) {
+    const p = []; for (const e of kanten.values()) if ((e.n > 1) === innen) p.push(ort(e.a.x, -e.a.y, H0 + .00025), ort(e.b.x, -e.b.y, H0 + .00025));
+    DE.add(new T.LineSegments(new T.BufferGeometry().setFromPoints(p), mat));
+  }
   const G = D.g, N = G.id.length;
   const radius = km.abstand / km.s * RAD * .47;
   const hoehe = i => .0007 + .00036 * Math.pow(G.n[i], .62);
@@ -153,28 +171,35 @@ void main(){
   V.forEach((v, j) => { ton[v.h] = v.h ? [0xffcc00, 0xe6a700, 0xffdd66][j % 3] : 0x7d745c; vName[v.h] = v.kurz; });
   const schilder = document.getElementById('schilder');
   schilder.innerHTML = V.map((v, j) => `<button type="button" class="schild${v.h ? '' : ' grau'}" data-v="${j}" tabindex="-1" title="${esc(v.kurz)}"><i>${v.h || '–'}</i><b>${esc(v.kurz)}</b><span>${de.format(v.n)}</span></button>`).join('');
-  const schild = [...schilder.children], schildOrt = V.map(v => ort(v.x, v.y, H0 + .011)), sv = new T.Vector3();
-  // Schilder weichen einander aus: große Viertel zuerst, wer nicht mit Namen passt, zeigt nur seine Nummer
-  const rang = V.map((_, j) => j).sort((a, b) => V[b].n - V[a].n), kurz = V.map(() => false), sx = [], sy = [];
-  let mass = null;
-  const messen = () => { mass = schild.map(e => { const k = e.classList.contains('kurz'); e.classList.remove('kurz'); const w = e.offsetWidth; e.classList.add('kurz'); const m = { w, k: e.offsetWidth, h: e.offsetHeight }; e.classList.toggle('kurz', k); return m; }); };
-  addEventListener('resize', () => { mass = null; });
-  function schilderStellen() {
-    const b = C.clientWidth, h = C.clientHeight;
-    if (!mass) messen();
-    const voll = [];
-    if (!info.hidden && info.offsetWidth) { const r = info.getBoundingClientRect(), o = B.getBoundingClientRect(); voll.push([r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top]); }
-    for (let j = 0; j < schild.length; j++) { sv.copy(schildOrt[j]).project(K); sx[j] = (sv.x + 1) / 2 * b; sy[j] = (1 - sv.y) / 2 * h; }
-    // erst jede Nummer an ihren Platz, dann darf ein Name nur dorthin wachsen, wo er keine Nummer und keinen Namen verdeckt
-    const feld = schild.map((_, j) => [sx[j] - mass[j].k / 2, sy[j] - mass[j].h / 2, sx[j] + mass[j].k / 2, sy[j] + mass[j].h / 2]);
-    for (const j of rang) {
-      const m = mass[j], luft = kurz[j] ? 7 : 1, x0 = sx[j] - m.w / 2 - luft, x1 = sx[j] + m.w / 2 + luft, y0 = sy[j] - m.h / 2 - luft, y1 = sy[j] + m.h / 2 + luft;
-      const lang = voll.concat(feld.filter((_, i) => i !== j)).every(r => x1 < r[0] || x0 > r[2] || y1 < r[1] || y0 > r[3]);
-      if (lang === kurz[j]) { kurz[j] = !lang; schild[j].classList.toggle('kurz', !lang); }
-      if (lang) feld[j] = [x0 + luft, y0 + luft, x1 - luft, y1 - luft];
-      schild[j].style.transform = `translate(${sx[j].toFixed(1)}px, ${sy[j].toFixed(1)}px) translate(-50%, -50%)`;
-    }
+  const landschilder = document.getElementById('landschilder');
+  landschilder.innerHTML = laender.map((L, li) => `<button type="button" class="schild ${L.kz === 'st' ? 'proto' : 'offen'}" data-l="${li}" tabindex="-1" title="${esc(L.name)}"><i>${L.kz.toUpperCase()}</i><b>${esc(L.name)}</b></button>`).join('');
+  const sv = new T.Vector3(), SCHILD_ORT = { bb: [378, 180], ni: [228, 234], sh: [212, 62] };  // wo die Mitte des Landes ein Nachbarschild träfe
+  // Schilder weichen einander aus: die großen zuerst, wer nicht mit Namen passt, zeigt nur Nummer oder Kürzel
+  function schildSatz(schild, schildOrt, rang) {
+    const kurz = schild.map(() => false), sx = [], sy = [];
+    let mass = null;
+    const messen = () => { mass = schild.map(e => { const k = e.classList.contains('kurz'); e.classList.remove('kurz'); const w = e.offsetWidth; e.classList.add('kurz'); const m = { w, k: e.offsetWidth, h: e.offsetHeight }; e.classList.toggle('kurz', k); return m; }); };
+    addEventListener('resize', () => { mass = null; });
+    return () => {
+      const b = C.clientWidth, h = C.clientHeight;
+      if (!mass) messen();
+      const voll = [];
+      if (!info.hidden && info.offsetWidth) { const r = info.getBoundingClientRect(), o = B.getBoundingClientRect(); voll.push([r.left - o.left, r.top - o.top, r.right - o.left, r.bottom - o.top]); }
+      for (let j = 0; j < schild.length; j++) { sv.copy(schildOrt[j]).project(K); sx[j] = (sv.x + 1) / 2 * b; sy[j] = (1 - sv.y) / 2 * h; }
+      // erst jedes Kürzel an seinen Platz, dann darf ein Name nur dorthin wachsen, wo er kein Kürzel und keinen Namen verdeckt
+      const feld = schild.map((_, j) => [sx[j] - mass[j].k / 2, sy[j] - mass[j].h / 2, sx[j] + mass[j].k / 2, sy[j] + mass[j].h / 2]);
+      for (const j of rang) {
+        const m = mass[j], luft = kurz[j] ? 7 : 1, x0 = sx[j] - m.w / 2 - luft, x1 = sx[j] + m.w / 2 + luft, y0 = sy[j] - m.h / 2 - luft, y1 = sy[j] + m.h / 2 + luft;
+        const lang = voll.concat(feld.filter((_, i) => i !== j)).every(r => x1 < r[0] || x0 > r[2] || y1 < r[1] || y0 > r[3]);
+        if (lang === kurz[j]) { kurz[j] = !lang; schild[j].classList.toggle('kurz', !lang); }
+        if (lang) feld[j] = [x0 + luft, y0 + luft, x1 - luft, y1 - luft];
+        schild[j].style.transform = `translate(${sx[j].toFixed(1)}px, ${sy[j].toFixed(1)}px) translate(-50%, -50%)`;
+      }
+    };
   }
+  const viertelStellen = schildSatz([...schilder.children], V.map(v => ort(v.x, v.y, H0 + .011)), V.map((_, j) => j).sort((a, b) => V[b].n - V[a].n));
+  const landStellen = schildSatz([...landschilder.children], laender.map(L => { const m = SCHILD_ORT[L.kz] || L.m; return ort(m[0], m[1], H0 + .004); }),
+    laender.map((_, j) => j).sort((a, b) => (laender[b].kz === 'st') - (laender[a].kz === 'st') || laender[b].gross - laender[a].gross));
   const m4 = new T.Matrix4(), ma = new T.Vector3(), q0 = new T.Quaternion();
   const cx = km.w / 2, cy = km.h / 2, weit = Math.hypot(cx, cy);
   for (let i = 0; i < N; i++) {
@@ -184,7 +209,7 @@ void main(){
     farbe.push(f); saeulen.setColorAt(i, f);
     spaet[i] = Math.hypot(G.x[i] - cx, G.y[i] - cy) / weit;
   }
-  const stell = (i, f) => { m4.compose(fuss[i], dreh[i], ma.set(radius, Math.max(1e-6, hoehe(i) * f), radius)); saeulen.setMatrixAt(i, m4); };
+  const stell = (i, f) => { const r = radius * Math.max(1e-6, Math.min(1, f * 14)); m4.compose(fuss[i], dreh[i], ma.set(r, Math.max(1e-6, hoehe(i) * f), r)); saeulen.setMatrixAt(i, m4); };
   for (let i = 0; i < N; i++) stell(i, 0);
 
   // ---- Kamera: Flug, danach freie Sicht auf Deutschland
@@ -195,7 +220,10 @@ void main(){
   const nah = () => mobil.matches ? .39 : .27;
   const mitte = ziel.clone();
   let blickZ = mitte;  // wohin die Kamera sieht: die Mitte, nach einem tiefen Link die gewählte Säule
-  let az = -.12, el = 36 * RAD, dist = nah(), azZ = az, elZ = el, distZ = dist;
+  const EL_BUND = 36 * RAD, EL_LAND = 49 * RAD, hash0 = decodeURIComponent(location.hash.slice(1));
+  // ein tiefer Link auf eine Säule oder ein Viertel beginnt beim Bund, sonst beginnt die Karte bei den Ländern
+  const beimBund = !!hash0 && !document.getElementById(hash0) && (G.id.includes(hash0) || V.some(v => 'viertel-' + v.h === hash0));
+  let az = -.12, el = beimBund ? EL_BUND : EL_LAND, dist = nah(), azZ = az, elZ = el, distZ = dist;
   const endPos = pose(az, el, dist), endDir = endPos.clone().normalize(), rEnd = endPos.length();
   const startDir = sonne.clone().multiplyScalar(-.5).addScaledVector(ebene, .5).addScaledVector(w, .72).normalize();
   const qGes = new T.Quaternion().setFromUnitVectors(startDir, endDir), qT = new T.Quaternion(), blick0 = sonnePos.clone().multiplyScalar(.42), bl = new T.Vector3();
@@ -225,7 +253,7 @@ void main(){
   new ResizeObserver(groesse).observe(B); groesse();
 
   // ---- Zustand und Bedienung
-  let modus = 'bund', mf = 0, frei = false, beruehrt = false, wachs0 = 0, ruht = false, gewaehlt = -1, schwebt = null, zieht = null, zeiger = null;
+  let modus = 'bund', mf = 0, lf = 0, auto = false, warte = 2600, letzt = 0, frei = false, beruehrt = false, wachs0 = 0, ruht = false, gewaehlt = -1, schwebt = null, zieht = null, zeiger = null;
   const strahl = new T.Raycaster(), mv = new T.Vector2(), weiss = new T.Color(0xffffff);
   function treffer(x, y) {
     const r = C.getBoundingClientRect();
@@ -236,17 +264,10 @@ void main(){
     return h ? { art: 'l', i: h.object.userData.land } : null;
   }
   const faerbeSaeule = i => { if (i >= 0) { saeulen.setColorAt(i, i === gewaehlt || (schwebt?.art === 'g' && schwebt.i === i) ? weiss : farbe[i]); saeulen.instanceColor.needsUpdate = true; } };
-  function faerbeLaender() {
-    laender.forEach((L, li) => {
-      const st = L.kz === 'st', an = modus === 'laender', drauf = an && schwebt?.art === 'l' && schwebt.i === li;
-      L.mat.color.set(an ? (st ? 0xd9ad00 : drauf ? 0x34343c : 0x17171b) : 0x0c0c0f);
-      L.mat.emissive.set(an && st ? 0x5a4600 : 0x000000);
-    });
-  }
   function schweben(h) {
     const alt = schwebt; schwebt = h;
     if (alt?.art === 'g') faerbeSaeule(alt.i);
-    if (h?.art === 'g') faerbeSaeule(h.i); else if (modus === 'laender') faerbeLaender();
+    if (h?.art === 'g') faerbeSaeule(h.i);
     C.style.cursor = h ? 'pointer' : '';
     if (!h) { tipp.hidden = true; return; }
     tipp.innerHTML = h.art === 'g' ? `<b>${esc(G.abk[h.i])}</b> · ${de.format(G.n[h.i])} Vorschriften · ${esc(vName[G.h[h.i]])}`
@@ -287,7 +308,7 @@ void main(){
   }
   function zeigeLand(li) {
     const L = laender[li], st = L.kz === 'st';
-    info.className = 'info';
+    auto = false; info.className = 'info';
     info.innerHTML = `${zu}<p class="info-kopf">Land</p><p class="info-abk">${esc(L.name)}</p>` + (st
       ? `<h3>Prototyp für das Landesrecht</h3><dl>${zeile('Regelwerke', de.format(D.st.gesetze))}${zeile('Vorschriften', de.format(D.st.normen))}</dl><a class="auf" href="/st">Landesrecht öffnen →</a>`
       : `<p class="txt">Landesrecht noch nicht erfasst. Das Bundesrecht gilt hier wie überall.</p><a class="auf" href="/bund">Bundesrecht öffnen →</a>`);
@@ -300,7 +321,7 @@ void main(){
     if (modus === 'laender') {
       info.innerHTML = `<p class="info-kopf">16 Länder</p><p class="txt">Sachsen-Anhalt ist der Prototyp. Die übrigen 15 Länder sind noch nicht erfasst.</p><a class="auf" href="/st">Sachsen-Anhalt öffnen →</a>`;
     } else {
-      info.innerHTML = '<p class="info-kopf">Die Viertel</p><ol class="schluessel">' + V.map((v, j) => `<li><button type="button" data-v="${j}" data-nr="${v.h || '–'}">${esc(v.kurz)}<span>${de.format(v.n)}</span></button></li>`).join('') + '</ol>';
+      info.innerHTML = '<p class="info-kopf">Die Viertel</p><p class="hinweis">Die Viertel sind Sachgebiete, keine Regionen.</p><ol class="schluessel">' + V.map((v, j) => `<li><button type="button" data-v="${j}" data-nr="${v.h || '–'}">${esc(v.kurz)}<span>${de.format(v.n)}</span></button></li>`).join('') + '</ol>';
     }
     info.hidden = false;
   }
@@ -317,11 +338,20 @@ void main(){
     if (k) zeigeGesetz(+k.dataset.i); else if (v) zeigeViertel(+v.dataset.v); else if (e.target.closest('.zu')) zeigeVorgabe();
   });
   schilder.addEventListener('click', e => { const v = e.target.closest('[data-v]'); if (v && frei) zeigeViertel(+v.dataset.v); });
-  B.querySelectorAll('[data-modus]').forEach(k => k.addEventListener('click', () => {
-    modus = k.dataset.modus; ruht = false; schweben(null); B.classList.toggle('laenderan', modus === 'laender');
-    B.querySelectorAll('[data-modus]').forEach(x => x.setAttribute('aria-pressed', x === k));
-    faerbeLaender(); zeigeVorgabe();
-  }));
+  landschilder.addEventListener('click', e => { const l = e.target.closest('[data-l]'); if (l && frei) zeigeLand(+l.dataset.l); });
+  const knoepfe = [...B.querySelectorAll('[data-modus]')];
+  // Bund oder Länder. Aus der Länder-Ansicht wachsen die Säulen neu von der Mitte nach außen.
+  function schalte(m, selbst) {
+    if (selbst) auto = false;
+    if (m !== modus) {
+      modus = m; ruht = false; schweben(null); B.classList.toggle('laenderan', m === 'laender');
+      knoepfe.forEach(x => x.setAttribute('aria-pressed', x.dataset.modus === m));
+      if (m === 'bund' && mf > .98) { mf = 0; wachs0 = performance.now(); }
+      elZ = m === 'bund' ? EL_BUND : EL_LAND;
+    }
+    zeigeVorgabe();
+  }
+  knoepfe.forEach(k => k.addEventListener('click', () => schalte(k.dataset.modus, true)));
   B.querySelectorAll('[data-zoom]').forEach(k => k.addEventListener('click', () => { distZ = clamp(distZ * (k.dataset.zoom > 0 ? .78 : 1.28), .15, .7); beruehrt = true; }));
   C.addEventListener('wheel', e => { if (e.ctrlKey && frei) { e.preventDefault(); distZ = clamp(distZ * Math.exp(e.deltaY * .01), .15, .7); beruehrt = true; } }, { passive: false });
   C.addEventListener('pointerdown', e => { zieht = { x: e.clientX, y: e.clientY, az: azZ, el: elZ, weg: 0 }; try { C.setPointerCapture(e.pointerId); } catch { /* egal */ } });
@@ -350,7 +380,14 @@ void main(){
   // Ein tiefer Link zeigt seine Tafel sofort, der Flug ist kurz und endet auf der Säule
   const tief = decodeURIComponent(location.hash.slice(1)), schon = sessionStorage.getItem('flug'), mitZiel = oeffne(tief), DAUER = mitZiel ? 3200 : schon ? 4200 : 9500;
   const hin = () => { if (gewaehlt >= 0) { blickZ = fuss[gewaehlt]; distZ = mobil.matches ? .2 : .13; beruehrt = true; B.classList.add('nahsicht'); } };
-  addEventListener('hashchange', () => { if (frei && modus === 'bund' && oeffne(decodeURIComponent(location.hash.slice(1)))) hin(); });
+  // Ohne tiefen Link beginnt die Karte bei den 16 Ländern und schaltet nach der Ankunft einmal selbst auf den Bund um
+  if (!beimBund) { modus = 'laender'; mf = lf = 1; auto = true; B.classList.add('laenderan'); knoepfe.forEach(x => x.setAttribute('aria-pressed', x.dataset.modus === modus)); }
+  addEventListener('hashchange', () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (!frei || !(G.id.includes(h) || /^viertel-\d$/.test(h))) return;
+    if (modus !== 'bund') schalte('bund', true);
+    if (oeffne(h)) hin();
+  });
   let t0 = 0, sichtbar = true, fertig = false;
   new IntersectionObserver(es => { sichtbar = es[0].isIntersecting; }).observe(B);
   skip.hidden = false;
@@ -375,6 +412,10 @@ void main(){
       if (t >= .8 && !wachs0) wachs0 = jetzt;
       if (t >= 1) ankunft();
     } else {
+      if (auto && (warte -= Math.min(50, jetzt - letzt)) <= 0) {
+        auto = false; schalte('bund');
+        const s = B.querySelector('.schalter'); s.classList.add('puls'); setTimeout(() => s.classList.remove('puls'), 1800);
+      }
       if (!beruehrt) azZ = -.12 + Math.sin((jetzt - t0 - DAUER) * .00013) * .3;
       az += (azZ - az) * .07; el += (elZ - el) * .07; dist += (distZ - dist) * .07;
       ziel.lerp(blickZ, .045);
@@ -388,10 +429,18 @@ void main(){
     gitterMat.opacity = .16 * k;
     atmMat.uniforms.f.value.copy(blau).lerp(gold, k);
     DE.visible = k > 0;
-    linMat.opacity = .75 * k;
-    laender.forEach(L => { L.mat.opacity = .93 * k; });
-    // Säulen wachsen von der Mitte nach außen; im Länder-Modus ziehen sie sich zurück
+    letzt = jetzt;
+    // Länderplatten: in der Länder-Ansicht je Land ein Ton und die Grenzen dazwischen, beim Bund treten sie zurück
     const mfZ = modus === 'laender' ? 1 : 0;
+    lf += (mfZ - lf) * .08;
+    linMat.opacity = .75 * k; innenMat.opacity = k * lf;
+    laender.forEach((L, li) => {
+      L.mat.color.set(0x0c0c0f).lerp(mfZ && schwebt?.art === 'l' && schwebt.i === li ? L.hell : L.ton, lf);
+      L.mat.emissive.set(0x000000).lerp(L.glut, lf);
+      L.mat.opacity = .93 * k;
+    });
+    // Säulen wachsen von der Mitte nach außen; in der Länder-Ansicht ziehen sie sich ganz zurück
+    saeulen.visible = mf < .998;
     if (wachs0 && !ruht) {
       mf += (mfZ - mf) * .09;
       const z = (jetzt - wachs0) / 1000;
@@ -400,7 +449,7 @@ void main(){
       for (let i = 0; i < N; i++) {
         const p = clamp((z - spaet[i] * 1.5) / .9, 0, 1);
         if (p < 1) alle = false;
-        stell(i, (1 - Math.pow(1 - p, 3)) * (1 - .955 * mf));
+        stell(i, (1 - Math.pow(1 - p, 3)) * (1 - mf));
       }
       saeulen.instanceMatrix.needsUpdate = true;
       if (alle) { ruht = true; saeulen.computeBoundingSphere(); }
@@ -408,7 +457,7 @@ void main(){
     if (frei && zeiger && !zieht) { const h = treffer(zeiger.x, zeiger.y); if (h?.art !== schwebt?.art || h?.i !== schwebt?.i) schweben(h); }
     const schubZ = fertig && !mobil.matches && B.classList.contains('wahl') ? .065 : 0;
     if (Math.abs(schubZ - schub) > .0004) { schub += (schubZ - schub) * .09; ausschnitt(); }
-    if (fertig && modus === 'bund') schilderStellen();
+    if (fertig) (modus === 'bund' ? viertelStellen : landStellen)();
     if (schwebt && zeiger) { const r = B.getBoundingClientRect(); tipp.style.left = zeiger.x - r.left + 'px'; tipp.style.top = zeiger.y - r.top + 'px'; }
     R.render(S, K);
   }

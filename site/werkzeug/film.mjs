@@ -1,4 +1,5 @@
-// Kurzfilm der Startseite für einen Beitrag: Anflug aus dem All auf Deutschland, Ende auf einer Säule mit ihrem Fund.
+// Kurzfilm der Startseite für einen Beitrag: Anflug aus dem All auf Deutschland, erst die 16 Länder, dann der Bund,
+// Ende auf einer Säule mit ihrem Fund.
 //
 //   python3 site/dienen.py 4399 &
 //   PLAYWRIGHT=<pfad>/playwright/index.mjs node site/werkzeug/film.mjs http://127.0.0.1:4399 lngg <zielordner>
@@ -17,7 +18,9 @@ const bilder = join(ziel, 'bilder');
 mkdirSync(bilder, { recursive: true });
 
 const BPS = 30, TAKT = 1000 / 60;           // 30 Bilder je Sekunde, die Seite rechnet in Sechzigsteln
-const FLUG = 6.3, WAHL = 7.6, SCHRIFT = 9.4, ENDE = 13.5;  // Sekunden im Film: Flug zu Ende, Säule gewählt, Schriftzeile, Schluss
+// Sekunden im Film: Flug zu Ende, Säule gewählt, Schriftzeile, Schluss. Nach dem Flug zeigt die Seite 2,6 s die Länder
+// und schaltet dann selbst auf den Bund um; die Säulen stehen rund 2,5 s später. Erst danach wird die Säule gewählt.
+const FLUG = 6.3, WAHL = 11.5, SCHRIFT = 13.2, ENDE = 17.0;
 
 const browser = await chromium.launch({ channel: 'chromium', args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] }).catch(() => chromium.launch());
 const page = await (await browser.newContext({ viewport: { width: 1440, height: 810 }, deviceScaleFactor: 4 / 3 })).newPage();
