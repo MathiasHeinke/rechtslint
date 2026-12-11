@@ -366,3 +366,4 @@ dialog.suche::backdrop { background: rgb(10 10 14 / .35); backdrop-filter: blur(
 .melden .ohne-konto { display: block; margin-top: 8px; }
 #ohne-konto { scroll-margin-top: calc(var(--kopf) + 16px); }
 @media (max-width: 720px) { .einstiege.zwei { grid-template-columns: 1fr; } }
+.band[hidden] { display: none; }

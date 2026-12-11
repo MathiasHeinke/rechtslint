@@ -114,7 +114,7 @@
   // Im HTML steht ein Link nach /mitmachen mit den Angaben in der Adresse; hier wird daraus der direkte Weg.
   const fuss = $('.fuss'), repo = fuss && fuss.dataset.repo, post = fuss && fuss.dataset.mail;
   const adresse = () => { const c = $('link[rel=canonical]'); return (c ? c.href : location.href.split('#')[0]) + location.hash; };
-  const melde = (vorlage, titel, felder) => repo + '/issues/new?' + new URLSearchParams({ template: vorlage + '.yml', title: titel, ...felder });
+  const melde = (vorlage, titel, felder) => repo + '/issues/new?' + new URLSearchParams({ template: vorlage + '.yml', ...(titel ? { title: titel } : {}), ...felder });
   const meldeMail = (betreff, zeilen) => 'mailto:' + post + '?subject=' + encodeURIComponent(betreff) + '&body=' + encodeURIComponent(zeilen.join('\n') + '\n\n');
   // Vorlage -> [Titelanfang, Felder aus den Angaben]
   const VORLAGEN = {
@@ -124,7 +124,7 @@
     'idee': ['Idee', () => ({})],
   };
   const voll = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
-  const link = (vorlage, p) => { const [t, f] = VORLAGEN[vorlage]; const worum = vorlage === 'befund-falsch' ? p.befund || p.beitrag : p.stelle; return melde(vorlage, t + ': ' + (worum || ''), voll(f(p))); };
+  const link = (vorlage, p) => { const [t, f] = VORLAGEN[vorlage]; const worum = vorlage === 'befund-falsch' ? p.befund || p.beitrag : p.stelle; return melde(vorlage, worum ? t + ': ' + worum : '', voll(f(p))); };
   const mail = (p) => meldeMail('offenes Recht: ' + (p.befund || p.beitrag || p.stelle || 'Einreichung'), [p.stelle && 'Stelle: ' + p.stelle, p.befund && 'Befund: ' + p.befund, p.beitrag && 'Beitrag: ' + p.beitrag, 'Seite: ' + p.seite].filter(Boolean));
   if (repo) {
     window.offenesRecht = { link, mail };  // die Startseite baut damit den Vorschlag zu einem Regelwerk
