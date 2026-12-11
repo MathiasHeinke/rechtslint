@@ -367,3 +367,17 @@ dialog.suche::backdrop { background: rgb(10 10 14 / .35); backdrop-filter: blur(
 #ohne-konto { scroll-margin-top: calc(var(--kopf) + 16px); }
 @media (max-width: 720px) { .einstiege.zwei { grid-template-columns: 1fr; } }
 .band[hidden] { display: none; }
+
+/* Feinabstimmung einzelner Stellen. Stand früher als style-Attribut im HTML; die Sicherheitsrichtlinie der Seite
+   (style-src 'self') verwirft solche Attribute, deshalb hier als Klassen. Sie sollen wie das Attribut gewinnen. */
+.g12 { font-size: 12px !important; } .g13 { font-size: 13px !important; } .g135 { font-size: 13.5px !important; } .g14 { font-size: 14px !important; }
+.r0 { margin: 0 !important; } .ru6 { margin: 0 0 6px !important; } .ru8 { margin: 0 0 8px !important; } .r-eng { margin: -4px 0 8px !important; }
+.ro0 { margin-top: 0 !important; } .ro14 { margin-top: 14px !important; } .ro24 { margin-top: 24px !important; }
+.ro-hoch { margin-top: -6px !important; } .rub36 { margin-bottom: 36px !important; }
+.code-klein { font-size: .55em !important; vertical-align: .3em; }
+.ende { text-align: end !important; } .ohne-haft { position: static !important; }
+.schlicht { color: inherit !important; text-decoration: none !important; } .erbt { color: inherit !important; }
+.einstiege.paar { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+@media (max-width: 720px) { .einstiege.paar { grid-template-columns: minmax(0, 1fr); } }
+.treffer-leer { padding: 10px; }
+.lean-zahl { color: var(--ink-3); margin: 0 !important; } .lean-quelle { color: var(--ink-3); margin: 6px 0 0 !important; }

@@ -72,7 +72,7 @@
     let sel = 0, treffer = [];
     const zeichne = () => {
       liste.innerHTML = treffer.map((t, i) => `<li><a href="${esc(t.href)}" aria-selected="${i === sel}"><span class="abk">${esc(t.abk)}</span><span class="t">${esc(t.t)}</span><span class="art">${esc(t.art)}</span></a></li>`).join('')
-        || (inp.value.trim() ? '<li class="leise" style="padding:10px">Nichts gefunden.</li>' : '<li class="leise" style="padding:10px">Abkürzung, Titel oder Paragraf, z. B. <code>bgb 823</code>, <code>art 20 gg</code>, <code>V01</code>.</li>');
+        || (inp.value.trim() ? '<li class="leise treffer-leer">Nichts gefunden.</li>' : '<li class="leise treffer-leer">Abkürzung, Titel oder Paragraf, z. B. <code>bgb 823</code>, <code>art 20 gg</code>, <code>V01</code>.</li>');
       const a = liste.querySelector('[aria-selected="true"]'); if (a) a.scrollIntoView({ block: 'nearest' });
     };
     const oeffne = () => { dlg.showModal(); inp.select(); ladeIndex().then(() => zeichne()); };
