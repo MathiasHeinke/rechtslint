@@ -1,1 +1,10 @@
-{"name": "offenes Recht", "mcp_url": "https://mcp.offenesrecht.de/mcp", "startseite": "neu"}
+{
+ "name": "offenes Recht",
+ "mcp_url": "https://mcp.offenesrecht.de/mcp",
+ "startseite": "neu",
+ "basis": "https://offenesrecht.de",
+ "repo": "https://github.com/MathiasHeinke/rechtslint",
+ "kontakt": "kontakt@offenesrecht.de",
+ "vorschau_abrufer": true,
+ "rueckkanal": false
+}

@@ -118,6 +118,13 @@ html.startneu .kopf { background: rgba(6, 6, 7, .82); }
 .info dt { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
 .info dd { margin: 2px 0 0; font: 600 22px/1 var(--eng); font-variant-numeric: tabular-nums; }
 .info dd.r { color: var(--rot-hell); }
+.buehne.nahsicht .schilder { display: none; }
+.buehne.nahsicht .werte { background: rgba(4, 4, 5, .86); }
+.info .fundk { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; margin: 0 0 14px; padding: 10px 12px 11px; background: rgba(221, 0, 0, .14); border-left: 3px solid var(--rot); color: var(--ink); text-decoration: none; }
+.info .fundk:hover { background: rgba(221, 0, 0, .24); }
+.info .fundk i { font: 500 11px/1 var(--halb); letter-spacing: .1em; text-transform: uppercase; font-style: normal; padding: 3px 6px 2px; border: 1px solid var(--rot-hell); color: var(--rot-hell); }
+.info .fundk b { font: 600 24px/1 var(--eng); }
+.info .fundk span { grid-column: 1 / -1; font-size: 13px; color: var(--ink-2); }
 .info a.auf { display: inline-block; font-weight: 600; color: var(--gold); text-decoration: none; }
 .info a.auf:hover { text-decoration: underline; }
 .info p.txt { margin: 0 0 12px; font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
@@ -189,12 +196,19 @@ a.chip:hover { background: var(--surface); }
 .saetze div { border-top: 1px solid rgba(255, 204, 0, .5); padding-top: 16px; }
 .saetze h3 { margin: 0 0 8px; font: 600 28px/1 var(--eng); color: var(--gold); }
 .saetze p { margin: 0; font-size: 16.5px; line-height: 1.5; color: var(--ink-2); }
+.saetze.vier { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.saetze a { display: inline-block; margin-top: 12px; font-weight: 600; color: var(--gold); text-decoration: none; }
+.saetze a:hover { text-decoration: underline; }
+.info .mit { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; margin: 12px 0 0; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: 13.5px; }
+.info .mit a, .info .mit button { padding: 0; background: none; border: 0; font: inherit; color: var(--ink-2); text-decoration: underline; text-decoration-color: rgba(255, 255, 255, .3); text-underline-offset: 3px; cursor: pointer; }
+.info .mit a:hover, .info .mit button:hover { color: var(--gold); }
 .wege { padding-bottom: 72px; }
 .wege .einstiege { margin-top: 0; }
 .wege .einstieg { border-radius: 2px; }
 .wege .einstieg:hover { border-color: rgba(255, 204, 0, .6); }
 
 @media (max-width: 1100px) {
+  .saetze.vier { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .werte { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .werte div:nth-child(4) { border-left: 0; padding-left: 0; }
   .werte div:nth-child(n+4) { border-top: 1px solid rgba(255, 255, 255, .09); }
@@ -235,7 +249,10 @@ a.chip:hover { background: var(--surface); }
   .info.vor { display: none; }
   .skip { right: 14px; bottom: 20px; }
   .sek h2 { margin-top: 16px; }
-  .saetze { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .saetze, .saetze.vier { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .info .mit { margin-top: 8px; padding-top: 8px; }
+  .info .fundk { margin-bottom: 10px; padding: 8px 10px 9px; }
+  .info .fundk b { font-size: 21px; }
   .trichter a { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px 14px; }
   .kachel { padding: 18px 14px 20px; }
   .kachel > span { font-size: 14px; }

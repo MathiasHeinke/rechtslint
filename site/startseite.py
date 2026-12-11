@@ -157,7 +157,8 @@ def baue(k):
         'karte': {'w': k['karte']['w'], 'h': k['karte']['h'], 'lon0': LON0, 'lat0': LAT0, 'kos': round(KOS, 5),
                   's': round(k['karte']['w'] / ((15.04 - LON0) * KOS), 3), 'abstand': round(abstand, 3)},
         'laender': [{'kz': L['kz'], 'name': L['name'], 'ringe': [[c for p in r for c in p] for r in L['ringe']]} for L in laender],
-        'st': k['st'], 'viertel': viertel,
+        'st': k['st'], 'viertel': viertel, 'mit': bool(k.get('repo')),
+        'funde': {g: [{f: x[f] for f in ('url', 'treffer', 'was', 'ort')} for x in k.get('funde', []) if x['g'] == g] for g in sorted({x['g'] for x in k.get('funde', [])})},
         'g': {'id': [g['id'].split('/', 1)[1] for g in gs], 'abk': [g['abk'] for g in gs],
               'titel': [g['titel'] if len(g['titel']) <= 96 else g['titel'][:93].rstrip() + ' …' for g in gs],
               'n': [g['normen'] for g in gs], 'v': [g['verweise'] for g in gs],
@@ -215,6 +216,22 @@ def baue(k):
         (f'<a class="chip da" href="/st"><b>{E(n)}</b><span>Prototyp · {zahl(k["st"]["normen"])} Vorschriften</span></a>' if kz == 'st'
          else f'<span class="chip"><b>{E(n)}</b><span>noch nicht erfasst</span></span>')
         for kz, n in sorted(k['laender_namen'].items(), key=lambda x: x[1]))
+
+    mitmachen = f'''<section class="sek" id="mitmachen">
+<p class="sek-nr"><span>07</span> Mitmachen</p>
+<h2>Die Maschine hat gelesen. Jetzt lesen Sie.</h2>
+<p class="sek-text">Das Archiv ist offen, der Quelltext auch. Wer einen Fehler im Recht findet, einem Befund widerspricht oder eine Stelle besser fassen kann, reicht es ein: öffentlich, mit Antwort, auf Wunsch mit Namen.</p>
+<div class="saetze vier">
+<div><h3>Fehler melden</h3><p>Ein Verweis ins Leere, ein Datum, das es nicht gibt.</p><a href="{E(k["issue"]("befund-melden"))}" rel="noopener">Formular öffnen →</a></div>
+<div><h3>Widersprechen</h3><p>Ein Befund stimmt nicht? Das ist der wichtigste Hinweis von allen.</p><a href="{E(k["issue"]("befund-falsch"))}" rel="noopener">Formular öffnen →</a></div>
+<div><h3>Besser fassen</h3><p>Streichen, ändern, kommentieren: alter und neuer Wortlaut.</p><a href="{E(k["issue"]("aenderungsvorschlag"))}" rel="noopener">Formular öffnen →</a></div>
+<div><h3>Weiterbauen</h3><p>Eine Prüfregel, eine Ansicht, ein Land, das fehlt.</p><a href="{E(k["issue"]("idee"))}" rel="noopener">Formular öffnen →</a></div>
+</div>
+<p class="knoepfe"><a class="k-gold" href="/mitmachen">So geht Mitmachen</a><a class="k-linie" href="{E(k["repo"])}" rel="noopener">Quelltext auf GitHub</a></p>
+<p class="quelle">Sammelstelle sind die Issues des Repositorys, Lizenz Apache 2.0. Ohne GitHub-Konto geht es <a href="/mitmachen#ohne-konto">per E-Mail</a>. Zu einer einzelnen Säule: in der Karte anklicken, dann „Vorschlag zu diesem Regelwerk“.</p>
+</section>
+
+''' if k.get('repo') else ''
 
     inhalt = f'''<section class="buehne" id="buehne">
 <div class="buehne-bild">{ersatz}</div>
@@ -303,7 +320,7 @@ def baue(k):
 <p class="knoepfe"><a class="k-gold" href="/bund">Bundesrecht öffnen</a><a class="k-linie" href="/fehler">Befunde ansehen</a><a class="k-linie" href="/methode">Methode und Grenzen</a></p>
 </section>
 
-<section class="sek wege">
+{mitmachen}<section class="sek wege">
 {k["einstiege"]}
 </section>
 <script type="module" src="/start/start.js"></script>'''

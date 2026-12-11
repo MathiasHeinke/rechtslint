@@ -24,6 +24,13 @@ const seher = new IntersectionObserver(es => es.forEach(e => {
 document.querySelectorAll('.sek [data-z]').forEach(el => seher.observe(el));
 const pultZaehlen = () => B.querySelectorAll('.werte [data-z]').forEach(el => zaehle(el, 1900));
 
+// Ohne Szene (kein WebGL, weniger Bewegung, schwaches Gerät) führt ein tiefer Link wie /#bgb zum Regelwerk selbst
+function ohneSzene() {
+  pultZaehlen();
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (/^[\w.~-]+$/.test(h) && !document.getElementById(h)) fetch('/bund/' + h + '/index.json', { method: 'HEAD' }).then(r => { if (r.ok) location.replace('/bund/' + h); }).catch(() => {});
+}
+
 function webgl() {
   try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; }
 }
@@ -35,9 +42,9 @@ if (B && !ruhig && !schwach && webgl()) {
     import('./three.min.js'),
     fetch('/start/szene.json').then(r => r.json()),
     ladeBild('/start/erde-' + (innerWidth >= 1100 ? '4k' : '2k') + '.jpg'),
-  ]).then(([T, D, bild]) => szene(T, D, bild)).catch(e => { console.warn('Szene nicht geladen', e); B.classList.remove('laeuft', 'flug'); pultZaehlen(); });
+  ]).then(([T, D, bild]) => szene(T, D, bild)).catch(e => { console.warn('Szene nicht geladen', e); B.classList.remove('laeuft', 'flug'); ohneSzene(); });
   'requestIdleCallback' in window ? requestIdleCallback(los, { timeout: 900 }) : setTimeout(los, 150);
-} else if (B) pultZaehlen();
+} else if (B) ohneSzene();
 
 function szene(T, D, bild) {
   const C = document.getElementById('welt'), info = document.getElementById('info'), tipp = document.getElementById('tipp'), skip = document.getElementById('skip');
@@ -81,10 +88,13 @@ function szene(T, D, bild) {
     raum.add(new T.Line(new T.BufferGeometry().setFromPoints(pts), bahnMat));
     if (gr) { const p = new T.Mesh(new T.SphereGeometry(gr, 16, 12), new T.MeshBasicMaterial({ color: 0xb9a56a })); p.position.copy(aufBahn(AE * r, a)); raum.add(p); }
   });
-  const marke = new T.Sprite(new T.SpriteMaterial({
-    map: leinwand(x => { x.strokeStyle = '#ffcc00'; x.lineWidth = 7; for (const [a, b] of [[40, 40], [216, 40], [40, 216], [216, 216]]) { x.beginPath(); x.moveTo(a + (a < 128 ? 44 : -44), b); x.lineTo(a, b); x.lineTo(a, b + (b < 128 ? 44 : -44)); x.stroke(); } }),
+  const ecken = (farbe, dick) => new T.Sprite(new T.SpriteMaterial({
+    map: leinwand(x => { x.strokeStyle = farbe; x.lineWidth = dick; for (const [a, b] of [[40, 40], [216, 40], [40, 216], [216, 216]]) { x.beginPath(); x.moveTo(a + (a < 128 ? 44 : -44), b); x.lineTo(a, b); x.lineTo(a, b + (b < 128 ? 44 : -44)); x.stroke(); } }),
     sizeAttenuation: false, transparent: true, depthTest: false }));
+  const marke = ecken('#ffcc00', 7);  // rahmt im Anflug die Erde
   marke.scale.setScalar(.085); S.add(marke);
+  const rahmen = ecken('#ffffff', 13);  // rahmt später die gewählte Säule
+  rahmen.scale.setScalar(.05); rahmen.material.opacity = 0; S.add(rahmen);
 
   // ---- Erde: erst Foto, dann Kristall
   const tex = new T.Texture(bild);
@@ -183,6 +193,8 @@ void main(){
   const pose = (az, el, d) => ziel.clone()
     .addScaledVector(nord, -Math.cos(el) * Math.cos(az) * d).addScaledVector(ost, Math.cos(el) * Math.sin(az) * d).addScaledVector(oben, Math.sin(el) * d);
   const nah = () => mobil.matches ? .39 : .27;
+  const mitte = ziel.clone();
+  let blickZ = mitte;  // wohin die Kamera sieht: die Mitte, nach einem tiefen Link die gewählte Säule
   let az = -.12, el = 36 * RAD, dist = nah(), azZ = az, elZ = el, distZ = dist;
   const endPos = pose(az, el, dist), endDir = endPos.clone().normalize(), rEnd = endPos.length();
   const startDir = sonne.clone().multiplyScalar(-.5).addScaledVector(ebene, .5).addScaledVector(w, .72).normalize();
@@ -241,18 +253,28 @@ void main(){
       : `<b>${esc(laender[h.i].name)}</b> · ${laender[h.i].kz === 'st' ? 'Prototyp' : 'noch nicht erfasst'}`;
     tipp.hidden = false;
   }
+  // Tiefe Links: /#bgb wählt eine Säule, /#viertel-4 ein Viertel. Die Tafel schreibt ihre Adresse in die Zeile des Browsers.
+  const merke = h => { if (!h && document.getElementById(location.hash.slice(1))) return; try { history.replaceState(null, '', h ? '#' + h : location.pathname + location.search); } catch { /* egal */ } };
+  const mit = (h, stelle) => `<p class="mit">${stelle && D.mit ? `<a href="/mitmachen?stelle=${encodeURI(stelle)}" data-stelle="${esc(stelle)}" rel="noopener">Vorschlag zu diesem Regelwerk</a>` : ''}<button type="button" data-link="${esc(h)}">Link kopieren</button></p>`;
+  function oeffne(h) {
+    if (!h || document.getElementById(h)) return false;
+    const v = /^viertel-(\d)$/.exec(h), j = v ? V.findIndex(x => x.h === +v[1]) : -1, i = v ? -1 : G.id.indexOf(h);
+    if (j >= 0) zeigeViertel(j); else if (i >= 0) zeigeGesetz(i); else return false;
+    return true;
+  }
   const zeile = (dt, dd, r) => `<div><dt>${dt}</dt><dd${r ? ' class="r"' : ''}>${dd}</dd></div>`;
   const zu = '<button class="zu" type="button" aria-label="Schließen">×</button>';
   function zeigeGesetz(i) {
     const alt = gewaehlt; gewaehlt = i; faerbeSaeule(alt); faerbeSaeule(i);
     info.className = 'info';
-    info.innerHTML = `${zu}<p class="info-kopf">Regelwerk des Bundes</p><p class="info-abk">${esc(G.abk[i])}</p><h3>${esc(G.titel[i])}</h3><dl>`
+    info.innerHTML = `${zu}<p class="info-kopf">Regelwerk des Bundes</p><p class="info-abk">${esc(G.abk[i])}</p><h3>${esc(G.titel[i])}</h3>`
+      + (D.funde[G.id[i]] || []).map(f => `<a class="fundk" href="${esc(f.url)}"><i>bestätigt</i><b>„${esc(f.treffer)}“</b><span>${esc(f.ort)} · ${esc(f.was)}</span></a>`).join('') + '<dl>'
       + zeile('Vorschriften', de.format(G.n[i])) + zeile('Verweise', de.format(G.v[i]))
       + zeile('Befunde, Kandidaten', de.format(G.k[i])) + zeile('gelesen · bestätigt', `${G.l[i]} · ${G.b[i]}`, G.l[i] + G.b[i] > 0)
       + zeile('Pflichten, Kandidaten', de.format(G.p[i]))
       + `<div class="sg"><dt>Sachgebiet</dt><dd>${esc(vName[G.h[i]])}${G.f[i] ? ` · FNA ${esc(G.f[i])}` : G.h[i] ? ' · genähert' : ''}</dd></div>`
-      + `</dl><a class="auf" href="/bund/${encodeURI(G.id[i])}">Gesetz öffnen →</a>`;
-    info.hidden = false; B.classList.add('wahl');
+      + `</dl><a class="auf" href="/bund/${encodeURI(G.id[i])}">Gesetz öffnen →</a>` + mit(G.id[i], 'bund/' + G.id[i]);
+    info.hidden = false; B.classList.add('wahl'); merke(G.id[i]);
   }
   function zeigeViertel(j) {
     const v = V[j], alt = gewaehlt; gewaehlt = -1; faerbeSaeule(alt);
@@ -260,8 +282,8 @@ void main(){
     info.innerHTML = `${zu}<p class="info-kopf">${v.h ? 'Sachgebiet ' + v.h : 'Noch ohne Sachgebiet'}</p><p class="info-abk">${esc(v.kurz)}</p>`
       + `<h3>${v.h ? esc(v.name) : 'Für diese Regelwerke fand der automatische Abgleich mit dem Fundstellennachweis A keinen Eintrag.'}</h3>`
       + `<dl>${zeile('Regelwerke', de.format(v.n))}${zeile('Vorschriften', de.format(v.normen))}</dl><ol>`
-      + v.top.map(i => `<li><button type="button" data-i="${i}">${esc(G.abk[i])}<span>${de.format(G.n[i])}</span></button></li>`).join('') + '</ol>';
-    info.hidden = false; B.classList.add('wahl');
+      + v.top.map(i => `<li><button type="button" data-i="${i}">${esc(G.abk[i])}<span>${de.format(G.n[i])}</span></button></li>`).join('') + '</ol>' + mit('viertel-' + v.h);
+    info.hidden = false; B.classList.add('wahl'); merke('viertel-' + v.h);
   }
   function zeigeLand(li) {
     const L = laender[li], st = L.kz === 'st';
@@ -273,7 +295,8 @@ void main(){
   }
   function zeigeVorgabe() {
     const alt = gewaehlt; gewaehlt = -1; faerbeSaeule(alt);
-    info.className = 'info vor'; B.classList.remove('wahl');
+    if (blickZ !== mitte) { blickZ = mitte; distZ = nah(); B.classList.remove('nahsicht'); }
+    info.className = 'info vor'; B.classList.remove('wahl'); if (frei) merke('');
     if (modus === 'laender') {
       info.innerHTML = `<p class="info-kopf">16 Länder</p><p class="txt">Sachsen-Anhalt ist der Prototyp. Die übrigen 15 Länder sind noch nicht erfasst.</p><a class="auf" href="/st">Sachsen-Anhalt öffnen →</a>`;
     } else {
@@ -282,6 +305,14 @@ void main(){
     info.hidden = false;
   }
   info.addEventListener('click', e => {
+    const teil = e.target.closest('[data-link]'), vor = e.target.closest('[data-stelle]');
+    if (teil) {
+      const u = location.origin + '/#' + teil.dataset.link, ok = () => { teil.textContent = 'Kopiert'; setTimeout(() => { teil.textContent = 'Link kopieren'; }, 1600); };
+      navigator.clipboard ? navigator.clipboard.writeText(u).then(ok, () => prompt('Adresse', u)) : prompt('Adresse', u);
+      return;
+    }
+    // der Vorschlag geht mit vorbefüllter Stelle ins Formular des Repos (Regel in statisch/app.js)
+    if (vor && window.offenesRecht) vor.href = window.offenesRecht.link('aenderungsvorschlag', { stelle: vor.dataset.stelle, seite: location.origin + '/' + vor.dataset.stelle });
     const k = e.target.closest('[data-i]'), v = e.target.closest('[data-v]');
     if (k) zeigeGesetz(+k.dataset.i); else if (v) zeigeViertel(+v.dataset.v); else if (e.target.closest('.zu')) zeigeVorgabe();
   });
@@ -316,7 +347,10 @@ void main(){
   C.addEventListener('pointerleave', () => { zeiger = null; schweben(null); });
 
   // ---- Ablauf
-  const schon = sessionStorage.getItem('flug'), DAUER = schon ? 4200 : 9500;
+  // Ein tiefer Link zeigt seine Tafel sofort, der Flug ist kurz und endet auf der Säule
+  const tief = decodeURIComponent(location.hash.slice(1)), schon = sessionStorage.getItem('flug'), mitZiel = oeffne(tief), DAUER = mitZiel ? 3200 : schon ? 4200 : 9500;
+  const hin = () => { if (gewaehlt >= 0) { blickZ = fuss[gewaehlt]; distZ = mobil.matches ? .2 : .13; beruehrt = true; B.classList.add('nahsicht'); } };
+  addEventListener('hashchange', () => { if (frei && modus === 'bund' && oeffne(decodeURIComponent(location.hash.slice(1)))) hin(); });
   let t0 = 0, sichtbar = true, fertig = false;
   new IntersectionObserver(es => { sichtbar = es[0].isIntersecting; }).observe(B);
   skip.hidden = false;
@@ -326,7 +360,8 @@ void main(){
     fertig = frei = true; skip.hidden = true;
     B.classList.remove('flug'); B.classList.add('da');
     try { sessionStorage.setItem('flug', '1'); } catch { /* egal */ }
-    pultZaehlen(); zeigeVorgabe();
+    pultZaehlen();
+    if (mitZiel && oeffne(tief)) hin(); else zeigeVorgabe();
   }
   function bildlauf(jetzt) {
     requestAnimationFrame(bildlauf);
@@ -342,8 +377,12 @@ void main(){
     } else {
       if (!beruehrt) azZ = -.12 + Math.sin((jetzt - t0 - DAUER) * .00013) * .3;
       az += (azZ - az) * .07; el += (elZ - el) * .07; dist += (distZ - dist) * .07;
+      ziel.lerp(blickZ, .045);
       K.position.copy(pose(az, el, dist)); K.up.copy(oben); K.lookAt(ziel);
       marke.material.opacity = 0;
+      const an = gewaehlt >= 0 && modus === 'bund';
+      rahmen.material.opacity += ((an ? 1 : 0) - rahmen.material.opacity) * .12;
+      if (an) rahmen.position.copy(fuss[gewaehlt]).multiplyScalar(1 + hoehe(gewaehlt) * .5);
     }
     erdeMat.uniforms.k.value = k;
     gitterMat.opacity = .16 * k;

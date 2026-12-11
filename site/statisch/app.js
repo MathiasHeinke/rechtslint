@@ -110,6 +110,42 @@
     else prompt('Adresse', url);
   });
 
+  // Rückkanal: vorbefüllte Links auf die Issue-Formulare des Repos (Feld-ids aus .github/ISSUE_TEMPLATE) und auf eine E-Mail.
+  // Im HTML steht ein Link nach /mitmachen mit den Angaben in der Adresse; hier wird daraus der direkte Weg.
+  const fuss = $('.fuss'), repo = fuss && fuss.dataset.repo, post = fuss && fuss.dataset.mail;
+  const adresse = () => { const c = $('link[rel=canonical]'); return (c ? c.href : location.href.split('#')[0]) + location.hash; };
+  const melde = (vorlage, titel, felder) => repo + '/issues/new?' + new URLSearchParams({ template: vorlage + '.yml', title: titel, ...felder });
+  const meldeMail = (betreff, zeilen) => 'mailto:' + post + '?subject=' + encodeURIComponent(betreff) + '&body=' + encodeURIComponent(zeilen.join('\n') + '\n\n');
+  // Vorlage -> [Titelanfang, Felder aus den Angaben]
+  const VORLAGEN = {
+    'befund-melden': ['Fehler', (p) => ({ stelle: p.stelle, seite: p.seite })],
+    'befund-falsch': ['Einwand', (p) => ({ befund: p.befund || p.beitrag, seite: p.seite })],
+    'aenderungsvorschlag': ['Vorschlag', (p) => ({ stelle: p.stelle, bezug: p.beitrag || p.befund, seite: p.seite })],
+    'idee': ['Idee', () => ({})],
+  };
+  const voll = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v));
+  const link = (vorlage, p) => { const [t, f] = VORLAGEN[vorlage]; const worum = vorlage === 'befund-falsch' ? p.befund || p.beitrag : p.stelle; return melde(vorlage, t + ': ' + (worum || ''), voll(f(p))); };
+  const mail = (p) => meldeMail('offenes Recht: ' + (p.befund || p.beitrag || p.stelle || 'Einreichung'), [p.stelle && 'Stelle: ' + p.stelle, p.befund && 'Befund: ' + p.befund, p.beitrag && 'Beitrag: ' + p.beitrag, 'Seite: ' + p.seite].filter(Boolean));
+  if (repo) {
+    window.offenesRecht = { link, mail };  // die Startseite baut damit den Vorschlag zu einem Regelwerk
+    const KNOEPFE = { norm: [['befund-melden', 'Fehler melden'], ['aenderungsvorschlag', 'Änderung vorschlagen']], befund: [['befund-falsch', 'Einwand melden']],
+      beitrag: [['befund-falsch', 'Einwand melden'], ['aenderungsvorschlag', 'Gegenvorschlag']] };
+    document.querySelectorAll('a[data-melden]').forEach((el) => {
+      const p = { ...Object.fromEntries(new URL(el.href).searchParams), seite: adresse() };
+      el.outerHTML = KNOEPFE[el.dataset.melden].map(([v, t]) => `<a class="knopf" href="${esc(link(v, p))}" rel="noopener">${t}</a>`).join('')
+        + `<a class="ohne-konto" href="${esc(mail(p))}">ohne Konto: per E-Mail</a>`;
+    });
+    // /mitmachen?stelle=…: die vier Wege kennen die Stelle schon
+    const p = Object.fromEntries(new URLSearchParams(location.search));
+    const wege = document.querySelectorAll('a[data-vorlage]');
+    if (wege.length && (p.stelle || p.befund || p.beitrag)) {
+      p.seite = location.origin + '/' + (p.befund ? 'fehler/' + p.befund : p.beitrag ? 'beitraege/' + p.beitrag : p.stelle);
+      wege.forEach((el) => { el.href = link(el.dataset.vorlage, p); });
+      const m = $('[data-mail]'); if (m) m.href = mail(p);
+      const h = $('#vorbefuellt'); if (h) { h.textContent = 'Vorbefüllt für ' + (p.befund || p.beitrag || p.stelle); h.hidden = false; }
+    }
+  }
+
   // Gesetzesliste einer Ebene
   const tab = $('#gesetze');
   if (tab) {

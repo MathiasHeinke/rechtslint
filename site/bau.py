@@ -9,12 +9,12 @@ geändert haben (Prüfsumme je Gesetz in out/.bau.json).
   python3 -I site/bau.py --alles    # alles neu
   python3 -I site/bau.py --nur bgb,stgb,gg   # nur diese Gesetze (schneller Probebau)
 """
-import argparse, collections, hashlib, html, json, os, re, shutil, sys, time
+import argparse, collections, hashlib, html, json, os, re, shutil, sys, time, urllib.parse
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WURZEL = os.path.dirname(HIER)
 OUT = os.path.join(HIER, 'out')
-VERSION = '2026-12-10.2'  # erhöhen, wenn sich Vorlagen ändern: dann wird alles neu gebaut
+VERSION = '2026-12-11.1'  # erhöhen, wenn sich Vorlagen ändern: dann wird alles neu gebaut
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--alles', action='store_true')
@@ -23,6 +23,7 @@ ap.add_argument('--daten', default='')
 ap.add_argument('--befunde', default='')
 ap.add_argument('--ohne-nachbar', action='store_true', help='ohne Inhalte aus nachbar/lean4germanlaw bauen')
 ap.add_argument('--aus', default='', help='anderer Ausgabeordner statt site/out')
+ap.add_argument('--rueckkanal', action='store_true', help='Rückkanal (Mitmachen, Repo-Link, Meldeknöpfe) bauen, auch wenn der Schalter in konfig.json aus ist')
 ap.add_argument('--start-vorschau', default='', help='neue Startseite als eigene kleine Seite in diesen Ordner bauen (Vercel-Vorschau)')
 args = ap.parse_args()
 if args.aus:
@@ -42,6 +43,12 @@ BEITRAEGE = os.path.join(HIER, 'beitraege')
 NACHBAR = os.path.join(WURZEL, 'nachbar', 'lean4germanlaw')
 KONFIG = json.load(open(os.path.join(HIER, 'konfig.json'), encoding='utf-8'))
 NAME = KONFIG['name']  # der einzige Ort für den Namen der Seite
+BASIS = KONFIG.get('basis', 'https://offenesrecht.de')  # Adresse für canonical und die Vorschaukarten (og:url, og:image)
+REPO = KONFIG.get('repo', '')  # öffentliches Repository: Quelltext und Sammelstelle für Einreichungen (Issues)
+KONTAKT = KONFIG.get('kontakt', '')
+RUECKKANAL = bool(REPO) and (bool(KONFIG.get('rueckkanal')) or args.rueckkanal)  # Mitmachen-Seite, Repo-Link und Meldeknöpfe; aus, bis Mathias ihn freigibt
+if RUECKKANAL:
+    VERSION += '+r'  # der Schalter ändert jede Seite
 MCP_URL = KONFIG.get('mcp_url')  # öffentlicher MCP-Server über HTTP (site/mcp/http), falls betrieben
 sys.path.insert(0, HIER)
 import kawerau  # noqa: E402
@@ -184,10 +191,24 @@ ICON_MD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 ICON_EXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
 
 
-def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True, html_klasse='', head='', rahmen=True, fuss=''):
+OG_BILD = {'bund': 'gesetz', 'st': 'gesetz', 'fehler': 'befund', 'auslegung': 'befund', 'beitraege': 'beitrag'}  # ein Bild je Seitentyp
+
+
+def issue_url(vorlage, titel='', **felder):
+    """Adresse eines Issue-Formulars im Repo; Felder werden über ihre id vorbefüllt (dieselbe Regel steht in statisch/app.js)."""
+    return f'{REPO}/issues/new?' + urllib.parse.urlencode({'template': vorlage + '.yml', **({'title': titel} if titel else {}), **felder})
+
+
+def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True, html_klasse='', head='', rahmen=True, fuss='', og_titel='', bild=''):
+    bild = bild or ('start' if url == '/' else OG_BILD.get(aktiv, 'seite'))
+    karte = (f'<link rel="canonical" href="{BASIS}{E(url)}">\n<meta property="og:type" content="{"website" if url == "/" else "article"}">\n'
+             f'<meta property="og:site_name" content="{E(NAME)}">\n<meta property="og:locale" content="de_DE">\n'
+             f'<meta property="og:title" content="{E(og_titel or titel)}">\n<meta property="og:description" content="{E(beschreibung or titel)}">\n'
+             f'<meta property="og:url" content="{BASIS}{E(url)}">\n<meta property="og:image" content="{BASIS}/statisch/og-{bild}.jpg">\n'
+             f'<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n')
     nav = [('/bund', 'Bund', 'bund')] + ([('/lean', 'Law as Code', 'lean')] if K else []) + [
         ('/fehler', 'Fehler', 'fehler'), ('/auslegung', 'Auslegung', 'auslegung'), ('/beitraege', 'Beiträge', 'beitraege'),
-        ('/api', 'API', 'api'), ('/methode', 'Methode', 'methode')]
+        ('/api', 'API', 'api'), ('/methode', 'Methode', 'methode')] + ([('/mitmachen', 'Mitmachen', 'mitmachen')] if RUECKKANAL else [])
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if aktiv == k else ""}>{n}</a>' for h, n, k in nav)
     alt = f'<link rel="alternate" type="text/markdown" href="{E(md)}">' if md else ''
     return f'''<!doctype html>
@@ -198,7 +219,7 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True,
 <meta name="robots" content="noindex, nofollow">
 <title>{E(titel)} · {E(NAME)}</title>
 <meta name="description" content="{E(beschreibung or titel)}">
-<link rel="stylesheet" href="/statisch/app.css">
+{karte}<link rel="stylesheet" href="/statisch/app.css">
 {head}{alt}
 <link rel="icon" href="/statisch/favicon.svg">
 <script>try{{var t=localStorage.getItem('thema');if(t)document.documentElement.setAttribute('data-thema',t)}}catch(e){{}}</script>
@@ -215,9 +236,9 @@ def seite(titel, inhalt, *, url, md=None, beschreibung='', aktiv='', breit=True,
 <main id="inhalt"{(' class="rahmen' + ('' if breit else ' schmal') + '"') if rahmen else ''}>
 {inhalt}
 </main>
-<footer class="fuss"><div class="fuss-innen">
+<footer class="fuss"{f' data-repo="{E(REPO)}" data-mail="{E(KONTAKT)}"' if RUECKKANAL else ''}><div class="fuss-innen">
 <p>Text: nichtamtliche Konsolidierung von gesetze-im-internet.de; amtlich ist das Bundesgesetzblatt. Kein Rechtsrat.</p>
-<p><a href="/methode">Methode und Grenzen</a> · <a href="/llms.txt">Für Agenten</a> · <a href="/impressum">Impressum</a></p>
+<p>{f'<a href="/mitmachen">Mitmachen</a> · <a href="{E(REPO)}" rel="noopener">Quelltext auf GitHub</a> · ' if RUECKKANAL else ''}<a href="/methode">Methode und Grenzen</a> · <a href="/llms.txt">Für Agenten</a> · <a href="/impressum">Impressum</a></p>
 {fuss}</div></footer>
 <script src="/statisch/app.js" defer></script>
 </body>
@@ -679,6 +700,7 @@ def baue_gesetz(gid):
 <div class="norm-aktionen">
 <a class="knopf" href="/{E(nid)}.md" type="text/markdown">{ICON_MD}Als Markdown</a>
 <a class="knopf" href="{E(amtlich)}" rel="noopener">{ICON_EXT}Quelle</a>
+{f'<a class="knopf" href="/mitmachen?stelle={E(nid)}" data-melden="norm">Fehler melden oder Änderung vorschlagen</a>' if RUECKKANAL else ''}
 </div>
 <div class="gesetzestext">{"".join(text)}</div>
 {f'<details class="fussnote"><summary>Fußnote</summary><pre>{E(n["fussnote"])}</pre></details>' if n.get("fussnote") else ''}
@@ -1090,13 +1112,19 @@ start_inhalt, szene_json = startseite.baue({
     'beispiel': ({'stufe': _bsp['stufe'], 'url': burl(_bsp), 'treffer': _bsp['treffer'], 'ort': norm_label(_bsp['ort']) + (' Absatz ' + _bsp['absatz'] if _bsp.get('absatz') else '')} if _bsp else None),
     'bau': _bau, 'cache': os.path.join(HIER, '.cache', 'startgitter.json'), 'einstiege': einstiege_html,
     'mess': sum(1 for b in befunde if b['code'] in MESSGROESSE and b['stufe'] == 'kandidat'),
-    'sachgebiete': json.load(open(os.path.join(HIER, 'vorlagen', 'sachgebiete.json'), encoding='utf-8'))}) if _bund_g else ('', '{}')
+    'sachgebiete': json.load(open(os.path.join(HIER, 'vorlagen', 'sachgebiete.json'), encoding='utf-8')),
+    'repo': REPO if RUECKKANAL else '', 'issue': issue_url,
+    # bestätigte Funde je Regelwerk: die Infotafel der Säule zeigt sie, /#<gesetz> führt direkt dorthin
+    'funde': [{'g': b['ort'].split('/')[1], 'url': burl(b), 'treffer': b.get('treffer') or '', 'was': CODES.get(b['code'], (b['code'],))[0],
+               'ort': norm_label(b['ort']) + (' Absatz ' + b['absatz'] if b.get('absatz') else '')}
+              for b in befunde if b['stufe'] == 'bestaetigt' and b['ort'].startswith('bund/') and b['code'] not in MESSGROESSE]}) if _bund_g else ('', '{}')
 START_KOPF = ('<link rel="stylesheet" href="/start/start.css">\n<link rel="preload" href="/start/schrift/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
               '<meta name="theme-color" content="#060607">\n')
 START_FUSS = ('<p>Erdbild: NASA Blue Marble Next Generation (gemeinfrei). Ländergrenzen: Natural Earth (gemeinfrei). 3D: three.js (MIT-Lizenz). '
               'Schrift: Barlow (SIL Open Font License 1.1). <a href="/start/LIZENZEN.txt">Lizenztexte</a></p>\n')
 start_seite = seite('Das geltende Recht, gelesen wie Quellcode', start_inhalt, url='/', md='/index.md', html_klasse='startneu', head=START_KOPF, rahmen=False, fuss=START_FUSS,
-                    beschreibung='Das deutsche Bundesrecht als lesbarer, verlinkter und geprüfter Quelltext: jede Stelle mit Adresse, jeder Fund mit Beleg.')
+                    og_titel=f'Deutschland, gebaut aus {zahl(bund["gesetze"])} Gesetzen und Verordnungen',
+                    beschreibung=f'Jede Säule ist ein Regelwerk des Bundes. {zahl(bund["normen"])} Vorschriften, gelesen wie Quellcode: jede Stelle mit Adresse, jeder Verweis geprüft, jeder Fund mit Beleg.')
 START_NEU = KONFIG.get('startseite') == 'neu' and bool(_bund_g)
 
 
@@ -1124,7 +1152,6 @@ if args.start_vorschau and _bund_g:  # eigene kleine Seite: alles andere holt Ve
     start_dateien(_v)
     for n in os.listdir(os.path.join(HIER, 'statisch')):
         shutil.copyfile(os.path.join(HIER, 'statisch', n), os.path.join(_v, 'statisch', n))
-    json.dump({'cleanUrls': True, 'rewrites': [{'source': '/:pfad(.*)', 'destination': 'https://offenesrecht.de/:pfad'}]}, open(os.path.join(_v, 'vercel.json'), 'w'), indent=1)
 schreibe('index.md', f'''# {NAME}
 
 Lesearchiv des geltenden deutschen Rechts. Jede Seite gibt es als Markdown unter derselben Adresse mit `.md`.
@@ -1261,9 +1288,13 @@ for b in befunde:
 </div>
 <aside class="rand"><section><h2>Was der Code bedeutet</h2><p class="mitte" style="margin:0">{E(CODES.get(c, ("", ""))[1])}</p></section>
 <section><h2>Grenzen</h2><p class="leise" style="margin:0;font-size:13.5px">{"Eine Messgröße, kein Fehler: Sie zeigt, wo das Gesetz die Entscheidung an Behörden und Gerichte weitergibt. Der Text stammt aus der nichtamtlichen Konsolidierung; amtlich ist das Bundesgesetzblatt." if c in MESSGROESSE else "Ein toter Verweis ist nicht automatisch ein Rechtsfehler: Übergangsrecht verweist absichtlich auf altes Recht. Der Text stammt aus der nichtamtlichen Konsolidierung; amtlich ist das Bundesgesetzblatt."}</p></section>
-<section><a class="knopf" href="{E(burl(b))}.md">{ICON_MD}Als Markdown</a></section></aside>
+<section><a class="knopf" href="{E(burl(b))}.md">{ICON_MD}Als Markdown</a></section>
+{f'<section class="melden"><h2>Stimmt nicht?</h2><p class="leise">Die Maschine irrt. Ein begründeter Einwand führt zu einer neuen Lesung; hält der Befund nicht, wird er öffentlich zurückgezogen.</p><a class="knopf" href="/mitmachen?befund={E(b["id"])}&amp;stelle={E(b["ort"])}" data-melden="befund">Einwand melden</a></section>' if RUECKKANAL else ''}</aside>
 </div>'''
-    schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber))
+    # Vorschaukarte: was gefunden wurde und auf welcher Stufe es steht; ein verworfener Fund nennt nur seine Stufe
+    _was = '' if akt == 'verworfen' else f'{CODES.get(c, (c,))[0]}' + (f': „{b["treffer"]}“' if b.get('treffer') else '') + '. '
+    schreibe(f'{ber}/{b["id"]}.html', seite(f'{b["id"]} {ortl}', inhalt, url=f'/{ber}/{b["id"]}', md=f'/{ber}/{b["id"]}.md', aktiv=ber,
+                                            beschreibung=f'{_was}{"Messgröße, kein Fehler" if c in MESSGROESSE else "Stufe"}: {STUFE_NAME.get(akt, akt)} ({STUFE_LANG.get(akt, "")}).'))
     schreibe(f'{ber}/{b["id"]}.md', f'---\nid: {b["id"]}\ncode: {c}\nort: {b["ort"]}\nabsatz: "{b.get("absatz", "")}"\nstelle: {b["ort"] + "/" + bst if bst else b["ort"]}\nziel: {b.get("ziel") or ""}\nstufe: {akt}\npruefstufe: {lst}\nherkunft: {herk}\n{'zweitfund: ' + b['zweitfund'] + chr(10) if b.get('zweitfund') else ''}beleg: {b.get("beleg", "")}\n---\n\n'
              f'# {b["id"]} {CODES.get(c, (c,))[0]}\n\nOrt: [{ortl}]({relpfad(f"{ber}/" + b["id"], b["ort"])})\n\n> {b.get("zitat", "")}\n\n'
              + (f'Notiz: {b["notiz"]}\n\n' if b.get('notiz') else '') + (f'## Vorschlag (kein Befund)\n\n{b["vorschlag"]}\n' if b.get('vorschlag') else ''))
@@ -1405,7 +1436,11 @@ def urheber_html(u):
     if u.get('art') == 'maschine':
         return ('maschinell erstellt' + (f' · Auftraggeber: {E(u["auftraggeber"])}' if u.get('auftraggeber') else '')
                 + (f' · Betreiber: {E(u["betreiber"])}' if u.get('betreiber') else '') + (f' · Modell: <span class="mono">{E(u["modell"])}</span>' if u.get('modell') else ''))
-    return E(u.get('name') or '')
+    name = E(u.get('name') or '')
+    if u.get('url'):
+        name = f'<a href="{E(u["url"])}" rel="noopener">{name}</a>'
+    eingang = f' · <a href="{E(REPO)}/issues/{int(u["issue"])}" rel="noopener">Eingang #{int(u["issue"])}</a>' if u.get('issue') and REPO else ''
+    return ('eingereicht von ' if u.get('art') == 'einreichung' else '') + name + eingang
 
 
 def patch_befunde(p):
@@ -1446,8 +1481,11 @@ for p in patches:
 </div><aside class="rand" style="position:static"><section><h2>Urheber</h2><p style="margin:0;font-size:14px">{urheber_html(p.get("urheber"))}</p></section>
 {f"<section><h2>Gestützt auf</h2><ul>{bl}</ul></section>" if bl else ""}
 <section><h2>Stelle</h2><p class="mono" style="margin:0;font-size:13px">{E(p["stelle"])}</p></section>
-<section><a class="knopf" href="/beitraege/{E(p["id"])}.md">{ICON_MD}Als Markdown</a></section></aside></div>'''
-    schreibe(f'beitraege/{p["id"]}.html', seite(p['titel'], inhalt, url=f'/beitraege/{p["id"]}', md=f'/beitraege/{p["id"]}.md', aktiv='beitraege'))
+<section><a class="knopf" href="/beitraege/{E(p["id"])}.md">{ICON_MD}Als Markdown</a></section>
+{f'<section class="melden"><h2>Mitreden</h2><p class="leise">Ein Beitrag ist ein Vorschlag. Einwände und Gegenvorschläge sind erwünscht.</p><a class="knopf" href="/mitmachen?beitrag={E(p["id"])}&amp;stelle={E(p["stelle"])}" data-melden="beitrag">Einwand oder Gegenvorschlag</a></section>' if RUECKKANAL else ''}</aside></div>'''
+    schreibe(f'beitraege/{p["id"]}.html', seite(p['titel'], inhalt, url=f'/beitraege/{p["id"]}', md=f'/beitraege/{p["id"]}.md', aktiv='beitraege',
+                                              beschreibung=f'{ART_ETIKETT.get(p.get("art"), "Beitrag")} zu {norm_label(p["ort"])}: ein Vorschlag mit Wortvergleich und Begründung, keine amtliche Fassung.',
+                                              bild=p['id'] if os.path.exists(os.path.join(HIER, 'statisch', f'og-{p["id"]}.jpg')) else ''))
     if p.get('art') == 'aenderung':
         dl = '\n'.join(f'- {a}\n+ {n}' if a != n else f'  {a}' for a, n in zip(p['alt'].split('\n'), p['neu'].split('\n')))
     elif p.get('art') == 'streichung':
@@ -1643,6 +1681,43 @@ methode = f'''<h1>Methode und Grenzen</h1>
 </div>'''
 schreibe('methode.html', seite('Methode und Grenzen', pfad_html([("/", "de"), (None, "methode")]) + methode, url='/methode', md='/methode.md', aktiv='methode', breit=False))
 schreibe('methode.md', re.sub(r'<[^>]+>', '', methode.replace('<h1>', '# ').replace('<h2>', '\n## ').replace('<li>', '- ').replace('</p>', '\n').replace('&lt;', '<').replace('&gt;', '>')))
+# ============================================================ Mitmachen: der Rückkanal
+# Sammelstelle sind die Issues des öffentlichen Repos; jeder Weg führt dorthin. Die Formulare liegen in .github/ISSUE_TEMPLATE,
+# ihre Feld-ids sind die Namen in den Adressen (issue_url hier, melde() in statisch/app.js).
+# Der Abschnitt #ohne-konto ist der Platz für ein Formular ohne Konto: Es tritt an die Stelle des E-Mail-Wegs, sobald es einen Endpunkt gibt.
+WEGE = [
+    ('befund-melden', 'Fehler im Recht gefunden', 'Ein Verweis ins Leere, ein Datum, das es nicht gibt, eine Zählung mit Lücke. Stelle nennen, Beleg dazu.', 'Fehler melden'),
+    ('befund-falsch', 'Ein Befund stimmt nicht', 'Die Maschine irrt. Wer einen Falschtreffer zeigt, hilft am meisten: Hält der Einwand, wird der Befund öffentlich zurückgezogen.', 'Einwand melden'),
+    ('aenderungsvorschlag', 'Eine Stelle besser fassen', 'Streichen, ändern, kommentieren, mit altem und neuem Wortlaut. Daraus wird ein Beitrag mit Wortvergleich und Änderungsbefehl, auf Wunsch mit Namen.', 'Änderung vorschlagen'),
+    ('idee', 'Seite, Regel oder Werkzeug verbessern', 'Eine Prüfregel, die fehlt. Eine Ansicht, die man braucht. Ein Land, dessen Texte frei verwendbar sind.', 'Idee einreichen'),
+]
+mit = f"""{pfad_html([("/", "de"), (None, "mitmachen")])}
+<h1>Mitmachen</h1>
+<p class="untertitel">Recht ist der Quellcode des Staates, und Quellcode wird besser, wenn viele hinsehen. Wer etwas findet, sagt es hier. Jede Einreichung landet öffentlich im Repository und bekommt eine Antwort.</p>
+<p class="band" id="vorbefuellt" hidden></p>
+<div class="einstiege zwei">
+{"".join(f'<a class="einstieg" href="{E(issue_url(v))}" data-vorlage="{v}" rel="noopener"><h3>{E(t)}</h3><p>{E(x)}</p><span class="knopf">{E(k)} →</span></a>' for v, t, x, k in WEGE)}
+</div>
+<div class="prosa">
+<h2>Was dann passiert</h2>
+<ol>
+<li><strong>Eingang.</strong> Die Einreichung steht als Issue im Repository, für alle lesbar.</li>
+<li><strong>Gesichtet.</strong> Jemand liest sie am Text. Ein gemeldeter Fehler durchläuft dieselben Stufen wie jeder Befund: Als Fehler gilt erst, was zwei Lesungen übersteht.</li>
+<li><strong>Übernommen oder abgelehnt.</strong> Ein übernommener Vorschlag erscheint unter <a href="/beitraege">Beiträge</a>, auf Wunsch mit Namen. Eine Ablehnung nennt ihren Grund.</li>
+</ol>
+<section id="ohne-konto">
+<h2>Ohne GitHub-Konto</h2>
+<p>Eine E-Mail genügt: <a href="mailto:{E(KONTAKT)}?subject={urllib.parse.quote("Einreichung offenes Recht")}" data-mail>{E(KONTAKT)}</a>. Stelle und Beleg nennen. Veröffentlicht wird daraus nur, was die Absenderin oder der Absender freigibt.</p>
+</section>
+<h2>Für Agenten</h2>
+<p>{f'Der MCP-Server <span class="mono">{E(MCP_URL)}</span> liest das Archiv, er schreibt nicht. ' if MCP_URL else ''}Wer mit einem Agenten arbeitet, reicht dessen Fund über dieselben Formulare ein und nennt Modell und Auftraggeber. Alle Daten gibt es auch als <a href="/api">JSON</a> und <a href="/llms.txt">Markdown</a>.</p>
+<h2>Quelltext</h2>
+<p>Werkzeug, Regeln und diese Seite stehen unter der Apache-Lizenz 2.0 im Repository <a href="{E(REPO)}" rel="noopener">{E(REPO.removeprefix("https://"))}</a>. Einreichungen stehen unter derselben Lizenz. Das Archiv gibt keinen Rechtsrat; es beantwortet keine Fragen zum Einzelfall.</p>
+</div>"""
+if RUECKKANAL:
+    schreibe('mitmachen.html', seite('Mitmachen', mit, url='/mitmachen', aktiv='mitmachen', breit=False,
+                                     beschreibung='Fehler im Recht melden, einem Befund widersprechen, eine Stelle besser fassen: vier Wege, alle öffentlich im Repository.'))
+
 imp = '''<h1>Impressum</h1>
 <div class="prosa">
 <h2>Angaben nach § 5 DDG</h2>
@@ -1761,10 +1836,11 @@ schreibe('llms.txt', f'''# {NAME}
 - [Methode und Grenzen](/methode.md)
 ''')
 schreibe('.vercelignore', '.bau.json\n.inhalte.json\n.env*\n.gitignore\n')
-schreibe('robots.txt', 'User-agent: *\nDisallow: /\n')
-schreibe('vercel.json', json.dumps({
-    'cleanUrls': True, 'trailingSlash': False,
-    'headers': [
+# Suchmaschinen bleiben gesperrt. Mit "vorschau_abrufer": true in konfig.json dürfen nur die Abrufer herein, die beim Teilen
+# eines Links die Vorschaukarte holen; ohne den Schalter gibt es bei X, LinkedIn und anderen keine Karte.
+ABRUFER = ['Twitterbot', 'facebookexternalhit', 'Facebot', 'LinkedInBot', 'WhatsApp', 'Slackbot-LinkExpanding', 'Slackbot', 'TelegramBot', 'Discordbot']
+schreibe('robots.txt', (''.join(f'User-agent: {a}\n' for a in ABRUFER) + 'Allow: /\n\n' if KONFIG.get('vorschau_abrufer') else '') + 'User-agent: *\nDisallow: /\n')
+VERCEL_KOPF = [
         {'source': '/(.*)', 'headers': [{'key': 'X-Robots-Tag', 'value': 'noindex, nofollow'}, {'key': 'X-Content-Type-Options', 'value': 'nosniff'},
                                         {'key': 'Referrer-Policy', 'value': 'no-referrer'}, {'key': 'Permissions-Policy', 'value': 'interest-cohort=(), browsing-topics=()'},
                                         {'key': 'Content-Security-Policy', 'value': "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"}]},
@@ -1772,7 +1848,9 @@ schreibe('vercel.json', json.dumps({
         {'source': '/llms.txt', 'headers': [{'key': 'Content-Type', 'value': 'text/plain; charset=utf-8'}]},
         {'source': '/statisch/(.*)', 'headers': [{'key': 'Cache-Control', 'value': 'public, max-age=600, stale-while-revalidate=86400'}]},
         {'source': '/api/(.*)', 'headers': [{'key': 'Access-Control-Allow-Origin', 'value': '*'}]},
-    ],
+]
+schreibe('vercel.json', json.dumps({
+    'cleanUrls': True, 'trailingSlash': False, 'headers': VERCEL_KOPF,
     'redirects': [
         {'source': '/(.*)', 'has': [{'type': 'host', 'value': 'www.offenesrecht.de'}], 'destination': 'https://offenesrecht.de/$1', 'permanent': True},
         {'source': '/patches', 'destination': '/beitraege', 'permanent': False},
@@ -1804,6 +1882,20 @@ if not nur:
             veraltet += 1
     if veraltet:
         print(f'veraltet verschoben: {veraltet} nach {os.path.relpath(ziel_v, HIER)}', file=sys.stderr)
+if args.start_vorschau and _bund_g:
+    # Die Vorschau trägt dieselben Kopfzeilen wie die Produktion (sonst fällt erst live auf, was die Sicherheitsrichtlinie sperrt)
+    # und je Seitentyp eine Musterseite; alles andere holt Vercel von der Live-Seite.
+    _muster = ['mitmachen.html', 'robots.txt', 'bund/bgb/823.html', 'beitraege/index.html'] + [f'beitraege/{p["id"]}.html' for p in patches[-2:]] \
+        + ([burl(_bsp).lstrip('/') + '.html'] if _bsp else [])
+    for rel in _muster:
+        if os.path.exists(os.path.join(OUT, rel)):
+            os.makedirs(os.path.dirname(os.path.join(_v, rel)), exist_ok=True)
+            shutil.copyfile(os.path.join(OUT, rel), os.path.join(_v, rel))
+        elif os.path.exists(os.path.join(_v, rel)):  # Seite gibt es in diesem Stand nicht mehr (Schalter aus): aus der Vorschau nehmen, nicht löschen
+            os.makedirs(os.path.join(HIER, '.cache', 'veraltet'), exist_ok=True)
+            os.replace(os.path.join(_v, rel), os.path.join(HIER, '.cache', 'veraltet', time.strftime('%Y%m%d-%H%M%S-') + rel.replace('/', '_')))
+    json.dump({'cleanUrls': True, 'trailingSlash': False, 'headers': VERCEL_KOPF,
+               'rewrites': [{'source': '/:pfad(.*)', 'destination': 'https://offenesrecht.de/:pfad'}]}, open(os.path.join(_v, 'vercel.json'), 'w'), indent=1)
 json.dump(INHALTE, open(INHALTE_P, 'w'), separators=(',', ':'))
 print(f'geschrieben {GESCHRIEBEN[0]}, unverändert {GESCHRIEBEN[1]}', file=sys.stderr)
 dateien = sum(len(fs) for _, _, fs in os.walk(OUT))

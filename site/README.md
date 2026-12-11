@@ -59,11 +59,17 @@ Quelle in `FREMD` in `startseite.py`. Die Dateien der Szene liegen in `start/`.
     python3 site/bau.py --start-vorschau site/.cache/start-vorschau   # eigener kleiner Ordner
     python3 site/dienen.py 4322 site/.cache/start-vorschau            # lokal ansehen
 
-Der Vorschau-Ordner enthält nur die Startseite; seine `vercel.json` leitet alles andere auf
-offenesrecht.de. Live ist die Seite über `"startseite": "neu"` in `konfig.json` (gesetzt seit 11.12.2026);
-ohne den Schalter baut `bau.py` wieder die frühere Startseite. Die Vorschau hat keine Sicherheitsrichtlinie,
-die Produktion schon (`style-src 'self'`): keine `style`-Attribute im HTML der Startseite, Werte gehören in
-`start.css`. Ohne WebGL, bei reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
+Der Vorschau-Ordner enthält die Startseite und je Seitentyp eine Musterseite (`/mitmachen`, eine Norm, ein
+Befund, Beiträge); seine `vercel.json` leitet alles andere auf offenesrecht.de und trägt dieselben Kopfzeilen
+wie die Produktion, auch die Sicherheitsrichtlinie (`style-src 'self'`): keine `style`-Attribute im HTML der
+Startseite, Werte gehören in `start.css`. Live ist die Seite über `"startseite": "neu"` in `konfig.json`
+(gesetzt seit 11.12.2026); ohne den Schalter baut `bau.py` wieder die frühere Startseite. Ohne WebGL, bei
+reduzierter Bewegung und auf schwachen Geräten bleibt das Standbild.
+
+Tiefe Links: `/#bgb` wählt die Säule des Regelwerks, `/#viertel-4` ein Viertel. Die Infotafel steht dann
+sofort, der Flug ist kurz und endet auf der Säule; bestätigte Funde des Regelwerks stehen oben in der Tafel
+(`/#lngg` zeigt den „31. Juni 2025“). Die Tafel schreibt ihre Adresse in die Zeile des Browsers und hat einen
+Knopf „Link kopieren“. Ohne Szene führt ein tiefer Link zum Regelwerk selbst (`/bund/lngg`).
 
 Fremdes Material in `start/`: Erdbild NASA Blue Marble Next Generation (gemeinfrei), three.js 0.187 (MIT,
 mit esbuild zu `three.min.js` gebündelt), Schrift Barlow (SIL OFL 1.1). Ländergrenzen wie in der Karte.
@@ -98,6 +104,41 @@ Adresse ist `<kennung>/<schluessel>` (`bund/bgb/823/abs1`), im Browser `/bund/bg
 `/bund/bgb/823/abs1` leitet dorthin um. Sätze trägt der Datenvertrag nicht, sie haben noch keinen
 Schlüssel. Regeln in `site/stellen.py`, genutzt von Bau und MCP-Server.
 
+## Teilen
+
+Jede Seite trägt `canonical`, die `og:`-Angaben und `twitter:card` (in `seite()` in `bau.py`); die Adresse
+davor steht in `konfig.json` (`basis`). Die Bilder liegen in `statisch/og-*.jpg`, 1200 × 630: eines für die
+Startseite, eines je Seitentyp (`gesetz`, `befund`, `beitrag`, `seite`) und eines je Beitrag. Sie entstehen
+aus der echten Szene:
+
+    python3 site/dienen.py 4399 &                  # Server auf site/out
+    PLAYWRIGHT=<pfad>/playwright/index.mjs node site/werkzeug/ogbild.mjs http://127.0.0.1:4399
+
+Neu laufen lassen, wenn sich die Zahl der Regelwerke ändert oder ein Beitrag dazukommt.
+
+`robots.txt` sperrt alles. Die Abrufer von X, LinkedIn, Facebook, WhatsApp, Slack, Telegram und Discord
+holen dann keine Vorschaukarte. `"vorschau_abrufer": true` in `konfig.json` lässt genau diese Abrufer zu;
+Suchmaschinen bleiben gesperrt (`robots.txt`, `X-Robots-Tag`, `meta robots`). Eingeschaltet seit 11.12.2026.
+Achtung: Wen `robots.txt` aussperrt, der liest das `noindex` nicht. Eine gesperrte Adresse, auf die andere
+verlinken, kann eine Suchmaschine deshalb ohne Inhalt als bloße Adresse führen.
+
+## Mitmachen (Rückkanal)
+
+Schalter: `"rueckkanal": true` in `konfig.json`; aus, bis Mathias ihn freigibt. Für eine Vorschau baut
+`bau.py --rueckkanal` ihn auch bei ausgeschaltetem Schalter. Ohne ihn gibt es weder `/mitmachen` noch
+Repo-Link oder Meldeknöpfe.
+
+Sammelstelle sind die Issues des Repos (`repo` in `konfig.json`). Die Formulare liegen in
+`.github/ISSUE_TEMPLATE/`; ihre Feld-ids sind die Namen in den Adressen, mit denen die Seite sie vorbefüllt.
+Wer eine id ändert, ändert sie an zwei Stellen: `issue_url` in `bau.py` und `VORLAGEN` in `statisch/app.js`.
+
+- `/mitmachen`: die vier Wege. Mit `?stelle=…`, `?befund=…` oder `?beitrag=…` sind die Knöpfe vorbefüllt.
+- Norm, Befund und Beitrag tragen im HTML einen Link nach `/mitmachen?…` (`data-melden`); `app.js` macht
+  daraus die direkten Knöpfe ins Formular und einen vorbefüllten `mailto:`-Link.
+- Die Infotafel einer Säule auf der Startseite hat „Vorschlag zu diesem Regelwerk“.
+- Der Abschnitt `#ohne-konto` auf `/mitmachen` ist der Platz für ein Formular ohne Konto; bis es einen
+  Endpunkt gibt, steht dort die E-Mail-Adresse (`kontakt` in `konfig.json`).
+
 ## Beiträge
 
 Eine JSON-Datei je Beitrag in `site/beitraege/`. Drei Arten: `kommentar`, `aenderung`, `streichung`.
@@ -109,7 +150,7 @@ Eine JSON-Datei je Beitrag in `site/beitraege/`. Drei Arten: `kommentar`, `aende
 | `stelle` | Stellenadresse, etwa `bund/ao-1977/93/abs2` (oder nur die Norm) |
 | `satz`, `nummer` | optional, genauer als die Stelle |
 | `titel`, `datum`, `stufe` | Kurztitel, Datum, `entwurf` oder `geprueft` |
-| `urheber` | Mensch: `{art: mensch, name}`; Maschine: `{art: maschine, auftraggeber, betreiber, modell}` |
+| `urheber` | Mensch: `{art: mensch, name}`; Einreichung über den Rückkanal: `{art: einreichung, name, url?, issue}` (zeigt „eingereicht von …“ und den Eingang); Maschine: `{art: maschine, auftraggeber, betreiber, modell}` |
 | `alt`, `neu` | Ausgangswortlaut und neuer Wortlaut (bei Streichung kein `neu`, bei Kommentar keines von beiden) |
 | `begruendung`, `offen` | Begründung; offene Fragen |
 | `befunde`, `codes` | gestützt auf diese Befund-IDs; oder auf alle Befunde dieser Codes an der Norm |
