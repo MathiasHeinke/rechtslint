@@ -1,0 +1,20 @@
+{
+ "id": "",
+ "art": "aenderung",
+ "stelle": "bund/eu-fahrgrbusv/1/abs2",
+ "titel": "EU-FahrgRBusV § 1: Frist für den ersten Bericht von 2015 streichen",
+ "stufe": "entwurf",
+ "datum": "2026-12-11",
+ "urheber": {
+  "art": "maschine",
+  "auftraggeber": "Mathias Heinke",
+  "betreiber": "EVE (Claude Code)",
+  "modell": "claude-fable-5-2"
+ },
+ "befunde": [],
+ "codes": [],
+ "alt": "Der erste Bericht im Sinne des Absatzes 1, der den Zeitraum ab dem 27. Juli 2013 bis zum 31. Dezember 2014 erfasst, ist bis zum 1. Juni 2015 zu veröffentlichen. Die nachfolgenden Berichte für die sich jeweils anschließenden Zeiträume sind jeweils bis 1. Juni des Jahres zu veröffentlichen, das dem Berichtszeitraum folgt.",
+ "neu": "Die Berichte sind jeweils bis 1. Juni des Jahres zu veröffentlichen, das dem Berichtszeitraum folgt.",
+ "begruendung": "Satz 1 regelt allein den ersten Bericht, der bis zum 1. Juni 2015 fällig war. Seitdem gilt nur noch Satz 2. Ohne Satz 1 braucht Satz 2 die Worte „nachfolgenden“ und „für die sich jeweils anschließenden Zeiträume“ nicht mehr; den Zeitraum von zwei Kalenderjahren nennt schon Absatz 1. Das Pflichteninventar führt Satz 1 als Pflicht mit abgelaufener Frist (P-eu-fahrgrbusv-0002).",
+ "offen": "Der erste Bericht legt den Rhythmus fest (Berichtszeiträume enden in geraden Jahren). Entfällt Satz 1, steht das nicht mehr im Text; ob das durch die Praxis seit 2015 hinreichend feststeht oder ein Stichtag bleiben soll."
+}

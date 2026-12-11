@@ -1,0 +1,20 @@
+{
+ "id": "",
+ "art": "streichung",
+ "stelle": "bund/sgb-6/220/abs3",
+ "satz": 2,
+ "titel": "SGB VI § 220: Sparziel für das Jahr 2010 streichen",
+ "stufe": "entwurf",
+ "datum": "2026-12-11",
+ "urheber": {
+  "art": "maschine",
+  "auftraggeber": "Mathias Heinke",
+  "betreiber": "EVE (Claude Code)",
+  "modell": "claude-fable-5-2"
+ },
+ "befunde": [],
+ "codes": [],
+ "alt": "Die Deutsche Rentenversicherung Bund wirkt darauf hin, dass die jährlichen Verwaltungs- und Verfahrenskosten bis zum Jahr 2010 um 10 vom Hundert der tatsächlichen Ausgaben für Verwaltungs- und Verfahrenskosten für das Kalenderjahr 2004 vermindert werden.",
+ "begruendung": "Der Satz gibt ein Ziel für das Jahr 2010 vor, gemessen an den Ausgaben des Jahres 2004. Das Zieljahr liegt 16 Jahre zurück; auf das Ziel kann heute niemand mehr hinwirken. Das Pflichteninventar führt den Satz als Pflicht mit abgelaufener Frist (P-sgb-6-0375).",
+ "offen": "Satz 3 verlangt seit 2007 einen jährlichen Bericht über die Entwicklung der Kosten und Satz 4 knüpft daran an. Beide bleiben auch ohne Satz 2 verständlich; ob der Bericht ohne das Sparziel noch gebraucht wird, ist eine eigene Frage. Ob das Ziel erreicht wurde, ist hier nicht geprüft."
+}
