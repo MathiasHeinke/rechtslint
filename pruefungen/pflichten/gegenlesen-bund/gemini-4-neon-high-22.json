@@ -1,0 +1,30 @@
+[
+  {
+    "fall": 169,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift beschreibt lediglich den Inhalt und Ablauf einer Situationsaufgabe in der Meisterprüfung und begründet keine eigenständige Rechtspflicht außerhalb der Prüfung. Inhaltlich betreffen die Angaben zwar eine Dokumentationshandlung des Prüflings, doch Inhalte von Prüfungen gehören nicht in das Pflichtenverzeichnis."
+  },
+  {
+    "fall": 170,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der zitierte Satz enthält eine reine Begriffsbestimmung beziehungsweise Bemessungsregel für den Wert eines Gutes im Sinne der Gebührenverordnung. Es wird weder eine Handlung angeordnet noch jedermann als Adressat verpflichtet."
+  },
+  {
+    "fall": 171,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Die Textstelle beschreibt einen technischen Arbeitsschritt innerhalb einer Labor- und Messvorschrift (Biotest an Nachweispflanzen), der niemandem eigenständig eine Rechtspflicht auferlegt. Zudem nennt der gezeigte Text keinen Anlagenbetreiber als Adressaten, sondern schildert lediglich die Versuchsdurchführung."
+  },
+  {
+    "fall": 172,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet das Bundesamt zwingend dazu, jede Übermittlung mit den genannten vier Angaben zum Zwecke der Datenschutzkontrolle und Datensicherung zu protokollieren. Damit liegt ein verbindlicher behördlicher Verfahrensschritt in Form einer Aufzeichnungspflicht vor."
+  }
+]

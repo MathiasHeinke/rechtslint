@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 81,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 verpflichtet die Vertragsparteien der Selbstverwaltung (als Dritte) verbindlich dazu, die Übergangseinzelheiten zur erstmaligen Anwendung der TI-Pauschale in ihrer Vereinbarung festzulegen. Adressat und Art (Handlung) treffen zu."
+  },
+  {
+    "fall": 82,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Anlage 2 enthält lediglich technische Untersuchungs- und Messvorschriften (DIN-Normen) zur Probenbehandlung, ohne selbst einen Adressaten oder eine eigenständige Handlungspflicht anzuordnen. Zudem erfindet die Zeile mit „jeder“ einen unzutreffenden Adressaten."
+  },
+  {
+    "fall": 83,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 4 ordnet für nicht genehmigungsfähige Tiere oder Pflanzen zwingend die sofortige Einziehung als gebundene Maßnahme der Zollbehörde an. Adressat (Behörde) und Art (Entscheidung) sind zutreffend."
+  },
+  {
+    "fall": 84,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift ist ein Bußgeldtatbestand, der keine eigenständige Pflicht begründet und zudem in der Zeile abgebrochen wiedergegeben wird. Adressat und Art sind daher unzutreffend."
+  },
+  {
+    "fall": 85,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 verpflichtet die leistende Behörde zwingend, Leistungen so zu erbringen, dass sie dem Verursacher wirtschaftlich nicht zugutekommen. Auch wenn der Adressat nur aus dem Zusammenhang hervorgeht, treffen Behörde und Art (Handlung) zu."
+  },
+  {
+    "fall": 86,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift bindet die ausgestaltende Behörde zwar verpflichtend („sind … zu berücksichtigen“), formuliert aber einen allgemeinen materiellen Abwägungs- und Ausgestaltungsmaßstab statt eines konkreten Verfahrensschritts. Als Art passt daher eher eine Entscheidungsvorgabe als eine Handlung."
+  },
+  {
+    "fall": 87,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 6 regelt ein Antragserfordernis des Prüflings, mit dem er bei Entscheidungsrelevanz eine zwingende mündliche Ergänzungsprüfung auslösen kann, während diese sonst nur im Ermessen des Prüfungsausschusses steht. Adressat (Bürger) und Art (Antrag) stimmen."
+  },
+  {
+    "fall": 88,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Anlage 10 ist lediglich das amtliche Umschlagmuster mit einem aufgedruckten Hinweis zur Briefwahlfrist und begründet keine Rechtspflicht, zumal der Wahlbrief laut Folgesatz auch abgegeben werden kann. Der zitierte Aufdruck richtet sich zwar an Wähler, stellt aber keine Handlungspflicht, sondern eine bloße Obliegenheit dar."
+  }
+]

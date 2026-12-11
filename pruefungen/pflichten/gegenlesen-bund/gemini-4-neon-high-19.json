@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 145,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Nummer 11 ordnet einen klaren Genehmigungsvorbehalt an, wonach wissenschaftliche Arbeiten an Naturschutzobjekten nur in Abstimmung und mit Genehmigung der Nationalparkverwaltung durchgeführt werden dürfen. Da solche Arbeiten sowohl von Privatpersonen als auch von Unternehmen vorgenommen werden können, treffen der Adressat „jeder“ und die Art „genehmigung“ zu."
+  },
+  {
+    "fall": 146,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Satz 5 begründet eine eindeutige Duldungspflicht für die in den Sätzen 2 bis 4 genannten Maßnahmen der Bundesanstalt. Adressaten sind nach Satz 1 jedoch nur Institute sowie Finanzholding- und gemischte Finanzholding-Gesellschaften (also Unternehmen, nicht „jeder“), und es handelt sich um eine Duldungs-, nicht um eine Auskunftspflicht."
+  },
+  {
+    "fall": 147,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift regelt Teilnahme- und Gebotsvoraussetzungen (Obliegenheiten) für Biomasseanlagen in einer freiwilligen Ausschreibung, einschließlich einer vorherigen Genehmigung und Registermeldung, aber keine unbedingte allgemeine Pflicht. Zudem nennt die Zeile die Anlage selbst statt der bietenden Unternehmen als Adressaten, und die zusammengefassten Punkte betreffen Zustands- und Genehmigungsvoraussetzungen statt einer bloßen Handlungspflicht."
+  },
+  {
+    "fall": 148,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 2 ordnet zwingend einen behördlichen Verfahrensschritt an, indem das Bundesministerium für Gesundheit die genehmigten Richtlinienänderungen durch Bekanntmachung einer Neufassung im Bundesanzeiger bekannt zu machen hat. Sowohl der Adressat „behoerde“ als auch die Art „bekanntmachung“ entsprechen dem Text."
+  },
+  {
+    "fall": 149,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Anlage 7 enthält lediglich eine technische Farbbeschreibung zur Ausführung der Kennzeichnungspflicht aus § 8 und nennt selbst keinen Adressaten, formuliert aber mit der Druckvorgabe in Schwarz eine verbindliche Ausführungsanforderung. Da sich die Kennzeichnung vorverpackter Lebensmittel an Unternehmen richtet und das Drucken eine Handlung beschreibt, passen Adressat und Art grundsätzlich."
+  },
+  {
+    "fall": 150,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 1 begründet eine klare gesetzliche Mitteilungspflicht für Inhaber bestimmter Netto-Leerverkaufspositionen gegenüber der Bundesanstalt. Da „Wer ... Inhaber ... ist“ sowohl Privatpersonen als auch Unternehmen erfasst, stimmen der Adressat „jeder“ und die Art „anzeige“."
+  },
+  {
+    "fall": 151,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 1 verpflichtet den von der Prüfung zurücktretenden Prüfling ausdrücklich zur unverzüglichen schriftlichen Mitteilung der Rücktrittsgründe an den Vorsitzenden des Prüfungsausschusses. Es handelt sich um eine verfahrensbezogene Anzeigepflicht für natürliche Personen („buerger“)."
+  },
+  {
+    "fall": 152,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 beschreibt ausschließlich die fachlichen Inhalte und Aufgaben des Meisterprüfungsprojekts, und bloße Inhalte von Prüfungen begründen keine eintragungsfähige Pflicht. Der Adressat „buerger“ (Prüfling) und die Zuordnung zu Handlungen entsprechen zwar dem Wortlaut, ändern aber nichts am fehlenden Pflichtcharakter."
+  }
+]

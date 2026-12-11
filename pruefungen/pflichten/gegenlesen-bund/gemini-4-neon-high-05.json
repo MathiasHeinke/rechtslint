@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 33,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 7 Satz 2 ordnet als behördlichen Verfahrensschritt und Antragserfordernis an, dass die zuständige Behörde auf Antrag eine Kauf- oder Verwaltungsoption erteilt. Dass inhaltlich eine Kommission per Stimmenmehrheit entscheidet, ändert nicht daran, dass die Erteilung der Option der zuständigen Behörde zugewiesen ist."
+  },
+  {
+    "fall": 34,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Der Satz schreibt zwingend den Inhalt des gerichtlichen Verhandlungsprotokolls vor, was der Sache nach eine gerichtliche Aufzeichnungspflicht begründet, aber keinen Verfahrensschritt einer Behörde oder Gemeinde betrifft. Ein Gericht ist keine Behörde und gehört im Adressatenschema nicht unter „behoerde“, sondern allenfalls unter „dritte“."
+  },
+  {
+    "fall": 35,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 8a ordnet zwingend an („müssen ... gemacht sowie ... angegeben werden“), dass Frischplasma- und Blutzellzubereitungen mit bestimmten Mindestangaben gekennzeichnet werden. Dies begründet eine klare Handlungspflicht für die herstellenden bzw. in Verkehr bringenden Unternehmen."
+  },
+  {
+    "fall": 36,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 Satz 3 verpflichtet den Beamten ausdrücklich zur Auskunft über die Einnahmen aus seiner Nebentätigkeit. Da der Beamte hier als betroffene Privatperson gegenüber seinem Dienstherrn und nicht als Behörde handelt, treffen Adressat und Art zu."
+  },
+  {
+    "fall": 37,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 1 verpflichtet die nach der Verordnung (EU) 2022/858 vorlagepflichtigen Unternehmen zwingend dazu, die Unterlagen bei der Bundesanstalt in deutscher Sprache einzureichen. Als Vorgabe für die Einreichung von Unterlagen gegenüber der Aufsichtsbehörde passen Adressat und Einordnung als Nachweis- bzw. Vorlagepflicht."
+  },
+  {
+    "fall": 38,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 3 legt im Anschluss an die Gleichwertigkeitsprüfung nach Satz 1 als zwingenden Verfahrensschritt der Behörde fest, dass die Gleichwertigkeit durch eine Bescheinigung bestätigt wird. Adressat und Einordnung als behördliche Entscheidung sind im Zusammenhang des Absatzes zutreffend."
+  },
+  {
+    "fall": 39,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Während Satz 1 nur eine Kann-Befugnis enthält, ordnet der zitierte Satz 2 zwingend an („setzt ... aus oder stellt ... ein“), dass der Betreiber im Falle einer Maßnahme nach Satz 1 auch den Handel mit verbundenen Derivaten aussetzt oder einstellt, soweit dies erforderlich ist. Damit besteht eine bedingte Handlungspflicht für das betreibende Unternehmen."
+  },
+  {
+    "fall": 40,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift erlegt dem Versicherten keine eigenständige Handlungspflicht auf, sondern formuliert eine Nachweisobliegenheit als Voraussetzung für die Anerkennung von Lehr- und Ausbildungszeiten als Wartezeiten („können ... nur dann ... anerkannt werden, wenn“). Soweit der Versicherte die Anerkennung anstrebt, muss er den Nachweis allerdings durch die genannten Dokumente führen."
+  }
+]

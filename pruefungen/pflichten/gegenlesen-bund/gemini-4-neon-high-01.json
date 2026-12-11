@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 1,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift beschreibt ausschließlich Inhalte und Kompetenzanforderungen eines Prüfungsbereichs, die keine eigene Pflicht begründen. Zudem ordnet der Text keine Handlungspflicht zur Durchführung von Gesprächen an, sondern benennt lediglich die in der Prüfung nachzuweisende Befähigung."
+  },
+  {
+    "fall": 2,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Norm schreibt zwingend einen Verfahrensschritt für die Durchführung des praktischen Teils der Kenntnisprüfung vor, nämlich die Abnahme durch zwei spezifisch qualifizierte Fachprüfer. Auch wenn die Prüfungsbehörde im gezeigten Absatz nicht ausdrücklich genannt wird, trifft diese Verfahrensvorgabe der Sache nach die für die Prüfungsdurchführung zuständige Behörde."
+  },
+  {
+    "fall": 3,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 2 begründet ein frist- und anlassgebundenes Antragserfordernis für Prüfungsteilnehmer, die bei der Prüfungsanmeldung die Anwendung der bisherigen Vorschriften erreichen möchten. Adressat und Art entsprechen dem Wortlaut, auch wenn die Antragstellung als Übergangsoption ausgestaltet ist."
+  },
+  {
+    "fall": 4,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Satz 4 enthält mit der Formulierung „kann eine zusätzliche Sicherheit verlangt werden“ lediglich eine behördliche Kann-Befugnis und begründet noch keine unmittelbare Pflicht. Außerdem richtet sich die Befugnis an die Behörde, und selbst als Betroffene sind „der Sachverständige oder das Unternehmen, dem er angehört“ keine Dritten im Sinne von Kammern, Kassen oder Verbänden, sondern Private beziehungsweise Unternehmen."
+  },
+  {
+    "fall": 5,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet unmittelbar den Dienstherrn zur Gewährung von Sonderurlaub und normiert die ärztlichen Bescheinigungen nur als Anspruchsvoraussetzung beziehungsweise Obliegenheit, nicht als allgemeine Pflicht bei Erkrankung eines Kindes. Faktisch begründet sie für Beamtinnen und Beamte jedoch ein konkretes Nachweiserfordernis zur Inanspruchnahme des Sonderurlaubs."
+  },
+  {
+    "fall": 6,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Abschnitt 4 verpflichtet die Untersuchungsstellen ausdrücklich, die Verlässlichkeit ihrer Analysenergebnisse durch geeignete Maßnahmen zur Qualitätssicherung und -kontrolle abzusichern. Es handelt sich um eine klare Handlungspflicht, die zutreffend den Untersuchungsstellen als beteiligten Fach- und Prüfstellen zugeordnet ist."
+  },
+  {
+    "fall": 7,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 ordnet eine zwingende Handlungspflicht zur vorzeitigen Löschung von Aufzeichnungen an, sobald der Schutzbedarf entfallen ist. Der gezeigte Text nennt jedoch keinen Adressaten, und die in der Zeile aufgeführte „Bundesrepublik Deutschland – Finanzagentur GmbH“ ist als privatrechtliche GmbH keine Behörde."
+  },
+  {
+    "fall": 8,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Die Regelung verpflichtet Arbeitgeber verbindlich, bei zu versteuernder Fahrtkostenabgeltung von der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Die zitierte Pflicht besteht jedoch unmittelbar in der Ausübung dieses steuerlichen Wahlrechts (Handlung) und nicht eigenständig in einer Geldzahlung, auch wenn das anschließende Überwälzungsverbot faktisch zur Steuertragung durch den Arbeitgeber führt."
+  }
+]

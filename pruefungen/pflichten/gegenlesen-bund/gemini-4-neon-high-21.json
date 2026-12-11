@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 161,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 7 enthält lediglich eine Ermächtigung des Auswärtigen Amts zum Erlass einer Rechtsverordnung und begründet keine Pflicht. Entsprechend treffen weder der Adressat („jeder“) noch die Einordnung als Handlungspflicht zu."
+  },
+  {
+    "fall": 162,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift regelt lediglich den Inhalt der Meisterprüfung und erlegt außerhalb der freiwilligen Prüfung niemandem eine Rechtspflicht auf. Adressat („buerger“ für den Prüfling) und Art („handlung“) passen zwar zum Wortlaut des Satzes, ein Eintrag als Pflicht ist aber nicht berechtigt."
+  },
+  {
+    "fall": 163,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 normiert ausdrücklich eine zivilrechtliche Obliegenheit und keine durchsetzbare Rechtspflicht, begründet aber faktisch eine form- und fristgebundene Anzeigelast zur Wahrung eigener Ansprüche. Der Adressat „dritte“ ist falsch, weil „der Dritte“ hier der geschädigte Bürger oder das geschädigte Unternehmen („jeder“) und keine Institution wie eine Kammer oder Kasse ist; die Art „anzeige“ stimmt."
+  },
+  {
+    "fall": 164,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 Satz 2 ordnet ausdrücklich eine gesetzliche Kostentragungspflicht für den Kunden oder Hauseigentümer an, auch wenn sich der konkrete Anlass („Absatz 2 Satz 5“) erst aus dem nicht abgedruckten Verweis ergibt. Da sowohl Bürger als auch Unternehmen betroffen sein können, stimmen der Adressat „jeder“ und die Art „zahlung“."
+  },
+  {
+    "fall": 165,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Nummer 1.1.1 des Anhangs IV ist eine rein technische Prüf- und Messbedingung für Prüfstandsläufe, die niemandem eine eigene Pflicht oder einen behördlichen Verfahrensschritt auferlegt. Eine Behörde als Adressat nennt der Text nicht, und eine Handlungspflicht im Sinne der Kategorie „handlung“ liegt nicht vor."
+  },
+  {
+    "fall": 166,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Absatz 1 Satz 1 verpflichtet die Gemeindebehörde zu einem fristgebundenen Verfahrensschritt, sodass Pflichtcharakter und Adressat („gemeinde“) zutreffen. Die Art „beteiligung“ ist jedoch unzutreffend, weil das Anfordern eines Verzeichnisses eine Verfahrenshandlung beziehungsweise Datenabfrage und keine Beteiligung an einer Entscheidung ist."
+  },
+  {
+    "fall": 167,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 1 begründet die gesetzliche Prüfungspflicht, wonach die Investmentaktiengesellschaft mit veränderlichem Kapital Jahresabschluss und Lagebericht durch einen Abschlussprüfer prüfen lassen muss. Adressat („unternehmen“) und Art („handlung“) sind zutreffend eingeordnet."
+  },
+  {
+    "fall": 168,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Absatz 1 Satz 3 schreibt dem Landeswahlleiter einen verbindlichen Verfahrensschritt vor, womit Pflichtcharakter und Adressat („behoerde“) zutreffen. Die elektronische Übersendung der geprüften Landeslisten ist jedoch eine Weiterleitung von Wahlunterlagen und kein „bericht“."
+  }
+]

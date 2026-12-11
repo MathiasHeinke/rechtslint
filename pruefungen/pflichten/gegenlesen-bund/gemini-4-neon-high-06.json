@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 41,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Die Soll-Vorschrift ordnet für den Regelfall zwar einen Verfahrensschritt bei der Aufgabenstellung an, steht aber im Rahmen von Prüfungsvorgaben und enthält kein striktes Muss. Zudem ist der Gesellenprüfungsausschuss als Organ einer Handwerkskammer oder Innung kein Adressat der Kategorie „behoerde“, sondern „dritte“."
+  },
+  {
+    "fall": 42,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 1 regelt lediglich die örtliche Zuständigkeit, indem er bestimmt, in welches Schiffsregister ein Schiff einzutragen ist, begründet aber keine Eintragungspflicht des Eigentümers. Weder nennt der Text den Eigentümer als Adressaten noch verpflichtet er ihn zum „Eintragenlassen“."
+  },
+  {
+    "fall": 43,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text ordnet für qualifizierte Mittlere Wertpapierinstitute eine verbindliche dreijährliche Meldepflicht zum geschlechtsspezifischen Lohngefälle mit festen Fristen und vorgeschriebenen Formularen an. Adressat („unternehmen“) und Art („erklaerung“) treffen zu."
+  },
+  {
+    "fall": 44,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet das Umweltbundesamt, bei Vorliegen der genannten Voraussetzungen auf Antrag einen Projektträgerwechsel festzustellen, und verlangt diese Feststellung für den Übergang der Rechte und Pflichten. Adressat („behoerde“) und Art („entscheidung“) sind zutreffend."
+  },
+  {
+    "fall": 45,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Satz 3 enthält lediglich eine technische Beschaffenheitsvorgabe für digitale Wildmarken, deren Verwendung die Behörde nach Satz 2 nur fakultativ gestatten kann. Der Text erlegt dem Jäger keine Handlungspflicht auf, eine digitale Wildmarke selbst auf einen Träger mit Plombe aufzubringen."
+  },
+  {
+    "fall": 46,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Buchstabe d verpflichtet den neuen Arbeitgeber ausdrücklich („hat … abzuschließen und … anzufordern“), bei Wiedereintritt des Arbeitnehmers die Lohnnachweiskarte abzuschließen und die neue Karte anzufordern. Adressat („unternehmen“) und Art („handlung“) stimmen."
+  },
+  {
+    "fall": 47,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 Satz 1 verpflichtet den Bundesnachrichtendienst verbindlich („ist jederzeit … zu gewähren“), dem Unabhängigen Kontrollrat im Rahmen der Kontrolle Zutritt zu Dienststellen und Zugang zu IT-Systemen zu gewähren. Adressat („behoerde“) und Art („handlung“) treffen zu."
+  },
+  {
+    "fall": 48,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 3 verpflichtet den Versicherer beim Rückwechsel aus dem Basistarif verbindlich („sind zu berücksichtigen“), die im Basistarif erworbenen Rechte und Alterungsrückstellungen zugunsten des Versicherungsnehmers anzurechnen. Adressat („unternehmen“) und Art („handlung“) stimmen."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 25,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Der Text ordnet mit der Fristbestimmung zwar einen verbindlichen Verfahrensschritt an („hat er eine Frist zu bestimmen“), doch handelt es sich um parlamentarisches Innenrecht nach der Geschäftsordnung des Bundestages und nicht um einen Verfahrensschritt einer Behörde oder Gemeinde. Der Bundestagspräsident ist im parlamentarischen Verfahren zudem ein Parlamentsorgan und keine Behörde, während die Art „entscheidung“ für eine Fristbestimmung zutrifft."
+  },
+  {
+    "fall": 26,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift enthält ausschließlich eine Begriffsbestimmung (Legaldefinition) für Uhren im Sinne der Verordnung und ordnet niemandem eine Pflicht oder Handlung an. Folglich treffen weder der Adressat „jeder“ noch die Art „handlung“ zu."
+  },
+  {
+    "fall": 27,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Zwar schreibt Nummer 2.1.4 verbindlich vor, wie der amtliche Beschuss durchzuführen ist, einschließlich des Aufsetzens des Filzpfropfens als konkreter Handlung der zuständigen Prüfbehörde. Es handelt sich jedoch um ein kleinteiliges technisches Ausführungsdetail einer Prüfvorschrift statt um einen klassischen behördlichen Verfahrensschritt, und das Beschussamt wird im gezeigten Text nicht ausdrücklich genannt."
+  },
+  {
+    "fall": 28,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der Satz ordnet mit der schriftlichen oder elektronischen Mitteilung des Prüfungsergebnisses an den Prüfling einen verbindlichen Verfahrensschritt an. Allerdings fallen Kammern nach der vorgegebenen Einordnung unter „dritte“ statt „behoerde“ (zudem nennt der gezeigte Absatz die Handwerkskammer nicht), und eine Ergebnismitteilung ist keine „beteiligung“."
+  },
+  {
+    "fall": 29,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift begründet keine Berichtspflicht, sondern setzt eine anderweitig (durch Gesetz, Satzung oder Rechtsgeschäft) bestehende Berichtspflicht voraus und befreit insoweit lediglich von der Verschwiegenheitspflicht. Deshalb trifft die Art „bericht“ nicht zu, und die angesprochenen Aufsichtsratsmitglieder handeln als Organmitglieder auf Veranlassung einer Gebietskörperschaft, nicht als „buerger“."
+  },
+  {
+    "fall": 30,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der gezeigte Text ist eine bloße Übersichtstabelle zu Ausbildungsfahrten und Stundenzahlen (Anlage zu § 5 Absatz 3), die für sich genommen niemandem eine Handlung auferlegt; die eigentliche Durchführungspflicht ergibt sich nicht aus dieser Tabelle allein. Da der Text weder eine Handlung anordnet noch einen Verpflichteten nennt, treffen Adressat und Art am gezeigten Text nicht zu."
+  },
+  {
+    "fall": 31,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 4 ordnet verbindlich an, dass die Studierenden während der Anfertigung der Bachelorarbeit von der Erstprüferin oder dem Erstprüfer betreut werden, und begründet damit eine Pflichthandlung im öffentlich-rechtlichen Ausbildungs- und Prüfungsverfahren. Sowohl die Einordnung der Erstprüfenden im Rahmen der Prüfungsbehörde als „behoerde“ als auch die Art „handlung“ passen."
+  },
+  {
+    "fall": 32,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift legt nicht bloß Prüfungsinhalte fest, sondern verpflichtet den Prüfungsausschuss zu einem konkreten Verfahrensschritt, nämlich dem Prüfling zwei praxisbezogene Aufgaben zur Auswahl zu stellen. Am gezeigten Text sind die Einordnung des Prüfungsausschusses als funktionale Prüfungsbehörde („behoerde“) und die Art „handlung“ zutreffend."
+  }
+]

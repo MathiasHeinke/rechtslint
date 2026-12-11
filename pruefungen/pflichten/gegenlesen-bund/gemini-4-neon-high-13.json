@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 97,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 3 Absatz 3 regelt in Verbindung mit Satz 2 lediglich die Zuständigkeit als Einzugsstelle für die Beiträge der genannten Sozialkassen. Eine konkrete Handlungs- oder Verfahrenspflicht wird an dieser Stelle nicht angeordnet."
+  },
+  {
+    "fall": 98,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet die Wismut GmbH im Aufbau als Unternehmen ausdrücklich, dem Registergericht binnen eines Monats Unternehmensgegenstand und Namen der vorläufigen Geschäftsführer mitzuteilen. Dies ist eine klare Anzeigepflicht eines Privaten."
+  },
+  {
+    "fall": 99,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 2 ordnet ausdrücklich eine Mitwirkungspflicht der von Anpassungsmaßnahmen Betroffenen an, die notwendigen Handlungen vorzunehmen. Da der Text „die Betroffenen“ nicht auf eine einzelne Gruppe beschränkt, trifft „jeder“ als Adressat zu."
+  },
+  {
+    "fall": 100,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der zitierte Satz begründet lediglich die Prüfungszuständigkeit des Bundesrechnungshofs und ordnet weder eine Auskunftspflicht noch einen konkreten Verfahrensschritt an. Zudem ist eine Stiftung keine Behörde, sondern fällt unter „dritte“."
+  },
+  {
+    "fall": 101,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 2 ist eine reine Begriffsbestimmung für den Ausdruck „Begünstigt“ und begründet keinerlei Pflicht. Entsprechend liegen weder ein verpflichteter Adressat noch eine Handlung vor."
+  },
+  {
+    "fall": 102,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Soll-Vorschrift verpflichtet die Entschädigungseinrichtung im Regelfall, bei Vorliegen der Voraussetzungen der Nummern 1 bis 6 die Zahlung vom CRR-Kreditinstitut anzufordern. Die Einordnung der Entschädigungseinrichtung als „dritte“ und der Anforderung als „handlung“ trifft zu."
+  },
+  {
+    "fall": 103,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 1 verpflichtet Institute im Sinne des Zahlungsdiensteaufsichtsgesetzes ausdrücklich zur unverzüglichen schriftlichen Anzeige bei Nichteinhaltung der Eigenmittelanforderungen. Adressat („unternehmen“) und Art („anzeige“) sind zutreffend erfasst."
+  },
+  {
+    "fall": 104,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 8 Satz 1 erlegt Herstellern von Fahrzeugen die ausdrückliche Handlungspflicht auf, finanzielle und organisatorische Mittel zur Erfüllung ihrer Verordnungspflichten vorzuhalten. Adressat und Pflichtart stimmen mit dem Gesetzestext überein."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 153,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift verpflichtet den Arbeitgeber (Unternehmen) verbindlich, eine fehlerhafte Lohnnachweiskarte zur Berichtigung an die Kasse zurückzusenden. Dabei handelt es sich nicht um einen Nachweis, sondern um eine bloße Handlungspflicht bzw. Rücksendung zur Fehlerkorrektur."
+  },
+  {
+    "fall": 154,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 ordnet den gesetzlichen Fortbestand der Zahlungspflicht für Konzessionsabgaben nach Ablauf des Wegenutzungsvertrags bis zur Übertragung der Verteilungsanlagen an. Adressat dieser Zahlungspflicht ist das Energieversorgungsunternehmen."
+  },
+  {
+    "fall": 155,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift begründet eine ausdrückliche Pflicht des Arbeitgebers, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten bestimmte Daten mitzuteilen. Adressat (Unternehmen) und Art (Anzeige) treffen zu."
+  },
+  {
+    "fall": 156,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 regelt das Antragserfordernis einschließlich Frist und zuständiger Behörde für die Geltendmachung der Rückenteignung. Da frühere Grundstückseigentümer sowohl Bürger als auch Unternehmen sein können, stimmen Adressat (jeder) und Art (Antrag)."
+  },
+  {
+    "fall": 157,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 Satz 2 ordnet verbindlich an, dass im Besitz des Anmeldenden befindliche Munition einem Berechtigten zu überlassen ist. Da der Text für den Anmeldenden auf Personalien und Zuverlässigkeit abstellt, sind Bürger gemeint; das Überlassen ist eine Handlungspflicht."
+  },
+  {
+    "fall": 158,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet die zuständige Landesbehörde zu einem verbindlichen Verfahrensschritt, nämlich die Bestallung durch Ausstellung der Bestallungsurkunde nach Muster 4 zu erteilen. Adressat (Behörde) und Art (Entscheidung) passen zur Erteilung der Berufszulassung."
+  },
+  {
+    "fall": 159,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Zwar schreibt Satz 2 verbindlich vor, dem Prüfling eine angemessene Vorbereitungszeit einzuräumen, doch steht die Regel im Kontext des Prüfungsablaufs als Verfahrensrecht des Prüflings ohne ausdrückliche Nennung eines Verpflichteten. Zudem ist der aus dem Zusammenhang ergänzte Prüfungsausschuss einer Kammer als Dritter und nicht als Behörde einzuordnen."
+  },
+  {
+    "fall": 160,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Nummer 3 stellt eine verbindliche technische Bau- und Ausführungsanforderung auf, wonach die genannten Fenster und Oberlichter mindestens sprühwasser- und wetterdicht sein müssen. Als Adressat ist „Schiff“ jedoch falsch, da ein Schiff eine Sache und kein Normadressat ist; verpflichtet sind vielmehr Schiffsbetreiber, Eigner oder Werften."
+  }
+]

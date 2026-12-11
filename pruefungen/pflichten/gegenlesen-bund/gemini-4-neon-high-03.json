@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 17,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Es handelt sich um einen unvollständig ausgeschnittenen Bußgeldtatbestand, der selbst keine Pflicht anordnet, sondern Verstöße gegen andere Vorschriften sanktioniert. Entsprechend liegen weder eine Handlungspflicht noch ein passender Pflichtadressat vor."
+  },
+  {
+    "fall": 18,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der gezeigte Ausschnitt schneidet den einleitenden Satzteil ab, sodass offenbleibt, ob die Behörde die Maßnahmen anordnen muss oder nur anordnen kann; jedenfalls deuten „nach ihrer näheren Anweisung“ und „angeordneter Untersuchungen“ auf eine behördliche Anordnung und nicht auf eine unmittelbare Pflicht des Halters hin. Zudem bezeichnet Nummer 5 ein Verbot (Unterlassung), keine Handlungspflicht."
+  },
+  {
+    "fall": 19,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Nummer 7 ordnet eine verbindliche Reinigungs- und Desinfektionspflicht als Handlungspflicht an. Die Anlage gilt jedoch ausdrücklich nur für gewerbsmäßige Geflügelhaltungen, sodass Unternehmen und nicht „jeder“ (einschließlich Bürger) adressiert sind."
+  },
+  {
+    "fall": 20,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet die Aufsichtsbehörde zwingend („hat ... einzuleiten“), bei Vorliegen der Voraussetzungen ein Disziplinarverfahren einzuleiten. Damit liegt ein verpflichtender behördlicher Verfahrensschritt mit zutreffendem Adressaten und passender Art vor."
+  },
+  {
+    "fall": 21,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift begründet für den Notar eine verbindliche Regelpflicht („soll ... veranlassen“), die Einreichung zu veranlassen, sofern nicht alle Beteiligten gemeinsam etwas anderes verlangen. Die Einordnung des Notars als Dritter und der Pflicht als Handlung trifft zu."
+  },
+  {
+    "fall": 22,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 3 beschreibt lediglich die Bestandteile einer Prüfungsaufgabe und damit Inhalte einer Prüfung, die keine eigenständige Pflicht begründen. Der Text adressiert weder die zu prüfende Person noch ordnet er eine Handlungspflicht an."
+  },
+  {
+    "fall": 23,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Absatz 5 Satz 1 gibt vor, welche versicherungsmathematischen Formeln bei einer Prämienberechnung zu verwenden sind, und ist damit eine bloße Rechenregel statt einer eigenständigen Handlungspflicht. Der aus dem Zusammenhang abgeleitete Adressat (Krankenversicherer als Unternehmen) trifft zwar sachlich zu, die Einordnung als Handlungspflicht jedoch nicht."
+  },
+  {
+    "fall": 24,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 4 Halbsatz 2 verpflichtet den Arbeitgeber ausdrücklich, dem Wahlvorstand die für die Übermittlung erforderlichen Informationen bereitzustellen. Sowohl der Adressat (Unternehmen als Arbeitgeber) als auch die Art (Auskunft) stimmen."
+  }
+]

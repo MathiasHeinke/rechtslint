@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 113,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Nummer 3 verpflichtet Viehhandels- und Transportunternehmen sowie Sammelstellen als Zulassungsvoraussetzung, einen geeigneten Waschplatz mit Warmwasser-Druckreinigung und eine Desinfektionsvorrichtung vorzuhalten, sofern kein Nachweis über die Drittreinigung erbracht wird. Adressat (Unternehmen) und Art (Handlungs-/Vorhaltepflicht) treffen zu."
+  },
+  {
+    "fall": 114,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 3 Nummer 3 Buchstabe b verpflichtet den Kapitän ausdrücklich dazu, dafür zu sorgen, dass das Schiffsbesatzungszeugnis den genannten Behörden auf Verlangen vorgelegt wird. Der Kapitän als handelnde natürliche Person (Bürger) und die Einordnung als Nachweispflicht stimmen."
+  },
+  {
+    "fall": 115,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 5 Satz 3 ordnet verbindlich eine Nachweispflicht an, auf Verlangen des Prüfungsamts ein amtsärztliches oder von der Dienstbehörde beauftragtes ärztliches Attest vorzulegen. Adressat (Bürger/Prüfling) und Art (Nachweis) stimmen, auch wenn die Zeile den Zusatz zur Beauftragung durch die Dienstbehörde verkürzt."
+  },
+  {
+    "fall": 116,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 2 regelt an der zitierten Stelle lediglich Periodizität und monatliche Merkmalsgliederung einer in § 122 Absatz 1 Nummer 5 angeordneten Erhebung, ohne eine Liefer- oder Berichtspflicht zu begründen. Die in der Zeile genannten Auskunftspflichtigen (Träger der Sozialhilfe) und eine Berichtspflicht finden im gezeigten Text keine Grundlage."
+  },
+  {
+    "fall": 117,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 5 beschreibt lediglich Form, Dauer und Inhalte der schriftlichen Prüfung und erlegt niemandem eine eigenständige Handlungspflicht auf. Da der Text keinen Pflichtadressaten und keine Handlungspflicht begründet, sind Adressat und Art unzutreffend."
+  },
+  {
+    "fall": 118,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 2 enthält eine bloße Ermächtigung der Bundesregierung zum Erlass einer Rechtsverordnung und damit keine aufzunehmende Pflicht. Zudem sind sowohl der Adressat „jeder“ als auch die Art „handlung“ offensichtlich falsch."
+  },
+  {
+    "fall": 119,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 1 begründet ein ausdrückliches Antragserfordernis samt Frist und Nachweispflicht für Prüflinge, die den Erlass von Prüfungsleistungen begehren. Adressat (Bürger/Prüfling) und Art (Antrag) treffen zu."
+  },
+  {
+    "fall": 120,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 erteilt den Krankenkassen und den weiteren Sozialversicherungsträgern zwar einen verbindlichen gesetzlichen Handlungsauftrag zur Entwicklung, Umsetzung und Fortschreibung einer nationalen Präventionsstrategie, doch handelt es sich eher um eine institutionelle Aufgabenzuweisung an Kassen als um eine private Pflicht oder einen konkreten behördlichen Verfahrensschritt. Die Einordnung als Dritte (Kassen) und Handlung passt, wobei im Text neben den Krankenkassen auch die weiteren Träger mitverpflichtet sind."
+  }
+]

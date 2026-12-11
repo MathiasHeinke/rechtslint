@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 9,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text ordnet verbindlich an, dass die Angaben für bestrahlte Brennelemente zu erfassen sind, sobald sie sich in der trockenen Zwischenlagerung befinden. Sowohl der Adressat (Betreiber als Unternehmen) als auch die Art (Aufzeichnung) treffen zu."
+  },
+  {
+    "fall": 10,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift schreibt der Registerbehörde als verbindlichen Verfahrensschritt vor, im Fall des § 22 Abs. 1 Nr. 9 AZRG vor einer Stattgabe die Zustimmung des Bundesministeriums einzuholen. Behörde als Adressat und Beteiligung als Art stimmen."
+  },
+  {
+    "fall": 11,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 2 ordnet als verbindlichen administrativen Schritt die endgültige Abrechnung des Jahresbetrages durch den Bund zum 15. Februar des Folgejahres an, wenn auch im Zusammenhang beschränkt auf die Jahre 1998 bis 2001. Adressat (Behörde/Bund) und Art (Handlung) passen."
+  },
+  {
+    "fall": 12,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text statuiert ein ausdrückliches Antragserfordernis, damit Teilnehmer einer Wiederholungsprüfung von einzelnen Prüfungsleistungen befreit werden. Bürger als Adressat und Antrag als Art treffen zu."
+  },
+  {
+    "fall": 13,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift normiert zwar eine verbindliche Zweckbindung für die Mittelverwendung der Stiftung, begründet aber weder eine Pflicht für Private noch einen konkreten behördlichen Verfahrensschritt. Zudem ist eine Stiftung keine Behörde, sondern den Dritten zuzuordnen; die Art „handlung“ ist für die Vorgabe zur Mittelverwendung noch vertretbar."
+  },
+  {
+    "fall": 14,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der Text enthält lediglich eine Ermächtigung der Bundesregierung zum Erlass von Rechtsverordnungen und ordnet keine Pflicht an. Sowohl der Adressat „jeder“ (ermächtigt wird nur die Bundesregierung) als auch die Art „handlung“ sind falsch."
+  },
+  {
+    "fall": 15,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Satz 1 bestimmt lediglich den richtigen Klagegegner (Passivlegitimation) für Beschlussklagen, begründet aber keine Pflicht zum Handeln und kein Antragserfordernis. Da klagende Wohnungseigentümer Bürger oder Unternehmen sein können, stimmt „jeder“ als Adressat, nicht aber die Art „handlung“."
+  },
+  {
+    "fall": 16,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Es handelt sich um einen reinen Bußgeldtatbestand, der zudem mitten im Satz abgeschnitten wurde und keine eigenständige Handlungspflicht begründet. Da der gezeigte Text mit „wer“ keinen engeren Adressatenkreis benennt, ist „jeder“ am Text noch vertretbar, die Art „handlung“ hingegen falsch."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 121,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Nummer 4.3.1 Satz 2 enthält lediglich ein technisches Prüfkriterium für Messergebnisse im Prüfverfahren und erlegt dem Hersteller oder Verbringer selbst keine Handlung auf. Erst Nummer 4.3.3 ordnet bei Nichterfüllung ein Vertriebsverbot an."
+  },
+  {
+    "fall": 122,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 3 ist eine reine Verordnungsermächtigung zugunsten des Bundesministeriums und begründet weder eine Pflicht noch einen zwingenden Verfahrensschritt. Zudem ist der Adressat „jeder“ falsch, da sich die Ermächtigung an eine Behörde richtet."
+  },
+  {
+    "fall": 123,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift ordnet verbindlich an, dass Transportbehältnisse für Eintagsküken erstmalig benutzt und sauber oder aus geeignetem Material, sauber und desinfiziert sein müssen. Der gezeigte Text beschränkt diese Beförderungspflicht jedoch nicht auf Unternehmen, sodass „jeder“ als Adressat zutreffender wäre."
+  },
+  {
+    "fall": 124,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 1 weist der Behördenleitung das Aufstellen des Haushaltsplans zu und markiert damit zwar einen notwendigen Schritt im internen Haushaltsverfahren, wirkt im Zusammenspiel mit Satz 3 aber zugleich wie eine rein innerbehördliche Zuständigkeitsregelung. Adressat (Behörde) und Art (Handlung) passen zum genannten Vorgang."
+  },
+  {
+    "fall": 125,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Abschnitt II Nummer 1 verpflichtet den Tierhalter ausdrücklich sicherzustellen, dass betriebsfremde Personen den Stall nur mit Schutzkleidung betreten und diese danach ablegen. Adressat „jeder“ für den nicht auf Gewerbetreibende beschränkten Begriff „Tierhalter“ sowie die Art „handlung“ treffen zu."
+  },
+  {
+    "fall": 126,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 15 Absatz 2 verpflichtet Arbeitgeber mit Betriebssitz in den genannten Ländern verbindlich zur Abführung von 20,4 % der Bruttolohnsumme an die Einzugsstelle. Sowohl der Adressat „unternehmen“ als auch die Art „zahlung“ sind zutreffend."
+  },
+  {
+    "fall": 127,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 verpflichtet die zuständige Behörde ohne Ermessen („hebt ... auf“), die Anordnung des Ruhens der amtlichen Anerkennung bei Beseitigung des Verdachts aufzuheben. Adressat „behoerde“ und Art „entscheidung“ stimmen."
+  },
+  {
+    "fall": 128,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 Satz 1 schreibt zwingend vor („ist zu untersagen“), dass die zuständige Behörde die Aufstellung des Prostitutionsfahrzeugs bei Vorliegen eines Versagungsgrundes untersagt. Adressat „behoerde“ und Art „entscheidung“ sind korrekt."
+  }
+]

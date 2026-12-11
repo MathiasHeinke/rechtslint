@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 65,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift bestimmt lediglich Ziel und Gegenstand der Prüfung, ohne jemandem eine konkrete Handlung oder Entscheidung aufzuerlegen. Eine zuständige Behörde wird im gezeigten Text nicht genannt."
+  },
+  {
+    "fall": 66,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Norm begründet für Versicherte ein ausdrückliches Antragserfordernis („auf Antrag“), wenn sie freiwillige Beiträge für schulische Ausbildungszeiten nachzahlen möchten. Adressat (Bürger) und Art (Antrag) treffen zu."
+  },
+  {
+    "fall": 67,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 3 Halbsatz 2 schreibt für die Bestellung als Vollstreckungs- oder Vollziehungsbeamter verbindlich vor, dass die fachliche Eignung durch Abschluss, Lehrgang oder Berufserfahrung nachzuweisen ist. Der Bezug auf die behördlichen Bediensteten (Behörde) und die Art (Nachweis) sind zutreffend."
+  },
+  {
+    "fall": 68,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text verpflichtet die Kasse ausdrücklich („ist … zur Verfügung zu stellen“), dem Arbeitgeber auf Anforderung die Lohn- bzw. Beitragsnachweiskarte je Versichertem bereitzustellen. Als Kasse fällt sie unter Dritte, und es handelt sich um eine Handlungspflicht."
+  },
+  {
+    "fall": 69,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 verpflichtet das Bundesministerium für Bildung und Forschung verbindlich („beruft … für jeweils vier Jahre“), die genannten Vertreter in den Beirat zu berufen. Es handelt sich um eine wiederkehrende behördliche Amtshandlung, nicht um eine bloße Befugnis oder reine Zuständigkeitsregel."
+  },
+  {
+    "fall": 70,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift normiert für den Prüfling ein klares Antragserfordernis („auf Antrag“), um in der Wiederholungsprüfung von einzelnen Prüfungsbereichen befreit zu werden. Adressat (Bürger) und Art (Antrag) stimmen."
+  },
+  {
+    "fall": 71,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Das Jugendamt als Behörde wird ausdrücklich verpflichtet („hat … unverzüglich … mitzuteilen“), das Familiengericht über Eintritt und Wegfall einer Vormundschaft zu informieren. Die Art ist jedoch eine Melde- bzw. Mitteilungspflicht und keine Beteiligung im Verwaltungsverfahren."
+  },
+  {
+    "fall": 72,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 ordnet für die studierende Person eine gesetzliche Bemühenspflicht („hat sich zu bemühen“) zum Erwerb der erforderlichen Kompetenzen an. Adressat (Bürger) und Art (Handlung) sind korrekt eingeordnet."
+  }
+]

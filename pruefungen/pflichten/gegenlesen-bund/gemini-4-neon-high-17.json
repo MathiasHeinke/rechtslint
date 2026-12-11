@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 129,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "§ 6 Nr. 4 verpflichtet das Berufsbildungswerk (e. V., damit zutreffend „dritte“) verbindlich, dem Auszubildenden bei Ausbildungsende eine Bescheinigung zu erteilen. Es handelt sich dabei jedoch um eine Ausstellungs- bzw. Handlungspflicht des Berufsbildungswerks, nicht um eine eigene Nachweispflicht (die Bescheinigung dient erst dem Auszubildenden als Nachweis)."
+  },
+  {
+    "fall": 130,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 erlegt den Ländern zwar eine verbindliche Gewährleistungs- und Organisationspflicht zum Betrieb geeigneter IT-Systeme sowie das Verbot dauerhafter Speicherung auf, ist aber eher eine abstrakte Infrastrukturpflicht als ein konkreter Verfahrensschritt. Zudem müssen die Länder nach Nr. 1 und 2 lediglich sicherstellen, dass Nachrichten vermittelt und verschlüsselt werden können, nicht sie selbst vermitteln oder verschlüsseln."
+  },
+  {
+    "fall": 131,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Absatz 5 enthält zwar einen verbindlichen gesetzlichen Prüf- bzw. Evaluationsauftrag an das Bundesministerium für Arbeit und Soziales, aber keinen Verfahrensschritt in einem Verwaltungsverfahren. Zudem ist die Art „bericht“ falsch, weil der Text nur eine Untersuchung anordnet und keine Berichtspflicht nennt."
+  },
+  {
+    "fall": 132,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Satz 3 räumt der Behörde zunächst eine „Kann“-Befugnis ein, löst aber bei deren Ausübung eine bedingte Nachweispflicht bzw. Obliegenheit der antragstellenden Person aus (wobei die Bescheinigung von dem benannten Arzt stammt und der Behörde, nicht dem Arzt vorzulegen ist). Der Adressat „jeder“ ist falsch, weil nur natürliche Personen („buerger“) Prüfungsanträge stellen und erkranken können."
+  },
+  {
+    "fall": 133,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 1 statuiert ausdrücklich einen Genehmigungsvorbehalt des Landesprüfungsamtes für den Rücktritt von einer Prüfung nach Zulassung. Adressat („buerger“ für Prüflinge) und Art („genehmigung“) treffen genau zu."
+  },
+  {
+    "fall": 134,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 5 schreibt dem öffentlichen Auftraggeber zwingend einen konkreten Verfahrensschritt vor, sobald er eine Vorinformation im Beschafferprofil veröffentlicht („muss ... angegeben werden“). Adressat („behoerde“) und Art („handlung“) stimmen."
+  },
+  {
+    "fall": 135,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 Satz 3 verpflichtet die nach Landesrecht zuständigen Prüfungsstellen verbindlich, allen Prüflingen im schriftlichen Prüfungsverfahren dieselben Aufgaben zu stellen. Das ist eine zwingende Verfahrensvorgabe für die Behörde und keine bloße Bestimmung von Prüfungsinhalten."
+  },
+  {
+    "fall": 136,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 7 Satz 12 ordnet verbindlich an, dass die Dokumentation bis zum Abschluss einer noch nicht beendeten Datenschutzkontrolle aufzubewahren ist. Damit liegt ein zwingender behördlicher Verfahrensschritt der Art „aufbewahrung“ vor."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 137,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 beschreibt lediglich Form und Inhalt der schriftlichen Meisterprüfung, begründet aber keine eigenständige Rechtspflicht für Privatpersonen. Inhalte und Ausgestaltung von Prüfungen rechtfertigen keinen Eintrag."
+  },
+  {
+    "fall": 138,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Der Satz ordnet verbindlich die Schriftform für den Anstellungsvertrag von Dienstordnungsangestellten an. Der Adressat ist jedoch falsch eingeordnet, da eine Kasse im Sinne der RVO kein Unternehmen ist, sondern unter „dritte“ fällt und im gezeigten Absatz zudem nicht ausdrücklich genannt wird."
+  },
+  {
+    "fall": 139,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Nummer 2 legt lediglich Vorgaben und Inhalte für den Prüfungsbereich Kundenkommunikation in der Abschlussprüfung fest. Solche Prüfungsinhalte stellen keine gesetzliche Pflicht für Bürger dar."
+  },
+  {
+    "fall": 140,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 7 ordnet ausdrücklich die Übersendung der Prüfberichte von Unternehmen mit energiespezifischen Dienstleistungen an die für das regulierte Unternehmen zuständige Regulierungsbehörde an. Adressat („unternehmen“) und Art („bericht“) passen zu dieser Berichtspflicht."
+  },
+  {
+    "fall": 141,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 verpflichtet den Netzbetreiber unter den genannten Voraussetzungen ausdrücklich, dem Anlagenbetreiber das Prüfungsergebnis gemeinsam mit dem Ergebnis der Netzverträglichkeitsprüfung mitzuteilen. Adressat („unternehmen“) und Art („auskunft“) sind zutreffend."
+  },
+  {
+    "fall": 142,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 5 ist als Befugnis des Bundeszentralamts für Steuern („kann verlangen“) formuliert und begründet für den Unternehmer im freiwilligen Vergütungsverfahren lediglich eine bedingte Nachweisobliegenheit auf behördliche Anforderung. Sofern das Verlangen gestellt wird, trifft die Nachweisanforderung zutreffend den Unternehmer."
+  },
+  {
+    "fall": 143,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 2 verpflichtet den Arbeitgeber ausdrücklich („hat ... zu veranlassen“), die Erteilung von Prüfbescheinigungen durch den Sachverständigen herbeizuführen. Adressat („unternehmen“) und Art („handlung“) stimmen."
+  },
+  {
+    "fall": 144,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 2 ordnet verbindlich an, wie der Posten bei Inanspruchnahme der Bilanzierungshilfe in der Bilanz zu bezeichnen und auszuweisen ist. Adressat („unternehmen“) und Art („handlung“) treffen zu."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 105,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 ordnet verbindlich an, dass der interne jährliche und der interne vierteljährliche Bericht der Bundesanstalt elektronisch zu übermitteln sind. Die Einordnung als Berichtspflicht für Versicherungsunternehmen (unternehmen, bericht) ist zutreffend."
+  },
+  {
+    "fall": 106,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Nummer 10 umschreibt nur den zulässigen Inhalt einer gerichtlichen Weisung und begründet keine unmittelbar kraft Gesetzes geltende Pflicht der verurteilten Person, wie Satz 2 und 3 bestätigen. Zudem wäre das Sich-Unterziehen unter Alkohol- oder Suchtmittelkontrollen eine Duldungs- bzw. Mitwirkungspflicht und keine Auskunft."
+  },
+  {
+    "fall": 107,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 6 Absatz 1 Nummer 9 normiert ein Verbot mit Genehmigungsvorbehalt für Wirtschafts- und Pflegemaßnahmen im genannten Zeitraum und Umkreis von Brut- und Fortpflanzungsstätten. Der allgemeine Adressatenkreis (jeder) und die Art (genehmigung) treffen zu."
+  },
+  {
+    "fall": 108,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text gewährt mit „kann Antrag ... noch bis zum 30. Juni 1963 gestellt werden“ zunächst nur eine befristete Übergangsbefugnis ohne Zwang zur Antragstellung. Zugleich wirkt die Stichtagsregelung als verbindliche Antragsfrist (Obliegenheit) für Berechtigte, die die Unterhaltshilfe in Anspruch nehmen wollen."
+  },
+  {
+    "fall": 109,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2c Nummer 1 ordnet einen verbindlichen Verfahrensschritt des Bundeszentralamts für Steuern an, nämlich das Speichern und automatisierte Bereitstellen von Kirchensteuersatz und ortsbezogenen Daten. Adressat (behoerde) und Art (handlung) sind zutreffend erfasst."
+  },
+  {
+    "fall": 110,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Nummer 1 formuliert zwar im Indikativ einen gesetzlichen Leistungsauftrag der Agenturen für Arbeit, ist mit „erbringen insbesondere Dienstleistungen“ jedoch als allgemeine Aufgabenbeschreibung und nicht als konkreter Verfahrensschritt ausgestaltet. Adressat (behoerde) und Art (handlung) passen zur beschriebenen Tätigkeit."
+  },
+  {
+    "fall": 111,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 2 Satz 1 und 2 Nummer 4 verpflichten den Unternehmer ausdrücklich, bei den Sicherheitsübungen mindestens vierteljährlich Rettungsboote und Rettungskapseln mit Besatzung auszusetzen und im Wasser zu manövrieren. Adressat (unternehmen) und Art (handlung) sind korrekt angegeben."
+  },
+  {
+    "fall": 112,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Für die Prüflinge begründet Absatz 5 Satz 1 lediglich ein freiwilliges Antragsrecht und nicht einmal ein zwingendes Antragserfordernis, da die Ergänzungsprüfung auch nach Ermessen des Prüfungsausschusses erfolgen kann. Die eigentliche Handlungspflicht („ist ... zu ergänzen“) trifft allein den Prüfungsausschuss."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 73,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 6 Abs. 5 VTV schreibt dem Arbeitgeber verbindlich vor, für die Berichtigung gemeldeter Daten das ULAK-Formular „Korrekturmeldung“ je Monat gesondert zu verwenden. Adressat (Unternehmen/Arbeitgeber) und Art (Anzeige im Meldeverfahren) treffen zu."
+  },
+  {
+    "fall": 74,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "§ 21 Abs. 1 Nr. 6 KMAG verpflichtet Institute ausdrücklich, das Absinken des Anfangskapitals unter die Mindestanforderungen oder den Wegfall einer geeigneten Versicherung unverzüglich bei BaFin und Bundesbank anzuzeigen. Adressat (Unternehmen) und Art (Anzeige) stimmen."
+  },
+  {
+    "fall": 75,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text verlangt für technische Wiedervernetzungsmaßnahmen in sonstigen Bereichen zwar ausdrücklich Nachweise (Erfassung/Kartierung, Wirkungsprognose), steht aber als fachliche Voraussetzung in einer Maßnahmen-Anlage ohne benannten Adressaten; zudem gibt die Zeile „in sonstigen Bereichen“ ungenau als „außerhalb der Querungshilfen“ wieder. Art (Nachweis) und die offene Einordnung „jeder“ sind anhand des Auszugs vertretbar, insgesamt bleibt der Fall aber ein Grenzfall."
+  },
+  {
+    "fall": 76,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "§ 9 Abs. 5 LNGG gibt Gerichten der Zivil- und Verwaltungsgerichtsbarkeit einen Abwägungsmaßstab für gerichtliche Verfahren vor und ordnet weder eine Pflicht für Private noch einen Verfahrensschritt einer Behörde oder Gemeinde an. Zudem sind Gerichte keine Behörden, weshalb der Adressat „behoerde“ falsch ist."
+  },
+  {
+    "fall": 77,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "§ 17 BAProITFPrV beschreibt lediglich Prüfungs- und Qualifikationsinhalte in einem Prüfungsbereich, was keine Pflichtenzeile begründet. Obwohl die zu prüfende Person ein Bürger ist, handelt es sich nicht um eine Nachweispflicht im engeren Sinn, sondern um Prüfungsinhalte."
+  },
+  {
+    "fall": 78,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Will der Arbeitgeber seine Beitragspflicht durch Abtretung erfüllen, muss er diese schriftlich auf dem ZVK-Bau-Formular erklären und zusammen mit der Dienstzeitbescheinigung an die Einzugsstelle übersenden. Diese verbindliche Form- und Belegpflicht richtet sich an Unternehmen (Arbeitgeber) und entspricht der Art „nachweis“."
+  },
+  {
+    "fall": 79,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "§ 43h Satz 1 EnWG begründet ein Antragserfordernis und einen Zulassungsvorbehalt, wenn abweichend von der Erdkabelpflicht eine Freileitung errichtet werden soll. Der Adressat „jeder“ ist jedoch falsch, da Vorhabenträger von 110-kV-Hochspannungsleitungen Unternehmen und nicht zugleich private Bürger sind."
+  },
+  {
+    "fall": 80,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift verpflichtet den Arbeitgeber ausdrücklich, beim Zusammentreffen mehrerer Zuschläge alle Zuschläge nebeneinander zu zahlen, und begründet damit eine konkrete kumulative Zahlungspflicht. Adressat (Unternehmen/Arbeitgeber) und Art (Zahlung) treffen zu."
+  }
+]

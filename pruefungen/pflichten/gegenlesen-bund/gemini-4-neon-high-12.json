@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 89,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text verpflichtet den Arbeitgeber ausdrücklich dazu, die Daten einschließlich der Arbeitnehmeradresse zu prüfen. Sowohl der Adressat („unternehmen“ für den Arbeitgeber) als auch die Art („handlung“) treffen zu."
+  },
+  {
+    "fall": 90,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 6 verpflichtet den Erlaubnisinhaber ausdrücklich zur unverzüglichen schriftlichen Anzeige bestimmter Änderungen und wirtschaftlicher Krisenumstände gegenüber dem Hauptzollamt. Die Einordnung als „anzeige“ sowie der Adressat „jeder“ passen, da der gezeigte Text den Erlaubnisinhaber nicht auf Unternehmen beschränkt."
+  },
+  {
+    "fall": 91,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift ordnet einen verbindlichen Verarbeitungsschritt für die Auskunft gebende Stelle an, indem nicht auf Grundbuchstaben abbildbare Zeichen bei der Normalisierung der Namensauswahldaten entfernt werden müssen. Adressat („behoerde“) und Art („handlung“) treffen zu."
+  },
+  {
+    "fall": 92,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 ordnet im Rahmen der gesetzlichen Prüfung nach der PrüfV verbindlich an, dass die Voraussetzungen für die Ausnahme von der Besicherungspflicht zu beurteilen sind. Die Einordnung des Prüfers als unabhängiger Dritter („dritte“) und der Beurteilung als „handlung“ trifft zu."
+  },
+  {
+    "fall": 93,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift regelt lediglich die Prüfungsform bzw. Ausgestaltung einer Berufsausbildungsprüfung (schriftliche Bearbeitung praxisbezogener Aufgaben) und begründet keine eigenständige Rechtspflicht für Bürger. Adressat („buerger“ für den Prüfling) und Art („handlung“) entsprechen zwar dem Wortlaut, rechtfertigen aber keinen Eintrag als Pflicht."
+  },
+  {
+    "fall": 94,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 verpflichtet den Strahlenschutzverantwortlichen ausdrücklich, für die Überprüfung der Bedingungen des Bestrahlungsplans vor jeder Bestrahlung zu sorgen, was eine verbindliche Handlungspflicht ist. Der Adressat „jeder“ (Bürger und Unternehmen) ist jedoch unzutreffend, da es sich um Betreiber bzw. Einrichtungen medizinischer Bestrahlungen (Unternehmen/Einrichtungen) und nicht um normale Privatpersonen handelt."
+  },
+  {
+    "fall": 95,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Der Text enthält eine reine Begriffsbestimmung bzw. Festlegung des Anwendungsbereichs der Verordnung und ordnet keine Handlungspflicht an. Zudem betrifft die Regelung nur Beschäftigte bestimmter Sicherheits- und Zivilschutzbehörden, nicht „jeder“, und beschreibt keine „handlung“ als Pflicht."
+  },
+  {
+    "fall": 96,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 ordnet einen verbindlichen Verfahrensschritt an, den die zuständige Behörde im Rahmen der Verwaltungskontrollen vornehmen muss („sind ... zu ermitteln“). Adressat („behoerde“) und Art („handlung“) treffen zu."
+  }
+]

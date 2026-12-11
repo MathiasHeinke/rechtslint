@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 57,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Satz 3 begründet im Gegensatz zu den bloßen Kann-Befugnissen der Sätze 1 und 2 eine verbindliche Handlungspflicht des Verwaltungsrats als Organ der Gesellschaft, dem Abschlussprüfer den Prüfungsauftrag zu erteilen. Adressat (Unternehmen) und Art (Handlung) passen zur Regelung."
+  },
+  {
+    "fall": 58,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der Text verpflichtet die Behörde ausdrücklich („hat auf Antrag ... zu bestimmen“), für den genannten Fall Pacht oder Kaufpreis festzusetzen. Das ist ein zwingender behördlicher Verfahrensschritt in Form einer Entscheidung."
+  },
+  {
+    "fall": 59,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift macht die Zulässigkeit des Vertriebs an professionelle Anleger davon abhängig, dass die ausländische AIF-Verwaltungsgesellschaft die benannten Stellen der Bundesanstalt angezeigt hat. Damit begründet sie eine zwingende Anzeigepflicht als Voraussetzung für den Vertrieb."
+  },
+  {
+    "fall": 60,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 Satz 1 verpflichtet Hersteller nach § 7 Absatz 1 Satz 1 ausdrücklich zur unverzüglichen Datenübermittlung an die Zentrale Stelle Verpackungsregister. Adressat (Unternehmen) und Art (Anzeige/Meldung) treffen zu."
+  },
+  {
+    "fall": 61,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Die Vorschrift legt lediglich Inhalte und Anforderungen für einen Prüfungsbereich fest, was keine eigenständige gesetzliche Nachweispflicht begründet. Auch wenn der Prüfling als Bürger benannt ist, passt die Einordnung als Nachweispflicht nicht."
+  },
+  {
+    "fall": 62,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Zwar steht das Ob der Bekanntmachung nach Satz 1 im Ermessen der Bundesanstalt, doch verpflichtet der zitierte Satz 5 sie zwingend („ist folgender Hinweis hinzuzufügen“), bei nicht bestandskräftigen Maßnahmen den vorgeschriebenen Hinweis aufzunehmen. Damit liegt eine verbindliche Vorgabe für das behördliche Bekanntmachungsverfahren vor."
+  },
+  {
+    "fall": 63,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "falsch",
+    "begruendung": "Satz 1 begründet weder eine Pflicht zur Antragstellung noch ein Antragserfordernis, sondern bestimmt als reine Zuständigkeitsregel lediglich, an welches Gericht ein nach Unionsrecht gestellter Antrag zu richten ist. Ein Antragserfordernis im Sinne der Art „antrag“ ordnet der zitierte Text nicht an."
+  },
+  {
+    "fall": 64,
+    "urteil": "grenzfall",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Der zitierte Satz 1 ist für sich genommen wie eine allgemeine Aufgabenzuweisung bzw. Zuständigkeitsnorm ohne konkreten einzelnen Verfahrensschritt formuliert. Erst im Zusammenspiel mit Satz 2 („hat hierfür die erforderlichen Verfahren einzurichten und durchzuführen“) ergibt sich eine verbindliche behördliche Handlungspflicht."
+  }
+]

@@ -178,3 +178,60 @@ Folgerungen:
   Befugnisse). Das Inventar braucht deshalb vor jeder Zählung nach außen eine zweite Stufe, die Zeilen aussortiert.
 - Gewählt für den vollen Lauf: **Haiku mit geschärftem Auftrag**. Gemini ist gleich gut, aber über das Abo nicht in
   dieser Menge zu fahren (rund 95 s je Portion, Kontingent nach wenigen großen Aufträgen leer).
+
+## Voller Lauf durch das Bundesrecht (10. auf 11.12.2026)
+
+`lesen.py --alle --modell haiku --auftrag auftrag-2.md --ziel inventar-bund` hat alle 6.153 Gesetze und
+Verordnungen gelesen: 15.335 Portionen, 22,8 Mio. Wörter, kein Aufruf fehlgeschlagen, rund neun Stunden. Ergebnis
+sind 196.807 Zeilen aus 3.999 Regelwerken (2.154 weitere ohne Zeile), 3.561 Zeilen ohne auffindbares Zitat
+verworfen. Zahlen in `bund/uebersicht.md`, je Gesetz in `bund/zaehlung.tsv`, erzeugt von `bund.py auswerten`.
+
+Die Einzelzeilen (`inventar-bund/`, 85 MB) liegen nicht im Git: Es ist eine einzelne, nicht aussortierte Lesung.
+Im Git stehen die Zählungen, die Liste der abgelaufenen Fristen und die fremde Stichprobe.
+
+Verbrauch: 225 Mio. Token Eingabe (111 Mio. aus dem Zwischenspeicher des Anbieters) und 141 Mio. Token Ausgabe.
+Das Wochenkontingent des Abos stand danach bei 82 Prozent. Ein zweiter Durchgang, der Nicht-Pflichten Zeile für
+Zeile aussortiert, ist deshalb nicht gelaufen.
+
+### Fremde Stichprobe
+
+`bund.py stichprobe gegenlesen-bund` zog 120 Zufallszeilen (kleinster SHA-1, Saat 20261211), je 20 aus zwei
+auffälligen Gruppen und mischte 12 Scheinzeilen darunter (Begriffsbestimmungen, Ermächtigungen und
+Bußgeldtatbestände, als Zeile verkleidet). Gemini 4 Neon (high) las jede Zeile blind am Text des Absatzes und
+urteilte nach den Regeln aus `auftrag-2.md`. Urteile in `gegenlesen-bund/urteile.jsonl`.
+
+| Gruppe | Fälle | Pflicht | Grenzfall | keine Pflicht | Adressat falsch | Art falsch |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Zufall | 120 | 81 | 22 | 17 | 17 | 12 |
+| Zeilen mit „Prüfling“ | 20 | 7 | 1 | 12 | 1 | 0 |
+| Zeilen aus Anlagen und Anhängen | 20 | 15 | 1 | 4 | 2 | 1 |
+| Scheinzeilen | 12 | 0 | 0 | 12 | 0 | 0 |
+
+Lesart:
+
+- Zwei Drittel der Zeilen sind nach fremder Lesung klare Pflichten oder Verfahrensschritte (81 von 120, bei
+  dieser Stichprobengröße grob 59 bis 76 Prozent). Jede siebte ist keine (17 von 120), der Rest sind Grenzfälle:
+  Obliegenheiten („wer die Leistung will, muss …“), allgemeine Aufträge an Behörden, Protokollinhalte, Pflichten
+  von Gerichten.
+- Die Scheinzeilen erkennt der Leser alle. Er nickt also nicht ab.
+- Was keine Pflicht ist, fällt in wenige Sorten: Inhalte von Prüfungen („der Prüfling soll nachweisen“),
+  technische Mess- und Prüfvorschriften in Anlagen, Zuständigkeitsregeln („ist an das Gericht zu richten“),
+  Rechenregeln und Befugnisse der Behörde.
+- Die Gruppe „Prüfling“ (6.331 Zeilen) ist zu mehr als der Hälfte keine Pflicht. Sie lässt sich ohne Modell
+  abtrennen; das ist noch nicht gemacht.
+- Bei den Zeilen, die Pflicht oder Grenzfall sind, hält der Leser den Adressaten in 17 von 103 Fällen und die
+  Art in 12 von 103 für falsch.
+- 45 der 120 Zufallszeilen hat die Hauptsitzung vorher selbst gelesen und kam bei denselben Zeilen ins Zweifeln.
+  Das ist dieselbe Modellfamilie wie der Leser des Inventars und zählt nicht als Gegenlesen.
+
+Folgerung: Die Summen in `bund/uebersicht.md` sind Kandidatenzahlen. Nach außen trägt bisher nur die
+Größenordnung und der Satz „etwa zwei von drei Zeilen halten einer fremden Lesung stand“. Vollständigkeit ist am
+vollen Lauf nicht gemessen; im Vergleich vor dem Lauf lag derselbe Leser bei 90 Prozent.
+
+### Erste Verwertung: abgelaufene Fristen
+
+626 Zeilen nennen eine datierte Frist, deren spätestes Jahr 2015 oder früher ist (`bund/abgelaufene-fristen.tsv`).
+Das sind Kandidaten für die Rechtsbereinigung, keine Streichliste: Eine abgelaufene Frist kann weiter Rechtsfolgen
+tragen. Zwei Fälle sind am Normtext ausgearbeitet und liegen im Beitragsformat der Website in `bund/vorschlaege/`
+(§ 220 Abs. 3 Satz 2 SGB VI, § 1 Abs. 2 EU-FahrgRBusV).
+

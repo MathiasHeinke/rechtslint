@@ -1,0 +1,58 @@
+[
+  {
+    "fall": 49,
+    "urteil": "keine_pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 2 enthält lediglich eine Begriffsbestimmung bzw. Zuständigkeitsregel dazu, welche Stellen als Meldebehörden im Sinne der Verordnung gelten, und ordnet niemandem eine Handlung an. Entsprechend treffen weder der Adressat „jeder“ noch die Art „handlung“ zu."
+  },
+  {
+    "fall": 50,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 regelt lediglich den Inhalt und Zeitrahmen einer Zwischenprüfung, was keine eigene Rechtspflicht im Verzeichnis begründet. Die Angaben zum angesprochenen Prüfling als Bürger und zum Anfertigen als Handlung passen zwar zum Wortlaut, ändern aber nichts am bloßen Prüfungscharakter."
+  },
+  {
+    "fall": 51,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 1 verpflichtet den genannten Personenkreis ausdrücklich zur Anfertigung von Aufzeichnungen. Da die Norm offen mit „Wer“ formuliert ist und Aufzeichnungen anordnet, stimmen „jeder“ und „aufzeichnung“."
+  },
+  {
+    "fall": 52,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 3 ordnet verbindlich die Entsorgung der übrigen radioaktiven Bauteile nach Maßgabe des Strahlenschutzrechts an. Aus dem Zusammenhang der Behandlungsanforderungen sind die behandelnden Unternehmen Adressaten dieser Handlungspflicht."
+  },
+  {
+    "fall": 53,
+    "urteil": "keine_pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Die Vorschrift beschreibt ausschließlich Gegenstand und Qualifikationsinhalte eines Prüfungsbereichs und verdient daher keine Zeile. Adressat („buerger“ für die zu prüfende Person) und Art („nachweis“ für „hat nachzuweisen“) geben lediglich die Formulierung der Prüfungsanforderung wieder."
+  },
+  {
+    "fall": 54,
+    "urteil": "pflicht",
+    "adressat": "stimmt",
+    "art": "stimmt",
+    "begruendung": "Absatz 5 verpflichtet den Glücksspielanbieter zwingend, die Aufsichtsbehörde unverzüglich über Eröffnung und Schließung bestimmter Spielerzahlungskonten zu informieren. Adressat („unternehmen“) und Art („anzeige“) treffen genau zu."
+  },
+  {
+    "fall": 55,
+    "urteil": "grenzfall",
+    "adressat": "falsch",
+    "art": "stimmt",
+    "begruendung": "Absatz 4 schreibt zwar verbindlich eine Kostenentscheidung vor, richtet sich im FamFG-Verfahren aber an ein Gericht und nicht an eine Behörde oder Gemeinde. Daher ist die Einordnung des Gerichts als „behoerde“ falsch, während „entscheidung“ die Maßnahme zutreffend bezeichnet."
+  },
+  {
+    "fall": 56,
+    "urteil": "pflicht",
+    "adressat": "falsch",
+    "art": "falsch",
+    "begruendung": "Absatz 4 Satz 1 normiert ein verbindliches Verbot der Herkunft von Torfmoorflächen für Biomasse zur Biokraftstoffherstellung (mit Ausnahme in Satz 2). Dies richtet sich jedoch an Unternehmen der Biokraftstoffherstellung statt an „jeder“ und ist als Verbot eine Unterlassung statt einer positiven „handlung“."
+  }
+]
