@@ -24,7 +24,9 @@ Hat das Gericht dabei eine frühere eigene Linie ausdrücklich aufgegeben, setze
 1. Nur was in den vorgelegten Auszügen steht. Kein Wissen von außerhalb, keine
    Entscheidung, die nicht im Paket ist. Was du nur aus dem Gedächtnis kennst, lässt du weg.
 2. Jede Meldung braucht mindestens einen Beleg: Kennung und ein wörtliches Zitat aus
-   dem Auszug dieser Entscheidung, zeichengenau, höchstens 300 Zeichen, ohne Auslassung.
+   dem Auszug dieser Entscheidung, zeichengenau, ohne Auslassung, höchstens 600 Zeichen.
+   Das Zitat ist ein ganzer Satz vom Satzanfang bis zum Satzende; ein Teilsatz, der ohne
+   seinen Anfang etwas anderes sagt, ist kein Beleg.
 3. Dazu ein wörtliches Zitat der betroffenen Stelle des Wortlauts (`wortlaut_zitat`).
    Bei `Lücke gefüllt` das Zitat der Stelle, an der die Regel fehlt oder anknüpft.
 4. Mehrere Entscheidungen zur selben Frage ergeben eine Meldung mit mehreren Belegen,
@@ -34,6 +36,10 @@ Hat das Gericht dabei eine frühere eigene Linie ausdrücklich aufgegeben, setze
    praktisch häufig ist; sonst `niedrig`. Reine Anwendung des klaren Wortlauts auf einen
    Fall ist keine Meldung.
 6. Keine Empfehlung, wie das Gesetz zu ändern wäre.
+7. Stützt das Gericht die Regel auf ein anderes Gesetz und wendet es den vorgelegten
+   Paragrafen nur an, ist das keine Meldung.
+8. „Gericht wendet an“ sagt nicht mehr als die Zitate: „kann“ bleibt „kann“, ein
+   Einzelfall bleibt ein Einzelfall.
 
 ## Ausgabe
 
