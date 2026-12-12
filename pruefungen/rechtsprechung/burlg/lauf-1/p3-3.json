@@ -1,0 +1,106 @@
+[
+ {
+  "paragraf": "§ 3 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "hoch",
+  "frage": "In welcher Einheit wird der Mindesturlaub berechnet, wenn der Arbeitnehmer nicht an sechs Tagen pro Woche arbeitet?",
+  "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage, ohne Regel zur Umrechnung auf andere Wochenverteilungen.",
+  "gericht_wendet_an": "Die 24 Werktage werden durch die Arbeitstage bei der Sechstagewoche geteilt und mit den Arbeitstagen des Arbeitnehmers multipliziert; Berechnung und Erfüllung erfolgen arbeitstagbezogen, nicht in Kalendertagen.",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E372",
+    "zitat": "indem die in § 3 Abs. 1 BUrlG genannten 24 Werktage durch die Zahl der Arbeitstage im Jahr bei einer Sechstagewoche geteilt und mit der Zahl der für den Arbeitnehmer maßgeblichen Arbeitstage im Jahr multipliziert werden"
+   },
+   {
+    "kennung": "E403",
+    "zitat": "Die Berechnung des Urlaubsanspruchs und dessen Erfüllung hat auf der Grundlage von Arbeitstagen und nicht von Kalendertagen zu erfolgen."
+   },
+   {
+    "kennung": "E387",
+    "zitat": "Der gesetzliche Urlaubsanspruch ist dann unter Berücksichtigung der einzelnen Zeiträume der Beschäftigung und der auf sie entfallenden Wochentage mit Arbeitspflicht neu zu berechnen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 3 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Mindern Zeiten ohne Arbeitspflicht (Kurzarbeit null, unbezahlte Freistellung) den Urlaubsumfang?",
+  "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage, ohne Aussage zu Zeiten ohne Arbeitspflicht.",
+  "gericht_wendet_an": "Ausgefallene Arbeitstage wegen Kurzarbeit null oder unbezahlter Freistellung werden Zeiten mit Arbeitspflicht nicht gleichgestellt; der Urlaubsanspruch fällt anteilig kürzer aus, auch bei Erkrankung während der Kurzarbeit.",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E387",
+    "zitat": "Die Zeiten einer unbezahlten Freistellung wegen Nichtvorlage eines Nachweises iSd. § 20a Abs. 2 Satz 1 Nr. 1 IfSG aF sind bei der Berechnung des Jahresurlaubs zu berücksichtigen, was zu einem anteilig kürzeren Urlaubsanspruch führt."
+   },
+   {
+    "kennung": "E372",
+    "zitat": "sind die ausgefallenen Arbeitstage bei der Berechnung des Urlaubsumfangs nicht Zeiten mit Arbeitspflicht gleichzustellen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 3 Abs. 1 Satz 1",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "mittel",
+  "frage": "Gilt die Arbeitstagebezogene Berechnung auch bei Mutterschutz und Elternzeit?",
+  "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage; Ausfallzeiten werden nicht besonders behandelt.",
+  "gericht_wendet_an": "Ausfallzeiten wegen Beschäftigungsverbots werden bei der Urlaubsberechnung Zeiten tatsächlicher Arbeitsleistung gleichgestellt (auch für Mehrurlaub); Elternzeit zählt abweichend von § 3 zunächst voll, der Arbeitgeber darf je Monat kürzen.",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E389",
+    "zitat": "stellt § 17 MuSchG aF bzw. § 24 Satz 1 MuSchG Ausfallzeiten wegen eines Beschäftigungsverbots bei der Urlaubsberechnung Zeiten tatsächlicher Arbeitsleistung gleich"
+   },
+   {
+    "kennung": "E377",
+    "zitat": "Die Regelung in § 17 Abs. 1 Satz 1 BEEG berücksichtigt über die Vorgaben der Richtlinie 2003/88/EG hinaus und abweichend von § 3 BUrlG die Zeiten der Inanspruchnahme von Elternzeit zunächst bei der Berechnung des Urlaubsanspruchs uneingeschränkt"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 3 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Wie weit reicht \"mindestens\": Können Tarifvertragsparteien über 24 Werktage hinausgehenden Urlaub abweichend regeln, und ist der Mindesturlaub auch bei langer Krankheit unantastbar?",
+  "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage.",
+  "gericht_wendet_an": "Nur der Mindesturlaub (vier Wochen) ist zwingend, auch bei längerer Arbeitsunfähigkeit; darüber hinausgehenden Mehrurlaub können die Tarifvertragsparteien frei regeln und beschränken.",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E378",
+    "zitat": "Grundsätzlich können die Tarifvertragsparteien Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln"
+   },
+   {
+    "kennung": "E378",
+    "zitat": "Der Anspruch auf bezahlten Erholungsurlaub steht auch dann nicht zur Disposition der Tarifvertragsparteien, wenn die geschuldete Arbeitsleistung längere Zeit aus gesundheitlichen Gründen nicht erbracht wurde."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 3 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Wie wird Urlaub bei zwei sich überschneidenden Arbeitsverhältnissen nach rechtswidriger Kündigung behandelt?",
+  "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage je Arbeitsverhältnis, ohne Regel für Doppelarbeitsverhältnisse.",
+  "gericht_wendet_an": "Gegenüber beiden Arbeitgebern entstehen ungeminderte Ansprüche; der beim neuen Arbeitgeber erhaltene Urlaub wird analog § 11 Nr. 1 KSchG und § 615 Satz 2 BGB kalenderjahresbezogen angerechnet.",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E373",
+    "zitat": "entstehen für den Zeitraum der zeitlichen Überschneidung beider Arbeitsverhältnisse auch dann ungeminderte Urlaubsansprüche sowohl gegenüber dem alten als auch gegenüber dem neuen Arbeitgeber"
+   },
+   {
+    "kennung": "E373",
+    "zitat": "der Urlaub, den der Arbeitnehmer vom neuen Arbeitgeber erhalten hat, in entsprechender Anwendung von § 11 Nr. 1 KSchG und § 615 Satz 2 BGB auf den Urlaubs- bzw. Urlaubsabgeltungsanspruch gegen seinen alten Arbeitgeber anzurechnen"
+   }
+  ]
+ }
+]

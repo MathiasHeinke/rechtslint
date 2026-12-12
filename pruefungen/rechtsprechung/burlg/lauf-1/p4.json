@@ -1,0 +1,94 @@
+[
+  {
+    "paragraf": "§ 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Fällt der Ablauf der sechsmonatigen Wartezeit mit dem Entstehen des Vollurlaubsanspruchs zusammen, etwa bei Beginn des Arbeitsverhältnisses zum 1. Juli?",
+    "wortlaut_sagt": "Der volle Urlaubsanspruch wird erstmalig nach sechsmonatigem Bestehen des Arbeitsverhältnisses erworben.",
+    "gericht_wendet_an": "Das BAG liest „nach“ so, dass Wartezeitablauf und Entstehen des Vollurlaubs nicht zusammenfallen; bei Beginn zum 1. Juli entsteht im selben Jahr kein Vollurlaub. Wird die Wartezeit mitten im Jahr erfüllt, entsteht der Anspruch für das gesamte Urlaubsjahr.",
+    "wortlaut_zitat": "nach sechsmonatigem Bestehen des Arbeitsverhältnisses",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E173",
+        "zitat": "Die Formulierung „nach sechsmonatigem Bestehen“ zeigt, dass der volle Urlaubsanspruch nicht bereits „mit dem sechsmonatigen Bestehen“ erworben wird"
+      },
+      {
+        "kennung": "E125",
+        "zitat": "Mit Ablauf der Wartezeit entsteht der volle Urlaubsanspruch für das gesamte Urlaubsjahr und nicht etwa nur für die bis dahin abgelaufenen sechs Monate"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Zu welchem Zeitpunkt entsteht der volle Urlaubsanspruch in den Jahren nach Erfüllung der Wartezeit?",
+    "wortlaut_sagt": "Der Wortlaut nennt nur, wann der Vollanspruch erstmalig erworben wird, nicht, wann er in späteren Jahren entsteht.",
+    "gericht_wendet_an": "Das BAG entnimmt der Vorschrift, dass der volle Urlaubsanspruch nach erfüllter Wartezeit jeweils am 1. Januar eines Kalenderjahres in voller Höhe entsteht.",
+    "wortlaut_zitat": "erstmalig",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E228",
+        "zitat": "Nach Ablauf der Wartezeit (§ 4 BUrlG) entsteht der Anspruch eines Arbeitnehmers auf Erholungsurlaub am 1. Januar eines jeden Kalenderjahres in voller Höhe"
+      },
+      {
+        "kennung": "E278",
+        "zitat": "Gemäß § 4 BUrlG entsteht nach sechsmonatigem Bestehen des Arbeitsverhältnisses der volle Urlaubsanspruch jeweils am 1. Januar eines Kalenderjahres"
+      },
+      {
+        "kennung": "E267",
+        "zitat": "Nach Ablauf der Wartezeit (§ 4 BUrlG) entsteht der Anspruch eines Arbeitnehmers auf Erholungsurlaub am 1. Januar eines jeden Kalenderjahres"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Was heißt „Bestehen des Arbeitsverhältnisses“: Kommt es auf tatsächliche Arbeitsleistung an oder nur auf den rechtlichen Bestand?",
+    "wortlaut_sagt": "Der Wortlaut knüpft an das Bestehen des Arbeitsverhältnisses an, sagt aber nicht, ob Arbeitsleistung oder ruhende Hauptleistungspflichten eine Rolle spielen.",
+    "gericht_wendet_an": "Das BAG stellt allein auf den rechtlichen Bestand des Arbeitsverhältnisses ab; der Urlaubsanspruch entsteht auch ohne Arbeitsleistung, auch bei ruhendem Arbeitsverhältnis.",
+    "wortlaut_zitat": "nach sechsmonatigem Bestehen des Arbeitsverhältnisses",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E094",
+        "zitat": "Der Urlaubsanspruch entsteht auch dann, wenn der Arbeitnehmer nicht arbeitet"
+      },
+      {
+        "kennung": "E267",
+        "zitat": "Der Urlaubsanspruch setzt - dem Grunde nach - allein das Bestehen eines Arbeitsverhältnisses voraus."
+      },
+      {
+        "kennung": "E058",
+        "zitat": "Im deutschen Recht existiert keine Norm, die die Erbringung von Arbeitsleistung zur Voraussetzung für den Urlaubsanspruch erhebt."
+      },
+      {
+        "kennung": "E169",
+        "zitat": "Für die Berechnung der Wartezeit ist der rechtliche Bestand eines Arbeitsverhältnisses maßgeblich"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Unterbricht eine kurzfristige rechtliche Unterbrechung des Arbeitsverhältnisses die Wartezeit?",
+    "wortlaut_sagt": "Der Wortlaut regelt nicht, ob und wie Unterbrechungen des Arbeitsverhältnisses die sechsmonatige Wartezeit berühren.",
+    "gericht_wendet_an": "Das BAG sieht bei kurzfristiger Unterbrechung und vorab vereinbartem neuen Arbeitsverhältnis beide als urlaubsrechtliche Einheit; nicht jede kurze Unterbrechung lässt die Wartezeit neu laufen. Die frühere strengere Linie hält es nicht uneingeschränkt aufrecht.",
+    "wortlaut_zitat": "nach sechsmonatigem Bestehen des Arbeitsverhältnisses",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E169",
+        "zitat": "Nicht jede kurzfristige Unterbrechung des Arbeitsverhältnisses führt zur Unterbrechung der Wartezeit"
+      },
+      {
+        "kennung": "E169",
+        "zitat": "Die bisherige Rechtsprechung des Senats wird nicht uneingeschränkt aufrechterhalten."
+      }
+    ]
+  }
+]

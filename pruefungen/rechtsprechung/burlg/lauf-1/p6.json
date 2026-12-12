@@ -1,0 +1,94 @@
+[
+ {
+  "paragraf": "§ 6 Abs. 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob die Vorschrift auch gilt, wenn der Arbeitnehmer nach einer unwirksamen Kündigung beim neuen Arbeitgeber arbeitet und das erste Arbeitsverhältnis fortbesteht (Doppelarbeitsverhältnis).",
+  "wortlaut_sagt": "Der Anspruch besteht nicht, soweit bereits ein früherer Arbeitgeber Urlaub gewährt hat; zu gleichzeitig bestehenden Arbeitsverhältnissen sagt der Text nichts.",
+  "gericht_wendet_an": "Das BAG liest die Vorschrift nur auf aufeinanderfolgende Arbeitsverhältnisse bezogen und nimmt Doppelarbeitsverhältnisse aus ihrem Regelungsbereich aus; dort entsteht in jedem Arbeitsverhältnis der volle Anspruch.",
+  "wortlaut_zitat": "bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E080",
+    "zitat": "Der Regelungsbereich des § 6 Abs. 1 BUrlG erfasst Doppelarbeitsverhältnisse nicht"
+   },
+   {
+    "kennung": "E305",
+    "zitat": "Der dort geregelte Ausschluss von Doppelansprüchen kommt nur zur Anwendung, wenn der Arbeitnehmer aus seinem bisherigen Arbeitsverhältnis ausgeschieden ist und anschließend im selben Kalenderjahr ein neues Arbeitsverhältnis begründet."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 6 Abs. 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wie Urlaub, den der Arbeitnehmer im neuen Arbeitsverhältnis erhalten hat, im fortbestehenden alten Arbeitsverhältnis (Doppelarbeitsverhältnis) angerechnet wird.",
+  "wortlaut_sagt": "Der Text regelt nur den Ausschluss des Anspruchs bei bereits vom früheren Arbeitgeber gewährtem Urlaub, keine Anrechnung im Doppelarbeitsverhältnis.",
+  "gericht_wendet_an": "Das BAG rechnet den vom neuen Arbeitgeber gewährten Urlaub in entsprechender Anwendung von § 11 Nr. 1 KSchG und § 615 Satz 2 BGB kalenderjahresbezogen auf den Anspruch gegen den alten Arbeitgeber an.",
+  "wortlaut_zitat": "Der Anspruch auf Urlaub besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E373",
+    "zitat": "ist jedoch zur Vermeidung doppelter Urlaubsansprüche der Urlaub, den der Arbeitnehmer vom neuen Arbeitgeber erhalten hat, in entsprechender Anwendung von § 11 Nr. 1 KSchG und § 615 Satz 2 BGB auf den Urlaubs- bzw. Urlaubsabgeltungsanspruch gegen seinen alten Arbeitgeber anzurechnen."
+   },
+   {
+    "kennung": "E080",
+    "zitat": "Der Arbeitnehmer muss sich nur dann den ihm während des Kündigungsrechtsstreits vom anderen Arbeitgeber gewährten Urlaub auf seinen Urlaubsanspruch gegen den alten Arbeitgeber anrechnen lassen, wenn er die Pflichten aus beiden Arbeitsverhältnissen nicht gleichzeitig hätte erfüllen können."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 6 Abs. 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "In welchem Umfang der Anspruch im neuen Arbeitsverhältnis ausgeschlossen ist (\"soweit\").",
+  "wortlaut_sagt": "Der Anspruch besteht nicht, soweit bereits Urlaub gewährt worden ist; der Maßstab für das Ausmaß bleibt offen.",
+  "gericht_wendet_an": "Der Anspruch im neuen Arbeitsverhältnis ist nur ausgeschlossen, wenn Urlaub im früheren Arbeitsverhältnis bereits erfüllt wurde und im neuen kein Anspruch auf mehr Urlaubstage entsteht; hat der frühere Arbeitgeber nicht gewährt oder abgegolten, besteht keine Anrechnungsbefugnis.",
+  "wortlaut_zitat": "besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E080",
+    "zitat": "Bei aufeinanderfolgenden Arbeitsverhältnissen wird durch § 6 Abs. 1 BUrlG nur dann der Anspruch im neuen Arbeitsverhältnis ganz oder teilweise ausgeschlossen, wenn Urlaubsansprüche des Arbeitnehmers bereits im früheren Arbeitsverhältnis erfüllt worden sind"
+   },
+   {
+    "kennung": "E305",
+    "zitat": "wenn Urlaubsansprüche schon im früheren Arbeitsverhältnis erfüllt worden sind und im neuen Arbeitsverhältnis kein Anspruch auf eine höhere Anzahl von Urlaubstagen entsteht"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 6 Abs. 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wer im Prozess darlegen und beweisen muss, ob bereits Urlaub vom früheren Arbeitgeber gewährt wurde.",
+  "wortlaut_sagt": "Der Text formuliert den Ausschluss, regelt aber keine Darlegungs- und Beweislast.",
+  "gericht_wendet_an": "Das BAG sieht in der Vorschrift eine negative Anspruchsvoraussetzung; der Arbeitnehmer muss nach den Grundsätzen der abgestuften Darlegungs- und Beweislast darlegen und gegebenenfalls beweisen, dass keine Anrechnung in Betracht kommt.",
+  "wortlaut_zitat": "Der Anspruch auf Urlaub besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E155",
+    "zitat": "Dem Arbeitnehmer als Gläubiger des Urlaubsanspruchs obliegt es, darzulegen und gegebenenfalls zu beweisen, dass die Voraussetzungen, unter denen § 6 Abs. 1 BUrlG eine Anrechnung bereits gewährten Urlaubs vorsieht, nicht vorliegen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 6 Abs. 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Welchen Beweiswert die Urlaubsbescheinigung hat.",
+  "wortlaut_sagt": "Der Arbeitgeber muss eine Bescheinigung aushändigen; ihre Beweiskraft regelt der Text nicht.",
+  "gericht_wendet_an": "Legt der Arbeitnehmer die Bescheinigung vor, muss der Arbeitgeber ihren besonderen Beweiswert durch konkreten Sachvortrag erschüttern.",
+  "wortlaut_zitat": "eine Bescheinigung über den im laufenden Kalenderjahr gewährten oder abgegoltenen Urlaub auszuhändigen",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E155",
+    "zitat": "Legt der Arbeitnehmer eine solche vor, obliegt es dem Arbeitgeber, den besonderen Beweiswert dieser Bescheinigung, der in § 6 Abs. 2 BUrlG zum Ausdruck kommt, durch konkreten Sachvortrag zu erschüttern."
+   }
+  ]
+ }
+]

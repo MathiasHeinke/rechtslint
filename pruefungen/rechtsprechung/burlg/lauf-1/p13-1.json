@@ -1,0 +1,302 @@
+[
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Ob Tarifverträge auch von Vorschriften abweichen dürfen, die nicht in der Ausnahmeliste (§§ 1, 2, 3 Abs. 1) stehen, deren Gehalt sich aber aus dieser Liste ergibt.",
+  "wortlaut_sagt": "Von allen Vorschriften außer §§ 1, 2 und 3 Abs. 1 darf tariflich abgewichen werden.",
+  "gericht_wendet_an": "Das BAG erklärt auch tarifliche Abweichungen von nicht genannten Vorschriften (z. B. § 5, § 7 Abs. 3, § 7 Abs. 4, § 11) für unwirksam, soweit sie mittelbar in den Gehalt der §§ 1, 2, 3 Abs. 1 eingreifen; so bei Zwölftelung des Mindesturlaubs nach erfüllter Wartezeit und bei fehlender Übertragung bei Krankheit.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E153",
+    "zitat": "Es ist jedoch in der Rechtsprechung des Bundesarbeitsgerichts anerkannt, dass auch von den anderen Vorschriften des BUrlG in Tarifverträgen nicht zu Ungunsten der Arbeitnehmer abgewichen werden darf, soweit sich ihr Regelungsgehalt bereits unmittelbar aus den §§ 1, 2 und § 3 Abs. 1 BUrlG ergibt."
+   },
+   {
+    "kennung": "E140",
+    "zitat": "Dementsprechend wäre es den Tarifvertragsparteien des MDK-T gemäß § 13 Abs. 1 Satz 1 BUrlG verwehrt, den gesetzlichen Urlaubsanspruch nach dem BUrlG nach erfüllter Wartezeit zu kürzen."
+   },
+   {
+    "kennung": "E188",
+    "zitat": "Dementsprechend wäre es den Tarifvertragsparteien des TV-L gemäß § 13 Abs. 1 Satz 1 BUrlG verwehrt, den gesetzlichen Urlaubsanspruch nach dem BUrlG bei einem Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte zu kürzen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Wie weit Tarifverträge bei der Berechnung des Urlaubsentgelts von § 11 abweichen dürfen.",
+  "wortlaut_sagt": "§ 11 ist nicht in der Ausnahmeliste, also tariflich frei abweichbar.",
+  "gericht_wendet_an": "Für den gesetzlichen Mindesturlaub haben die Tarifparteien nur eingeschränkten Spielraum: Das Entgelt, das bei Weiterarbeit gewöhnlich verdient würde, muss gesichert sein; die Herausnahme fester Bestandteile und die Abbedingung von § 11 Abs. 1 Satz 3 sind unzulässig. Beim Mehrurlaub sind sie frei.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E028",
+    "zitat": "Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen."
+   },
+   {
+    "kennung": "E192",
+    "zitat": "Tarifverträge dürfen die aus § 1 BUrlG folgende Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung der weiterzuzahlenden Vergütung mindern."
+   },
+   {
+    "kennung": "E111",
+    "zitat": "Diese Regelung steht jedoch im Widerspruch zu den Bestimmungen des BUrlG und ist - jedenfalls in Bezug auf den gesetzlichen Mindesturlaubsanspruch - insoweit unwirksam."
+   },
+   {
+    "kennung": "E230",
+    "zitat": "Eine hiervon abweichende tarifliche Vorschrift ist unwirksam, soweit der gesetzliche Mindesturlaub betroffen ist (vgl. BAG 22. Februar 2000 - 9 AZR 107/99 - zu I 4 der Gründe, BAGE 93, 376)."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob der Zeitfaktor (ausfallende Arbeitsstunden) bei der Urlaubsvergütung zu den tariflich unabänderlichen Teilen gehört.",
+  "wortlaut_sagt": "Von § 1 darf nicht tariflich abgewichen werden; § 11 ist abweichbar.",
+  "gericht_wendet_an": "Der Zeitfaktor folgt aus § 1 und kann auch von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden; Mehrarbeitsstunden, die am Urlaubstag angefallen wären, sind beim gesetzlichen Mindesturlaub zwingend zu berücksichtigen.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E091",
+    "zitat": "Deshalb kann der Zeitfaktor, der zugleich auch den Multiplikator für das Urlaubsentgelt iSd. § 11 BUrlG darstellt, selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden."
+   },
+   {
+    "kennung": "E230",
+    "zitat": "Soweit der gesetzliche Mindesturlaub betroffen ist, sind danach beim Zeitfaktor gemäß § 1 BUrlG, § 611 Abs. 1 BGB Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen."
+   },
+   {
+    "kennung": "E243",
+    "zitat": "Soweit der gesetzliche Mindesturlaub betroffen ist, sind danach beim Zeitfaktor gemäß § 1 BUrlG Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Nach welchem Maßstab zu prüfen ist, ob eine tarifliche Berechnungsregel für das Urlaubsentgelt noch von der Öffnungsklausel gedeckt ist.",
+  "wortlaut_sagt": "Der Wortlaut nennt keinen Prüfmaßstab für tarifliche Abweichungen.",
+  "gericht_wendet_an": "Maßgeblich ist ein abstrakter Vergleich der Gesamtheit der tariflichen Regeln zu Zeit- und Geldfaktor; zusätzliche Leistungen wie Urlaubsgeld oder Mehrurlaub bleiben außer Betracht. Tarifliche Ausnahmevorschriften sind eng auszulegen.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E192",
+    "zitat": "Nicht einzubeziehen in diesen abstrakten Günstigkeitsvergleich sind über das BUrlG hinaus gewährte zusätzliche Leistungen, wie zB ein zusätzliches Urlaubsgeld oder eine die Mindestdauer überschießende Anzahl von Urlaubstagen"
+   },
+   {
+    "kennung": "E179",
+    "zitat": "Tarifliche Ausnahmevorschriften sind eng auszulegen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob die Unabdingbarkeit nur den gesetzlichen Mindesturlaub oder auch tarifliche und vertragliche Ansprüche darüber hinaus (Mehrurlaub) erfasst.",
+  "wortlaut_sagt": "Von den Bestimmungen des Gesetzes darf nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "gericht_wendet_an": "Die Unabdingbarkeit schützt nur den gesetzlichen Mindesturlaub; Mehrurlaub können Tarif- und Arbeitsvertragsparteien frei regeln, auch zu Verfall, Kürzung und Abgeltung. Unterscheidet der Vertrag nicht zwischen beiden Arten, gilt das gesetzliche Regime für den Gesamtanspruch.",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E055",
+    "zitat": "Trennen die Tarifvertragparteien zwischen gesetzlichem und tarifvertraglichem Urlaub, machen sie von ihrer freien, nicht durch § 13 Abs. 1 BUrlG beschränkten Regelungsmacht für den tariflichen Mehrurlaub Gebrauch."
+   },
+   {
+    "kennung": "E140",
+    "zitat": "Diesen Mehrurlaub können die Tarifvertragsparteien grundsätzlich frei regeln."
+   },
+   {
+    "kennung": "E241",
+    "zitat": "Während die Arbeitsvertragsparteien Urlaubsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln können"
+   },
+   {
+    "kennung": "E070",
+    "zitat": "Dem Arbeitgeber steht es frei, mit dem Arbeitnehmer eine Vereinbarung zu treffen, die ihn verpflichtet, Urlaub, der bereits verfallen ist, nachzugewähren"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Ob tarifliche Ausschlussfristen den Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs erfassen dürfen.",
+  "wortlaut_sagt": "Vom gesetzlichen Mindesturlaub und seiner Abgeltung darf nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "gericht_wendet_an": "Der Abgeltungsanspruch ist nach Aufgabe der Surrogatstheorie ein reiner Geldanspruch und kann an tariflichen Ausschlussfristen scheitern, auch soweit er den gesetzlichen Mindesturlaub betrifft; die Unabdingbarkeit steht dem nicht entgegen. Die frühere Rechtsprechung wurde aufgegeben.",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "rechtsprechung_geaendert": true,
+  "belege": [
+   {
+    "kennung": "E062",
+    "zitat": "Der Anspruch auf Abgeltung des nach lang andauernder Arbeitsunfähigkeit bestehenden gesetzlichen Mindesturlaubs kann aufgrund tariflicher Ausschlussfristen verfallen."
+   },
+   {
+    "kennung": "E063",
+    "zitat": "Die Anwendung von tariflichen Ausschlussfristen für Urlaubsabgeltungsansprüche verstößt auch nicht gegen Art. 7 der Arbeitszeitrichtlinie."
+   },
+   {
+    "kennung": "E064",
+    "zitat": "Danach ist der Urlaubsabgeltungsanspruch nach der reformierten Rechtsprechung nur noch ein reiner Geldanspruch."
+   },
+   {
+    "kennung": "E075",
+    "zitat": "Solche Ausschlussfristen können deutlich kürzer als ein Jahr sein."
+   },
+   {
+    "kennung": "E079",
+    "zitat": "Der in § 18 Ziff. 3 MTV angeordnete Verfall ist wirksam."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 3",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Ob der Abgeltungsanspruch für gesetzlichen Mindesturlaub nach Beendigung des Arbeitsverhältnisses durch Vergleich mit Ausgleichsklausel erlöschen kann.",
+  "wortlaut_sagt": "Von den Bestimmungen des Gesetzes darf nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "gericht_wendet_an": "Nach Beendigung des Arbeitsverhältnisses kann der Abgeltungsanspruch durch eine Ausgleichsklausel im Vergleich untergehen; Satz 3 steht nicht entgegen. Die frühere Linie, die dem Abgeltungsanspruch denselben Schutz wie dem Urlaubsanspruch gab, wurde insoweit aufgegeben.",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "rechtsprechung_geaendert": true,
+  "belege": [
+   {
+    "kennung": "E119",
+    "zitat": "An dieser Rechtsprechung, die an die vom Senat aufgegebene Surrogatstheorie anknüpfte, wird nicht festgehalten, soweit die Vereinbarung nach der Beendigung des Arbeitsverhältnisses zustande kommt."
+   },
+   {
+    "kennung": "E119",
+    "zitat": "Der Wirksamkeit einer solchen Vereinbarung stehen weder § 13 Abs. 1 Satz 3 BUrlG noch Art. 7 der Arbeitszeitrichtlinie (juris: EGRL 88/2003) entgegen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 3",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Ob gesetzlicher Mindesturlaub im bestehenden Arbeitsverhältnis finanziell abgegolten werden darf.",
+  "wortlaut_sagt": "Der Wortlaut nennt kein Abgeltungs- oder Abkaufverbot, nur das Verbot nachteiliger Abweichung.",
+  "gericht_wendet_an": "Die finanzielle Abgeltung des nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis ist als verbotener Abkauf unzulässig (§ 1 iVm. § 13 Abs. 1 BUrlG).",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E069",
+    "zitat": "Darüber hinaus ist die finanzielle Abgeltung des nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis grundsätzlich verboten."
+   },
+   {
+    "kennung": "E233",
+    "zitat": "erfolgt eine Zahlung für Mindesturlaub rechtswidrig vor Beendigung des Arbeitsverhältnisses"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob das Verbot der Abweichung von §§ 1, 2, 3 Abs. 1 auch greift, wenn im Urlaubsjahr keine Arbeitsleistung erbracht wurde (Ruhen, Krankheit, Sonderurlaub).",
+  "wortlaut_sagt": "Von §§ 1, 2 und 3 Abs. 1 darf auch tariflich nicht abgewichen werden; zu Voraussetzungen wie Arbeitsleistung schweigt der Satz.",
+  "gericht_wendet_an": "Das Abweichungsverbot wird unionsrechtskonform ausgelegt: Tarifliche Kürzungen des gesetzlichen Urlaubs bei Ruhen des Arbeitsverhältnisses oder Krankheit sind unwirksam; der Anspruch entsteht unabhängig von Arbeitsleistung.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E094",
+    "zitat": "Das Verbot der Abweichung gilt unabhängig davon, ob im Urlaubsjahr eine Arbeitsleistung erbracht wurde oder der Arbeitnehmer aus gesundheitlichen Gründen daran ganz oder teilweise gehindert war."
+   },
+   {
+    "kennung": "E149",
+    "zitat": "Die in dieser Tarifvorschrift geregelte Verminderung des gesetzlichen Urlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu, sodass die Bestimmung insoweit unwirksam ist."
+   },
+   {
+    "kennung": "E168",
+    "zitat": "Eine solche Verminderung gesetzlicher Urlaubsansprüche lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wessen tarifliche Urlaubsregelung bei Leiharbeitnehmern maßgeblich ist, wenn keine passende Tarifregelung besteht.",
+  "wortlaut_sagt": "Die tarifliche Regelung gilt bei nichttarifgebundenen Parteien, wenn ihre Anwendung vereinbart ist; zur Überlassung sagt der Satz nichts.",
+  "gericht_wendet_an": "Das Urlaubsentgelt eines Leiharbeitnehmers richtet sich nach den beim Entleiher geltenden Bestimmungen; fehlen dort wirksame Tarifregelungen, bleibt es bei § 11 Abs. 1 BUrlG.",
+  "wortlaut_zitat": "Die abweichenden Bestimmungen haben zwischen nichttarifgebundenen Arbeitgebern und Arbeitnehmern Geltung, wenn zwischen diesen die Anwendung der einschlägigen tariflichen Urlaubsregelung vereinbart ist.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E134",
+    "zitat": "Gewährt der Verleiher dem Leiharbeitnehmer während des Zeitraums einer Überlassung Urlaub, berechnet sich das Urlaubsentgelt nach den dafür beim Entleiher anzuwendenden Bestimmungen."
+   },
+   {
+    "kennung": "E141",
+    "zitat": "Bestehen bei der Entleiherin keine in Einklang mit § 13 BUrlG stehenden Regelungen des Urlaubsentgelts, ist, wie bei Stammarbeitnehmern auch, dessen Höhe nach den gesetzlichen Bestimmungen zu ermitteln."
+   },
+   {
+    "kennung": "E163",
+    "zitat": "Fehlt es an einschlägigen tariflichen Urlaubsregelungen (§ 13 Abs. 1 Satz 1 und Satz 2 BUrlG) beim Entleiher, bleibt es bei der Bemessung des Urlaubsentgelts nach den Vorgaben des § 11 Abs. 1 BUrlG"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 2 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Wann eine tarifliche Abweichung im Baugewerbe zur Sicherung eines zusammenhängenden Jahresurlaubs erforderlich ist.",
+  "wortlaut_sagt": "Abweichung ist zulässig, soweit sie zur Sicherung eines zusammenhängenden Jahresurlaubs erforderlich ist.",
+  "gericht_wendet_an": "Weder Verminderung noch Ausschluss der Urlaubsvergütung sind dafür erforderlich; die Öffnungsklauseln dienen nicht der Kostenentlastung der Arbeitgeber.",
+  "wortlaut_zitat": "soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E111",
+    "zitat": "ist weder die Verminderung, geschweige denn der völlige Ausschluss jeglicher Vergütung während des Erholungsurlaubs zur Erreichung des in § 13 Abs. 2 Satz 1 BUrlG genannten Ziels der Sicherung eines zusammenhängenden Jahresurlaubs erforderlich."
+   },
+   {
+    "kennung": "E111",
+    "zitat": "Sinn und Zweck der Tariföffnungsklauseln in § 13 BUrlG ist es nicht, Arbeitgeber von den mit dem bezahlten Erholungsurlaub bzw. der Urlaubsabgeltung verbundenen Kosten zum Nachteil der Arbeitnehmer zu entlasten."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Ob eine tarifliche Urlaubsbemessung nach Kalendertagen eine unzulässige Abweichung von § 3 Abs. 1 ist.",
+  "wortlaut_sagt": "Von § 3 Abs. 1 darf tariflich nicht abgewichen werden.",
+  "gericht_wendet_an": "Die Bemessung in Kalendertagen ist zulässig, solange der Mindesturlaub unberührt bleibt; der Anspruch wird nur anders berechnet, nicht verkürzt.",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E001",
+    "zitat": "Dabei kann als Zeiteinheit der Kalendertag herangezogen werden, um die Berechnung zu vereinfachen."
+   },
+   {
+    "kennung": "E243",
+    "zitat": "Der Urlaubsanspruch wird nicht zuungunsten der Arbeitnehmer verkürzt, sondern nur anders berechnet."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Welche Vereinigung mit ihren Tarifverträgen die Öffnungsklausel nutzen kann.",
+  "wortlaut_sagt": "Abweichung ist in Tarifverträgen möglich, ohne Anforderungen an die tarifschließende Vereinigung.",
+  "gericht_wendet_an": "Die Öffnungsklausel setzt voraus, dass die Arbeitnehmervereinigung tariffähig, also sozial mächtig und leistungsfähig ist; bloße Zahl abgeschlossener Tarifverträge genügt nicht.",
+  "wortlaut_zitat": "kann in Tarifverträgen abgewichen werden",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E033",
+    "zitat": "Das schließt zugleich die Annahme aus, die Arbeitgeberseite habe sich nur mit dem Ziel auf Tarifverhandlungen mit ihr eingelassen, um auf diesem Wege gesetzliche Tarifvorbehalte oder -öffnungen zu ihren Gunsten nutzen"
+   }
+  ]
+ }
+]

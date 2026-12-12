@@ -1,0 +1,230 @@
+[
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Was umfasst der Anspruch auf „bezahlten“ Erholungsurlaub?",
+    "wortlaut_sagt": "Der Arbeitnehmer hat Anspruch auf bezahlten Erholungsurlaub, ohne dass Inhalt und Berechnung der Bezahlung geregelt sind.",
+    "gericht_wendet_an": "Das Gericht liest § 1 so, dass Freistellung und Bezahlung ein einheitlicher Anspruch sind; das gewöhnliche Arbeitsentgelt, auch variable Gehaltsbestandteile, ist zu zahlen.",
+    "wortlaut_zitat": "bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E300",
+        "zitat": "Das Bundesurlaubsgesetz begründet damit nicht nur einen Freistellungsanspruch, sondern auch einen Anspruch des Arbeitnehmers auf Bezahlung"
+      },
+      {
+        "kennung": "E312",
+        "zitat": "Eine Nichtberücksichtigung verstieße gegen § 1 BUrlG."
+      },
+      {
+        "kennung": "E276",
+        "zitat": "Die mit der Freistellung verknüpfte Verpflichtung zur Zahlung von Urlaubsvergütung ist vielmehr integraler Bestandteil des Anspruchs auf bezahlten Urlaub."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wann ist Urlaub nach einer fristlosen Kündigung wirksam erteilt?",
+    "wortlaut_sagt": "Der Wortlaut sagt nichts zu Zeitpunkt und Sicherung der Bezahlung oder zur Urlaubserteilung bei ungewissem Fortbestand des Arbeitsverhältnisses.",
+    "gericht_wendet_an": "Das Gericht verlangt, dass der Arbeitgeber das Urlaubsentgelt vor Antritt zahlt oder vorbehaltlos zusagt; Ungewissheit über die Arbeitspflicht steht der Erfüllung nicht entgegen.",
+    "wortlaut_zitat": "bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E276",
+        "zitat": "nur wirksam Urlaub erteilen kann, wenn er dem Arbeitnehmer die Urlaubsvergütung vor Antritt des Urlaubs zahlt oder vorbehaltlos zusagt"
+      },
+      {
+        "kennung": "E293",
+        "zitat": "Ist der Fortbestand des Arbeitsverhältnisses ungewiss, weil der Arbeitnehmer gegen die fristlose Kündigung Kündigungsschutzklage erhoben hat, steht dies der Erfüllung des Urlaubsanspruchs nicht entgegen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Welche ausfallende Arbeitszeit ist beim Urlaubsentgelt zu vergüten (Zeitfaktor)?",
+    "wortlaut_sagt": "Der Wortlaut nennt nur „bezahlten“ Urlaub, nicht den Umfang der zu vergütenden Arbeitszeit.",
+    "gericht_wendet_an": "Das Gericht rechnet zum unabdingbaren Teil der Bezahlung die durch den Urlaub ausfallende Arbeitszeit einschließlich Mehrarbeitsstunden und erforderlicher Betriebsratsarbeit.",
+    "wortlaut_zitat": "bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E249",
+        "zitat": "Der durch den Urlaub ausfallende Teil der Arbeitszeit (sog. Zeitfaktor) gehört zu dem unabdingbaren Teil der Bezahlung iSd. § 1 BUrlG."
+      },
+      {
+        "kennung": "E230",
+        "zitat": "Soweit der gesetzliche Mindesturlaub betroffen ist, sind danach beim Zeitfaktor gemäß § 1 BUrlG, § 611 Abs. 1 BGB Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen."
+      },
+      {
+        "kennung": "E224",
+        "zitat": "Sie sind daher beim Zeitfaktor im Rahmen der Berechnung des Urlaubsentgelts zu berücksichtigen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Darf die Urlaubsnahme sich nachteilig auf tarifliche Ansprüche auswirken?",
+    "wortlaut_sagt": "Der Wortlaut schweigt dazu, ob Tarifverträge an die Inanspruchnahme von Urlaub nachteilige Folgen knüpfen dürfen.",
+    "gericht_wendet_an": "Das Gericht hält Anreize zum Urlaubsverzicht für mit § 1 unvereinbar; die Öffnungsklausel des § 13 Abs. 1 Satz 1 gelte nicht für § 1, und eine Tarifnorm wird entsprechend ausgelegt oder verworfen.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E289",
+        "zitat": "Die Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG, nach der in Tarifverträgen grundsätzlich von den Vorschriften des Bundesurlaubsgesetzes abgewichen werden kann, gilt nicht für § 1 BUrlG"
+      },
+      {
+        "kennung": "E272",
+        "zitat": "Eine solch negative Folge der Urlaubsnahme wäre von der Öffnungsklausel für Tarifverträge in § 13 Abs. 1 Satz 1 BUrlG nicht getragen"
+      },
+      {
+        "kennung": "E256",
+        "zitat": "Die Tarifnorm verstieße sonst gegen § 1 BUrlG."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Besteht der Anspruch „in jedem Kalenderjahr“ auch für Zeiten ohne Arbeitspflicht?",
+    "wortlaut_sagt": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub, ohne Ausnahme für Zeiten ohne Arbeitspflicht.",
+    "gericht_wendet_an": "Das Gericht setzt Zeiten ohne Arbeitspflicht (unbezahlter Sonderurlaub, Freistellungsphase der Altersteilzeit, Kurzarbeit Null) bei der Berechnung mit null Arbeitstagen an; für diese Zeiten entsteht kein gesetzlicher Urlaub.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E268",
+        "zitat": "Für Zeiten des unbezahlten Sonderurlaubs besteht grundsätzlich kein gesetzlicher Anspruch des Arbeitnehmers auf bezahlten Erholungsurlaub."
+      },
+      {
+        "kennung": "E278",
+        "zitat": "Einem Arbeitnehmer, der sich in der Freistellungsphase der Altersteilzeit befindet, steht mangels Arbeitspflicht kein gesetzlicher Anspruch auf Erholungsurlaub zu."
+      },
+      {
+        "kennung": "E331",
+        "zitat": "Arbeitstage, die aufgrund der kurzarbeitsbedingten Neuverteilung der Arbeitszeit ausfallen, sind bei einer unterjährigen Neuberechnung des Jahresurlaubs nicht Zeiten mit Arbeitspflicht gleichzustellen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Hängt der Anspruch von geleisteter Arbeit oder einem ruhenden Arbeitsverhältnis ab?",
+    "wortlaut_sagt": "Der Wortlaut knüpft an den Arbeitnehmer und das Kalenderjahr an, nennt aber keine Voraussetzung wie Arbeitsleistung oder Ruhen.",
+    "gericht_wendet_an": "Das Gericht verlangt allein das Bestehen eines Arbeitsverhältnisses; der Anspruch entsteht am 1. Januar und steht nicht unter der Bedingung geleisteter Arbeit, auch nicht bei Ruhen.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E267",
+        "zitat": "Der Urlaubsanspruch setzt - dem Grunde nach - allein das Bestehen eines Arbeitsverhältnisses voraus."
+      },
+      {
+        "kennung": "E270",
+        "zitat": "Der Urlaubsanspruch nach §§ 1, 3 Abs. 1 BUrlG steht - dem Grunde nach - nicht unter der Bedingung, dass der Arbeitnehmer im Bezugszeitraum eine Arbeitsleistung erbracht hat"
+      },
+      {
+        "kennung": "E282",
+        "zitat": "Gemäß § 4 BUrlG entsteht nach sechsmonatigem Bestehen des Arbeitsverhältnisses der volle Urlaubsanspruch jeweils am 1. Januar eines Kalenderjahres."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Geht der Urlaubs(abgeltungs)anspruch beim Tod des Arbeitnehmers auf die Erben über?",
+    "wortlaut_sagt": "Der Wortlaut gibt den Anspruch „jedem Arbeitnehmer“ und regelt den Tod des Arbeitnehmers nicht.",
+    "gericht_wendet_an": "Das Gericht legt §§ 1, 7 Abs. 4 richtlinienkonform so aus, dass der Vergütungsanspruch mit dem Erbfall nicht erlischt und den Erben abzugelten ist; die gegenteilige frühere Linie ist aufgegeben.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E253",
+        "zitat": "Der Anspruch auf Vergütung als finanzieller Aspekt des dem Erblasser bei Beendigung des Arbeitsverhältnisses noch zustehenden Anspruchs auf bezahlten Jahresurlaub ist mit Eintritt des Erbfalls nicht erloschen."
+      },
+      {
+        "kennung": "E252",
+        "zitat": "Dies ergibt die richtlinienkonforme Auslegung der §§ 1, 7 Abs. 4 BUrlG"
+      },
+      {
+        "kennung": "E254",
+        "zitat": "Der Senat hält an seiner gegenteiligen Rechtsprechung (zuletzt BAG 18. Oktober 2016 - 9 AZR 45/16 (A) - und - 9 AZR 196/16 (A) - jeweils Rn. 14) nicht weiter fest."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Darf der Urlaubsanspruch im Insolvenzfall in Freistellung und Geldanspruch aufgespalten werden?",
+    "wortlaut_sagt": "Der Wortlaut spricht von einem einheitlichen Anspruch auf bezahlten Erholungsurlaub, nicht von der insolvenzrechtlichen Einordnung seiner Teile.",
+    "gericht_wendet_an": "Das Gericht lässt im bestehenden Arbeitsverhältnis keine Aufspaltung in Freistellung und Geldanspruch zu und ordnet die Ansprüche uneingeschränkt als (Neu)Masseverbindlichkeit ein; die frühere Linie wird nicht fortgeführt.",
+    "wortlaut_zitat": "bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E303",
+        "zitat": "§ 1 BUrlG lässt in richtlinienkonformer Auslegung im bestehenden Arbeitsverhältnis eine Aufspaltung des Anspruchs auf bezahlten Erholungsurlaub in einen Anspruch auf Freistellung von der Arbeitspflicht und die mit dem Urlaub verbundenen Geldansprüche nicht zu."
+      },
+      {
+        "kennung": "E303",
+        "zitat": "An der im Urteil vom 21. November 2006 (- 9 AZR 97/06 -) vertretenen, entgegenstehenden Auffassung hält der Senat nicht fest."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Was gilt, wenn der Urlaubsanspruch wegen Verzugs des Arbeitgebers erloschen ist?",
+    "wortlaut_sagt": "Der Wortlaut regelt nur den Anspruch auf bezahlten Erholungsurlaub, nicht den Ersatz bei Verfall durch Verzug.",
+    "gericht_wendet_an": "Das Gericht gibt Schadensersatz als Ersatzurlaub; dessen Abgeltung richtet sich nach § 7 Abs. 4, nicht nach § 251 Abs. 1 BGB, und die frühere Linie ist aufgegeben.",
+    "wortlaut_zitat": "bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E215",
+        "zitat": "Soweit der Senat in der Vergangenheit angenommen hat, der an die Stelle des Ersatzurlaubsanspruchs tretende Schadensersatzanspruch in Geld ergäbe sich aus § 251 Abs. 1 BGB (vgl. BAG 6. August 2013 - 9 AZR 956/11 - Rn. 20; 20. April 2012 - 9 AZR 504/10 - Rn. 12), wird daran nicht festgehalten."
+      },
+      {
+        "kennung": "E241",
+        "zitat": "Der Ersatzurlaubsanspruch dient der Sicherstellung des Anspruchs auf bezahlte Freistellung und tritt als inhaltsgleicher Schadensersatz an die Stelle des erloschenen Urlaubsanspruchs."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Gilt der Schutz des § 1 auch für vertraglichen oder tariflichen Mehrurlaub?",
+    "wortlaut_sagt": "Der Wortlaut nennt keinen Mindest- und keinen Mehrurlaub.",
+    "gericht_wendet_an": "Das Gericht trennt den gesetzlichen Mindesturlaub von vier Wochen vom Mehrurlaub, den die Parteien frei regeln können; ohne deutliche Anhaltspunkte nimmt es einen Gleichlauf an.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E287",
+        "zitat": "Die unionsrechtlichen Vorgaben betreffen ausschließlich den gesetzlichen Urlaubsanspruch von vier Wochen."
+      },
+      {
+        "kennung": "E274",
+        "zitat": "Für einen Regelungswillen der Arbeitsvertragsparteien, dass der vertragliche Mehrurlaub mit Ablauf des Kalenderjahres oder am Ende des Übertragungszeitraums unabhängig davon verfallen soll, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten entsprochen hat, müssen deutliche Anhaltspunkte vorliegen."
+      },
+      {
+        "kennung": "E297",
+        "zitat": "Fehlen solche, ist von einem Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+      }
+    ]
+  }
+]

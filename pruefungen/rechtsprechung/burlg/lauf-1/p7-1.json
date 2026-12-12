@@ -1,0 +1,398 @@
+[
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 3",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Verfällt der übertragene Urlaub nach drei Monaten auch bei fortdauernder Arbeitsunfähigkeit?",
+  "wortlaut_sagt": "Der übertragene Urlaub muss in den ersten drei Monaten des Folgejahres gewährt und genommen werden.",
+  "gericht_wendet_an": "Der gesetzliche Mindesturlaub ist bei fortdauernder Arbeitsunfähigkeit entgegen dem Wortlaut nicht bis zum 31. März befristet; die frühere Linie vom Verfall wurde aufgegeben.",
+  "wortlaut_zitat": "Im Fall der Übertragung muß der Urlaub in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden.",
+  "rechtsprechung_geaendert": true,
+  "belege": [
+   {
+    "kennung": "E063",
+    "zitat": "ist der gesetzliche Mindesturlaubsanspruch nicht nach § 7 Abs. 3 Satz 3 BUrlG befristet, wenn der Arbeitnehmer dauernd arbeitsunfähig ist"
+   },
+   {
+    "kennung": "E013",
+    "zitat": "die seit 1982 vom Verfall von Urlaubs(-abgeltungs)ansprüchen bei bis zum Ende des Übertragungszeitraums fortdauernder Arbeitsunfähigkeit ausging"
+   },
+   {
+    "kennung": "E089",
+    "zitat": "der gesetzliche Mindesturlaubsanspruch sei im Falle fortdauernder Arbeitsunfähigkeit des Arbeitnehmers entgegen der Regelung in § 7 Abs. 3 Satz 3 BUrlG nicht bis zum 31. März des Folgejahres befristet"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 3",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Wann erlischt der Urlaub bei fortdauernder Krankheit endgültig?",
+  "wortlaut_sagt": "Nach drei Monaten im Folgejahr ist der übertragene Urlaub verfallen.",
+  "gericht_wendet_an": "Bei gesundheitlich bedingter Verhinderung erlischt der gesetzliche Urlaub erst 15 Monate nach Ablauf des Urlaubsjahres, also am 31. März des zweiten Folgejahres.",
+  "wortlaut_zitat": "Im Fall der Übertragung muß der Urlaub in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E094",
+    "zitat": "dass gesetzliche Urlaubsansprüche vor Ablauf eines Zeitraums von 15 Monaten nach dem Ende des Urlaubsjahres nicht erlöschen, wenn der Arbeitnehmer aus gesundheitlichen Gründen an seiner Arbeitsleistung gehindert war"
+   },
+   {
+    "kennung": "E101",
+    "zitat": "Besteht die Arbeitsunfähigkeit auch am 31. März des zweiten auf das Urlaubsjahr folgenden Jahres fort, so gebietet auch das Unionsrecht keine weitere Aufrechterhaltung des Urlaubsanspruchs"
+   },
+   {
+    "kennung": "E119",
+    "zitat": "sind jedoch gemäß § 7 Abs. 3 Satz 3 BUrlG 15 Monate nach Ablauf des jeweiligen Urlaubsjahres verfallen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 2 und 3",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wie verhält sich übertragener Urlaub zum Urlaub des Folgejahres?",
+  "wortlaut_sagt": "Der Wortlaut sagt nur, dass übertragener Urlaub in den ersten drei Monaten zu nehmen ist, nicht wie er sich zum neuen Anspruch verhält.",
+  "gericht_wendet_an": "Der übertragene Anspruch tritt zum neuen Jahresanspruch hinzu, beide bilden einen Anspruch, und der aufrechterhaltene Teil unterliegt erneut dem Fristenregime.",
+  "wortlaut_zitat": "Eine Übertragung des Urlaubs auf das nächste Kalenderjahr ist nur statthaft",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E061",
+    "zitat": "Denn der Urlaubsanspruch, der aus einem früheren Urlaubsjahr übertragen wird, tritt zu dem Urlaubsanspruch, der zu Beginn des Urlaubsjahres entsteht, hinzu."
+   },
+   {
+    "kennung": "E101",
+    "zitat": "der aufrechterhaltene Urlaubsanspruch zu dem im Folgejahr entstandenen Urlaubsanspruch hinzutritt und damit erneut dem Fristenregime des § 7 Abs. 3 BUrlG unterfällt"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Was geschieht, wenn der Arbeitgeber rechtzeitig verlangten Urlaub nicht gewährt und er am Jahresende verfällt?",
+  "wortlaut_sagt": "Der Urlaub muss im Kalenderjahr gewährt und genommen werden; Rechtsfolgen bei Versäumnis des Arbeitgebers regelt der Wortlaut nicht.",
+  "gericht_wendet_an": "Gerät der Arbeitgeber mit der Gewährung in Verzug, wandelt sich der verfallene Anspruch in einen Schadensersatzanspruch auf Ersatzurlaub um; Geld nur bei Unmöglichkeit durch Beendigung.",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E086",
+    "zitat": "wandelt sich der im Verzugszeitraum verfallene Urlaubsanspruch in einen auf Gewährung von Ersatzurlaub als Naturalrestitution gerichteten Schadensersatzanspruch um"
+   },
+   {
+    "kennung": "E118",
+    "zitat": "weil die Beklagte die Erfüllung des vom Kläger in seiner Klageschrift vom 6. Februar 2006 geltend gemachten Urlaubsanspruchs ernsthaft und endgültig verweigerte"
+   },
+   {
+    "kennung": "E082",
+    "zitat": "Diesen Untergang hat der Beklagte zu vertreten, weil er sich mit der Gewährung des Urlaubs in Verzug befand."
+   },
+   {
+    "kennung": "E153",
+    "zitat": "an seine Stelle trat jedoch ein entsprechender Schadensersatzanspruch auf Urlaub, der weiterhin besteht"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "hoch",
+  "frage": "Setzt die Abgeltung voraus, dass der Urlaub bei fortbestehendem Arbeitsverhältnis noch hätte genommen werden können?",
+  "wortlaut_sagt": "Urlaub, der wegen Beendigung nicht mehr gewährt werden kann, ist abzugelten; das liest sich als Ersatz für einen noch erfüllbaren Anspruch.",
+  "gericht_wendet_an": "Der Abgeltungsanspruch ist ein reiner Geldanspruch, unabhängig von der Arbeitsfähigkeit und nicht dem Fristenregime des BUrlG unterworfen; die Surrogatstheorie wurde aufgegeben.",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "rechtsprechung_geaendert": true,
+  "belege": [
+   {
+    "kennung": "E090",
+    "zitat": "Der Senat gibt seine Rechtsprechung zum Charakter des Abgeltungsanspruchs als Surrogat des Urlaubsanspruchs insgesamt auf."
+   },
+   {
+    "kennung": "E018",
+    "zitat": "Der Anspruch auf Urlaubsabgeltung entsteht mit dem Ende des Arbeitsverhältnisses als reiner Geldanspruch."
+   },
+   {
+    "kennung": "E063",
+    "zitat": "Der Mindesturlaub ist bei Beendigung des Arbeitsverhältnisses unabhängig von der Erfüllbarkeit des Freistellungsanspruchs in einem gedachten fortbestehenden Arbeitsverhältnis abzugelten."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Unterliegt der Abgeltungsanspruch tariflichen Ausschlussfristen?",
+  "wortlaut_sagt": "Der Wortlaut sagt nichts zu Fristen für die Geltendmachung des Abgeltungsanspruchs.",
+  "gericht_wendet_an": "Als reiner Geldanspruch unterfällt er tariflichen Ausschlussfristen, die auch deutlich kürzer als ein Jahr sein können.",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E062",
+    "zitat": "Er ist nicht Surrogat des Urlaubsanspruchs, sondern ein reiner Geldanspruch, der sich nicht mehr von sonstigen Entgeltansprüchen aus dem Arbeitsverhältnis unterscheidet."
+   },
+   {
+    "kennung": "E075",
+    "zitat": "Solche Ausschlussfristen können deutlich kürzer als ein Jahr sein."
+   },
+   {
+    "kennung": "E079",
+    "zitat": "gemäß § 18 Ziff. 1 Buchst. d iVm. § 18 Ziff. 3 MTV verfallen ist"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wann entsteht und wann wird der Abgeltungsanspruch fällig?",
+  "wortlaut_sagt": "Der Wortlaut regelt weder Entstehungs- noch Fälligkeitszeitpunkt.",
+  "gericht_wendet_an": "Der Anspruch entsteht mit Beendigung des Arbeitsverhältnisses und ist mangels Sonderregelung sofort fällig, auch bei andauernder Arbeitsunfähigkeit.",
+  "wortlaut_zitat": "so ist er abzugelten",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E145",
+    "zitat": "Der Abgeltungsanspruch gemäß § 7 Abs. 4 BUrlG entsteht mit Beendigung des Arbeitsverhältnisses"
+   },
+   {
+    "kennung": "E063",
+    "zitat": "Der Urlaubsabgeltungsanspruch wird auch im Fall der Arbeitsunfähigkeit mit Beendigung des Arbeitsverhältnisses fällig"
+   },
+   {
+    "kennung": "E148",
+    "zitat": "Fehlen Sonderregelungen, gilt der Grundsatz sofortiger Fälligkeit der Leistung"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Gerät der Arbeitgeber mit der Abgeltung schon mit Beendigung des Arbeitsverhältnisses in Verzug?",
+  "wortlaut_sagt": "Der Wortlaut regelt den Verzug nicht.",
+  "gericht_wendet_an": "Für die Abgeltung ist keine Zeit nach dem Kalender bestimmt; Verzug tritt grundsätzlich erst durch Mahnung ein, die frühere Annahme sofortigen Verzugs wird aufgegeben.",
+  "wortlaut_zitat": "so ist er abzugelten",
+  "rechtsprechung_geaendert": true,
+  "belege": [
+   {
+    "kennung": "E094",
+    "zitat": "Soweit der Senat in der Vergangenheit angenommen hat, der Arbeitgeber gerate ohne Weiteres bereits mit Beendigung des Arbeitsverhältnisses in Verzug, hält er daran nicht mehr fest."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "hoch",
+  "frage": "Entsteht ein Abgeltungsanspruch, wenn das Arbeitsverhältnis durch den Tod des Arbeitnehmers endet?",
+  "wortlaut_sagt": "Urlaub, der wegen Beendigung des Arbeitsverhältnisses nicht mehr gewährt werden kann, ist abzugelten, ohne Ausnahme für den Tod.",
+  "gericht_wendet_an": "Endet das Arbeitsverhältnis mit dem Tod, erlischt der Urlaubsanspruch und wandelt sich nicht in einen Abgeltungsanspruch um; der Anspruch fällt nicht in den Nachlass.",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E069",
+    "zitat": "Endet das Arbeitsverhältnis mit dem Tod des Arbeitnehmers, erlischt zugleich der Urlaubsanspruch."
+   },
+   {
+    "kennung": "E069",
+    "zitat": "Danach setzt der Anspruch auf Abgeltung von Urlaub nach § 7 Abs. 4 BUrlG voraus, dass der Arbeitnehmer bei der Beendigung des Arbeitsverhältnisses lebt"
+   },
+   {
+    "kennung": "E116",
+    "zitat": "Die von den Klägerinnen erhobenen Ansprüche folgen nicht aus § 7 Abs. 4 BUrlG iVm. § 1922 Abs. 1 BGB."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Endet das Arbeitsverhältnis schon mit dem Wechsel in die Freistellungsphase der Altersteilzeit?",
+  "wortlaut_sagt": "Abgegolten wird bei Beendigung des Arbeitsverhältnisses; was Beendigung ist, sagt der Wortlaut nicht.",
+  "gericht_wendet_an": "Gemeint ist die rechtliche Beendigung des Arbeitsvertrags, nicht der Übergang in die Freistellungsphase; eine analoge Anwendung scheidet aus.",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E100",
+    "zitat": "Das Arbeitsverhältnis endet iSv. § 7 Abs. 4 BUrlG daher erst mit der Beendigung des Arbeitsvertrags."
+   },
+   {
+    "kennung": "E086",
+    "zitat": "§ 7 Abs. 4 BUrlG erlaubt eine Abgeltung nicht gewährten Urlaubs nur bei Beendigung des Arbeitsverhältnisses."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 und 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Gelten die richtlinienkonforme Fortbildung und der Gleichlauf auch für tariflichen Mehrurlaub?",
+  "wortlaut_sagt": "Der Wortlaut unterscheidet nicht zwischen gesetzlichem Mindest- und übergesetzlichem Mehrurlaub.",
+  "gericht_wendet_an": "Die unionsrechtskonforme Fortbildung betrifft nur den Mindesturlaub; für Mehrurlaub gilt § 7 Abs. 3 und 4 mangels abweichender Tarifregelung, Tarifparteien können Verfall und Abgeltung eigenständig regeln.",
+  "wortlaut_zitat": "Im Fall der Übertragung muß der Urlaub in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E055",
+    "zitat": "Die vom Senat entwickelte richtlinienkonforme Fortbildung des § 7 Abs. 3 und Abs. 4 BUrlG betrifft nur die Mindesturlaubsansprüche"
+   },
+   {
+    "kennung": "E100",
+    "zitat": "Diese Vorschrift gilt auch für tarifliche Urlaubsansprüche, wenn die Tarifvertragsparteien keine abweichenden Regelungen getroffen haben"
+   },
+   {
+    "kennung": "E088",
+    "zitat": "Damit richtet sich nicht nur die Abgeltung des gesetzlichen Mindesturlaubs, sondern auch die Abgeltung des tariflichen Mehrurlaubs nach § 7 Abs. 4 BUrlG."
+   },
+   {
+    "kennung": "E089",
+    "zitat": "Die unionsrechtlichen Vorgaben betreffen jedoch ausschließlich den Mindesturlaubsanspruch von vier Wochen."
+   },
+   {
+    "kennung": "E153",
+    "zitat": "Insoweit konnten die Tarifvertragsparteien - anders als in Bezug auf den tariflichen Mehrurlaub - die gesetzliche Regelung zur Übertragungsfrist nicht zum Nachteil der Arbeitnehmer abändern."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 und 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Folgt der Schwerbehindertenzusatzurlaub den Fristen- und Abgeltungsregeln des § 7?",
+  "wortlaut_sagt": "Der Wortlaut nennt den Zusatzurlaub nach dem SGB IX nicht.",
+  "gericht_wendet_an": "Der Zusatzurlaub ist an das Schicksal des Mindesturlaubs gebunden und wird wie dieser abgegolten und verfällt wie dieser.",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E013",
+    "zitat": "Der Zusatzurlaubsanspruch aus § 125 Abs. 1 Satz 1 SGB IX ist an das rechtliche Schicksal des Mindesturlaubsanspruchs gebunden"
+   },
+   {
+    "kennung": "E097",
+    "zitat": "und der ihm für diese Zeit nach § 125 Abs. 1 Satz 1 SGB IX zustehende Zusatzurlaub für schwerbehinderte Menschen sind nicht gemäß § 7 Abs. 3 Satz 3 BUrlG vor der Beendigung des Arbeitsverhältnisses verfallen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Kann Urlaub im Vorgriff auf das kommende Urlaubsjahr gewährt werden?",
+  "wortlaut_sagt": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "gericht_wendet_an": "Bei jahresübergreifender Kündigungsfrist kann der Arbeitgeber die Freistellung im Vorgriff auf das kommende Urlaubsjahr erklären, wenn der Arbeitnehmer keine abweichenden Wünsche äußert.",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E057",
+    "zitat": "Sofern der Arbeitnehmer nicht abweichende Urlaubswünsche äußert, kann der Arbeitgeber die Freistellung im Vorgriff auf das kommende Urlaubsjahr erklären"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Was ist Urlaubsgewährung und wie deutlich muss die Freistellungserklärung sein?",
+  "wortlaut_sagt": "Der Wortlaut spricht nur von zeitlicher Festlegung des Urlaubs unter Berücksichtigung der Wünsche.",
+  "gericht_wendet_an": "Gewährung ist die Befreiung von der Arbeitspflicht für einen bestimmten künftigen Zeitraum durch empfangsbedürftige Erklärung; Unklarheit geht zulasten des Arbeitgebers; bloße Anrechnung ist keine Urlaubserteilung.",
+  "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E057",
+    "zitat": "Urlaubsgewährung ist nach § 7 Abs. 1 BUrlG die Befreiung von der Arbeitspflicht für einen bestimmten zukünftigen Zeitraum"
+   },
+   {
+    "kennung": "E057",
+    "zitat": "Erklärt sich der Arbeitgeber nicht mit der erforderlichen Deutlichkeit, geht dies zu seinen Lasten."
+   },
+   {
+    "kennung": "E036",
+    "zitat": "Die Anrechnung ist damit keine Urlaubserteilung nach § 7 Abs. 1 BUrlG."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Kann der Arbeitnehmer auf Urlaub ohne Terminfestlegung klagen oder nur feststellen lassen?",
+  "wortlaut_sagt": "Der Wortlaut regelt nur die zeitliche Festlegung nach den Wünschen des Arbeitnehmers, nicht die Klageart.",
+  "gericht_wendet_an": "Leistungsklagen auf eine Zahl von Urlaubstagen ohne Zeitpunkt sind zulässig, der Arbeitnehmer darf aber nicht über das Prozessrecht gezwungen werden, die Lage allein dem Arbeitgeber zu überlassen; Feststellungsklage ist nicht nachrangig.",
+  "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E153",
+    "zitat": "Der Arbeitnehmer darf auch nicht über das Prozessrecht dazu gezwungen werden, die Bestimmung der Lage des Urlaubs allein dem Arbeitgeber zu überlassen."
+   },
+   {
+    "kennung": "E142",
+    "zitat": "Klagen, mit denen der Arbeitgeber zur Gewährung einer bestimmten Anzahl von Urlaubstagen ab einem in der Zukunft liegenden, nicht näher genannten Zeitpunkt verurteilt werden soll, sind zulässig"
+   },
+   {
+    "kennung": "E038",
+    "zitat": "Der Arbeitgeber hat als Schuldner die Konkretisierungsbefugnis bei der Erteilung des Urlaubs nach § 7 Abs. 1 BUrlG"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wie hoch ist die Abgeltung?",
+  "wortlaut_sagt": "Der Urlaub ist abzugelten; die Höhe nennt der Wortlaut nicht.",
+  "gericht_wendet_an": "Abgegolten wird ohne Abzug so, wie das Urlaubsentgelt zu bemessen wäre; maßgeblich ist die Bemessung nach § 11 BUrlG.",
+  "wortlaut_zitat": "so ist er abzugelten",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E070",
+    "zitat": "ohne jeden Abzug so abzugelten ist, wie das Urlaubsentgelt zu bemessen wäre"
+   },
+   {
+    "kennung": "E111",
+    "zitat": "Ein unter Berücksichtigung von § 11 Abs. 1 Satz 3 BUrlG berechneter Abgeltungsanspruch"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 4",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Kann der Abgeltungsanspruch durch eine Ausgleichsklausel im Vergleich erledigt werden?",
+  "wortlaut_sagt": "Der Wortlaut regelt nur das Entstehen der Abgeltungspflicht.",
+  "gericht_wendet_an": "Hatte der Arbeitnehmer nach Beendigung tatsächlich die Möglichkeit, die Abgeltung zu beanspruchen, erfasst eine allgemeine Ausgleichsklausel auch den Abgeltungsanspruch.",
+  "wortlaut_zitat": "so ist er abzugelten",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E119",
+    "zitat": "erfasst diese grundsätzlich auch den Urlaubsabgeltungsanspruch"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 7 Abs. 3 Satz 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Wie vollzieht sich die Übertragung bei Vorliegen eines Übertragungsgrundes?",
+  "wortlaut_sagt": "Eine Übertragung ist nur statthaft, wenn Gründe sie rechtfertigen; der Wortlaut sagt nicht, ob es einer Handlung bedarf.",
+  "gericht_wendet_an": "Liegen die Voraussetzungen vor, vollzieht sich die Übertragung kraft Gesetzes.",
+  "wortlaut_zitat": "Eine Übertragung des Urlaubs auf das nächste Kalenderjahr ist nur statthaft, wenn dringende betriebliche oder in der Person des Arbeitnehmers liegende Gründe dies rechtfertigen.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E106",
+    "zitat": "Liegen deren Voraussetzungen vor, vollzieht sich die Übertragung kraft Gesetzes"
+   }
+  ]
+ }
+]

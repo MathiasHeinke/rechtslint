@@ -1,0 +1,270 @@
+[
+  {
+    "paragraf": "§ 7 Abs. 3 Satz 1 bis 3",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Bis wann erlischt der gesetzliche Urlaub eines Arbeitnehmers, der bis zum Ende des Urlaubsjahres und des Übertragungszeitraums krank ist?",
+    "wortlaut_sagt": "Der Urlaub ist im laufenden Kalenderjahr zu nehmen und bei Übertragung in den ersten drei Monaten des Folgejahres, danach erlischt er.",
+    "gericht_wendet_an": "Das BAG legt § 7 Abs. 3 unionsrechtskonform so aus, dass der gesetzliche Urlaub arbeitsunfähiger Arbeitnehmer erst 15 Monate nach Ende des Urlaubsjahres erlischt, also mit Ablauf des 31. März des zweiten Folgejahres.",
+    "wortlaut_zitat": "Im Fall der Übertragung muß der Urlaub in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E168", "zitat": "gehen seine gesetzlichen Urlaubsansprüche mit Ablauf des 31. März des zweiten auf das Urlaubsjahr folgenden Jahres unter."},
+      {"kennung": "E175", "zitat": "ist § 7 Abs. 3 BUrlG unionsrechtskonform dahin gehend auszulegen, dass der gesetzliche Urlaub nicht vor Ablauf von 15 Monaten nach dem Ende des Urlaubsjahres erlischt"},
+      {"kennung": "E204", "zitat": "ist § 7 Abs. 3 BUrlG unionsrechtskonform dahin gehend auszulegen, dass der gesetzliche Mindesturlaub nicht vor Ablauf von 15 Monaten nach dem Ende des Urlaubsjahres erlischt"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 3 Satz 1 bis 3",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Erlischt der nicht genommene Urlaub am Jahresende oder am Ende des Übertragungszeitraums auch dann, wenn der Arbeitgeber den Arbeitnehmer nie zur Urlaubsnahme aufgefordert hat?",
+    "wortlaut_sagt": "Der Urlaub muss im laufenden Kalenderjahr gewährt und genommen werden; ohne Übertragung oder nach dem Übertragungszeitraum ist er befristet, ohne dass der Wortlaut eine Mitwirkung des Arbeitgebers verlangt.",
+    "gericht_wendet_an": "Bei richtlinienkonformer Auslegung erlischt der gesetzliche Mindesturlaub nur, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, den Urlaub zu nehmen, und dieser ihn dennoch aus freien Stücken nicht genommen hat; der Arbeitgeber muss klar und rechtzeitig zur Urlaubsnahme auffordern und auf den Verfall hinweisen. Die frühere Linie, wonach der Urlaub ohne Antrag am Jahresende verfiel, wurde weiterentwickelt.",
+    "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E257", "zitat": "Der Anspruch auf den gesetzlichen Mindesturlaub (§§ 1, 3 Abs. 1 BUrlG) erlischt bei einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung von § 7 BUrlG nur dann am Ende des Kalenderjahres"},
+      {"kennung": "E257", "zitat": "Der Senat entwickelt seine bisherige Rechtsprechung dementsprechend weiter."},
+      {"kennung": "E279", "zitat": "Die Erfüllung der hieraus in richtlinienkonformer Auslegung abgeleiteten Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung für das Eingreifen des urlaubsrechtlichen Fristenregimes des § 7 Abs. 3 BUrlG"},
+      {"kennung": "E203", "zitat": "Nach § 7 Abs. 3 Satz 1 BUrlG verfällt der im Urlaubsjahr nicht genommene Urlaub des Arbeitnehmers grundsätzlich am Ende des Urlaubsjahres."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Welche Mitwirkungspflichten hat der Arbeitgeber bei der Festlegung und Verwirklichung des Urlaubs?",
+    "wortlaut_sagt": "Der Wortlaut nennt nur die Berücksichtigung der Urlaubswünsche des Arbeitnehmers bei der zeitlichen Festlegung, keine Initiativlast des Arbeitgebers.",
+    "gericht_wendet_an": "Das BAG liest § 7 Abs. 1 Satz 1 richtlinienkonform so, dass den Arbeitgeber eine Initiativlast und Mitwirkungsobliegenheiten bei der Verwirklichung des Urlaubsanspruchs treffen.",
+    "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E257", "zitat": "Das Bundesurlaubsgesetz regelt die für die Arbeitsvertragsparteien im Zusammenhang mit der Gewährung und Inanspruchnahme von Urlaub bestehenden Mitwirkungsobliegenheiten und die Folgen deren Nichtbeachtung nicht ausdrücklich."},
+      {"kennung": "E279", "zitat": "Bei einem richtlinienkonformen Verständnis von § 7 Abs. 1 Satz 1 BUrlG trifft den Arbeitgeber die Initiativlast bei der Verwirklichung des Urlaubsanspruchs."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 1 Satz 1 und Abs. 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Was gilt, wenn der Arbeitnehmer rechtzeitig Urlaub verlangt, der Arbeitgeber ihn nicht gewährt und der Urlaub danach verfällt?",
+    "wortlaut_sagt": "Der Urlaub muss im laufenden Kalenderjahr gewährt und genommen werden; eine Rechtsfolge für den Fall, dass der Arbeitgeber trotz Verlangens nicht gewährt, nennt der Wortlaut nicht.",
+    "gericht_wendet_an": "Der verfallene Urlaubsanspruch wandelt sich bei Verzug des Arbeitgebers in einen Schadensersatzanspruch auf Ersatzurlaub als Naturalrestitution um; dieser unterliegt den Modalitäten des verfallenen Urlaubs, aber keinen Ausschlussfristen.",
+    "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E250", "zitat": "in einen Schadensersatzanspruch um, der auf Gewährung von Ersatzurlaub als Naturalrestitution gerichtet ist"},
+      {"kennung": "E203", "zitat": "tritt an die Stelle des verfallenen Urlaubsanspruchs ein Schadensersatzanspruch des Arbeitnehmers auf Gewährung von Ersatzurlaub"},
+      {"kennung": "E215", "zitat": "Der Ersatzurlaubsanspruch ist somit auf den Fortbestand des Anspruchs auf bezahlte Freistellung unter den Bedingungen des BUrlG gerichtet."},
+      {"kennung": "E241", "zitat": "Der als Schadensersatz an die Stelle des erloschenen Urlaubsanspruchs tretende Ersatzurlaub unterliegt wie der Urlaubsanspruch keinen Ausschlussfristen."},
+      {"kennung": "E199", "zitat": "Diesen Untergang hat die Beklagte zu vertreten, weil sie sich mit der Gewährung des Urlaubs in Verzug befand."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wonach richtet sich die Abgeltung von Ersatzurlaub bei Beendigung des Arbeitsverhältnisses?",
+    "wortlaut_sagt": "Abzugelten ist der Urlaub, der wegen der Beendigung nicht mehr gewährt werden kann; Ersatzurlaub nennt der Wortlaut nicht.",
+    "gericht_wendet_an": "Die Abgeltung des Ersatzurlaubs richtet sich nach § 7 Abs. 4 und nicht nach § 251 Abs. 1 BGB; der Anspruch entsteht mit der rechtlichen Beendigung. Die frühere Annahme eines Geldschadensersatzes nach § 251 BGB gibt das BAG auf.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E215", "zitat": "Der Anspruch auf Abgeltung des sog. Ersatzurlaubs richtet sich nicht nach § 251 Abs. 1 BGB, sondern nach den Vorgaben des § 7 Abs. 4 BUrlG."},
+      {"kennung": "E215", "zitat": "wird daran nicht festgehalten."},
+      {"kennung": "E259", "zitat": "Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nicht nach den Vorschriften des allgemeinen Schuldrechts, sondern nach den Vorgaben des § 7 Abs. 4 BUrlG."},
+      {"kennung": "E241", "zitat": "Der Kläger kann für 18 Ersatzurlaubstage aus dem Jahr 2015, die ihm wegen Beendigung des Arbeitsverhältnisses nicht mehr gewährt werden können, nach § 7 Abs. 4 BUrlG Urlaubsabgeltung"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Wann ist das Arbeitsverhältnis im Sinne des Abs. 4 beendet und welcher Urlaub ist dann abzugelten?",
+    "wortlaut_sagt": "Der Urlaub ist abzugelten, wenn er wegen Beendigung des Arbeitsverhältnisses nicht mehr gewährt werden kann, ohne zu sagen, ob die tatsächliche oder rechtliche Beendigung gemeint ist und ob noch ein offener Anspruch bestehen muss.",
+    "gericht_wendet_an": "Maßgeblich ist die rechtliche Beendigung; der Anspruch entsteht erst dann und setzt einen bis dahin noch offenen, nicht erfüllten Urlaubsanspruch voraus. Ist der Urlaub vorher wegen Fristablaufs verfallen, besteht kein Abgeltungsanspruch.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E258", "zitat": "Der Anspruch auf Urlaubsabgeltung setzt somit voraus, dass die rechtliche Beendigung des Arbeitsverhältnisses eingetreten ist und bis zur Beendigung des Arbeitsverhältnisses noch ein offener Urlaubsanspruch bestand"},
+      {"kennung": "E215", "zitat": "Er entsteht mit der rechtlichen Beendigung des Arbeitsverhältnisses."},
+      {"kennung": "E227", "zitat": "der nach § 7 Abs. 4 BUrlG erst mit der rechtlichen Beendigung des Arbeits- bzw. Berufsausbildungsverhältnisses entsteht"},
+      {"kennung": "E188", "zitat": "Abzugelten ist aber nur ein Urlaubsanspruch, der noch nicht erfüllt ist"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "hoch",
+    "frage": "Entsteht ein Abgeltungsanspruch, wenn das Arbeitsverhältnis rechtlich endet, die Parteien aber schon vorher eine nahtlose Fortsetzung vereinbart haben?",
+    "wortlaut_sagt": "Wer nur den Wortlaut liest, würde bei jeder rechtlichen Beendigung des Arbeitsverhältnisses Abgeltung annehmen.",
+    "gericht_wendet_an": "Bei vereinbarter Fortsetzung nach nur kurzer Unterbrechung sind beide Arbeitsverhältnisse urlaubsrechtlich als Einheit zu betrachten; es entsteht kein Abgeltungsanspruch, sondern der Urlaub ist zu gewähren.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E169", "zitat": "kein Abgeltungsanspruch entsteht, sondern der im Kalenderjahr geschuldete Urlaub ungekürzt zu gewähren ist."},
+      {"kennung": "E169", "zitat": "sind beide Arbeitsverhältnisse urlaubsrechtlich als Einheit zu betrachten."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wann entsteht und wann wird der Urlaubsabgeltungsanspruch fällig?",
+    "wortlaut_sagt": "Der Wortlaut ordnet die Abgeltung an, nennt aber weder Entstehungs- noch Fälligkeitszeitpunkt.",
+    "gericht_wendet_an": "Der Anspruch entsteht mit der Beendigung des Arbeitsverhältnisses und wird grundsätzlich zu diesem Zeitpunkt fällig, auch bei krankheitsbedingter Arbeitsunfähigkeit; ein Auseinanderfallen gibt es nur unter besonderen Umständen.",
+    "wortlaut_zitat": "so ist er abzugelten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E222", "zitat": "entsteht gemäß § 7 Abs. 4 BUrlG mit der Beendigung des Arbeitsverhältnisses und wird grundsätzlich zu diesem Zeitpunkt fällig"},
+      {"kennung": "E176", "zitat": "Der Urlaubsabgeltungsanspruch entstand nach § 7 Abs. 4 BUrlG mit Beendigung des Arbeitsverhältnisses und wurde wegen § 193 BGB am 2. November 2012 fällig."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Welche Rechtsnatur hat der Abgeltungsanspruch und geht er auf die Erben über?",
+    "wortlaut_sagt": "Der Wortlaut sagt nur, dass der Urlaub abzugelten ist, nicht ob die Abgeltung bloßer Ersatz des Freistellungsanspruchs oder ein eigener Geldanspruch ist.",
+    "gericht_wendet_an": "Nach Aufgabe der Surrogatstheorie ist der Abgeltungsanspruch ein reiner Geldanspruch, der weder von der Erfüllbarkeit des Urlaubsanspruchs abhängt noch mit dem Tod des Arbeitnehmers untergeht, sondern vererbbar ist.",
+    "wortlaut_zitat": "so ist er abzugelten.",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E168", "zitat": "wird hieran nach der vollständigen Aufgabe der Surrogatstheorie nicht mehr festgehalten."},
+      {"kennung": "E168", "zitat": "Aus der Einordnung des Urlaubsabgeltungsanspruchs als reiner Geldanspruch folgt, dass dieser Anspruch weder von der Erfüllbarkeit oder Durchsetzbarkeit des Urlaubsanspruchs abhängt noch mit dem Tod des Arbeitnehmers untergeht."},
+      {"kennung": "E212", "zitat": "ein reiner Geldanspruch"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Besteht ein Abgeltungsanspruch der Erben, wenn das Arbeitsverhältnis durch den Tod des Arbeitnehmers endet?",
+    "wortlaut_sagt": "Der Wortlaut verlangt die Beendigung des Arbeitsverhältnisses und regelt nicht, ob der Tod als Beendigung genügt und wer anspruchsberechtigt ist.",
+    "gericht_wendet_an": "Bei richtlinienkonformer Auslegung der §§ 1, 7 Abs. 4 haben die Erben nach § 1922 Abs. 1 BGB Anspruch auf Abgeltung des vom Erblasser nicht genommenen Urlaubs. Die gegenteilige frühere Rechtsprechung hält das BAG ausdrücklich nicht aufrecht.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E253", "zitat": "Endet das Arbeitsverhältnis durch den Tod des Arbeitnehmers, haben dessen Erben nach § 1922 Abs. 1 BGB iVm. § 7 Abs. 4 BUrlG Anspruch auf Abgeltung des von dem Erblasser nicht genommenen Urlaubs."},
+      {"kennung": "E253", "zitat": "Der Senat hält an seiner gegenteiligen Rechtsprechung (zuletzt BAG 18. Oktober 2016 - 9 AZR 45/16 (A) - und - 9 AZR 196/16 (A) - jeweils Rn. 14) nicht weiter fest."},
+      {"kennung": "E252", "zitat": "Dies ergibt die richtlinienkonforme Auslegung der §§ 1, 7 Abs. 4 BUrlG"},
+      {"kennung": "E196", "zitat": "§ 7 Abs. 4 BUrlG iVm. § 1922 Abs. 1 BGB kann nach nationalem Recht nicht dahin gehend ausgelegt werden, dass urlaubsrechtliche Ansprüche eines Arbeitnehmers, der im laufenden Arbeitsverhältnis stirbt, auf dessen Erben übergehen"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 3 Satz 1 bis 3",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "mittel",
+    "frage": "Verfällt Urlaub nach § 7 Abs. 3, wenn Beschäftigungsverbote oder Elternzeit vorausgegangen sind?",
+    "wortlaut_sagt": "Der Urlaub muss im laufenden Kalenderjahr genommen werden; der Wortlaut kennt keine Ausnahme für Mutterschutz oder Elternzeit.",
+    "gericht_wendet_an": "Nach § 17 Satz 2 MuSchG und § 17 Abs. 2 BEEG kann der Urlaub im laufenden Jahr oder im Folgejahr genommen werden, das dann das maßgebliche Urlaubsjahr für das Fristenregime ist; während der Elternzeit verfällt der kürzbare Urlaub nicht.",
+    "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E177", "zitat": "Die Klägerin konnte den Urlaub wegen der Beschäftigungsverbote und der sich anschließenden Elternzeit noch im Jahr 2013 nehmen."},
+      {"kennung": "E265", "zitat": "verfällt während der Elternzeit nicht gemäß § 7 Abs. 3 BUrlG mit Ablauf des Urlaubsjahres oder des Übertragungszeitraums."},
+      {"kennung": "E167", "zitat": "Die Vorschrift stellt sicher, dass die Inanspruchnahme von Elternzeit nicht zum Verfall des Erholungsurlaubs führt"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 3 Satz 2",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Wie vollzieht sich die Übertragung auf das nächste Kalenderjahr und wann liegen Übertragungsgründe vor?",
+    "wortlaut_sagt": "Eine Übertragung ist nur statthaft, wenn dringende betriebliche oder in der Person des Arbeitnehmers liegende Gründe sie rechtfertigen; ob es einer Übertragungserklärung bedarf und wann Gründe vorliegen, sagt der Wortlaut nicht.",
+    "gericht_wendet_an": "Liegen die Voraussetzungen vor, vollzieht sich die Übertragung kraft Gesetzes unabhängig vom Willen der Parteien; ein Übertragungsgrund besteht auch, wenn der Urlaub so spät im Jahr entstand, dass er faktisch nicht mehr genommen werden konnte. Der Arbeitnehmer trägt die Darlegungslast für die Gründe.",
+    "wortlaut_zitat": "Eine Übertragung des Urlaubs auf das nächste Kalenderjahr ist nur statthaft, wenn dringende betriebliche oder in der Person des Arbeitnehmers liegende Gründe dies rechtfertigen.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E225", "zitat": "vollzieht sich die Übertragung kraft Gesetzes und damit unabhängig vom Willen der Vertragsparteien und insbesondere des Arbeitgebers"},
+      {"kennung": "E225", "zitat": "eine Übertragung auch dann erfolgte, wenn der Zusatzurlaub erst so spät im Jahr 2013 bzw. 2014 entstanden war, dass er faktisch nicht mehr genommen werden konnte"},
+      {"kennung": "E216", "zitat": "Zu Übertragungsgründen hat die insoweit darlegungsbelastete Klägerin schon keinen Vortrag gehalten."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wann ist Urlaub durch Freistellung wirksam gewährt, insbesondere in einer fristlosen Kündigung, und was gilt für die Urlaubsvergütung?",
+    "wortlaut_sagt": "Der Wortlaut regelt die Berücksichtigung der Urlaubswünsche bei der zeitlichen Festlegung, nicht die Voraussetzungen wirksamer Urlaubsgewährung.",
+    "gericht_wendet_an": "Der Arbeitgeber gewährt durch Freistellung nach fristloser Kündigung nur dann wirksam Urlaub, wenn er die Urlaubsvergütung vor Antritt zahlt oder vorbehaltlos zusagt; dafür gibt das BAG seine bisherige Rechtsprechung auf.",
+    "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E164", "zitat": "Ein Arbeitgeber gewährt durch eine Freistellungserklärung für den Zeitraum nach dem Zugang einer fristlosen Kündigung nur dann wirksam Urlaub, wenn er dem Arbeitnehmer die Urlaubsvergütung vor Antritt des Urlaubs zahlt oder vorbehaltlos zusagt."},
+      {"kennung": "E164", "zitat": "die bisherige Rechtsprechung des Bundesarbeitsgerichts im Hinblick auf die Auslegung der Richtlinie 2003/88/EG"},
+      {"kennung": "E255", "zitat": "Anderenfalls hätte er den Urlaubsanspruch des Arbeitsnehmers nicht wirksam erfüllt (§ 362 Abs. 1 BGB)."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Wann liegt ein Urlaubswunsch des Arbeitnehmers vor, der den Arbeitgeber zur Gewährung verpflichtet?",
+    "wortlaut_sagt": "Der Wortlaut spricht von Urlaubswünschen des Arbeitnehmers, ohne Form oder Bestimmtheit zu nennen.",
+    "gericht_wendet_an": "Erforderlich ist zumindest, dass der Arbeitgeber nach den Grundsätzen des § 133 BGB davon ausgehen muss, der Arbeitnehmer wünsche ab einem bestimmten Zeitpunkt Erholungsurlaub.",
+    "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E199", "zitat": "dass der Arbeitgeber nach den Grundsätzen des § 133 BGB davon ausgehen muss, der Arbeitnehmer wünsche ab einem bestimmten Zeitpunkt Erholungsurlaub"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Ist der Urlaub schon erfüllt, wenn der Arbeitgeber den Urlaubszeitraum festgelegt hat, danach aber ein Beschäftigungsverbot eintritt?",
+    "wortlaut_sagt": "Der Wortlaut spricht nur von der zeitlichen Festlegung des Urlaubs.",
+    "gericht_wendet_an": "Die Festlegung allein erfüllt den Anspruch nicht; es muss der Leistungserfolg eintreten, sodass ein später eintretendes mutterschutzrechtliches Beschäftigungsverbot das Risiko dem Arbeitgeber zuweist und der Urlaub nicht erfüllt ist.",
+    "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E189", "zitat": "genügt nicht allein die Vornahme der erforderlichen Leistungshandlung, sondern es muss auch der Leistungserfolg eintreten"},
+      {"kennung": "E189", "zitat": "mit der Folge, dass das Risiko der Leistungsstörung durch ein in den festgelegten Urlaubszeitraum fallendes Beschäftigungsverbot dem Arbeitgeber zugewiesen wird."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Kann der Arbeitgeber den Urlaub wegen Elternzeit noch kürzen, wenn das Arbeitsverhältnis bereits beendet ist und ein Abgeltungsanspruch besteht?",
+    "wortlaut_sagt": "Der Wortlaut ordnet die Abgeltung des nicht mehr gewährbaren Urlaubs an und sagt nichts zu einer nachträglichen Kürzung.",
+    "gericht_wendet_an": "Die Kürzungserklärung nach § 17 Abs. 1 Satz 1 BEEG ist nur im bestehenden Arbeitsverhältnis möglich; nach Beendigung kann sie den Abgeltungsanspruch nicht mehr mindern.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E167", "zitat": "Daran fehlt es, wenn das Arbeitsverhältnis beendet ist und der Arbeitnehmer Anspruch auf Urlaubsabgeltung hat."},
+      {"kennung": "E265", "zitat": "Der Arbeitgeber kann das Kürzungsrecht nach § 17 Abs. 1 Satz 1 BEEG nur im bestehenden Arbeitsverhältnis durch Abgabe einer (empfangsbedürftigen) rechtsgeschäftlichen Erklärung ausüben."}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Folgt der tarifliche Mehrurlaub dem Fristenregime des § 7 Abs. 3 oder einem eigenen tariflichen Regime?",
+    "wortlaut_sagt": "Der Wortlaut regelt Befristung und Übertragung des Urlaubs allgemein und sagt nicht, ob dies für über den gesetzlichen Mindesturlaub hinausgehenden tariflichen Urlaub gilt.",
+    "gericht_wendet_an": "Ohne deutliche Anhaltspunkte ist von einem Gleichlauf auszugehen; ein eigenständiges tarifliches Fristenregime liegt vor, wenn der Tarifvertrag sich vom gesetzlichen Fristenregime löst, auch wenn er nur auf die Übertragungsgründe verzichtet, wofür das BAG eine frühere Linie aufgibt.",
+    "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {"kennung": "E205", "zitat": "Fehlen solche, ist von einem Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen."},
+      {"kennung": "E205", "zitat": "Ein eigenständiges Fristenregime ist auch dann anzunehmen, wenn der Tarifvertrag zwar nicht auf die Übertragung, aber auf das Vorliegen von Übertragungsgründen verzichtet"},
+      {"kennung": "E204", "zitat": "Damit weicht der MTV vom Fristenregime des § 7 Abs. 3 Satz 1 bis Satz 3 BUrlG ab."},
+      {"kennung": "E270", "zitat": "Im Hinblick auf die Mitwirkungsobliegenheiten haben die Tarifvertragsparteien des TV-L den tariflichen Mehrurlaub nicht von den gesetzlichen Vorgaben abweichend geregelt"}
+    ]
+  },
+  {
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "niedrig",
+    "frage": "Gilt § 7 Abs. 4 für die Abgeltung des Urlaubs von Heimarbeitern?",
+    "wortlaut_sagt": "Abs. 4 ordnet die Abgeltung des bei Beendigung nicht gewährten Urlaubs ohne Einschränkung auf bestimmte Beschäftigtengruppen an.",
+    "gericht_wendet_an": "Für Heimarbeiter gilt nach § 12 BUrlG die Abgeltung nicht nach § 7 Abs. 4, sondern nach der speziellen Regelung des § 12 Nr. 1 BUrlG mit eigenem Berechnungszeitraum.",
+    "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {"kennung": "E277", "zitat": "Der bis zur Beendigung des Heimarbeitsverhältnisses nicht genommene Urlaub ist nicht nach der allgemeinen Vorschrift des § 7 Abs. 4 BUrlG, sondern nach der speziellen Bestimmung des § 12 Nr. 1 BUrlG, die eine eigenständige Abgeltungsregelung enthält, abzugelten"}
+    ]
+  }
+]

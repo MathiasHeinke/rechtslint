@@ -1,0 +1,126 @@
+[
+ {
+  "paragraf": "§ 5 Abs. 1 Buchst. c",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Welchen Urlaubsanspruch hat ein Arbeitnehmer, der nach erfüllter Wartezeit in der zweiten Jahreshälfte ausscheidet.",
+  "wortlaut_sagt": "Der Wortlaut regelt nur das Ausscheiden in der ersten Jahreshälfte (Zwölftelung) und sagt zur zweiten Jahreshälfte nichts.",
+  "gericht_wendet_an": "Das Gericht leitet im Umkehrschluss aus Buchst. c ab, dass bei Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte der volle Jahresurlaub besteht und eine Zwölftelung des gesetzlichen Mindesturlaubs, auch durch Vertrag, unzulässig ist.",
+  "wortlaut_zitat": "wenn er nach erfüllter Wartezeit in der ersten Hälfte eines Kalenderjahrs aus dem Arbeitsverhältnis ausscheidet",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E136",
+    "zitat": "Da er nach erfüllter Wartezeit in der zweiten Hälfte des Kalenderjahres aus dem Arbeitsverhältnis ausschied, fand keine Zwölftelung des Urlaubsanspruchs nach § 5 BUrlG statt (Umkehrschluss aus § 5 Abs. 1 Buchst. c BUrlG )."
+   },
+   {
+    "kennung": "E090",
+    "zitat": "Bei Ausscheiden nach erfüllter Wartezeit hat der Arbeitnehmer Anspruch auf den ungekürzten Vollurlaub. Eine Kürzung (Teilurlaub) sieht § 5 BUrlG für diesen Fall nicht vor."
+   },
+   {
+    "kennung": "E266",
+    "zitat": "Daraus hat die Rechtsprechung den Umkehrschluss hergeleitet, dass eine Zwölftelung des gesetzlichen Mindesturlaubs nach §§ 1, 3 BUrlG bei Beendigung des Arbeitsverhältnisses in der zweiten Jahreshälfte nach erfüllter Wartezeit unzulässig ist"
+   },
+   {
+    "kennung": "E228",
+    "zitat": "Das Arbeitsverhältnis der Parteien endete am 30. September 2015, mithin nicht in der ersten (§ 5 Abs. 1 Buchst. c BUrlG), sondern in der zweiten Jahreshälfte."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 5 Abs. 1 Buchst. c",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Fällt ein Ausscheiden mit Ablauf des 30. Juni noch in die erste Hälfte des Kalenderjahrs.",
+  "wortlaut_sagt": "Der Wortlaut spricht von der ersten Hälfte eines Kalenderjahrs, ohne den 30. Juni einzuordnen.",
+  "gericht_wendet_an": "Das Gericht rechnet ein Ausscheiden mit Ablauf des 30. Juni noch zur ersten Jahreshälfte, sodass nur Teilurlaub entsteht.",
+  "wortlaut_zitat": "in der ersten Hälfte eines Kalenderjahrs",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E173",
+    "zitat": "Dies umfasst auch ein Ausscheiden mit Ablauf des 30. Juni eines Kalenderjahres"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 5 Abs. 1 Buchst. a",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Entsteht bei Beginn des Arbeitsverhältnisses zum 1. Juli im selben Jahr ein voller oder nur ein Teilurlaubsanspruch.",
+  "wortlaut_sagt": "Teilurlaub steht für Zeiten zu, für die wegen Nichterfüllung der Wartezeit in diesem Kalenderjahr kein voller Urlaubsanspruch erworben wird; wann die Wartezeit erfüllt ist, sagt § 5 nicht.",
+  "gericht_wendet_an": "Der volle Urlaubsanspruch wird erst nach sechsmonatigem Bestehen erworben, Ablauf der Wartezeit und Entstehen des Vollurlaubs fallen nicht zusammen; bei Beginn am 1. Juli entsteht im selben Jahr nur Teilurlaub nach Buchst. a.",
+  "wortlaut_zitat": "für Zeiten eines Kalenderjahrs, für die er wegen Nichterfüllung der Wartezeit in diesem Kalenderjahr keinen vollen Urlaubsanspruch erwirbt",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E173",
+    "zitat": "Die Formulierung „nach sechsmonatigem Bestehen“ zeigt, dass der volle Urlaubsanspruch nicht bereits „mit dem sechsmonatigen Bestehen“ erworben wird"
+   },
+   {
+    "kennung": "E173",
+    "zitat": "Entgegen der Ansicht des Klägers hat er im Jahr 2013 keinen vollen Urlaubsanspruch, sondern nur einen Teilurlaubsanspruch gemäß § 5 Abs. 1 Buchst. a BUrlG erworben."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 5 Abs. 1 Buchst. c",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Wann und wie wirkt die Zwölftelung bei Ausscheiden in der ersten Jahreshälfte auf den zu Jahresbeginn entstandenen Urlaub.",
+  "wortlaut_sagt": "Der Arbeitnehmer hat Anspruch auf ein Zwölftel je vollem Monat; ob der zu Jahresbeginn entstandene Vollurlaub nachträglich gekürzt wird, sagt der Wortlaut nicht ausdrücklich.",
+  "gericht_wendet_an": "Der Vollurlaub entsteht am 1. Januar und wandelt sich mit dem Ausscheiden von Gesetzes wegen nachträglich in den Teilurlaub um; schon gewährter Urlaub wird darauf angerechnet.",
+  "wortlaut_zitat": "Anspruch auf ein Zwölftel des Jahresurlaubs für jeden vollen Monat des Bestehens des Arbeitsverhältnisses",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E079",
+    "zitat": "Der aus dem Jahr 2008 resultierende Anspruch auf Vollurlaub wandelte sich am 31. März 2008 von Gesetzes wegen nachträglich in einen Anspruch auf Teilurlaub im Umfang von fünf Arbeitstagen um (§ 5 Abs. 1 Buchst. c BUrlG)."
+   },
+   {
+    "kennung": "E115",
+    "zitat": "Infolge seines Ausscheidens aus dem Arbeitsverhältnis am 30. September 2008 reduzierte sich dieser Anspruch im Nachhinein auf 22,5 Arbeitstage"
+   },
+   {
+    "kennung": "E276",
+    "zitat": "Dieser Anspruch wurde infolge der Beendigung des Arbeitsverhältnisses mit Ablauf des 31. Mai 2017 nachträglich auf fünf Zwölftel, dh. auf 9,72 Arbeitstage, gekürzt (§ 5 Abs. 1 Buchst. c BUrlG)."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 5 Abs. 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Was gilt für Bruchteile von Urlaubstagen, die weniger als einen halben Tag ergeben, und für Bruchteile außerhalb von Teilurlaub.",
+  "wortlaut_sagt": "Der Wortlaut ordnet nur das Aufrunden ab einem halben Tag an und regelt Bruchteile darunter nicht.",
+  "gericht_wendet_an": "Aus Abs. 2 folgt im Umkehrschluss nur, dass ein Bruchteil unter einem halben Tag nicht aufzurunden ist; er entfällt aber nicht, es bleibt beim bruchteiligen Urlaubstag. Die Rundung gilt allein für Teilurlaub nach Abs. 1.",
+  "wortlaut_zitat": "Bruchteile von Urlaubstagen, die mindestens einen halben Tag ergeben, sind auf volle Urlaubstage aufzurunden",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E228",
+    "zitat": "Nach der Rechtsprechung des Bundesarbeitsgerichts ist der Vorschrift im Umkehrschluss nur zu entnehmen, dass ein Urlaubsanspruch, der weniger als einen halben Tag umfasst, nicht aufzurunden ist, nicht aber, dass er ersatzlos entfällt"
+   },
+   {
+    "kennung": "E228",
+    "zitat": "Zum anderen beantwortet die Bestimmung allein die Frage, ob und unter welchen Voraussetzungen Teilurlaub nach § 5 Abs. 1 BUrlG zu runden ist"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 5 Abs. 1 Buchst. b, c",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Bilden zwei durch kurze Unterbrechung getrennte Arbeitsverhältnisse für die Wartezeit und die Frage Voll- oder Teilurlaub ein einheitliches Arbeitsverhältnis.",
+  "wortlaut_sagt": "Der Wortlaut knüpft an das Ausscheiden aus dem Arbeitsverhältnis und die erfüllte Wartezeit an, ohne Unterbrechungen oder Folgearbeitsverhältnisse zu regeln.",
+  "gericht_wendet_an": "Bei vereinbartem neuem Arbeitsverhältnis und nur kurzer Unterbrechung betrachtet das Gericht beide Arbeitsverhältnisse urlaubsrechtlich als Einheit, sodass bei Ende in der zweiten Jahreshälfte Vollurlaub entsteht.",
+  "wortlaut_zitat": "wenn er vor erfüllter Wartezeit aus dem Arbeitsverhältnis ausscheidet",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E169",
+    "zitat": "Die eintägige Unterbrechung ist für die Erfüllung der Wartezeit des § 4 BUrlG und damit für das Entstehen eines Anspruchs des Klägers auf Vollurlaub unerheblich."
+   }
+  ]
+ }
+]

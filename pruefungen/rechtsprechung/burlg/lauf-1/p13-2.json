@@ -1,0 +1,286 @@
+[
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Ob Tarifverträge auch von Vorschriften außerhalb der §§ 1, 2, 3 Abs. 1 zu Lasten des Arbeitnehmers abweichen dürfen.",
+    "wortlaut_sagt": "Von allen Vorschriften außer §§ 1, 2 und 3 Abs. 1 kann tarifvertraglich abgewichen werden.",
+    "gericht_wendet_an": "Das Gericht verbietet die tarifliche Abweichung auch bei nicht genannten Vorschriften, soweit sich ihr Regelungsgehalt bereits aus §§ 1, 2 und 3 Abs. 1 ergibt.",
+    "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E360",
+        "zitat": "Auch von Vorschriften des BUrlG, die in § 13 Abs. 1 BUrlG nicht genannt sind, darf in Tarifverträgen nicht zu Lasten der Arbeitnehmer abgewichen werden, soweit sich ihr Regelungsgehalt bereits unmittelbar aus den Bestimmungen der §§ 1, 2 und 3 Abs. 1 BUrlG ergibt"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Ob der Urlaubsabgeltungsanspruch (§ 7 Abs. 4) tariflich zu Lasten des Arbeitnehmers geregelt werden kann.",
+    "wortlaut_sagt": "Der Ausnahmekatalog der tariffesten Vorschriften nennt § 7 Abs. 4 nicht; tarifliche Abweichung scheint danach möglich.",
+    "gericht_wendet_an": "Das Gericht erstreckt die Unabdingbarkeit des gesetzlichen Mindesturlaubs auf den Abgeltungsanspruch; er ist einer tariflichen Ausgestaltung zu Ungunsten der Arbeitnehmer entzogen (europarechtskonforme Auslegung von § 13).",
+    "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E360",
+        "zitat": "Die in § 13 Abs. 1 Satz 3 BUrlG angeordnete Unabdingbarkeit des gesetzlichen Mindesturlaubs erstreckt sich auf den - vom Kläger im Streitfall geltend gemachten - Urlaubsabgeltungsanspruch iSv. § 7 Abs. 4 BUrlG"
+      },
+      {
+        "kennung": "E262",
+        "zitat": "Denn um eine indirekte Aushöhlung des Unabdingbarkeitsschutzes des gesetzlichen Urlaubsanspruches zu vermeiden, muss § 13 BUrlG (europarechtskonform) dahingehend ausgelegt werden, dass auch der Abgeltungsanspruch bezüglich des gesetzlichen Mindesturlaubs nicht abbedungen werden darf"
+      },
+      {
+        "kennung": "E258",
+        "zitat": "Ferner sichert die Bestimmung den Anspruch des Arbeitnehmers auf Abgeltung des gesetzlichen Mindesturlaubs, den der Arbeitgeber wegen der Beendigung des Arbeitsverhältnisses nicht mehr gewähren kann."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "hoch",
+    "frage": "Wie weit der tariffeste Schutz des § 1 reicht, insbesondere bei Vergütung und wirtschaftlichen Nachteilen der Urlaubsnahme.",
+    "wortlaut_sagt": "Nur §§ 1, 2 und 3 Abs. 1 sind tariffest; die Vergütungsvorschriften erscheinen tariflich abänderbar.",
+    "gericht_wendet_an": "Das Gericht legt § 1 so aus, dass er den Zeitfaktor der Vergütung und das Verbot von Anreizen zum Urlaubsverzicht umfasst; tarifliche Regelungen, die Urlaubsnahme wirtschaftlich nachteilig behandeln, sind von der Öffnungsklausel nicht gedeckt.",
+    "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E345",
+        "zitat": "Die Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG, nach der in Tarifverträgen grundsätzlich von den Vorschriften des Bundesurlaubsgesetzes abgewichen werden kann, gilt nicht für § 1 BUrlG"
+      },
+      {
+        "kennung": "E256",
+        "zitat": "Soweit Tarifverträge für den gesetzlichen Mindesturlaub Bemessungsregelungen treffen, ist zumindest die Vergütung sicherzustellen, die der Arbeitnehmer ohne die Freistellung beanspruchen könnte"
+      },
+      {
+        "kennung": "E272",
+        "zitat": "Eine solch negative Folge der Urlaubsnahme wäre von der Öffnungsklausel für Tarifverträge in § 13 Abs. 1 Satz 1 BUrlG nicht getragen"
+      },
+      {
+        "kennung": "E395",
+        "zitat": "Dieser Zeitfaktor für das Urlaubsentgelt ist dem Arbeitnehmer nach §§ 1, 3, 13 BUrlG garantiert und kann auch von den Tarifvertragsparteien nicht zulasten der Beschäftigten verändert werden"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "hoch",
+    "frage": "Ob der Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs trotz Unabdingbarkeit Ausschlussfristen unterliegt.",
+    "wortlaut_sagt": "Von den Bestimmungen des Gesetzes darf nicht zuungunsten des Arbeitnehmers abgewichen werden; Fristen für den Abgeltungsanspruch erscheinen danach unzulässig.",
+    "gericht_wendet_an": "Das Gericht sieht in einer Ausschlussfrist keine unzulässige Abweichung: Als reiner Geldanspruch kann der Abgeltungsanspruch tariflichen und arbeitsvertraglichen Ausschlussfristen unterliegen.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E254",
+        "zitat": "Der Anspruch auf Urlaubsabgeltung kann als reiner Geldanspruch einer tariflichen Ausschlussfrist unterliegen"
+      },
+      {
+        "kennung": "E292",
+        "zitat": "Der Anspruch eines Arbeitnehmers auf Abgeltung gesetzlichen Mindesturlaubs kann nach §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG als reiner Geldanspruch tariflichen Ausschlussfristen unterliegen"
+      },
+      {
+        "kennung": "E360",
+        "zitat": "Der Anspruch eines Arbeitnehmers auf Abgeltung gesetzlichen Mindesturlaubs kann nach §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG als reiner Geldanspruch tariflichen Geltendmachungsfristen unterliegen"
+      },
+      {
+        "kennung": "E307",
+        "zitat": "Der Anspruch eines Arbeitnehmers auf Urlaubsabgeltung kann als reiner Geldanspruch Ausschlussfristen unterliegen."
+      },
+      {
+        "kennung": "E280",
+        "zitat": "Der Anspruch eines Arbeitnehmers auf Urlaubsabgeltung kann als reiner Geldanspruch Ausschlussfristen unterliegen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Ob ein Verzicht auf den gesetzlichen Mindesturlaub (Ausgleichsklausel, Prozessvergleich) im bestehenden Arbeitsverhältnis eine unzulässige Abweichung ist.",
+    "wortlaut_sagt": "Von den Bestimmungen des Gesetzes darf nicht zuungunsten des Arbeitnehmers abgewichen werden; Verzichtsvereinbarungen und Vergleiche sind nicht erwähnt.",
+    "gericht_wendet_an": "Das Gericht erfasst auch Ausgleichsklauseln und gerichtliche Vergleiche im laufenden Arbeitsverhältnis, selbst wenn die Beendigung feststeht; sie sind unwirksam.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E397",
+        "zitat": "Im bestehenden Arbeitsverhältnis kann ein Arbeitnehmer nicht - auch nicht durch gerichtlichen Vergleich - auf seinen gesetzlichen Mindesturlaub verzichten."
+      },
+      {
+        "kennung": "E258",
+        "zitat": "Der gesetzliche Schutzzweck würde verfehlt, wenn der Anspruch auf Urlaub oder Urlaubsabgeltung während des Arbeitsverhältnisses durch eine rechtsgeschäftliche Vereinbarung der Arbeitsvertragsparteien ausgeschlossen oder beschränkt werden könnte"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Ob der bereits entstandene Abgeltungsanspruch nach Ende des Arbeitsverhältnisses rechtsgeschäftlich beschränkt werden kann.",
+    "wortlaut_sagt": "Von den Bestimmungen des Gesetzes darf nicht zuungunsten des Arbeitnehmers abgewichen werden, ohne Unterscheidung nach dem Zeitpunkt.",
+    "gericht_wendet_an": "Das Gericht unterscheidet: Vor Entstehung des Abgeltungsanspruchs ist Verfügung ausgeschlossen, die rechtsgeschäftliche Einschränkung des bereits entstandenen Abgeltungsanspruchs ist grundsätzlich zulässig.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E397",
+        "zitat": "vgl. dagegen zur grundsätzlich zulässigen rechtsgeschäftlichen Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung BAG 14. Mai 2013 - 9 AZR 844/11 - Rn. 12 ff., BAGE 145, 107"
+      },
+      {
+        "kennung": "E397",
+        "zitat": "Im laufenden Arbeitsverhältnis kann der Arbeitnehmer selbst dann nicht über einen erst künftig - mit der rechtlichen Beendigung des Arbeitsverhältnisses - entstehenden Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs disponieren, wenn die Beendigung des Arbeitsverhältnisses bereits feststeht"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Ob die Unabdingbarkeit auch für Urlaub gilt, der den gesetzlichen Mindesturlaub von vier Wochen übersteigt (Mehrurlaub).",
+    "wortlaut_sagt": "Der Wortlaut spricht allgemein von den Bestimmungen des Gesetzes und regelt Mehrurlaub nicht ausdrücklich.",
+    "gericht_wendet_an": "Das Gericht beschränkt die Unabdingbarkeit auf den gesetzlichen Mindesturlaub von vier Wochen; darüber hinausgehenden Urlaub können Arbeitsvertrags- und Tarifvertragsparteien frei regeln.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E274",
+        "zitat": "können die Arbeitsvertragsparteien Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln."
+      },
+      {
+        "kennung": "E297",
+        "zitat": "Die Tarifvertragsparteien sind befugt, die Befristung und Übertragung bzw. den Verfall des Mehrurlaubsanspruchs abweichend vom Bundesurlaubsgesetz festzulegen."
+      },
+      {
+        "kennung": "E292",
+        "zitat": "Der tarifliche Mehrurlaub und dessen Abgeltung unterfallen weder dem tariflich unabdingbaren Schutz der §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG noch Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC"
+      },
+      {
+        "kennung": "E340",
+        "zitat": "Demgegenüber können die Arbeitsvertragsparteien Urlaubsansprüche, die den gesetzlichen Mindesturlaub übersteigen, frei regeln."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "hoch",
+    "frage": "Welche Regeln für Mehrurlaub gelten, wenn die Parteien nichts Besonderes vereinbart haben.",
+    "wortlaut_sagt": "Der Wortlaut sagt nichts dazu, ob für Mehrurlaub dieselben Vorschriften gelten wie für den gesetzlichen Urlaub.",
+    "gericht_wendet_an": "Das Gericht stellt eine Auslegungsregel auf: Ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen gilt Gleichlauf von gesetzlichem Urlaub und Mehrurlaub; der abweichende Wille muss sich auf den jeweiligen Regelungsgegenstand beziehen.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E297",
+        "zitat": "Fehlen solche, ist von einem Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E274",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf vertraglichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E354",
+        "zitat": "Der dem Gleichlauf der Urlaubsansprüche entgegenstehende Regelungswille muss sich vielmehr auf den jeweils in Rede stehenden Regelungsgegenstand beziehen."
+      },
+      {
+        "kennung": "E331",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf den vertraglichen Mehrurlaub auszugehen"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 1 und 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Welche Rechtsfolge ein Verstoß einer Tarifnorm gegen die Unabdingbarkeit hat, wenn die Norm Mindest- und Mehrurlaub gemeinsam regelt.",
+    "wortlaut_sagt": "Der Wortlaut nennt keine Rechtsfolge eines unzulässigen Abweichens.",
+    "gericht_wendet_an": "Das Gericht nimmt Unwirksamkeit über § 134 BGB an, begrenzt auf den gesetzlichen Mindesturlaub; die Tarifnorm bleibt im Übrigen wirksam, ohne Anwendung von § 139 BGB.",
+    "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E378",
+        "zitat": "§ 139 BGB findet auf Tarifverträge keine Anwendung."
+      },
+      {
+        "kennung": "E326",
+        "zitat": "ist eine daraus resultierende Nichtigkeit der Tarifbestimmung (§ 13 Abs. 1 Satz 3 BUrlG) auf den gesetzlichen Mindesturlaub beschränkt und lässt die Wirksamkeit der Tarifnorm im Übrigen unberührt"
+      },
+      {
+        "kennung": "E297",
+        "zitat": "Der Verstoß gegen §§ 1, 2 und 3 Abs. 1 BUrlG führt lediglich zur Teilunwirksamkeit der tariflichen Regelung gemäß § 13 Abs. 1 Satz 1 BUrlG iVm. § 134 BGB."
+      },
+      {
+        "kennung": "E252",
+        "zitat": "Sie ist insoweit gemäß § 13 Abs. 1 Satz 1 BUrlG iVm. § 134 BGB unwirksam"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Ob die Unabdingbarkeit auch für den Zusatzurlaub schwerbehinderter Menschen nach dem SGB IX gilt.",
+    "wortlaut_sagt": "Der Wortlaut erfasst nur die Bestimmungen dieses Gesetzes.",
+    "gericht_wendet_an": "Das Gericht wendet über die urlaubsrechtliche Akzessorietät die Regeln des gesetzlichen Mindesturlaubs, einschließlich der Unabdingbarkeit, auf den Zusatzurlaub an.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E339",
+        "zitat": "Der Zusatzurlaub für schwerbehinderte Menschen teilt - vorbehaltlich nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen - grundsätzlich das rechtliche Schicksal des gesetzlichen Mindesturlaubs"
+      },
+      {
+        "kennung": "E329",
+        "zitat": "obwohl der gesetzliche Zusatzurlaub nach § 13 BUrlG nicht disponibel und ein wirksamer Verzicht auf diesen nicht möglich ist"
+      },
+      {
+        "kennung": "E338",
+        "zitat": "Aufgrund seiner sog. urlaubsrechtlichen Akzessorietät gilt Entsprechendes für den Zusatzurlaub für schwerbehinderte Menschen"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Auf welchen Urlaubsanspruch eine Urlaubsgewährung ohne Tilgungsbestimmung angerechnet wird, wenn gesetzlicher Mindesturlaub und Mehrurlaub nebeneinander bestehen.",
+    "wortlaut_sagt": "Der Wortlaut macht den gesetzlichen Mindesturlaub unabdingbar, regelt aber die Anrechnungsreihenfolge nicht.",
+    "gericht_wendet_an": "Das Gericht modifiziert die Reihenfolge des § 366 Abs. 2 BGB: Ohne Tilgungsbestimmung werden zuerst die gesetzlichen Urlaubsansprüche und dann der Mehrurlaub erfüllt.",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E338",
+        "zitat": "Gewährt ein Arbeitgeber Erholungsurlaub, ohne eine Tilgungserklärung vorzunehmen, werden zuerst die gesetzlichen Urlaubsansprüche getilgt"
+      },
+      {
+        "kennung": "E362",
+        "zitat": "Nimmt der Arbeitgeber keine Tilgungsbestimmung iSv. § 366 Abs. 1 BGB vor, ist die in § 366 Abs. 2 BGB vorgegebene Tilgungsreihenfolge mit der Maßgabe heranzuziehen, dass zuerst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende Urlaubsansprüche erfüllt werden"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 13 Abs. 2 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Was unter dem Baugewerbe im Sinne von Abs. 2 zu verstehen ist.",
+    "wortlaut_sagt": "Der Wortlaut nennt das Baugewerbe, ohne es zu definieren.",
+    "gericht_wendet_an": "Das Gericht bestimmt den Begriff nach Inhalt und Zweck der Norm und stellt auf die Bedingungen der Bauwirtschaft und die Schutzbedürftigkeit ihrer Arbeitnehmer ab, nicht auf eine Gewinnerzielungsabsicht.",
+    "wortlaut_zitat": "Für das Baugewerbe oder sonstige Wirtschaftszweige",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E390",
+        "zitat": "Die Norm stellt erkennbar auf die besonderen Bedingungen in der Bauwirtschaft und die besondere Schutzbedürftigkeit der Arbeitnehmer der Bauwirtschaft, nicht aber auf eine Absicht zur Erzielung von Überschüssen ab."
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "paragraf": "§ 8",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Was ist eine Erwerbstätigkeit im Sinne des § 8 BUrlG?",
+    "wortlaut_sagt": "Der Wortlaut verbietet nur eine Erwerbstätigkeit, ohne zu sagen, welche Tätigkeiten dazu zählen.",
+    "gericht_wendet_an": "Als Erwerbstätigkeit gilt jede gegen Entgelt ausgeübte Tätigkeit, gleich ob im Arbeitsverhältnis, freien Dienstverhältnis oder Werkvertragsverhältnis.",
+    "wortlaut_zitat": "Erwerbstätigkeit",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E369",
+        "zitat": "Als Erwerbstätigkeit iS des § 8 Bundesurlaubsgesetz (BUrlG) ist nach der Rechtsprechung des BAG jede gegen Entgelt ausgeübte Tätigkeit anzusehen ohne Rücksicht darauf, ob sie in einem Arbeitsverhältnis, freien Dienstverhältnis oder Werkvertragsverhältnis ausgeübt wird"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 8",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Wann widerspricht eine Erwerbstätigkeit dem Urlaubszweck?",
+    "wortlaut_sagt": "Verboten ist eine dem Urlaubszweck widersprechende Erwerbstätigkeit, ohne dass der Wortlaut den Maßstab nennt.",
+    "gericht_wendet_an": "Der Urlaubszweck wird nicht durch jede Erwerbstätigkeit oder Beschäftigung gefährdet, die Erholung und freie Freizeitgestaltung beeinträchtigen könnte; es kommt auf den Widerspruch zum Urlaubszweck an.",
+    "wortlaut_zitat": "dem Urlaubszweck widersprechende Erwerbstätigkeit",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E405",
+        "zitat": "So wird der Urlaubszweck nicht durch jedwede (Erwerbs-)Tätigkeit oder Beschäftigung gefährdet, die die Erholung und Entspannung des Arbeitnehmers sowie die Möglichkeit der selbstbestimmten Nutzung seiner Freizeit beeinträchtigen könnte"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 8",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Ist die Wahrnehmung eines Ehrenamts wie des Betriebsratsamts eine Erwerbstätigkeit im Sinne des § 8 BUrlG?",
+    "wortlaut_sagt": "Der Wortlaut erfasst Erwerbstätigkeit und sagt nichts zu unentgeltlichen Ehrenämtern.",
+    "gericht_wendet_an": "Betriebsratstätigkeit ist als Ehrenamt keine dem Urlaubszweck entgegenstehende Erwerbstätigkeit, ist dem Betriebsratsmitglied im Urlaub aber typischerweise unzumutbar.",
+    "wortlaut_zitat": "Erwerbstätigkeit",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E067",
+        "zitat": "handelt es sich bei der Erfüllung von Betriebsratsaufgaben um die Wahrnehmung eines Ehrenamts (§ 37 Abs. 1 BetrVG) und nicht um eine dem Urlaubszweck entgegenstehende Erwerbstätigkeit iSv. § 8 BUrlG"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 8",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wird anderweitiger Verdienst während des Urlaubs auf den Vergütungsanspruch angerechnet, auch wenn die Erwerbstätigkeit nach § 8 BUrlG urlaubsrechtswidrig war?",
+    "wortlaut_sagt": "Der Wortlaut enthält nur das Verbot und regelt keine Rechtsfolge für Verdienst im Urlaub.",
+    "gericht_wendet_an": "Während des Urlaubs findet keine Anrechnung anderweitigen Verdienstes statt, auch bei möglicherweise urlaubsrechtswidrigem Erwerb.",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E305",
+        "zitat": "weil während des Urlaubs trotz eines möglicherweise nach § 8 BUrlG urlaubsrechtswidrigen Erwerbs eine Anrechnung anderweitigen Verdienstes ausscheidet"
+      },
+      {
+        "kennung": "E308",
+        "zitat": "Während des Urlaubs scheidet nicht nur eine Anrechnung anderweitigen Verdienstes aus"
+      },
+      {
+        "kennung": "E103",
+        "zitat": "während des Urlaubs erfolgt keine Anrechnung anderweitigen Verdienstes"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 8",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Muss sich der Arbeitnehmer im Urlaub um anderweitigen Verdienst bemühen (Annahmeverzug)?",
+    "wortlaut_sagt": "Der Wortlaut regelt nur das Verbot der Erwerbstätigkeit, nicht Obliegenheiten zu Zwischenverdienst.",
+    "gericht_wendet_an": "Im Urlaub besteht keine Obliegenheit, anderweitigen Verdienst zu erzielen, weil ihr das Verbot des § 8 BUrlG entgegenstünde.",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E308",
+        "zitat": "es besteht auch keine Obliegenheit des Arbeitnehmers, im Urlaub anderweitigen Verdienst zu erzielen. Einer solchen stünde das Verbot der Erwerbstätigkeit während des Urlaubs nach § 8 BUrlG entgegen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 8",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Schuldet der Arbeitnehmer im Urlaub ein urlaubszweckgemäßes Verhalten oder Erholung?",
+    "wortlaut_sagt": "Der Wortlaut nennt nur das Verbot zweckwidriger Erwerbstätigkeit und lässt offen, ob darüber hinaus Pflichten bestehen.",
+    "gericht_wendet_an": "Außer dem Verbot des § 8 BUrlG schuldet der Arbeitnehmer kein urlaubszweckgemäßes Verhalten und keine Erholung.",
+    "wortlaut_zitat": "keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E361",
+        "zitat": "Der Arbeitnehmer schuldet - abgesehen von dem Verbot dem Urlaubszweck zuwiderlaufender Erwerbstätigkeit in § 8 BUrlG - kein urlaubszweckgemäßes Verhalten."
+      }
+    ]
+  }
+]

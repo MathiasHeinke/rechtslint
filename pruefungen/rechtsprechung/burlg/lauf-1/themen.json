@@ -1,0 +1,2603 @@
+[
+  {
+    "nr": "T01",
+    "thema": "Urlaub ohne Arbeitsleistung und für Zeiten ohne Arbeitspflicht (Krankheit, Ruhen, Sonderurlaub, Kurzarbeit Null)",
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Der Anspruch entsteht allein durch den rechtlichen Bestand des Arbeitsverhältnisses und hängt nicht von Arbeitsleistung ab, auch nicht bei Krankheit oder ruhendem Arbeitsverhältnis. Zeiten ohne Arbeitspflicht (unbezahlter Sonderurlaub, Freistellungsphase der Altersteilzeit, Kurzarbeit Null, unbezahlte Freistellung) werden bei der Berechnung aber mit null Arbeitstagen angesetzt; für sie entsteht kein gesetzlicher Urlaub.",
+    "verlauf": "2014 (E149) hinderte unbezahlter Sonderurlaub das Entstehen des gesetzlichen Urlaubs noch nicht, und tarifliche Kürzungen wegen Ruhens galten als unwirksam; seit 2019 (E268, E278) setzt das BAG Zeiten ohne Arbeitspflicht mit null Arbeitstagen an.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-1#3",
+      "p1-2#5",
+      "p1-2#6",
+      "p1-3#8",
+      "p13-1#9",
+      "p2#2",
+      "p3-1#7",
+      "p3-2#3",
+      "p3-2#4",
+      "p3-3#2",
+      "p4#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E058",
+        "datum": "2011-05-17",
+        "aktenzeichen": "9 AZR 197/10"
+      },
+      {
+        "kennung": "E094",
+        "datum": "2012-08-07",
+        "aktenzeichen": "9 AZR 353/10"
+      },
+      {
+        "kennung": "E149",
+        "datum": "2014-05-06",
+        "aktenzeichen": "9 AZR 678/12"
+      },
+      {
+        "kennung": "E168",
+        "datum": "2015-09-22",
+        "aktenzeichen": "9 AZR 170/14"
+      },
+      {
+        "kennung": "E169",
+        "datum": "2015-10-20",
+        "aktenzeichen": "9 AZR 224/14"
+      },
+      {
+        "kennung": "E172",
+        "datum": "2015-11-11",
+        "aktenzeichen": "10 AZR 645/14"
+      },
+      {
+        "kennung": "E212",
+        "datum": "2017-03-23",
+        "aktenzeichen": "6 AZR 404/16"
+      },
+      {
+        "kennung": "E252",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 10/17"
+      },
+      {
+        "kennung": "E267",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 315/17"
+      },
+      {
+        "kennung": "E268",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 406/17"
+      },
+      {
+        "kennung": "E270",
+        "datum": "2019-05-21",
+        "aktenzeichen": "9 AZR 259/18"
+      },
+      {
+        "kennung": "E278",
+        "datum": "2019-09-24",
+        "aktenzeichen": "9 AZR 481/18"
+      },
+      {
+        "kennung": "E282",
+        "datum": "2019-12-03",
+        "aktenzeichen": "9 AZR 33/19"
+      },
+      {
+        "kennung": "E331",
+        "datum": "2021-11-30",
+        "aktenzeichen": "9 AZR 225/21"
+      },
+      {
+        "kennung": "E332",
+        "datum": "2021-11-30",
+        "aktenzeichen": "9 AZR 234/21"
+      },
+      {
+        "kennung": "E372",
+        "datum": "2023-12-05",
+        "aktenzeichen": "9 AZR 364/22"
+      },
+      {
+        "kennung": "E387",
+        "datum": "2024-06-19",
+        "aktenzeichen": "5 AZR 167/23"
+      },
+      {
+        "kennung": "E403",
+        "datum": "2025-08-19",
+        "aktenzeichen": "9 AZR 216/24"
+      }
+    ]
+  },
+  {
+    "nr": "T02",
+    "thema": "Keine Nachteile wegen Urlaubsnahme: Anreize zum Urlaubsverzicht, Urlaubsstunden bei Zuschlagsschwellen",
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Regeln, die die Urlaubsnahme wirtschaftlich benachteiligen oder einen Anreiz zum Urlaubsverzicht setzen, sind mit § 1 unvereinbar und von der Öffnungsklausel des § 13 Abs. 1 Satz 1 nicht gedeckt; Tarifnormen werden entsprechend ausgelegt oder verworfen. Genommene Urlaubsstunden zählen bei Schwellenwerten für Mehrarbeitszuschläge als geleistete Stunden.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-2#4",
+      "p1-3#3",
+      "p13-2#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E256",
+        "datum": "2019-01-30",
+        "aktenzeichen": "10 AZR 596/17"
+      },
+      {
+        "kennung": "E272",
+        "datum": "2019-06-13",
+        "aktenzeichen": "6 AZR 577/17"
+      },
+      {
+        "kennung": "E289",
+        "datum": "2020-06-17",
+        "aktenzeichen": "10 AZR 210/19 (A)"
+      },
+      {
+        "kennung": "E345",
+        "datum": "2022-11-16",
+        "aktenzeichen": "10 AZR 210/19"
+      },
+      {
+        "kennung": "E363",
+        "datum": "2023-03-28",
+        "aktenzeichen": "9 AZR 219/22"
+      },
+      {
+        "kennung": "E395",
+        "datum": "2025-05-14",
+        "aktenzeichen": "5 AZR 215/24"
+      },
+      {
+        "kennung": "E411",
+        "datum": "2026-09-30",
+        "aktenzeichen": "5 AZR 3/26"
+      }
+    ]
+  },
+  {
+    "nr": "T03",
+    "thema": "„Bezahlter“ Urlaub: Einheitsanspruch auf Freistellung und gewöhnliches Entgelt",
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Freistellung und Bezahlung bilden einen einheitlichen Anspruch; fortzuzahlen ist das Entgelt, das der Arbeitnehmer bei Weiterarbeit gewöhnlich erhalten hätte, einschließlich variabler Bestandteile. Der Zeitfaktor ist unabdingbar, der Geldfaktor folgt dem Referenzprinzip des § 11, und Tarifverträge dürfen das gewöhnliche Entgelt für den Mindesturlaub nicht mindern.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-1#1",
+      "p1-2#1",
+      "p1-3#1"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E011",
+        "datum": "2010-02-23",
+        "aktenzeichen": "9 AZR 52/09"
+      },
+      {
+        "kennung": "E028",
+        "datum": "2010-09-21",
+        "aktenzeichen": "9 AZR 510/09"
+      },
+      {
+        "kennung": "E111",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 465/11"
+      },
+      {
+        "kennung": "E192",
+        "datum": "2016-09-20",
+        "aktenzeichen": "9 AZR 429/15"
+      },
+      {
+        "kennung": "E276",
+        "datum": "2019-08-20",
+        "aktenzeichen": "9 AZR 468/18"
+      },
+      {
+        "kennung": "E300",
+        "datum": "2020-10-27",
+        "aktenzeichen": "9 AZR 630/19"
+      },
+      {
+        "kennung": "E312",
+        "datum": "2021-07-27",
+        "aktenzeichen": "9 AZR 376/20"
+      },
+      {
+        "kennung": "E346",
+        "datum": "2022-12-14",
+        "aktenzeichen": "10 AZR 8/21"
+      },
+      {
+        "kennung": "E370",
+        "datum": "2023-10-17",
+        "aktenzeichen": "9 AZR 39/23"
+      },
+      {
+        "kennung": "E377",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 165/23"
+      },
+      {
+        "kennung": "E391",
+        "datum": "2024-12-12",
+        "aktenzeichen": "B 12 BA 5/22 R"
+      },
+      {
+        "kennung": "E396",
+        "datum": "2025-06-03",
+        "aktenzeichen": "9 AZR 137/24"
+      }
+    ]
+  },
+  {
+    "nr": "T04",
+    "thema": "Zusatzurlaub schwerbehinderter Menschen folgt dem Mindesturlaub",
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "stand": "Nach dem Grundsatz der urlaubsrechtlichen Akzessorietät gelten für den Zusatzurlaub nach dem SGB IX die Regeln des gesetzlichen Mindesturlaubs zu Entstehung, Übertragung, Kürzung, Verfall und Abgeltung, einschließlich der Unabdingbarkeit.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#7",
+      "p13-2#10",
+      "p7-1#12"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E013",
+        "datum": "2010-03-23",
+        "aktenzeichen": "9 AZR 128/09"
+      },
+      {
+        "kennung": "E097",
+        "datum": "2012-09-18",
+        "aktenzeichen": "9 AZR 623/10"
+      },
+      {
+        "kennung": "E329",
+        "datum": "2021-11-30",
+        "aktenzeichen": "9 AZR 143/21"
+      },
+      {
+        "kennung": "E338",
+        "datum": "2022-03-01",
+        "aktenzeichen": "9 AZR 353/21"
+      },
+      {
+        "kennung": "E339",
+        "datum": "2022-04-26",
+        "aktenzeichen": "9 AZR 367/21"
+      }
+    ]
+  },
+  {
+    "nr": "T05",
+    "thema": "Erholungsurlaub und Freizeitausgleich für Betriebsratstätigkeit",
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "stand": "Erholungsurlaub ist Freistellung von der Arbeit unter Fortzahlung des Entgelts zum Zweck der Erholung; Freizeitausgleich für Betriebsratstätigkeit in der Freizeit dient nicht diesem Zweck und ist kein Erholungsurlaub.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-1#6"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E017",
+        "datum": "2010-04-13",
+        "aktenzeichen": "9 AZR 271/09"
+      },
+      {
+        "kennung": "E077",
+        "datum": "2012-02-15",
+        "aktenzeichen": "7 AZR 774/10"
+      }
+    ]
+  },
+  {
+    "nr": "T06",
+    "thema": "Kalenderjahr als eigener Streitgegenstand",
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "stand": "Jedes Urlaubsjahr bildet einen eigenen Lebenssachverhalt und Streitgegenstand, auch wenn Abgeltung für Urlaub aus mehreren Jahren verlangt wird.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#10"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E355",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 245/19"
+      },
+      {
+        "kennung": "E356",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 266/20"
+      }
+    ]
+  },
+  {
+    "nr": "T07",
+    "thema": "Kontaktaufnahme des Arbeitgebers während des Urlaubs",
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "stand": "Aus dem Erholungszweck folgt kein absolutes Kontaktverbot; eine Kontaktaufnahme, etwa zur Anhörung, ist zulässig.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#11"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E405",
+        "datum": "2025-12-04",
+        "aktenzeichen": "2 AZR 55/25"
+      }
+    ]
+  },
+  {
+    "nr": "T08",
+    "thema": "Arbeitnehmerbegriff: Fremd- und Minderheitsgeschäftsführer",
+    "paragraf": "§ 2 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "hoch",
+    "stand": "Das BAG legt den Arbeitnehmerbegriff richtlinienkonform nach Unionsrecht aus: Fremd- und Minderheitsgeschäftsführer einer GmbH haben Anspruch auf Urlaub und auf Abgeltung nach § 7 Abs. 4, auch wenn sie nach nationalem Recht keine Arbeitnehmer sind.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#2",
+      "p2#1",
+      "p7-3#18"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E335",
+        "datum": "2022-02-08",
+        "aktenzeichen": "9 AZB 40/21"
+      },
+      {
+        "kennung": "E368",
+        "datum": "2023-07-25",
+        "aktenzeichen": "9 AZR 43/22"
+      }
+    ]
+  },
+  {
+    "nr": "T09",
+    "thema": "Umrechnung der 24 Werktage auf die individuelle Arbeitswoche",
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Der Wortlaut unterstellt eine Sechstagewoche; arbeitet der Arbeitnehmer an weniger oder ungleich verteilten Tagen, werden die 24 Werktage nach 24 × individuelle Arbeitstage ÷ 312 umgerechnet (Fünftagewoche: 20 Tage), bei Schichtrhythmen über einen repräsentativen Zeitabschnitt. Ändert sich die Verteilung im Jahr, wird zeitabschnittsbezogen neu berechnet; Berechnung und Erfüllung erfolgen in Arbeitstagen.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p3-1#1",
+      "p3-1#8",
+      "p3-2#1",
+      "p3-2#2",
+      "p3-3#1"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E001",
+        "datum": "2010-01-19",
+        "aktenzeichen": "9 AZR 427/09"
+      },
+      {
+        "kennung": "E050",
+        "datum": "2011-03-15",
+        "aktenzeichen": "9 AZR 799/09"
+      },
+      {
+        "kennung": "E095",
+        "datum": "2012-08-07",
+        "aktenzeichen": "9 AZR 760/10"
+      },
+      {
+        "kennung": "E125",
+        "datum": "2013-08-06",
+        "aktenzeichen": "9 AZR 956/11"
+      },
+      {
+        "kennung": "E232",
+        "datum": "2018-04-25",
+        "aktenzeichen": "B 8 SO 20/16 R"
+      },
+      {
+        "kennung": "E252",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 10/17"
+      },
+      {
+        "kennung": "E267",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 315/17"
+      },
+      {
+        "kennung": "E268",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 406/17"
+      },
+      {
+        "kennung": "E278",
+        "datum": "2019-09-24",
+        "aktenzeichen": "9 AZR 481/18"
+      },
+      {
+        "kennung": "E326",
+        "datum": "2021-10-12",
+        "aktenzeichen": "9 AZR 577/20 (B)"
+      },
+      {
+        "kennung": "E368",
+        "datum": "2023-07-25",
+        "aktenzeichen": "9 AZR 43/22"
+      },
+      {
+        "kennung": "E372",
+        "datum": "2023-12-05",
+        "aktenzeichen": "9 AZR 364/22"
+      },
+      {
+        "kennung": "E387",
+        "datum": "2024-06-19",
+        "aktenzeichen": "5 AZR 167/23"
+      },
+      {
+        "kennung": "E403",
+        "datum": "2025-08-19",
+        "aktenzeichen": "9 AZR 216/24"
+      }
+    ]
+  },
+  {
+    "nr": "T10",
+    "thema": "Erfüllungsreihenfolge bei gesetzlichem und übergesetzlichem Urlaub",
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Unterscheidet die Regelung nicht, schließt der vertragliche oder tarifliche Urlaub den gesetzlichen ein, und eine Freistellung erfüllt beide Ansprüche. Gewährt der Arbeitgeber Urlaub ohne Tilgungsbestimmung, gilt § 366 BGB mit der Maßgabe, dass zuerst die gesetzlichen Ansprüche und erst danach der Mehrurlaub erfüllt werden.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#5",
+      "p13-2#11",
+      "p3-1#6",
+      "p7-3#21"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E055",
+        "datum": "2011-04-12",
+        "aktenzeichen": "9 AZR 80/10"
+      },
+      {
+        "kennung": "E095",
+        "datum": "2012-08-07",
+        "aktenzeichen": "9 AZR 760/10"
+      },
+      {
+        "kennung": "E100",
+        "datum": "2012-10-16",
+        "aktenzeichen": "9 AZR 234/11"
+      },
+      {
+        "kennung": "E237",
+        "datum": "2018-05-09",
+        "aktenzeichen": "8 C 13/17"
+      },
+      {
+        "kennung": "E338",
+        "datum": "2022-03-01",
+        "aktenzeichen": "9 AZR 353/21"
+      },
+      {
+        "kennung": "E362",
+        "datum": "2023-03-28",
+        "aktenzeichen": "9 AZR 488/21"
+      }
+    ]
+  },
+  {
+    "nr": "T11",
+    "thema": "Urlaubsumfang bei Beschäftigungsverbot und Elternzeit",
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "mittel",
+    "stand": "Ausfallzeiten wegen mutterschutzrechtlicher Beschäftigungsverbote werden Zeiten tatsächlicher Arbeitsleistung gleichgestellt, auch beim Mehrurlaub. Elternzeit zählt zunächst voll, der Arbeitgeber darf je Monat kürzen, aber nur im bestehenden Arbeitsverhältnis und nicht mehr gegenüber dem Abgeltungsanspruch.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p3-3#3",
+      "p7-2#16"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E167",
+        "datum": "2015-05-19",
+        "aktenzeichen": "9 AZR 725/13"
+      },
+      {
+        "kennung": "E265",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 495/17"
+      },
+      {
+        "kennung": "E377",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 165/23"
+      },
+      {
+        "kennung": "E389",
+        "datum": "2024-08-20",
+        "aktenzeichen": "9 AZR 226/23"
+      }
+    ]
+  },
+  {
+    "nr": "T12",
+    "thema": "Tarifliche Bemessung des Urlaubs in Kalendertagen",
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "stand": "Ein Tarifvertrag darf den Urlaub in Kalendertagen statt in Werk- oder Arbeitstagen bemessen; das ist keine nach § 13 Abs. 1 Satz 1 verbotene Abweichung von § 3, solange der gesetzliche Mindesturlaub nicht verkürzt, sondern nur anders berechnet wird.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-1#12",
+      "p3-2#6"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E001",
+        "datum": "2010-01-19",
+        "aktenzeichen": "9 AZR 427/09"
+      },
+      {
+        "kennung": "E243",
+        "datum": "2018-06-20",
+        "aktenzeichen": "4 AZR 339/17"
+      },
+      {
+        "kennung": "E244",
+        "datum": "2018-06-20",
+        "aktenzeichen": "4 AZR 340/17"
+      }
+    ]
+  },
+  {
+    "nr": "T13",
+    "thema": "Gesetzliche Feiertage und Urlaub",
+    "paragraf": "§ 3 Abs. 2",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Ein gesetzlicher Feiertag, an dem nach Dienst- oder Schichtplan Arbeitspflicht besteht, wird urlaubsrechtlich wie ein Werktag behandelt und kann auf den Urlaub angerechnet werden. An einem Feiertag ohne angeordnete Arbeitsleistung kann kein Urlaub gewährt werden; das Entgelt dafür folgt aus dem Entgeltfortzahlungsgesetz, auch wenn der Feiertag im Urlaubszeitraum liegt.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p3-1#2",
+      "p3-2#7"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E112",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 430/11"
+      },
+      {
+        "kennung": "E198",
+        "datum": "2016-10-26",
+        "aktenzeichen": "5 AZR 456/15"
+      },
+      {
+        "kennung": "E255",
+        "datum": "2019-01-30",
+        "aktenzeichen": "5 AZR 43/18"
+      }
+    ]
+  },
+  {
+    "nr": "T14",
+    "thema": "Kurze Unterbrechung des Arbeitsverhältnisses als urlaubsrechtliche Einheit",
+    "paragraf": "§ 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "hoch",
+    "stand": "Ist ein neues Arbeitsverhältnis vorab vereinbart und schließt es nach nur kurzer Unterbrechung an, sind beide urlaubsrechtlich eine Einheit: Die Wartezeit läuft nicht neu, bei Ende in der zweiten Jahreshälfte entsteht Vollurlaub, und statt einer Abgeltung ist der Urlaub zu gewähren.",
+    "verlauf": "2015 (E169) hielt das BAG seine bisherige, strengere Rechtsprechung, nach der eine kurze rechtliche Unterbrechung die Wartezeit neu laufen ließ, nicht uneingeschränkt aufrecht.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p4#4",
+      "p5#6",
+      "p7-2#7"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E169",
+        "datum": "2015-10-20",
+        "aktenzeichen": "9 AZR 224/14"
+      }
+    ]
+  },
+  {
+    "nr": "T15",
+    "thema": "Entstehen des Vollurlaubs nach der Wartezeit",
+    "paragraf": "§ 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Ablauf der Wartezeit und Entstehen des Vollurlaubs fallen nicht zusammen: Beginnt das Arbeitsverhältnis am 1. Juli, entsteht im selben Jahr nur Teilurlaub nach § 5 Abs. 1 Buchst. a; wird die Wartezeit mitten im Jahr erfüllt, entsteht der Anspruch für das ganze Urlaubsjahr. In den Folgejahren entsteht der volle Anspruch jeweils am 1. Januar.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p4#1",
+      "p4#2",
+      "p5#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E125",
+        "datum": "2013-08-06",
+        "aktenzeichen": "9 AZR 956/11"
+      },
+      {
+        "kennung": "E173",
+        "datum": "2015-11-17",
+        "aktenzeichen": "9 AZR 179/15"
+      },
+      {
+        "kennung": "E228",
+        "datum": "2018-01-23",
+        "aktenzeichen": "9 AZR 200/17"
+      },
+      {
+        "kennung": "E267",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 315/17"
+      },
+      {
+        "kennung": "E278",
+        "datum": "2019-09-24",
+        "aktenzeichen": "9 AZR 481/18"
+      }
+    ]
+  },
+  {
+    "nr": "T16",
+    "thema": "Keine Zwölftelung bei Ausscheiden in der zweiten Jahreshälfte",
+    "paragraf": "§ 5 Abs. 1 Buchst. c",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Im Umkehrschluss aus § 5 Abs. 1 Buchst. c steht einem Arbeitnehmer, der nach erfüllter Wartezeit in der zweiten Jahreshälfte ausscheidet, der volle gesetzliche Jahresurlaub zu; eine Zwölftelung des Mindesturlaubs ist weder vertraglich noch tariflich zulässig.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p3-1#3",
+      "p5#1"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E090",
+        "datum": "2012-06-19",
+        "aktenzeichen": "9 AZR 652/10"
+      },
+      {
+        "kennung": "E136",
+        "datum": "2013-11-12",
+        "aktenzeichen": "9 AZR 727/12"
+      },
+      {
+        "kennung": "E140",
+        "datum": "2014-02-18",
+        "aktenzeichen": "9 AZR 765/12"
+      },
+      {
+        "kennung": "E188",
+        "datum": "2016-08-09",
+        "aktenzeichen": "9 AZR 51/16"
+      },
+      {
+        "kennung": "E228",
+        "datum": "2018-01-23",
+        "aktenzeichen": "9 AZR 200/17"
+      },
+      {
+        "kennung": "E266",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 362/18"
+      }
+    ]
+  },
+  {
+    "nr": "T17",
+    "thema": "Teilurlaub bei Ausscheiden in der ersten Jahreshälfte",
+    "paragraf": "§ 5 Abs. 1 Buchst. c",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Der am 1. Januar entstandene Vollurlaub wandelt sich bei Ausscheiden in der ersten Jahreshälfte von Gesetzes wegen nachträglich in Teilurlaub um; bereits gewährter Urlaub wird angerechnet. Ein Ausscheiden mit Ablauf des 30. Juni gehört noch zur ersten Jahreshälfte.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p5#2",
+      "p5#4"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E079",
+        "datum": "2012-02-21",
+        "aktenzeichen": "9 AZR 486/10"
+      },
+      {
+        "kennung": "E115",
+        "datum": "2013-03-12",
+        "aktenzeichen": "9 AZR 292/11"
+      },
+      {
+        "kennung": "E173",
+        "datum": "2015-11-17",
+        "aktenzeichen": "9 AZR 179/15"
+      },
+      {
+        "kennung": "E276",
+        "datum": "2019-08-20",
+        "aktenzeichen": "9 AZR 468/18"
+      }
+    ]
+  },
+  {
+    "nr": "T18",
+    "thema": "Bruchteile von Urlaubstagen",
+    "paragraf": "§ 5 Abs. 2",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Die Rundung gilt nur für Teilurlaub nach Abs. 1; ein Bruchteil unter einem halben Tag wird nicht aufgerundet, entfällt aber nicht, sondern bleibt als bruchteiliger Urlaubstag bestehen.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p5#5"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E228",
+        "datum": "2018-01-23",
+        "aktenzeichen": "9 AZR 200/17"
+      }
+    ]
+  },
+  {
+    "nr": "T19",
+    "thema": "Arbeitgeberwechsel im Kalenderjahr: kein doppelter Vollurlaub",
+    "paragraf": "§ 6 Abs. 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Bei aufeinanderfolgenden Arbeitsverhältnissen im selben Kalenderjahr entsteht nicht zweimal der volle Jahresurlaub; der Anspruch im neuen Arbeitsverhältnis ist aber nur ausgeschlossen, soweit der frühere Arbeitgeber den Urlaub tatsächlich gewährt oder abgegolten hat.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p3-1#4",
+      "p6#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E080",
+        "datum": "2012-02-21",
+        "aktenzeichen": "9 AZR 487/10"
+      },
+      {
+        "kennung": "E173",
+        "datum": "2015-11-17",
+        "aktenzeichen": "9 AZR 179/15"
+      },
+      {
+        "kennung": "E305",
+        "datum": "2021-02-23",
+        "aktenzeichen": "5 AZR 314/20"
+      }
+    ]
+  },
+  {
+    "nr": "T20",
+    "thema": "Beweislast für Vorurlaub und Beweiswert der Urlaubsbescheinigung",
+    "paragraf": "§ 6 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "§ 6 Abs. 1 ist eine negative Anspruchsvoraussetzung: Der Arbeitnehmer muss nach den Grundsätzen der abgestuften Darlegungs- und Beweislast darlegen und gegebenenfalls beweisen, dass keine Anrechnung in Betracht kommt. Legt er die Urlaubsbescheinigung vor, muss der Arbeitgeber deren Beweiswert durch konkreten Vortrag erschüttern.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p6#4",
+      "p6#5"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E155",
+        "datum": "2014-12-16",
+        "aktenzeichen": "9 AZR 295/13"
+      }
+    ]
+  },
+  {
+    "nr": "T21",
+    "thema": "Doppelarbeitsverhältnis nach unwirksamer Kündigung",
+    "paragraf": "§ 6 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "stand": "§ 6 Abs. 1 erfasst nur aufeinanderfolgende Arbeitsverhältnisse; besteht das alte Arbeitsverhältnis nach unwirksamer Kündigung neben dem neuen fort, entstehen in beiden ungeminderte Ansprüche. Der beim neuen Arbeitgeber erhaltene Urlaub wird analog § 11 Nr. 1 KSchG und § 615 Satz 2 BGB kalenderjahresbezogen auf den Anspruch gegen den alten Arbeitgeber angerechnet, soweit die Pflichten aus beiden nicht gleichzeitig hätten erfüllt werden können.",
+    "verlauf": "2012 (E080) führte der seither allein zuständige Neunte Senat eine entgegenstehende Linie des Achten Senats nicht fort.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-1#4",
+      "p1-1#5",
+      "p1-3#9",
+      "p3-3#5",
+      "p6#1",
+      "p6#2",
+      "p7-3#20"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E080",
+        "datum": "2012-02-21",
+        "aktenzeichen": "9 AZR 487/10"
+      },
+      {
+        "kennung": "E173",
+        "datum": "2015-11-17",
+        "aktenzeichen": "9 AZR 179/15"
+      },
+      {
+        "kennung": "E305",
+        "datum": "2021-02-23",
+        "aktenzeichen": "5 AZR 314/20"
+      },
+      {
+        "kennung": "E373",
+        "datum": "2023-12-05",
+        "aktenzeichen": "9 AZR 230/22"
+      }
+    ]
+  },
+  {
+    "nr": "T22",
+    "thema": "Urlaubserteilung: Freistellungserklärung, Urlaubswunsch und Festlegungsrecht",
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Urlaub wird durch eine empfangsbedürftige, hinreichend deutliche Erklärung gewährt, die für einen bestimmten künftigen Zeitraum von der Arbeitspflicht befreit; Unklarheiten gehen zulasten des Arbeitgebers, bloße Anrechnung genügt nicht. Ein Urlaubswunsch liegt vor, wenn der Arbeitgeber nach § 133 BGB davon ausgehen muss; er ist aber keine Voraussetzung des Festlegungsrechts, die Festlegung wird wirksam, wenn der Arbeitnehmer keinen anderen Wunsch äußert.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-1#14",
+      "p7-2#14",
+      "p7-3#7"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E036",
+        "datum": "2010-10-12",
+        "aktenzeichen": "9 AZR 531/09"
+      },
+      {
+        "kennung": "E057",
+        "datum": "2011-05-17",
+        "aktenzeichen": "9 AZR 189/10"
+      },
+      {
+        "kennung": "E199",
+        "datum": "2016-11-15",
+        "aktenzeichen": "9 AZR 534/15"
+      },
+      {
+        "kennung": "E293",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 612/19"
+      },
+      {
+        "kennung": "E334",
+        "datum": "2022-01-25",
+        "aktenzeichen": "9 AZR 230/21"
+      }
+    ]
+  },
+  {
+    "nr": "T23",
+    "thema": "Klageart beim Urlaubsanspruch",
+    "paragraf": "§ 7 Abs. 1 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "stand": "Leistungsklagen auf eine Zahl von Urlaubstagen ohne Zeitangabe sind zulässig; die Feststellungsklage ist nicht nachrangig, weil der Arbeitnehmer nicht über das Prozessrecht gezwungen werden darf, die zeitliche Lage allein dem Arbeitgeber zu überlassen.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-1#15"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E038",
+        "datum": "2010-10-20",
+        "aktenzeichen": "4 AZR 552/08"
+      },
+      {
+        "kennung": "E142",
+        "datum": "2014-03-18",
+        "aktenzeichen": "9 AZR 669/12"
+      },
+      {
+        "kennung": "E153",
+        "datum": "2014-08-05",
+        "aktenzeichen": "9 AZR 77/13"
+      }
+    ]
+  },
+  {
+    "nr": "T24",
+    "thema": "Zusammenhängender Urlaub und arbeitsfreie Einzeltage",
+    "paragraf": "§ 7 Abs. 2 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "stand": "Einzelne Tage im Urlaubszeitraum, an denen der Arbeitnehmer aus anderen Gründen frei hat (Freischichten, Sonn- und Feiertage), beeinträchtigen den Zusammenhang des Urlaubs nicht.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-3#10"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E334",
+        "datum": "2022-01-25",
+        "aktenzeichen": "9 AZR 230/21"
+      }
+    ]
+  },
+  {
+    "nr": "T25",
+    "thema": "Verfall von tariflichem Mehrurlaub: gesetzliches Fristenregime oder eigenes tarifliches Regime",
+    "paragraf": "§ 7 Abs. 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Ohne eigene tarifliche Befristungsregel gilt für Mehrurlaub das Fristenregime des § 7 Abs. 3 samt Mitwirkungsobliegenheiten des Arbeitgebers; die richtlinienkonforme Fortbildung selbst betrifft nur den Mindesturlaub. Ein eigenständiges tarifliches Fristenregime, bei dem regelmäßig der Arbeitnehmer die Initiativlast trägt, liegt schon vor, wenn der Tarifvertrag auf das Vorliegen von Übertragungsgründen verzichtet.",
+    "verlauf": "2017 (E205) gab das BAG eine frühere Linie auf und nimmt seither ein eigenständiges tarifliches Fristenregime auch dann an, wenn der Tarifvertrag nur auf die Übertragungsgründe verzichtet.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p7-1#11",
+      "p7-2#17",
+      "p7-3#6"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E055",
+        "datum": "2011-04-12",
+        "aktenzeichen": "9 AZR 80/10"
+      },
+      {
+        "kennung": "E088",
+        "datum": "2012-05-22",
+        "aktenzeichen": "9 AZR 618/10"
+      },
+      {
+        "kennung": "E089",
+        "datum": "2012-05-22",
+        "aktenzeichen": "9 AZR 575/10"
+      },
+      {
+        "kennung": "E100",
+        "datum": "2012-10-16",
+        "aktenzeichen": "9 AZR 234/11"
+      },
+      {
+        "kennung": "E153",
+        "datum": "2014-08-05",
+        "aktenzeichen": "9 AZR 77/13"
+      },
+      {
+        "kennung": "E204",
+        "datum": "2017-02-14",
+        "aktenzeichen": "9 AZR 207/16"
+      },
+      {
+        "kennung": "E205",
+        "datum": "2017-02-14",
+        "aktenzeichen": "9 AZR 386/16"
+      },
+      {
+        "kennung": "E270",
+        "datum": "2019-05-21",
+        "aktenzeichen": "9 AZR 259/18"
+      },
+      {
+        "kennung": "E287",
+        "datum": "2020-05-26",
+        "aktenzeichen": "9 AZR 259/19"
+      },
+      {
+        "kennung": "E294",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 214/19"
+      },
+      {
+        "kennung": "E296",
+        "datum": "2020-09-29",
+        "aktenzeichen": "9 AZR 113/19"
+      },
+      {
+        "kennung": "E297",
+        "datum": "2020-09-29",
+        "aktenzeichen": "9 AZR 364/19"
+      },
+      {
+        "kennung": "E338",
+        "datum": "2022-03-01",
+        "aktenzeichen": "9 AZR 353/21"
+      }
+    ]
+  },
+  {
+    "nr": "T26",
+    "thema": "Verfall von Urlaub bei Mutterschutz und Elternzeit",
+    "paragraf": "§ 7 Abs. 3",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "mittel",
+    "stand": "Die Sonderregeln des MuSchG und des BEEG gehen § 7 Abs. 3 vor: Vor Beschäftigungsverboten oder Elternzeit nicht genommener Urlaub kann im laufenden oder nächsten Jahr nach deren Ende genommen werden, das dann das maßgebliche Urlaubsjahr ist. Während der Elternzeit und bei mehreren nahtlosen Beschäftigungsverboten verfällt er nicht.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-2#11",
+      "p7-3#17"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E167",
+        "datum": "2015-05-19",
+        "aktenzeichen": "9 AZR 725/13"
+      },
+      {
+        "kennung": "E177",
+        "datum": "2015-12-15",
+        "aktenzeichen": "9 AZR 52/15"
+      },
+      {
+        "kennung": "E265",
+        "datum": "2019-03-19",
+        "aktenzeichen": "9 AZR 495/17"
+      },
+      {
+        "kennung": "E341",
+        "datum": "2022-07-05",
+        "aktenzeichen": "9 AZR 341/21"
+      },
+      {
+        "kennung": "E389",
+        "datum": "2024-08-20",
+        "aktenzeichen": "9 AZR 226/23"
+      }
+    ]
+  },
+  {
+    "nr": "T27",
+    "thema": "Verjährung des Urlaubsanspruchs",
+    "paragraf": "§ 7 Abs. 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Der gesetzliche Mindesturlaub unterliegt der Verjährung nach § 194 BGB; die Frist beginnt bei unionsrechtskonformer Auslegung aber erst, wenn der Arbeitgeber seine Mitwirkungsobliegenheiten erfüllt und den Arbeitnehmer in die Lage versetzt hat, den Urlaub tatsächlich zu nehmen.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-3#4",
+      "p7-3#13"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E356",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 266/20"
+      }
+    ]
+  },
+  {
+    "nr": "T28",
+    "thema": "Verfall nur nach Aufforderung und Hinweis des Arbeitgebers (Mitwirkungsobliegenheiten)",
+    "paragraf": "§ 7 Abs. 3 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Der gesetzliche Mindesturlaub erlischt am Ende des Kalenderjahres oder des Übertragungszeitraums nur, wenn der Arbeitgeber den Arbeitnehmer zuvor konkret und transparent in die Lage versetzt hat, ihn zu nehmen, ihn erforderlichenfalls förmlich zur Urlaubnahme aufgefordert und klar und rechtzeitig auf den Verfall hingewiesen hat, und der Arbeitnehmer ihn dennoch aus freien Stücken nicht genommen hat.",
+    "verlauf": "Bis 2016 (E203) verfiel nicht genommener Urlaub grundsätzlich am Ende des Urlaubsjahres; seit 2019 (E257) legt das BAG § 7 richtlinienkonform mit Initiativlast des Arbeitgebers aus.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p7-2#2",
+      "p7-2#3",
+      "p7-3#1",
+      "p7-3#2"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E203",
+        "datum": "2016-12-13",
+        "aktenzeichen": "9 AZR 541/15 (A)"
+      },
+      {
+        "kennung": "E257",
+        "datum": "2019-02-19",
+        "aktenzeichen": "9 AZR 423/16"
+      },
+      {
+        "kennung": "E279",
+        "datum": "2019-10-22",
+        "aktenzeichen": "9 AZR 98/19"
+      },
+      {
+        "kennung": "E286",
+        "datum": "2020-05-26",
+        "aktenzeichen": "9 AZR 129/19"
+      },
+      {
+        "kennung": "E293",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 612/19"
+      },
+      {
+        "kennung": "E304",
+        "datum": "2021-02-16",
+        "aktenzeichen": "9 AZR 176/20"
+      },
+      {
+        "kennung": "E354",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 401/19"
+      },
+      {
+        "kennung": "E359",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 456/20"
+      }
+    ]
+  },
+  {
+    "nr": "T29",
+    "thema": "Ersatzurlaub bei Verzug des Arbeitgebers und seine Abgeltung",
+    "paragraf": "§ 7 Abs. 3 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Verfällt rechtzeitig verlangter Urlaub, weil der Arbeitgeber mit der Gewährung in Verzug war, tritt an seine Stelle ein Schadensersatzanspruch auf Ersatzurlaub als Naturalrestitution, der den Modalitäten des verfallenen Urlaubs, aber keinen Ausschlussfristen unterliegt. Endet das Arbeitsverhältnis, wird der Ersatzurlaub nach § 7 Abs. 4 abgegolten.",
+    "verlauf": "Bis 2013 (u. a. E086, 2012) ergab sich der Geldersatz für nicht mehr gewährbaren Ersatzurlaub aus § 251 Abs. 1 BGB; 2017 (E215) gab das BAG das auf, seither gilt § 7 Abs. 4.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-2#9",
+      "p7-1#4",
+      "p7-2#4",
+      "p7-2#5"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E082",
+        "datum": "2012-03-20",
+        "aktenzeichen": "9 AZR 529/10"
+      },
+      {
+        "kennung": "E086",
+        "datum": "2012-04-20",
+        "aktenzeichen": "9 AZR 504/10"
+      },
+      {
+        "kennung": "E118",
+        "datum": "2013-05-14",
+        "aktenzeichen": "9 AZR 760/11"
+      },
+      {
+        "kennung": "E153",
+        "datum": "2014-08-05",
+        "aktenzeichen": "9 AZR 77/13"
+      },
+      {
+        "kennung": "E199",
+        "datum": "2016-11-15",
+        "aktenzeichen": "9 AZR 534/15"
+      },
+      {
+        "kennung": "E203",
+        "datum": "2016-12-13",
+        "aktenzeichen": "9 AZR 541/15 (A)"
+      },
+      {
+        "kennung": "E215",
+        "datum": "2017-05-16",
+        "aktenzeichen": "9 AZR 572/16"
+      },
+      {
+        "kennung": "E241",
+        "datum": "2018-06-19",
+        "aktenzeichen": "9 AZR 615/17"
+      },
+      {
+        "kennung": "E250",
+        "datum": "2018-12-11",
+        "aktenzeichen": "9 AZR 161/18"
+      },
+      {
+        "kennung": "E259",
+        "datum": "2019-02-19",
+        "aktenzeichen": "9 AZR 541/15"
+      }
+    ]
+  },
+  {
+    "nr": "T30",
+    "thema": "Urlaubsgewährung im Vorgriff auf das nächste Urlaubsjahr",
+    "paragraf": "§ 7 Abs. 3 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Bei jahresübergreifender Kündigungsfrist kann der Arbeitgeber die Freistellung auch im Vorgriff auf das kommende Urlaubsjahr erklären, wenn der Arbeitnehmer keine abweichenden Wünsche äußert.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-1#13"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E057",
+        "datum": "2011-05-17",
+        "aktenzeichen": "9 AZR 189/10"
+      }
+    ]
+  },
+  {
+    "nr": "T31",
+    "thema": "Übertragung auf das Folgejahr",
+    "paragraf": "§ 7 Abs. 3 Satz 2",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Liegen die Voraussetzungen vor, wird der Urlaub kraft Gesetzes übertragen, unabhängig vom Willen der Parteien; ein Übertragungsgrund besteht auch, wenn der Urlaub so spät entstand, dass er faktisch nicht mehr genommen werden konnte, die Darlegungslast trägt der Arbeitnehmer. Der übertragene Urlaub tritt zum neuen Jahresanspruch hinzu und unterliegt erneut dem Fristenregime.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-1#3",
+      "p7-1#18",
+      "p7-2#12"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E061",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 425/10"
+      },
+      {
+        "kennung": "E101",
+        "datum": "2012-10-16",
+        "aktenzeichen": "9 AZR 63/11"
+      },
+      {
+        "kennung": "E106",
+        "datum": "2012-12-12",
+        "aktenzeichen": "10 AZR 193/11"
+      },
+      {
+        "kennung": "E216",
+        "datum": "2017-05-24",
+        "aktenzeichen": "5 AZR 251/16"
+      },
+      {
+        "kennung": "E225",
+        "datum": "2017-11-23",
+        "aktenzeichen": "6 AZR 43/16"
+      }
+    ]
+  },
+  {
+    "nr": "T32",
+    "thema": "Verfall bei fortdauernder Arbeitsunfähigkeit",
+    "paragraf": "§ 7 Abs. 3 Satz 3",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Bei fortdauernder Arbeitsunfähigkeit erlischt der gesetzliche Mindesturlaub nicht am 31. März des Folgejahres, sondern frühestens 15 Monate nach Ende des Urlaubsjahres. Hat der Arbeitnehmer im Urlaubsjahr vor der Erkrankung gearbeitet, gilt das grundsätzlich nur, wenn der Arbeitgeber zuvor seine Mitwirkungsobliegenheiten erfüllt hat; war ihm das tatsächlich unmöglich (sehr frühe Erkrankung, unbekannte Schwerbehinderung), verfällt der Urlaub auch ohne Aufforderung und Hinweis.",
+    "verlauf": "Die seit 1982 vertretene Linie, nach der der Urlaub auch bei fortdauernder Arbeitsunfähigkeit am Ende des Übertragungszeitraums verfiel, ist aufgegeben (E013, 2010; E063, 2011); seit 2012 (E094) gilt die 15-Monats-Grenze, seit 2022 (E354) unter dem Vorbehalt der Mitwirkungsobliegenheiten.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p7-1#1",
+      "p7-1#2",
+      "p7-2#1",
+      "p7-3#3",
+      "p7-3#4",
+      "p7-3#5"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E013",
+        "datum": "2010-03-23",
+        "aktenzeichen": "9 AZR 128/09"
+      },
+      {
+        "kennung": "E063",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 352/10"
+      },
+      {
+        "kennung": "E089",
+        "datum": "2012-05-22",
+        "aktenzeichen": "9 AZR 575/10"
+      },
+      {
+        "kennung": "E094",
+        "datum": "2012-08-07",
+        "aktenzeichen": "9 AZR 353/10"
+      },
+      {
+        "kennung": "E101",
+        "datum": "2012-10-16",
+        "aktenzeichen": "9 AZR 63/11"
+      },
+      {
+        "kennung": "E119",
+        "datum": "2013-05-14",
+        "aktenzeichen": "9 AZR 844/11"
+      },
+      {
+        "kennung": "E168",
+        "datum": "2015-09-22",
+        "aktenzeichen": "9 AZR 170/14"
+      },
+      {
+        "kennung": "E175",
+        "datum": "2015-11-17",
+        "aktenzeichen": "9 AZR 275/14"
+      },
+      {
+        "kennung": "E204",
+        "datum": "2017-02-14",
+        "aktenzeichen": "9 AZR 207/16"
+      },
+      {
+        "kennung": "E294",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 214/19"
+      },
+      {
+        "kennung": "E329",
+        "datum": "2021-11-30",
+        "aktenzeichen": "9 AZR 143/21"
+      },
+      {
+        "kennung": "E354",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 401/19"
+      },
+      {
+        "kennung": "E357",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 107/20"
+      },
+      {
+        "kennung": "E358",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 85/22"
+      }
+    ]
+  },
+  {
+    "nr": "T33",
+    "thema": "Abgeltungsanspruch als reiner Geldanspruch (Aufgabe der Surrogatstheorie)",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "hoch",
+    "stand": "Der Abgeltungsanspruch entsteht mit dem Ende des Arbeitsverhältnisses als reiner Geldanspruch; er hängt nicht davon ab, ob der Urlaub in einem gedachten fortbestehenden Arbeitsverhältnis noch hätte genommen werden können, unterliegt nicht dem Fristenregime des BUrlG und geht mit dem Tod des Arbeitnehmers nicht unter, sondern ist vererbbar.",
+    "verlauf": "2012 (E090) gab das BAG die Surrogatstheorie insgesamt auf; 2015 (E168) hielt es auch an der darauf gestützten Unvererblichkeit des entstandenen Abgeltungsanspruchs nicht mehr fest.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p7-1#5",
+      "p7-2#9"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E018",
+        "datum": "2010-05-04",
+        "aktenzeichen": "9 AZR 183/09"
+      },
+      {
+        "kennung": "E063",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 352/10"
+      },
+      {
+        "kennung": "E090",
+        "datum": "2012-06-19",
+        "aktenzeichen": "9 AZR 652/10"
+      },
+      {
+        "kennung": "E168",
+        "datum": "2015-09-22",
+        "aktenzeichen": "9 AZR 170/14"
+      },
+      {
+        "kennung": "E212",
+        "datum": "2017-03-23",
+        "aktenzeichen": "6 AZR 404/16"
+      }
+    ]
+  },
+  {
+    "nr": "T34",
+    "thema": "Höhe der Urlaubsabgeltung und Referenzzeitraum",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Die Abgeltung ist ohne Abzug entsprechend § 11 als Zeitfaktor mal Geldfaktor zu berechnen; maßgeblich sind die Verhältnisse bei der rechtlichen Beendigung und die gewöhnliche, gegebenenfalls hypothetische Vergütung der letzten dreizehn Wochen vor der Beendigung, bei Leiharbeitnehmern auch ohne durchgehende Überlassung.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#4",
+      "p11-2#2",
+      "p7-1#16",
+      "p7-3#16"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E070",
+        "datum": "2011-10-18",
+        "aktenzeichen": "9 AZR 303/10"
+      },
+      {
+        "kennung": "E111",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 465/11"
+      },
+      {
+        "kennung": "E150",
+        "datum": "2014-05-28",
+        "aktenzeichen": "5 AZR 423/12"
+      },
+      {
+        "kennung": "E166",
+        "datum": "2015-05-13",
+        "aktenzeichen": "10 AZR 191/14"
+      },
+      {
+        "kennung": "E202",
+        "datum": "2016-11-23",
+        "aktenzeichen": "5 AZR 53/16"
+      },
+      {
+        "kennung": "E279",
+        "datum": "2019-10-22",
+        "aktenzeichen": "9 AZR 98/19"
+      },
+      {
+        "kennung": "E377",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 165/23"
+      },
+      {
+        "kennung": "E396",
+        "datum": "2025-06-03",
+        "aktenzeichen": "9 AZR 137/24"
+      }
+    ]
+  },
+  {
+    "nr": "T35",
+    "thema": "Tod des Arbeitnehmers: Abgeltungsanspruch der Erben",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Endet das Arbeitsverhältnis durch den Tod des Arbeitnehmers, erlischt der Vergütungsanspruch für den nicht genommenen Urlaub nicht; die Erben haben nach § 1922 Abs. 1 BGB in Verbindung mit § 7 Abs. 4 Anspruch auf Abgeltung.",
+    "verlauf": "Bis 2016 (E069, E116, E196) erlosch der Urlaubsanspruch mit dem Tod und ging nicht in einen Abgeltungsanspruch über; 2019 (E253, E254) gab das BAG diese Linie nach richtlinienkonformer Auslegung auf.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-1#7",
+      "p1-2#7",
+      "p7-1#9",
+      "p7-2#10"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E069",
+        "datum": "2011-09-20",
+        "aktenzeichen": "9 AZR 416/10"
+      },
+      {
+        "kennung": "E116",
+        "datum": "2013-03-12",
+        "aktenzeichen": "9 AZR 532/11"
+      },
+      {
+        "kennung": "E196",
+        "datum": "2016-10-18",
+        "aktenzeichen": "9 AZR 45/16 (A)"
+      },
+      {
+        "kennung": "E252",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 10/17"
+      },
+      {
+        "kennung": "E253",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 45/16"
+      },
+      {
+        "kennung": "E254",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 149/17"
+      }
+    ]
+  },
+  {
+    "nr": "T36",
+    "thema": "Beendigung im Sinne des § 7 Abs. 4",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Maßgeblich ist die rechtliche Beendigung des Arbeitsverhältnisses, nicht der Übergang in die Freistellungsphase der Altersteilzeit; abzugelten ist nur Urlaub, der zu diesem Zeitpunkt noch offen ist und wegen der Beendigung nicht mehr erfüllt werden kann, nicht bereits verfallener Urlaub.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-1#10",
+      "p7-2#6",
+      "p7-3#11"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E086",
+        "datum": "2012-04-20",
+        "aktenzeichen": "9 AZR 504/10"
+      },
+      {
+        "kennung": "E100",
+        "datum": "2012-10-16",
+        "aktenzeichen": "9 AZR 234/11"
+      },
+      {
+        "kennung": "E188",
+        "datum": "2016-08-09",
+        "aktenzeichen": "9 AZR 51/16"
+      },
+      {
+        "kennung": "E215",
+        "datum": "2017-05-16",
+        "aktenzeichen": "9 AZR 572/16"
+      },
+      {
+        "kennung": "E227",
+        "datum": "2018-01-23",
+        "aktenzeichen": "9 AZR 854/16"
+      },
+      {
+        "kennung": "E258",
+        "datum": "2019-02-19",
+        "aktenzeichen": "9 AZR 278/16"
+      },
+      {
+        "kennung": "E362",
+        "datum": "2023-03-28",
+        "aktenzeichen": "9 AZR 488/21"
+      },
+      {
+        "kennung": "E389",
+        "datum": "2024-08-20",
+        "aktenzeichen": "9 AZR 226/23"
+      },
+      {
+        "kennung": "E397",
+        "datum": "2025-06-03",
+        "aktenzeichen": "9 AZR 104/24"
+      }
+    ]
+  },
+  {
+    "nr": "T37",
+    "thema": "Entstehung, Fälligkeit und Verzug des Abgeltungsanspruchs",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Der Abgeltungsanspruch entsteht mit der Beendigung des Arbeitsverhältnisses und ist grundsätzlich sofort fällig, auch bei andauernder Arbeitsunfähigkeit. Weil für die Abgeltung keine Zeit nach dem Kalender bestimmt ist, gerät der Arbeitgeber erst durch Mahnung in Verzug.",
+    "verlauf": "2012 (E094) gab das BAG die Annahme auf, der Arbeitgeber gerate mit der Beendigung ohne Weiteres in Verzug.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p7-1#7",
+      "p7-1#8",
+      "p7-2#8"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E063",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 352/10"
+      },
+      {
+        "kennung": "E094",
+        "datum": "2012-08-07",
+        "aktenzeichen": "9 AZR 353/10"
+      },
+      {
+        "kennung": "E145",
+        "datum": "2014-04-08",
+        "aktenzeichen": "9 AZR 550/12"
+      },
+      {
+        "kennung": "E148",
+        "datum": "2014-05-06",
+        "aktenzeichen": "9 AZR 758/12"
+      },
+      {
+        "kennung": "E176",
+        "datum": "2015-11-18",
+        "aktenzeichen": "5 AZR 814/14"
+      },
+      {
+        "kennung": "E222",
+        "datum": "2017-10-17",
+        "aktenzeichen": "9 AZR 80/17"
+      }
+    ]
+  },
+  {
+    "nr": "T38",
+    "thema": "Urlaubs- und Abgeltungsansprüche in der Insolvenz",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Im bestehenden Arbeitsverhältnis darf der Urlaubsanspruch nicht in Freistellung und Geldanspruch aufgespalten werden; nimmt der Insolvenzverwalter die Arbeitsleistung in Anspruch, sind Urlaubs- und Abgeltungsansprüche in voller Höhe Masse- bzw. Neumasseverbindlichkeiten.",
+    "verlauf": "2021 (E303) gab das BAG die entgegenstehende Auffassung aus seinem Urteil von 2006 und damit die quotale Zuordnung auf.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-2#8",
+      "p7-3#19"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E295",
+        "datum": "2020-09-10",
+        "aktenzeichen": "6 AZR 94/19 (A)"
+      },
+      {
+        "kennung": "E303",
+        "datum": "2021-02-16",
+        "aktenzeichen": "9 AS 1/21"
+      },
+      {
+        "kennung": "E328",
+        "datum": "2021-11-25",
+        "aktenzeichen": "6 AZR 94/19"
+      }
+    ]
+  },
+  {
+    "nr": "T39",
+    "thema": "Verjährung des Abgeltungsanspruchs",
+    "paragraf": "§ 7 Abs. 4",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Der Abgeltungsanspruch verjährt in drei Jahren ab dem Ende des Jahres der rechtlichen Beendigung, unabhängig davon, ob der Arbeitgeber früher seine Mitwirkungsobliegenheiten erfüllt hat; bei Altfällen beginnt die Frist nicht vor Ende 2018.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p7-3#12"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E359",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 456/20"
+      }
+    ]
+  },
+  {
+    "nr": "T40",
+    "thema": "Verbot der Erwerbstätigkeit im Urlaub: Begriff und Reichweite",
+    "paragraf": "§ 8",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Erwerbstätigkeit ist jede entgeltliche Tätigkeit, gleich in welcher Vertragsform; verboten ist sie nur, soweit sie dem Urlaubszweck widerspricht. Ehrenämter wie das Betriebsratsamt sind keine Erwerbstätigkeit, und über § 8 hinaus schuldet der Arbeitnehmer weder Erholung noch urlaubszweckgemäßes Verhalten.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p8#1",
+      "p8#2",
+      "p8#3",
+      "p8#6"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E067",
+        "datum": "2011-09-08",
+        "aktenzeichen": "2 AZR 388/10"
+      },
+      {
+        "kennung": "E361",
+        "datum": "2023-02-09",
+        "aktenzeichen": "7 AZR 266/22"
+      },
+      {
+        "kennung": "E369",
+        "datum": "2023-09-07",
+        "aktenzeichen": "B 10 EG 2/22 R"
+      },
+      {
+        "kennung": "E405",
+        "datum": "2025-12-04",
+        "aktenzeichen": "2 AZR 55/25"
+      }
+    ]
+  },
+  {
+    "nr": "T41",
+    "thema": "Anderweitiger Verdienst während des Urlaubs",
+    "paragraf": "§ 8",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Verdienst aus einer Tätigkeit während des Urlaubs wird auf die Vergütung nicht angerechnet, auch wenn die Tätigkeit urlaubsrechtswidrig war; eine Obliegenheit, im Urlaub anderweitigen Verdienst zu erzielen, besteht wegen § 8 nicht.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p8#4",
+      "p8#5"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E103",
+        "datum": "2012-10-17",
+        "aktenzeichen": "10 AZR 809/11"
+      },
+      {
+        "kennung": "E305",
+        "datum": "2021-02-23",
+        "aktenzeichen": "5 AZR 314/20"
+      },
+      {
+        "kennung": "E308",
+        "datum": "2021-05-19",
+        "aktenzeichen": "5 AZR 420/20"
+      }
+    ]
+  },
+  {
+    "nr": "T42",
+    "thema": "Urlaubsstörende Ereignisse nach Festlegung des Urlaubs (Quarantäne, Beschäftigungsverbot)",
+    "paragraf": "§ 9",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Mit der Festlegung des Urlaubszeitraums und der Zahlung oder Zusage des Entgelts hat der Arbeitgeber das Erforderliche getan; er schuldet nur die bezahlte Freistellung, später eintretende Störungen fallen in die Risikosphäre des Arbeitnehmers, und der Urlaub bleibt erfüllt. §§ 9 und 10 sind nicht analogiefähige Ausnahmen; eine behördliche Quarantäne ohne Erkrankung ist kein „Erkranken“.",
+    "verlauf": "2016 (E189) verlangte das BAG noch den Eintritt des Leistungserfolgs und wies das Risiko eines in den Urlaub fallenden Beschäftigungsverbots dem Arbeitgeber zu; 2022 (E344) rückte es ausdrücklich davon ab, 2024 (E379, E380) entschied es in diesem Sinn.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p10#2",
+      "p7-2#15",
+      "p7-3#8",
+      "p9#1",
+      "p9#2"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E189",
+        "datum": "2016-08-09",
+        "aktenzeichen": "9 AZR 575/15"
+      },
+      {
+        "kennung": "E293",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 612/19"
+      },
+      {
+        "kennung": "E344",
+        "datum": "2022-08-16",
+        "aktenzeichen": "9 AZR 76/22 (A)"
+      },
+      {
+        "kennung": "E379",
+        "datum": "2024-05-28",
+        "aktenzeichen": "9 AZR 76/22"
+      },
+      {
+        "kennung": "E380",
+        "datum": "2024-05-28",
+        "aktenzeichen": "9 AZR 112/22"
+      }
+    ]
+  },
+  {
+    "nr": "T43",
+    "thema": "Arbeitsunfähigkeit und Urlaubsgewährung: Anwendungsbereich und Folge des § 9",
+    "paragraf": "§ 9",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "§ 9 erfasst nur Fälle, in denen der Urlaub vor Eintritt der Arbeitsunfähigkeit gewährt wurde; während fortdauernder Arbeitsunfähigkeit kann Urlaub rechtlich nicht gewährt werden. Die nicht angerechneten Tage muss der Arbeitnehmer erneut beanspruchen; er kann sie nicht während der Arbeitsunfähigkeit nehmen.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p9#3",
+      "p9#4"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E142",
+        "datum": "2014-03-18",
+        "aktenzeichen": "9 AZR 669/12"
+      },
+      {
+        "kennung": "E324",
+        "datum": "2021-09-07",
+        "aktenzeichen": "9 AZR 3/21 (A)"
+      }
+    ]
+  },
+  {
+    "nr": "T44",
+    "thema": "Ambulante Vorsorge- und Rehabilitationsmaßnahmen",
+    "paragraf": "§ 10",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Eine ambulante Maßnahme löst den vorausgesetzten Entgeltfortzahlungsanspruch und damit die Nichtanrechnung auf den Urlaub nur aus, wenn sie in einer Einrichtung im Sinne des § 107 Abs. 2 SGB V durchgeführt wird.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p10#1"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E185",
+        "datum": "2016-05-25",
+        "aktenzeichen": "5 AZR 298/15"
+      }
+    ]
+  },
+  {
+    "nr": "T45",
+    "thema": "Urlaubsentgelt von Leiharbeitnehmern",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Während der Überlassung bemisst sich das Urlaubsentgelt nach den beim Entleiher geltenden Bestimmungen; nur wenn dort keine wirksame, mit § 13 vereinbare Regelung besteht, gilt § 11 Abs. 1.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#7",
+      "p13-1#10"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E134",
+        "datum": "2013-10-23",
+        "aktenzeichen": "5 AZR 135/12"
+      },
+      {
+        "kennung": "E141",
+        "datum": "2014-02-19",
+        "aktenzeichen": "5 AZR 700/12"
+      },
+      {
+        "kennung": "E163",
+        "datum": "2015-01-28",
+        "aktenzeichen": "5 AZR 122/13"
+      }
+    ]
+  },
+  {
+    "nr": "T46",
+    "thema": "Zeitfaktor des Urlaubsentgelts: alle ausfallenden Stunden einschließlich Mehrarbeit",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "§ 11 regelt nur den Geldfaktor; der Zeitfaktor folgt aus § 1 und umfasst alle urlaubsbedingt ausfallenden Arbeitsstunden, einschließlich am Urlaubstag angefallener Mehrarbeit und erforderlicher Betriebsratsarbeit außerhalb der Arbeitszeit. Er kann auch tariflich nicht zulasten des Arbeitnehmers verändert werden.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-2#3",
+      "p11-1#1",
+      "p11-1#8",
+      "p11-2#1",
+      "p13-1#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E091",
+        "datum": "2012-06-19",
+        "aktenzeichen": "9 AZR 712/10"
+      },
+      {
+        "kennung": "E192",
+        "datum": "2016-09-20",
+        "aktenzeichen": "9 AZR 429/15"
+      },
+      {
+        "kennung": "E224",
+        "datum": "2017-11-08",
+        "aktenzeichen": "5 AZR 11/17"
+      },
+      {
+        "kennung": "E230",
+        "datum": "2018-02-27",
+        "aktenzeichen": "9 AZR 238/17"
+      },
+      {
+        "kennung": "E243",
+        "datum": "2018-06-20",
+        "aktenzeichen": "4 AZR 339/17"
+      },
+      {
+        "kennung": "E249",
+        "datum": "2018-11-20",
+        "aktenzeichen": "9 AZR 349/18"
+      },
+      {
+        "kennung": "E377",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 165/23"
+      },
+      {
+        "kennung": "E411",
+        "datum": "2026-09-30",
+        "aktenzeichen": "5 AZR 3/26"
+      }
+    ]
+  },
+  {
+    "nr": "T47",
+    "thema": "Was zum durchschnittlichen Arbeitsverdienst zählt",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Arbeitsverdienst ist jede Gegenleistung für erbrachte Tätigkeit, einschließlich variabler erfolgsabhängiger Vergütung, Treueprämie und Nachtarbeitszuschlag; herausgenommen werden nur Einmalzahlungen und der zusätzlich für Überstunden gezahlte Verdienst.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#2",
+      "p11-2#4"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E028",
+        "datum": "2010-09-21",
+        "aktenzeichen": "9 AZR 510/09"
+      },
+      {
+        "kennung": "E030",
+        "datum": "2010-09-21",
+        "aktenzeichen": "9 AZR 442/09"
+      },
+      {
+        "kennung": "E207",
+        "datum": "2017-03-22",
+        "aktenzeichen": "5 AZR 425/16"
+      },
+      {
+        "kennung": "E312",
+        "datum": "2021-07-27",
+        "aktenzeichen": "9 AZR 376/20"
+      },
+      {
+        "kennung": "E346",
+        "datum": "2022-12-14",
+        "aktenzeichen": "10 AZR 8/21"
+      }
+    ]
+  },
+  {
+    "nr": "T48",
+    "thema": "Urlaubsentgelt und gesetzlicher Mindestlohn",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Für urlaubsbedingt ausfallende Stunden ist mindestens der gesetzliche Mindestlohn zu zahlen; auf eine niedrigere vertragliche Vergütung wird nicht zurückgegriffen, Zulagen, die den Mindestlohn erst erfüllen, werden nicht zusätzlich addiert.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#3"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E166",
+        "datum": "2015-05-13",
+        "aktenzeichen": "10 AZR 191/14"
+      },
+      {
+        "kennung": "E207",
+        "datum": "2017-03-22",
+        "aktenzeichen": "5 AZR 425/16"
+      },
+      {
+        "kennung": "E226",
+        "datum": "2017-12-06",
+        "aktenzeichen": "5 AZR 699/16"
+      }
+    ]
+  },
+  {
+    "nr": "T49",
+    "thema": "Verdienstkürzungen wegen unverschuldeter Arbeitsversäumnis",
+    "paragraf": "§ 11 Abs. 1 Satz 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Unverschuldete Arbeitsversäumnis umfasst Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch und unbezahlten Sonderurlaub. Tarifregeln, die Satz 3 für krankheitsbedingte Versäumnis abbedingen, sind weder von § 13 Abs. 1 Satz 1 noch von § 13 Abs. 2 gedeckt.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#9",
+      "p11-1#10"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E111",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 465/11"
+      },
+      {
+        "kennung": "E149",
+        "datum": "2014-05-06",
+        "aktenzeichen": "9 AZR 678/12"
+      }
+    ]
+  },
+  {
+    "nr": "T50",
+    "thema": "Urlaubsentgelt vor Antritt: Zahlung oder vorbehaltlose Zusage als Voraussetzung wirksamer Urlaubsgewährung",
+    "paragraf": "§ 11 Abs. 2",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Urlaub ist nur wirksam gewährt, wenn der Arbeitgeber das Urlaubsentgelt vor Antritt zahlt oder vorbehaltlos zusagt; das gilt auch für die vorsorgliche Freistellung nach einer fristlosen Kündigung, deren Wirksamkeit streitig ist. Zahlt er im bestehenden Arbeitsverhältnis nicht vorab, ist die Urlaubserteilung als Anerkennung der Zahlungspflicht dem Grunde nach zu verstehen.",
+    "verlauf": "2015 (E164) gab das BAG seine bisherige Rechtsprechung auf: Seitdem ist eine Freistellung nach fristloser Kündigung ohne vorherige Zahlung oder vorbehaltlose Zusage des Urlaubsentgelts keine wirksame Urlaubsgewährung.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p1-1#2",
+      "p1-2#2",
+      "p11-1#11",
+      "p11-2#3",
+      "p7-2#13",
+      "p7-3#9"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E164",
+        "datum": "2015-02-10",
+        "aktenzeichen": "9 AZR 455/13"
+      },
+      {
+        "kennung": "E183",
+        "datum": "2016-01-19",
+        "aktenzeichen": "2 AZR 449/15"
+      },
+      {
+        "kennung": "E255",
+        "datum": "2019-01-30",
+        "aktenzeichen": "5 AZR 43/18"
+      },
+      {
+        "kennung": "E276",
+        "datum": "2019-08-20",
+        "aktenzeichen": "9 AZR 468/18"
+      },
+      {
+        "kennung": "E293",
+        "datum": "2020-08-25",
+        "aktenzeichen": "9 AZR 612/19"
+      },
+      {
+        "kennung": "E299",
+        "datum": "2020-10-27",
+        "aktenzeichen": "9 AZR 531/19"
+      },
+      {
+        "kennung": "E344",
+        "datum": "2022-08-16",
+        "aktenzeichen": "9 AZR 76/22 (A)"
+      },
+      {
+        "kennung": "E380",
+        "datum": "2024-05-28",
+        "aktenzeichen": "9 AZR 112/22"
+      },
+      {
+        "kennung": "E403",
+        "datum": "2025-08-19",
+        "aktenzeichen": "9 AZR 216/24"
+      }
+    ]
+  },
+  {
+    "nr": "T51",
+    "thema": "Abweichung von der Fälligkeit vor Urlaubsantritt",
+    "paragraf": "§ 11 Abs. 2",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Die Pflicht, das Urlaubsentgelt vor Antritt auszuzahlen, ist arbeitsvertraglich nicht abdingbar; tariflich kann davon abgewichen werden.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#12"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E276",
+        "datum": "2019-08-20",
+        "aktenzeichen": "9 AZR 468/18"
+      },
+      {
+        "kennung": "E303",
+        "datum": "2021-02-16",
+        "aktenzeichen": "9 AS 1/21"
+      }
+    ]
+  },
+  {
+    "nr": "T52",
+    "thema": "Urlaubsabgeltung für Heimarbeiter",
+    "paragraf": "§ 12 Nr. 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "mittel",
+    "stand": "Für Heimarbeiter gilt statt § 7 Abs. 4 die eigenständige Abgeltungsregel des § 12 Nr. 1 mit dem dort geregelten Urlaubsentgelt; Berechnungszeitraum ist der 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p12#1",
+      "p12#2",
+      "p7-2#18"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E277",
+        "datum": "2019-08-20",
+        "aktenzeichen": "9 AZR 41/19"
+      }
+    ]
+  },
+  {
+    "nr": "T53",
+    "thema": "Ausschlussfristen für den Abgeltungsanspruch",
+    "paragraf": "§ 13 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "hoch",
+    "stand": "Der Anspruch auf Abgeltung auch des gesetzlichen Mindesturlaubs ist ein reiner Geldanspruch und kann tariflichen und arbeitsvertraglichen Ausschluss- und Geltendmachungsfristen unterliegen, auch solchen deutlich unter einem Jahr; die Regeln des MiLoG gelten dafür nicht, und bei Altfällen beginnt die Frist frühestens am 7. November 2018.",
+    "verlauf": "2011 (E062, E063, E064) gab das BAG mit dem Übergang zum reinen Geldanspruch seine frühere Rechtsprechung auf, die den Abgeltungsanspruch für den Mindesturlaub vor Ausschlussfristen schützte.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p13-1#6",
+      "p13-2#4",
+      "p7-1#6",
+      "p7-3#14"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E062",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 365/10"
+      },
+      {
+        "kennung": "E063",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 352/10"
+      },
+      {
+        "kennung": "E064",
+        "datum": "2011-08-09",
+        "aktenzeichen": "9 AZR 475/10"
+      },
+      {
+        "kennung": "E075",
+        "datum": "2011-12-13",
+        "aktenzeichen": "9 AZR 399/10"
+      },
+      {
+        "kennung": "E079",
+        "datum": "2012-02-21",
+        "aktenzeichen": "9 AZR 486/10"
+      },
+      {
+        "kennung": "E254",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 149/17"
+      },
+      {
+        "kennung": "E280",
+        "datum": "2019-10-22",
+        "aktenzeichen": "9 AZR 532/18"
+      },
+      {
+        "kennung": "E292",
+        "datum": "2020-07-07",
+        "aktenzeichen": "9 AZR 323/19"
+      },
+      {
+        "kennung": "E299",
+        "datum": "2020-10-27",
+        "aktenzeichen": "9 AZR 531/19"
+      },
+      {
+        "kennung": "E307",
+        "datum": "2021-03-09",
+        "aktenzeichen": "9 AZR 323/20"
+      },
+      {
+        "kennung": "E340",
+        "datum": "2022-05-24",
+        "aktenzeichen": "9 AZR 461/21"
+      },
+      {
+        "kennung": "E360",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 244/20"
+      }
+    ]
+  },
+  {
+    "nr": "T54",
+    "thema": "Mehrurlaub: frei regelbar, ohne deutliche Abweichung aber Gleichlauf mit dem Mindesturlaub",
+    "paragraf": "§ 13 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Zwingend, auch bei langer Krankheit, ist nur der gesetzliche Mindesturlaub von vier Wochen; Mehrurlaub können Arbeits- und Tarifvertragsparteien frei regeln, auch Verfall, Kürzung und Abgeltung. Fehlen deutliche, auf den jeweiligen Regelungsgegenstand bezogene Anhaltspunkte für einen abweichenden Willen, gilt Gleichlauf mit dem gesetzlichen Urlaub.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p1-2#10",
+      "p1-3#6",
+      "p13-1#5",
+      "p13-2#7",
+      "p13-2#8",
+      "p3-1#5",
+      "p3-2#5",
+      "p3-3#4"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E013",
+        "datum": "2010-03-23",
+        "aktenzeichen": "9 AZR 128/09"
+      },
+      {
+        "kennung": "E055",
+        "datum": "2011-04-12",
+        "aktenzeichen": "9 AZR 80/10"
+      },
+      {
+        "kennung": "E070",
+        "datum": "2011-10-18",
+        "aktenzeichen": "9 AZR 303/10"
+      },
+      {
+        "kennung": "E105",
+        "datum": "2012-11-13",
+        "aktenzeichen": "9 AZR 64/11"
+      },
+      {
+        "kennung": "E138",
+        "datum": "2013-12-10",
+        "aktenzeichen": "9 AZR 279/12"
+      },
+      {
+        "kennung": "E140",
+        "datum": "2014-02-18",
+        "aktenzeichen": "9 AZR 765/12"
+      },
+      {
+        "kennung": "E241",
+        "datum": "2018-06-19",
+        "aktenzeichen": "9 AZR 615/17"
+      },
+      {
+        "kennung": "E274",
+        "datum": "2019-06-25",
+        "aktenzeichen": "9 AZR 546/17"
+      },
+      {
+        "kennung": "E287",
+        "datum": "2020-05-26",
+        "aktenzeichen": "9 AZR 259/19"
+      },
+      {
+        "kennung": "E292",
+        "datum": "2020-07-07",
+        "aktenzeichen": "9 AZR 323/19"
+      },
+      {
+        "kennung": "E297",
+        "datum": "2020-09-29",
+        "aktenzeichen": "9 AZR 364/19"
+      },
+      {
+        "kennung": "E312",
+        "datum": "2021-07-27",
+        "aktenzeichen": "9 AZR 376/20"
+      },
+      {
+        "kennung": "E331",
+        "datum": "2021-11-30",
+        "aktenzeichen": "9 AZR 225/21"
+      },
+      {
+        "kennung": "E340",
+        "datum": "2022-05-24",
+        "aktenzeichen": "9 AZR 461/21"
+      },
+      {
+        "kennung": "E341",
+        "datum": "2022-07-05",
+        "aktenzeichen": "9 AZR 341/21"
+      },
+      {
+        "kennung": "E354",
+        "datum": "2022-12-20",
+        "aktenzeichen": "9 AZR 401/19"
+      },
+      {
+        "kennung": "E357",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 107/20"
+      },
+      {
+        "kennung": "E367",
+        "datum": "2023-07-25",
+        "aktenzeichen": "9 AZR 285/22"
+      },
+      {
+        "kennung": "E378",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 127/23"
+      }
+    ]
+  },
+  {
+    "nr": "T55",
+    "thema": "Tarifliche Bemessung des Urlaubsentgelts: Spielraum und Grenzen",
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Tarifverträge können den Referenzzeitraum des § 11 verlängern, verkürzen oder auf abgerechnete Monate abstellen oder das Lohnausfallprinzip wählen, beim gesetzlichen Mindesturlaub aber nur, soweit das bei Weiterarbeit gewöhnlich verdiente Entgelt gesichert bleibt; feste Bestandteile und Zuschläge dürfen nicht gezielt herausgenommen werden. Geprüft wird abstrakt am Gesamtgefüge der Regeln zu Zeit- und Geldfaktor; beim Mehrurlaub sind Abweichungen frei.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p11-1#5",
+      "p11-1#6",
+      "p13-1#2",
+      "p13-1#4"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E001",
+        "datum": "2010-01-19",
+        "aktenzeichen": "9 AZR 427/09"
+      },
+      {
+        "kennung": "E011",
+        "datum": "2010-02-23",
+        "aktenzeichen": "9 AZR 52/09"
+      },
+      {
+        "kennung": "E028",
+        "datum": "2010-09-21",
+        "aktenzeichen": "9 AZR 510/09"
+      },
+      {
+        "kennung": "E072",
+        "datum": "2011-11-16",
+        "aktenzeichen": "4 AZR 856/09"
+      },
+      {
+        "kennung": "E111",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 465/11"
+      },
+      {
+        "kennung": "E179",
+        "datum": "2015-12-15",
+        "aktenzeichen": "9 AZR 611/14"
+      },
+      {
+        "kennung": "E192",
+        "datum": "2016-09-20",
+        "aktenzeichen": "9 AZR 429/15"
+      },
+      {
+        "kennung": "E223",
+        "datum": "2017-11-08",
+        "aktenzeichen": "5 AZR 613/16"
+      },
+      {
+        "kennung": "E230",
+        "datum": "2018-02-27",
+        "aktenzeichen": "9 AZR 238/17"
+      }
+    ]
+  },
+  {
+    "nr": "T56",
+    "thema": "Tarifliche Abweichung von nicht genannten Vorschriften, die den Gehalt der §§ 1, 2, 3 Abs. 1 berühren",
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand": "Tarifverträge dürfen auch von Vorschriften außerhalb der §§ 1, 2, 3 Abs. 1 (etwa § 5, § 7 Abs. 3 und 4, § 11) nicht zulasten des Arbeitnehmers abweichen, soweit sich deren Regelungsgehalt aus diesen Vorschriften ergibt. Das gilt auch für den Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-1#1",
+      "p13-2#1",
+      "p13-2#2"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E140",
+        "datum": "2014-02-18",
+        "aktenzeichen": "9 AZR 765/12"
+      },
+      {
+        "kennung": "E153",
+        "datum": "2014-08-05",
+        "aktenzeichen": "9 AZR 77/13"
+      },
+      {
+        "kennung": "E188",
+        "datum": "2016-08-09",
+        "aktenzeichen": "9 AZR 51/16"
+      },
+      {
+        "kennung": "E258",
+        "datum": "2019-02-19",
+        "aktenzeichen": "9 AZR 278/16"
+      },
+      {
+        "kennung": "E262",
+        "datum": "2019-03-12",
+        "aktenzeichen": "B 13 R 35/17 R"
+      },
+      {
+        "kennung": "E360",
+        "datum": "2023-01-31",
+        "aktenzeichen": "9 AZR 244/20"
+      }
+    ]
+  },
+  {
+    "nr": "T57",
+    "thema": "Rechtsfolge tariflicher Verstöße gegen die Unabdingbarkeit",
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Verstößt eine Tarifnorm, die Mindest- und Mehrurlaub gemeinsam regelt, gegen die Unabdingbarkeit, ist sie nach § 134 BGB nur bezogen auf den gesetzlichen Mindesturlaub unwirksam und bleibt im Übrigen wirksam; § 139 BGB wird nicht angewandt.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-2#9"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E252",
+        "datum": "2019-01-22",
+        "aktenzeichen": "9 AZR 10/17"
+      },
+      {
+        "kennung": "E297",
+        "datum": "2020-09-29",
+        "aktenzeichen": "9 AZR 364/19"
+      },
+      {
+        "kennung": "E326",
+        "datum": "2021-10-12",
+        "aktenzeichen": "9 AZR 577/20 (B)"
+      },
+      {
+        "kennung": "E378",
+        "datum": "2024-04-16",
+        "aktenzeichen": "9 AZR 127/23"
+      }
+    ]
+  },
+  {
+    "nr": "T58",
+    "thema": "Tariffähigkeit als Voraussetzung der Öffnungsklausel",
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "stand": "Die Öffnungsklausel können nur Tarifverträge tariffähiger, also sozial mächtiger und leistungsfähiger Arbeitnehmervereinigungen nutzen; die bloße Zahl abgeschlossener Tarifverträge genügt nicht.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-1#13"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E033",
+        "datum": "2010-10-05",
+        "aktenzeichen": "1 ABR 88/09"
+      }
+    ]
+  },
+  {
+    "nr": "T59",
+    "thema": "Verzicht, Ausgleichsklausel und Vergleich über Mindesturlaub und Abgeltung",
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Im laufenden Arbeitsverhältnis kann der Arbeitnehmer weder auf den gesetzlichen Mindesturlaub noch auf den künftigen Abgeltungsanspruch verzichten, auch nicht durch Ausgleichsklausel oder Prozessvergleich und selbst dann nicht, wenn die Beendigung feststeht. Nach der Beendigung kann der entstandene Abgeltungsanspruch rechtsgeschäftlich beschränkt werden und durch eine allgemeine Ausgleichsklausel untergehen.",
+    "verlauf": "2013 (E119) gab das BAG die an die Surrogatstheorie anknüpfende Linie, die dem Abgeltungsanspruch denselben Schutz wie dem Urlaubsanspruch gab, für Vereinbarungen nach der Beendigung auf.",
+    "widerspruch_im_verlauf": true,
+    "meldungen": [
+      "p13-1#7",
+      "p13-2#5",
+      "p13-2#6",
+      "p7-1#17",
+      "p7-3#15"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E119",
+        "datum": "2013-05-14",
+        "aktenzeichen": "9 AZR 844/11"
+      },
+      {
+        "kennung": "E258",
+        "datum": "2019-02-19",
+        "aktenzeichen": "9 AZR 278/16"
+      },
+      {
+        "kennung": "E397",
+        "datum": "2025-06-03",
+        "aktenzeichen": "9 AZR 104/24"
+      }
+    ]
+  },
+  {
+    "nr": "T60",
+    "thema": "Kein Abkauf des Mindesturlaubs im bestehenden Arbeitsverhältnis",
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand": "Die finanzielle Abgeltung nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis ist als verbotener Abkauf unzulässig.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-1#8"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E069",
+        "datum": "2011-09-20",
+        "aktenzeichen": "9 AZR 416/10"
+      },
+      {
+        "kennung": "E233",
+        "datum": "2018-04-26",
+        "aktenzeichen": "B 5 R 26/16 R"
+      }
+    ]
+  },
+  {
+    "nr": "T61",
+    "thema": "Öffnungsklausel für das Baugewerbe",
+    "paragraf": "§ 13 Abs. 2 Satz 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand": "Baugewerbe wird nach Inhalt und Zweck der Norm bestimmt, also nach den Bedingungen der Bauwirtschaft und der Schutzbedürftigkeit ihrer Arbeitnehmer, nicht nach Gewinnerzielungsabsicht. Eine Verminderung oder ein Ausschluss der Urlaubsvergütung ist zur Sicherung des zusammenhängenden Jahresurlaubs nicht erforderlich; die Öffnung dient nicht der Kostenentlastung.",
+    "verlauf": "",
+    "widerspruch_im_verlauf": false,
+    "meldungen": [
+      "p13-1#11",
+      "p13-2#12"
+    ],
+    "entscheidungen": [
+      {
+        "kennung": "E111",
+        "datum": "2013-01-15",
+        "aktenzeichen": "9 AZR 465/11"
+      },
+      {
+        "kennung": "E390",
+        "datum": "2024-10-23",
+        "aktenzeichen": "10 AZR 267/23"
+      }
+    ]
+  }
+]

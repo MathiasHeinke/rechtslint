@@ -1,0 +1,194 @@
+[
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wie sind 24 Werktage umzurechnen, wenn der Arbeitnehmer nicht an sechs Tagen in der Woche arbeitet?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage, ohne Regel für abweichende Wochenverteilung der Arbeit.",
+    "gericht_wendet_an": "Bei der Fünftagewoche stehen 20 Arbeitstage Mindesturlaub zu; bei ungleichmäßiger Verteilung der Arbeitszeit ist die Zahl der Urlaubstage durch Umrechnung zu ermitteln.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E095",
+        "zitat": "Da keine Arbeitspflicht an sechs Tagen in der Woche bestand, sondern die Klägerin im Rahmen einer Fünftagewoche beschäftigt war, standen dieser im Kalenderjahr nach § 3 Abs. 1 BUrlG 20 Urlaubstage zu."
+      },
+      {
+        "kennung": "E125",
+        "zitat": "einen Anspruch auf 20 Arbeitstage gesetzlichen Mindesturlaub (§ 3 Abs. 1 BUrlG)"
+      },
+      {
+        "kennung": "E001",
+        "zitat": "Ist die Arbeitszeit innerhalb der Woche nicht gleichmäßig auf Arbeitstage verteilt, muss die Anzahl der Urlaubstage durch Umrechnung ermittelt werden"
+      },
+      {
+        "kennung": "E232",
+        "zitat": "Das Bundesurlaubsgesetz (BUrlG) sieht als gesetzliche Mindesturlaubsdauer (§ 3 BUrlG: 24 Werktage) einen Zeitraum von vier Wochen vor."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 2",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Zählt ein gesetzlicher Feiertag, an dem Arbeitspflicht besteht, als Urlaubstag?",
+    "wortlaut_sagt": "Werktage sind nur Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind, ein Feiertag ist also nie Werktag.",
+    "gericht_wendet_an": "Ein gesetzlicher Feiertag mit Arbeitspflicht (zum Beispiel nach Dienst- oder Schichtplan) wird urlaubsrechtlich wie ein Werktag behandelt und kann auf den Urlaub angerechnet werden; Abs. 2 soll nur Verkürzung durch Tage ohne Arbeitspflicht verhindern.",
+    "wortlaut_zitat": "Als Werktage gelten alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E112",
+        "zitat": "Sofern an einem gesetzlichen Feiertag Arbeitspflicht besteht, ist er urlaubsrechtlich wie ein Werktag zu behandeln"
+      },
+      {
+        "kennung": "E112",
+        "zitat": "Das Bundesurlaubsgesetz verbietet damit nicht eine Anrechnung von gesetzlichen Feiertagen mit Arbeitsverpflichtung auf den Erholungsurlaub"
+      },
+      {
+        "kennung": "E198",
+        "zitat": "Hier ist die Wertung des § 3 Abs. 2 BUrlG zu berücksichtigen, wonach an einem gesetzlichen Feiertag, für den nicht ausnahmsweise eine Arbeitsleistung angeordnet worden ist"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Darf der Mindesturlaub bei Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte anteilig gekürzt (gezwölftelt) werden?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Aussage zur Kürzung beim Ausscheiden im Jahr.",
+    "gericht_wendet_an": "Aus § 5 Abs. 1 Buchst. c im Umkehrschluss folgt: Eine Zwölftelung des gesetzlichen Mindesturlaubs nach erfüllter Wartezeit bei Ausscheiden in der zweiten Jahreshälfte ist unzulässig, auch tariflich nicht (§ 13 Abs. 1 Satz 1).",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E140",
+        "zitat": "eine Zwölftelung des gesetzlichen Mindesturlaubs nach §§ 1, 3 BUrlG bei Beendigung des Arbeitsverhältnisses in der zweiten Jahreshälfte nach erfüllter Wartezeit unzulässig sei"
+      },
+      {
+        "kennung": "E188",
+        "zitat": "Dementsprechend wäre es den Tarifvertragsparteien des TV-L gemäß § 13 Abs. 1 Satz 1 BUrlG verwehrt, den gesetzlichen Urlaubsanspruch nach dem BUrlG bei einem Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte zu kürzen."
+      },
+      {
+        "kennung": "E136",
+        "zitat": "Eine tarifliche Zwölftelung des gesetzlichen Urlaubsanspruchs nach erfüllter Wartezeit ist nach § 13 Abs. 1 Satz 1 iVm. § 3 Abs. 1 BUrlG unzulässig"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Erwirbt ein Arbeitnehmer bei Arbeitgeberwechsel im Jahr bei jedem Arbeitgeber einen vollen Jahresurlaub von 24 Werktagen?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Bezug auf mehrere Arbeitgeber im selben Jahr.",
+    "gericht_wendet_an": "Die Regelung geht nicht davon aus, dass bei zwei Arbeitgebern im selben Kalenderjahr zweimal ein voller Urlaubsanspruch von 24 Werktagen entsteht.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E173",
+        "zitat": "zweimal einen vollen Urlaubsanspruch im Umfang von jeweils 24 Werktagen erwirbt"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Gilt das Wort „mindestens“ so, dass Urlaub über das gesetzliche Minimum hinaus frei regelbar ist, und wie hoch ist das Minimum?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage; was über dem Minimum liegt, bleibt offen.",
+    "gericht_wendet_an": "Das Minimum entspricht vier Wochen nach der Arbeitszeitrichtlinie; Urlaub darüber (Mehrurlaub) können Tarifvertragsparteien frei regeln, einschließlich Verfall und Abgeltung, ohne Bindung an das Unionsrecht oder § 3 Abs. 1.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E013",
+        "zitat": "Die Tarifvertragsparteien können Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Arbeitszeitrichtlinie gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln"
+      },
+      {
+        "kennung": "E055",
+        "zitat": "Einem tariflich angeordneten Verfall des übergesetzlichen Urlaubsanspruchs und seiner Abgeltung steht nach dem klaren Richtlinienrecht und der gesicherten Rechtsprechung des EuGH kein Unionsrecht entgegen"
+      },
+      {
+        "kennung": "E105",
+        "zitat": "Die Tarifvertragsparteien können Urlaubsansprüche, die darüber hinausgehen, den sog. tariflichen Mehrurlaub, frei regeln"
+      },
+      {
+        "kennung": "E138",
+        "zitat": "Sie sind weder durch das BUrlG noch durch die Richtlinie 2003/88/EG, die nur den Mindesturlaub betreffen, eingeschränkt"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wird der gesetzliche Mindesturlaub durch vertraglichen oder tariflichen Urlaub erfüllt, wenn die Regelung nicht zwischen Mindest- und Mehrurlaub unterscheidet?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage; das Verhältnis zu weitergehendem vertraglichen Urlaub regelt der Wortlaut nicht.",
+    "gericht_wendet_an": "Ohne erkennbare Differenzierung ist von Gleichlauf auszugehen: der vertragliche Urlaub schließt den gesetzlichen ein, und die Freistellung erfüllt beide Ansprüche ohne Tilgungsbestimmung.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E095",
+        "zitat": "liegt in Höhe des gesetzlichen Urlaubs Anspruchskonkurrenz mit der Folge vor, dass ein Arbeitgeber mit der Freistellung des Arbeitnehmers von der Verpflichtung zur Arbeitsleistung auch ohne ausdrückliche oder konkludente Tilgungsbestimmung beide Ansprüche ganz oder teilweise erfüllt"
+      },
+      {
+        "kennung": "E055",
+        "zitat": "Dazu muss die Auslegung ergeben, dass der Tarifvertrag vom grundsätzlichen Gleichlauf zwischen gesetzlichem Mindesturlaub und tariflichem Mehrurlaub abweicht."
+      },
+      {
+        "kennung": "E100",
+        "zitat": "Dieser Urlaub soll erkennbar nicht zusätzlich zum gesetzlichen Erholungsurlaub gewährt werden, sondern schließt diesen mit ein."
+      },
+      {
+        "kennung": "E237",
+        "zitat": "§ 3 Abs. 1 BUrlG, der die Dauer des jährlichen Mindesturlaubs bestimmt, differenziert nicht zwischen gesetzlichem Mindesturlaub und tariflichem Mehrurlaub."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Entsteht der Mindesturlaub auch, wenn der Arbeitnehmer im Jahr nicht arbeitet (Ruhen, Sonderurlaub, Krankheit)?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Aussage zu Arbeitsleistung oder Ruhen des Arbeitsverhältnisses.",
+    "gericht_wendet_an": "Der Anspruch entsteht allein durch das Bestehen des Arbeitsverhältnisses, auch bei Ruhen; eine tarifliche Minderung des gesetzlichen Urlaubs wegen Ruhens ist unwirksam.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E149",
+        "zitat": "Der Urlaubsanspruch nach den §§ 1, 3 Abs. 1 BUrlG steht nicht unter der Bedingung, dass der Arbeitnehmer im Bezugszeitraum eine Arbeitsleistung erbracht hat"
+      },
+      {
+        "kennung": "E094",
+        "zitat": "Eine solche Verminderung gesetzlicher Urlaubsansprüche lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu."
+      },
+      {
+        "kennung": "E172",
+        "zitat": "Der Urlaubsanspruch nach §§ 1, 3 Abs. 1 BUrlG steht nicht unter der Bedingung, dass der Arbeitnehmer im Bezugszeitraum eine Arbeitsleistung erbracht hat"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Wie wird bei Schichtrhythmen ohne Wochenbezug die Zahl der Urlaubstage umgerechnet?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage, ohne Methode für Schichtrhythmen außerhalb der Wochenverteilung.",
+    "gericht_wendet_an": "Es wird der repräsentative Zeitabschnitt herangezogen, in dem die regelmäßige wöchentliche Arbeitszeit im Durchschnitt erreicht wird, mit dem Ziel gleichwertiger Urlaubsdauer.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E050",
+        "zitat": "Für die Berechnung ist deshalb der repräsentative Zeitabschnitt heranzuziehen, in dem die regelmäßige wöchentliche Arbeitszeit im Durchschnitt erreicht wird"
+      },
+      {
+        "kennung": "E001",
+        "zitat": "Ist die Arbeitszeit innerhalb der Woche nicht gleichmäßig auf Arbeitstage verteilt, muss die Anzahl der Urlaubstage durch Umrechnung ermittelt werden"
+      }
+    ]
+  }
+]

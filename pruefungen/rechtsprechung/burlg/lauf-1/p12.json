@@ -1,0 +1,38 @@
+[
+ {
+  "paragraf": "§ 12 Nr. 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Welches Jahr den Berechnungszeitraum 1. Mai bis 30. April des folgenden Jahres für das Urlaubsentgelt bildet.",
+  "wortlaut_sagt": "Der Zeitraum vom 1. Mai bis zum 30. April des folgenden Jahres wird genannt, ohne zu sagen, welche beiden Jahre gemeint sind.",
+  "gericht_wendet_an": "Das BAG legt fest, dass bei der Abgeltung der Zeitraum vom 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres maßgeblich ist; die Lesart auf das laufende und das folgende Jahr sei nicht zwingend.",
+  "wortlaut_zitat": "in der Zeit vom 1. Mai bis zum 30. April des folgenden Jahres oder bis zur Beendigung des Beschäftigungsverhältnisses verdienten Arbeitsentgelts",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E277",
+    "zitat": "Der Wortlaut des § 12 Nr. 1 BUrlG bestimmt den Referenzzeitraum für die Berechnung des Urlaubsentgelts nicht eindeutig."
+   },
+   {
+    "kennung": "E277",
+    "zitat": "Maßgebend ist der Zeitraum vom 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 12 (Eingangssatz), § 12 Nr. 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Nach welcher Vorschrift und wie der bei Ende des Heimarbeitsverhältnisses nicht genommene Urlaub abzugelten ist.",
+  "wortlaut_sagt": "§ 7 Abs. 3 und 4 sind ausgenommen, eine ausdrückliche Abgeltungsregel nennt § 12 nicht.",
+  "gericht_wendet_an": "Das BAG wendet § 12 Nr. 1 als eigenständige Abgeltungsregelung an statt § 7 Abs. 4 und berechnet die Abgeltung nach dem dort geregelten Urlaubsentgelt.",
+  "wortlaut_zitat": "mit Ausnahme der §§ 4 bis 6, 7 Abs. 3 und 4 und § 11",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E277",
+    "zitat": "Der bis zur Beendigung des Heimarbeitsverhältnisses nicht genommene Urlaub ist nicht nach der allgemeinen Vorschrift des § 7 Abs. 4 BUrlG, sondern nach der speziellen Bestimmung des § 12 Nr. 1 BUrlG, die eine eigenständige Abgeltungsregelung enthält, abzugelten"
+   }
+  ]
+ }
+]

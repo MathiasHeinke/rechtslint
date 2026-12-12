@@ -1,0 +1,78 @@
+[
+ {
+  "paragraf": "§ 9 (Satz 1)",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob eine behördlich angeordnete häusliche Quarantäne eines nicht erkrankten Arbeitnehmers ein „Erkranken“ im Sinne der Vorschrift ist.",
+  "wortlaut_sagt": "Der Wortlaut knüpft an das Erkranken des Arbeitnehmers während des Urlaubs an und sagt nichts zu Ansteckungsverdacht oder Quarantäne.",
+  "gericht_wendet_an": "Das Bundesarbeitsgericht legt Krankheit als regelwidrigen Körperzustand aus; die bloße Ansteckungsgefahr, die den Grund der Quarantäne bildet, ist keine Krankheit, sodass der Urlaub erfüllt bleibt.",
+  "wortlaut_zitat": "Erkrankt ein Arbeitnehmer während des Urlaubs",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E379",
+    "zitat": "Die von dem Arbeitnehmer ausgehende Ansteckungsgefahr, die den Grund für die Quarantäneanordnung bildet, ist mangels eines regelwidrigen Körperzustands keine Krankheit iSd. § 9 BUrlG."
+   },
+   {
+    "kennung": "E380",
+    "zitat": "Das Landesarbeitsgericht hat zutreffend erkannt, dass Zeiten häuslicher Quarantäne weder unter das gesetzliche Anrechnungsverbot des § 9 BUrlG fallen noch eine entsprechende Anwendung dieser gesetzlichen Ausnahmevorschrift rechtfertigen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 9 (Satz 1)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Ob die Vorschrift auf andere urlaubsstörende Ereignisse als die Erkrankung entsprechend anwendbar ist.",
+  "wortlaut_sagt": "Der Wortlaut regelt nur die Erkrankung während des Urlaubs und schweigt zu anderen Ereignissen, die die Arbeitspflicht entfallen lassen oder den Urlaubszweck stören.",
+  "gericht_wendet_an": "Das Gericht sieht § 9 als nicht verallgemeinerungsfähige Ausnahmevorschrift; urlaubsstörende Ereignisse nach Festlegung des Urlaubs fallen grundsätzlich in das Risiko des Arbeitnehmers, eine Analogie scheidet grundsätzlich aus.",
+  "wortlaut_zitat": "Erkrankt ein Arbeitnehmer während des Urlaubs",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E293",
+    "zitat": "Die Bestimmungen der §§ 9, 10 BUrlG sind nicht verallgemeinerungsfähige Ausnahmevorschriften"
+   },
+   {
+    "kennung": "E379",
+    "zitat": "Eine analoge Anwendung des § 9 BUrlG scheidet aus, da weder eine planwidrige Regelungslücke vorliegt noch die Regelungsgegenstände hinreichend vergleichbar sind."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 9 (Satz 1)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Welche Rechtsfolge die Nichtanrechnung hat und ob der Arbeitnehmer die Nachgewährung selbst betreiben muss.",
+  "wortlaut_sagt": "Der Wortlaut sagt nur, dass die nachgewiesenen Tage nicht angerechnet werden, nicht wie der Urlaub danach neu erteilt wird.",
+  "gericht_wendet_an": "Der Arbeitnehmer kann den Urlaub nicht während der Arbeitsunfähigkeit nehmen, sondern muss ihn bei Eigeninitiative erneut beanspruchen; sonst wird der Arbeitgeber nach § 275 Abs. 1 BGB von der Leistungspflicht frei.",
+  "wortlaut_zitat": "werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Jahresurlaub nicht angerechnet",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E142",
+    "zitat": "Er soll ihn vielmehr, wenn er initiativ wird, danach erneut beanspruchen können. Wird er nicht initiativ, bleibt es bei der Rechtsfolge, dass der Arbeitgeber von der Leistungspflicht frei wird."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 9 (Satz 1)",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Ob die Vorschrift auch eingreift, wenn die Arbeitsunfähigkeit schon bei der Urlaubsgewährung bestand oder fortdauert.",
+  "wortlaut_sagt": "Der Wortlaut spricht von einer Erkrankung während des Urlaubs und lässt offen, ob damit nur bereits bewilligten Urlaub trifft.",
+  "gericht_wendet_an": "Die Vorschrift regelt nur den Fall, dass der Arbeitgeber vor Eintritt der Arbeitsunfähigkeit Urlaub gewährt hat; die Gewährung von Urlaub setzt Arbeitsfähigkeit voraus, bei fortdauernder Erkrankung ist Gewährung rechtlich unmöglich.",
+  "wortlaut_zitat": "während des Urlaubs",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E142",
+    "zitat": "Die Vorschrift regelt den Fall, dass der Arbeitgeber vor dem Eintritt der Arbeitsunfähigkeit des Arbeitnehmers diesem Urlaub gewährt hat"
+   },
+   {
+    "kennung": "E324",
+    "zitat": "die Gewährung von Urlaub, wie sich aus § 9 BUrlG ergibt, Arbeitsfähigkeit voraussetzt"
+   }
+  ]
+ }
+]

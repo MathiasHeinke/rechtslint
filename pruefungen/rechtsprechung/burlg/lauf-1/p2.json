@@ -1,0 +1,50 @@
+[
+ {
+  "paragraf": "§ 2 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "hoch",
+  "frage": "Wer ist Arbeitnehmer im Sinne des BUrlG, wenn er nach nationalem Recht kein Arbeiter oder Angestellter ist, etwa ein Fremdgeschäftsführer.",
+  "wortlaut_sagt": "Arbeitnehmer sind Arbeiter und Angestellte sowie die zu ihrer Berufsausbildung Beschäftigten.",
+  "gericht_wendet_an": "Das BAG zieht den unionsrechtlichen Arbeitnehmerbegriff heran und erstreckt § 2 BUrlG richtlinienkonform auch auf Personen, die nach nationalem Recht keine Arbeitnehmer sind, so auf Fremd- und Minderheitsgeschäftsführer einer GmbH.",
+  "wortlaut_zitat": "Arbeitnehmer im Sinne des Gesetzes sind Arbeiter und Angestellte sowie die zu ihrer Berufsausbildung Beschäftigten.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E368",
+    "zitat": "Dies folgt - unabhängig davon, ob die Klägerin nach nationalem Recht als Arbeitnehmerin anzusehen ist - aus einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung der Vorschrift."
+   },
+   {
+    "kennung": "E368",
+    "zitat": "Der Fremdgeschäftsführer einer GmbH kann Arbeitnehmer im Sinne des BUrlG sein."
+   },
+   {
+    "kennung": "E335",
+    "zitat": "Liegen die Voraussetzungen für eine Arbeitnehmereigenschaft nach nationalem Recht nicht vor, ist es danach nicht ausgeschlossen, diese Person als Arbeitnehmer im Sinne des Unionsrechts einzustufen und § 2 BUrlG richtlinienkonform auf diesen Personenkreis zu erstrecken."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 2 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Fallen Arbeitnehmer, deren Arbeitsverhältnis ruht, unter den Geltungsbereich des BUrlG.",
+  "wortlaut_sagt": "Der Wortlaut nennt Arbeiter und Angestellte und sagt nichts zum ruhenden Arbeitsverhältnis.",
+  "gericht_wendet_an": "Das BAG nimmt Arbeitnehmer mit ruhendem Arbeitsverhältnis, ob wegen Abrede, tariflicher Anordnung oder Sonderurlaub, nicht aus dem Geltungsbereich aus; Urlaubsansprüche entstehen dem Grunde nach allein durch das Bestehen des Arbeitsverhältnisses.",
+  "wortlaut_zitat": "Arbeitnehmer im Sinne des Gesetzes sind Arbeiter und Angestellte",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E094",
+    "zitat": "§ 2 Satz 1 BUrlG nimmt arbeitsunfähige Arbeitnehmer, deren Arbeitsverhältnis kraft Abrede der Arbeitsvertragsparteien oder aufgrund tariflicher Anordnung ruht, nicht aus."
+   },
+   {
+    "kennung": "E252",
+    "zitat": "Der Urlaubsanspruch nach den §§ 1, 3 Abs. 1 BUrlG setzt allein das Bestehen des Arbeitsverhältnisses voraus."
+   },
+   {
+    "kennung": "E149",
+    "zitat": "Vereinbaren die Arbeitsvertragsparteien unbezahlten Sonderurlaub, hindert die Suspendierung der wechselseitigen Hauptpflichten aus dem Arbeitsverhältnis grundsätzlich nicht das Entstehen gesetzlicher Urlaubsansprüche."
+   }
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Was „bezahlt“ in § 1 inhaltlich bedeutet.",
+    "wortlaut_sagt": "Der Urlaub ist „bezahlt“, ohne dass gesagt wird, in welcher Höhe und nach welchem Maßstab zu zahlen ist.",
+    "gericht_wendet_an": "Das Gericht liest „bezahlt“ als Pflicht, das Entgelt weiterzuzahlen, das der Arbeitnehmer bei Weiterarbeit gewöhnlich erwarten könnte; Tarifverträge dürfen diese Pflicht durch Bemessungsregeln nicht mindern, und einzelne Bestandteile (etwa Zeiten tatsächlicher Inanspruchnahme in der Rufbereitschaft) dürfen nicht herausgenommen werden.",
+    "wortlaut_zitat": "bezahlten",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E028",
+        "zitat": "Soweit in Tarifverträgen auch für den Mindesturlaub Bemessungsregelungen getroffen werden, ist die Vergütung sicherzustellen, die die Arbeitnehmer bei Weiterarbeit ohne Freistellung gewöhnlich erwarten können."
+      },
+      {
+        "kennung": "E011",
+        "zitat": "Schon aus § 1 BUrlG ergibt sich die Pflicht, die Vergütung während des Urlaubs weiterzuzahlen."
+      },
+      {
+        "kennung": "E111",
+        "zitat": "Der Arbeitnehmer muss für diese Ruhezeit das gewöhnliche Arbeitsentgelt erhalten"
+      },
+      {
+        "kennung": "E192",
+        "zitat": "Der Kläger erhielte während seines Jahresurlaubs nicht sein gewöhnliches Entgelt, wenn an ihn für jeden Urlaubstag ein gegenüber den Zeiten geleisteter Arbeit um 136,73 Euro brutto vermindertes Urlaubsentgelt gezahlt würde."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wann die Urlaubsvergütung gezahlt oder zugesagt sein muss, damit Urlaub wirksam gewährt ist.",
+    "wortlaut_sagt": "Der Urlaub ist „bezahlt“; ein Zeitpunkt für die Zahlung oder Zusage steht nicht im Wortlaut.",
+    "gericht_wendet_an": "Das Gericht verlangt unionsrechtskonform, dass der Arbeitnehmer die Urlaubsvergütung vor Urlaubsantritt erhält oder vorbehaltlos zugesagt bekommt; sonst liegt in der Freistellung (etwa nach fristloser Kündigung) keine wirksame Urlaubsgewährung. Die bisherige Rechtsprechung wird dafür modifiziert.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E164",
+        "zitat": "Ein Arbeitgeber gewährt durch die Freistellungserklärung in einem Kündigungsschreiben nur dann wirksam Urlaub, wenn er dem Arbeitnehmer die Urlaubsvergütung vor Antritt des Urlaubs zahlt oder vorbehaltlos zusagt."
+      },
+      {
+        "kennung": "E183",
+        "zitat": "Der Arbeitnehmer ist in unzumutbarer Weise in seiner Urlaubsgestaltung eingeschränkt, wenn er bei Urlaubsantritt nicht weiß, ob ihm Urlaubsentgelt gezahlt wird"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Ob der Urlaubsanspruch eine erbrachte Arbeitsleistung oder ein aktiv vollzogenes Arbeitsverhältnis voraussetzt.",
+    "wortlaut_sagt": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch; weitere Voraussetzungen nennt § 1 nicht.",
+    "gericht_wendet_an": "Das Gericht stellt fest, dass der Anspruch allein vom Bestehen des Arbeitsverhältnisses abhängt, mit Beginn des Kalenderjahres entsteht und nicht von Arbeitsleistung abhängt; das gilt auch bei Krankheit, Erwerbsminderungsrente und unbezahltem Sonderurlaub (ruhendes Arbeitsverhältnis).",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E094",
+        "zitat": "Der Urlaubsanspruch entsteht auch dann, wenn der Arbeitnehmer nicht arbeitet"
+      },
+      {
+        "kennung": "E058",
+        "zitat": "Nach der bisherigen Rechtsprechung des Senats entsteht der Anspruch auf Urlaub gemäß § 1 BUrlG in jedem Kalenderjahr, ohne dass zuvor Arbeitsleistungen erbracht werden müssen."
+      },
+      {
+        "kennung": "E149",
+        "zitat": "Vereinbaren die Arbeitsvertragsparteien unbezahlten Sonderurlaub, hindert die Suspendierung der wechselseitigen Hauptpflichten aus dem Arbeitsverhältnis grundsätzlich nicht das Entstehen gesetzlicher Urlaubsansprüche."
+      },
+      {
+        "kennung": "E172",
+        "zitat": "Der Urlaubsanspruch nach §§ 1, 3 Abs. 1 BUrlG steht nicht unter der Bedingung, dass der Arbeitnehmer im Bezugszeitraum eine Arbeitsleistung erbracht hat"
+      },
+      {
+        "kennung": "E212",
+        "zitat": "der volle Urlaubsanspruch aus §§ 1, 3 Abs. 1 BUrlG entstehe nach erfüllter Wartezeit (§ 4 BUrlG) unabhängig von der Arbeitsleistung des Arbeitnehmers immer am 1. Januar des Urlaubsjahres, trifft das zu"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Ob der Anspruch je Arbeitnehmer oder je Arbeitsverhältnis besteht, wenn mehrere Arbeitsverhältnisse nebeneinander oder nacheinander im selben Jahr bestehen.",
+    "wortlaut_sagt": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch, ohne Aussage zu mehreren Arbeitsverhältnissen.",
+    "gericht_wendet_an": "Das Gericht nimmt den Anspruch in jedem Arbeitsverhältnis an, sodass bei zeitlich nicht kollidierenden Doppelarbeitsverhältnissen jeder Arbeitgeber zur Urlaubsgewährung verpflichtet ist; bei aufeinanderfolgenden Arbeitgebern im selben Jahr entsteht jedoch nicht zweimal der volle Anspruch.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E080",
+        "zitat": "Insoweit hat der Arbeitnehmer gemäß § 1 BUrlG in jedem Kalenderjahr in jedem Arbeitsverhältnis Anspruch auf bezahlten Erholungsurlaub."
+      },
+      {
+        "kennung": "E173",
+        "zitat": "nicht davon aus, dass ein Arbeitnehmer, der bei einem Arbeitgeber vom 1. Januar bis zum 30. Juni und bei einem anderen Arbeitgeber vom 1. Juli bis zum 31. Dezember desselben Jahres beschäftigt war, zweimal einen vollen Urlaubsanspruch"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Ob sich der Arbeitnehmer in einem Doppelarbeitsverhältnis (nach unwirksamer Kündigung) Urlaub des anderen Arbeitgebers auf den Anspruch anrechnen lassen muss.",
+    "wortlaut_sagt": "Eine Anrechnung von Urlaub aus einem anderen Arbeitsverhältnis sieht der Wortlaut nicht vor.",
+    "gericht_wendet_an": "Das Gericht wendet § 11 Nr. 1 KSchG und § 615 Satz 2 BGB analog an: Anrechnung nur, wenn die Pflichten aus beiden Arbeitsverhältnissen nicht gleichzeitig hätten erfüllt werden können. Eine entgegenstehende Linie des Achten Senats wird nicht fortgeführt.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": true,
+    "belege": [
+      {
+        "kennung": "E080",
+        "zitat": "muss sich die Klägerin allerdings in entsprechender Anwendung von § 11 Nr. 1 KSchG und § 615 Satz 2 BGB den ihr von der T GmbH im Jahr 2008 gewährten Urlaub von 21 Arbeitstagen anrechnen lassen"
+      },
+      {
+        "kennung": "E080",
+        "zitat": "hält der nunmehr für das Urlaubsrecht allein zuständige Neunte Senat daran nicht fest"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Was als Erholungsurlaub im Sinne von § 1 gilt und was nicht.",
+    "wortlaut_sagt": "Der Wortlaut spricht von „Erholungsurlaub“, ohne ihn zu definieren.",
+    "gericht_wendet_an": "Das Gericht versteht Erholungsurlaub als Freistellung von der Arbeit unter Fortzahlung des Entgelts; Freizeitausgleich für Betriebsratstätigkeit in der Freizeit dient nicht dem Erholungszweck und ist kein Erholungsurlaub.",
+    "wortlaut_zitat": "Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E017",
+        "zitat": "Erholungsurlaub iSv. § 1 BUrlG ist die Freistellung von der Arbeit unter Fortzahlung des Entgelts."
+      },
+      {
+        "kennung": "E077",
+        "zitat": "dient die Arbeitsbefreiung wegen der in der Freizeit geleisteten Betriebsratstätigkeit dem Erholungszweck"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Ob der Urlaubsanspruch mit dem Tod des Arbeitnehmers fortbesteht.",
+    "wortlaut_sagt": "Der Wortlaut sagt nichts zum Ende des Anspruchs beim Tod des Arbeitnehmers.",
+    "gericht_wendet_an": "Das Gericht nimmt an, dass mit dem Ende des Arbeitsverhältnisses durch Tod auch der Urlaubsanspruch erlischt, weil die Arbeitspflicht höchstpersönlich ist und er nicht in einen Abgeltungsanspruch übergeht.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E069",
+        "zitat": "Endet das Arbeitsverhältnis hingegen mit dem Tod des Arbeitnehmers, so erlischt mit der Beendigung zugleich der Urlaubsanspruch."
+      }
+    ]
+  }
+]

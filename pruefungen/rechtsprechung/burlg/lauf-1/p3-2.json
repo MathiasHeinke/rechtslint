@@ -1,0 +1,162 @@
+[
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wie wird die Zahl der Urlaubstage bestimmt, wenn nicht an sechs Tagen der Woche gearbeitet wird?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage, ohne Aussage zur Verteilung der Arbeitszeit auf die Wochentage.",
+    "gericht_wendet_an": "Das Gericht unterstellt dem Wortlaut eine Sechstagewoche und rechnet die 24 Werktage nach der Zahl der Tage mit Arbeitspflicht in Arbeitstage um (24 Werktage mal Arbeitstage geteilt durch 312).",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E267",
+        "zitat": "§ 3 Abs. 1 BUrlG regelt diese Verknüpfung von Arbeitspflicht und Urlaubstagen nicht ausdrücklich. Sie folgt jedoch aus einer insbesondere an Sinn und Zweck des Urlaubsanspruchs ausgerichteten Auslegung der Bestimmung."
+      },
+      {
+        "kennung": "E252",
+        "zitat": "Ist die Arbeitszeit auf weniger oder mehr als sechs Arbeitstage in der Kalenderwoche verteilt, vermindert oder erhöht sich der Urlaubsanspruch entsprechend."
+      },
+      {
+        "kennung": "E278",
+        "zitat": "(24 Werktage x Anzahl der Tage mit Arbeitspflicht geteilt durch 312 Werktage)"
+      },
+      {
+        "kennung": "E326",
+        "zitat": "ist die maßgebliche Anzahl der Tage mit Arbeitspflicht mit der Anzahl der Urlaubstage in der Sechstagewoche ins Verhältnis - im Streitfall in das Verhältnis vier zu sechs - zu setzen"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wie wird der Jahresurlaub berechnet, wenn sich die Zahl der Arbeitstage pro Woche im Laufe des Kalenderjahres ändert?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Regel für einen Wechsel der Arbeitstage im Jahr.",
+    "gericht_wendet_an": "Das Gericht berechnet den Jahresurlaub zeitabschnittsbezogen nach den jeweiligen Zeiträumen und den darauf entfallenden Tagen mit Arbeitspflicht, gegebenenfalls mehrfach.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E268",
+        "zitat": "Bei einem unterjährigen Wechsel der Anzahl der Arbeitstage in der Kalenderwoche ist der Urlaubsanspruch für das betreffende Kalenderjahr unter Berücksichtigung der einzelnen Zeiträume der Beschäftigung und der auf sie entfallenden Wochentage mit Arbeitspflicht umzurechnen."
+      },
+      {
+        "kennung": "E368",
+        "zitat": "Das kann eine zeitabschnittsbezogene Berechnung erfordern, indem die in § 3 Abs. 1 BUrlG genannten 24 Werktage durch die Anzahl der Arbeitstage im Jahr geteilt und mit der Anzahl der für den Arbeitnehmer maßgeblichen Arbeitstage multipliziert werden"
+      },
+      {
+        "kennung": "E278",
+        "zitat": "Vollzieht sich der Wechsel von der Arbeits- zur Freistellungsphase im Verlauf des Kalenderjahres, muss der gesetzliche Urlaubsanspruch nach Zeitabschnitten berechnet werden"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "frage": "Entsteht für Zeiten ohne Arbeitspflicht (unbezahlter Sonderurlaub, Freistellungsphase der Altersteilzeit) gesetzlicher Urlaub?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Ausnahme für Zeiten, in denen die Hauptpflichten ausgesetzt sind.",
+    "gericht_wendet_an": "Das Gericht setzt Zeiträume ohne Arbeitspflicht bei der Berechnung mit null Arbeitstagen an; für den unbezahlten Sonderurlaub und die Freistellungsphase der Altersteilzeit besteht grundsätzlich kein gesetzlicher Urlaubsanspruch.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E268",
+        "zitat": "Für Zeiten des unbezahlten Sonderurlaubs besteht grundsätzlich kein gesetzlicher Anspruch des Arbeitnehmers auf bezahlten Erholungsurlaub."
+      },
+      {
+        "kennung": "E278",
+        "zitat": "Einem Arbeitnehmer, der sich in der Freistellungsphase der Altersteilzeit befindet, steht mangels Arbeitspflicht kein gesetzlicher Anspruch auf Erholungsurlaub zu."
+      },
+      {
+        "kennung": "E268",
+        "zitat": "Der Zeitraum des Sonderurlaubs ist bei der Berechnung des Urlaubsanspruchs mit „null“ Arbeitstagen in Ansatz zu bringen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Zählen Arbeitstage, die durch Kurzarbeit Null ausfallen, bei der Urlaubsberechnung als Tage mit Arbeitspflicht?",
+    "wortlaut_sagt": "Der Urlaub beträgt jährlich mindestens 24 Werktage, ohne Aussage zu Kurzarbeit.",
+    "gericht_wendet_an": "Das Gericht rechnet den Urlaub auch bei wirksam eingeführter Kurzarbeit an ganzen Arbeitstagen nach den neu verteilten Arbeitstagen um; ausgefallene Tage gelten nicht als Zeiten mit Arbeitspflicht.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E331",
+        "zitat": "Die Regelung in § 3 Abs. 1 BUrlG ist nicht dahingehend auszulegen, dass Arbeitstage, die aufgrund der kurzarbeitsbedingten Neuverteilung der Arbeitszeit ausgefallen sind, bei der Berechnung des Urlaubsumfangs Zeiten mit Arbeitspflicht gleichzustellen sind."
+      },
+      {
+        "kennung": "E332",
+        "zitat": "§ 3 Abs. 1 BUrlG bestimmt die Zahl der Urlaubstage ausgehend vom Erholungszweck des gesetzlichen Mindesturlaubs in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Gelten die Regeln des gesetzlichen Mindesturlaubs auch für vertraglichen oder tariflichen Urlaub über 24 Werktage hinaus?",
+    "wortlaut_sagt": "Der Urlaub beträgt mindestens 24 Werktage; ob der darüber hinausgehende Urlaub denselben Regeln folgt, sagt der Wortlaut nicht.",
+    "gericht_wendet_an": "Das Gericht lässt Vertragsparteien den Mehrurlaub frei regeln, geht aber ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen von einem Gleichlauf mit dem gesetzlichen Urlaub aus.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E274",
+        "zitat": "Für einen Regelungswillen der Arbeitsvertragsparteien, dass der vertragliche Mehrurlaub mit Ablauf des Kalenderjahres oder am Ende des Übertragungszeitraums unabhängig davon verfallen soll, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten entsprochen hat, müssen deutliche Anhaltspunkte vorliegen."
+      },
+      {
+        "kennung": "E297",
+        "zitat": "Für einen vom Bundesurlaubsgesetz abweichenden Regelungswillen der Tarifvertragsparteien müssen deutliche Anhaltspunkte vorliegen. Fehlen solche, ist von einem Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E341",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf den vertraglichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E312",
+        "zitat": "Es gelten deshalb gleichlaufend mit dem Anspruch auf gesetzlichen Mindesturlaub für den vertraglichen Mehrurlaub die gesetzlichen Bestimmungen"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Darf ein Tarifvertrag den Urlaub in Kalendertagen statt in Arbeitstagen oder Werktagen bemessen?",
+    "wortlaut_sagt": "Der Urlaub wird in Werktagen bemessen; abweichende Zähleinheiten regelt der Wortlaut nicht.",
+    "gericht_wendet_an": "Das Gericht hält eine tarifliche Bemessung in Kalendertagen für keine verbotene Abweichung von § 3, solange der gesetzliche Mindesturlaub unberührt bleibt, weil der Anspruch nur anders berechnet werde.",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E243",
+        "zitat": "Bei einer solchen Festlegung des Urlaubsanspruchs in Kalendertagen handelt es sich nicht um eine den Tarifvertragsparteien nach § 13 Abs. 1 Satz 1 BUrlG verbotene Abweichung von § 3 BUrlG. Der Urlaubsanspruch wird nicht zuungunsten der Arbeitnehmer verkürzt, sondern nur anders berechnet."
+      },
+      {
+        "kennung": "E244",
+        "zitat": "Diese Schwierigkeiten werden vermieden, wenn der Mitarbeiter für jeden Kalendertag innerhalb des Urlaubszeitraums Urlaub in Anspruch nehmen muss, unabhängig davon, ob an diesem Tag eine Arbeitspflicht besteht oder nicht."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 3 Abs. 2",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Kann an einem gesetzlichen Feiertag Urlaub gewährt werden?",
+    "wortlaut_sagt": "Feiertage sind keine Werktage; ob auf sie Urlaub fallen kann, sagt der Wortlaut nicht ausdrücklich.",
+    "gericht_wendet_an": "Das Gericht leitet aus der Wertung des Absatzes 2 ab, dass an einem gesetzlichen Feiertag kein Urlaub gewährt werden kann, und gewährt den Entgeltanspruch nach dem Entgeltfortzahlungsgesetz auch bei Feiertagen im Urlaubszeitraum.",
+    "wortlaut_zitat": "Als Werktage gelten alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind.",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E255",
+        "zitat": "Nach der Wertung des § 3 Abs. 2 BUrlG, wonach an einem gesetzlichen Feiertag, für den nicht ausnahmsweise eine Arbeitsleistung angeordnet worden ist, kein Urlaub gewährt werden kann, besteht der Anspruch auf Entgeltzahlung nach § 2 Abs. 1 EFZG auch dann"
+      }
+    ]
+  }
+]

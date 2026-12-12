@@ -211,6 +211,14 @@ Ergebnisse in `pilot/out/`. Es sind Rohzahlen eines groben Parsers, keine Funde.
   § 52 EStG allein enthält 116 aufgelöste Verweise. 567 Gesetzespaare verweisen
   gegenseitig aufeinander.
 
+## Versuch vom 12.12.2026: Wortlaut gegen Rechtsprechung
+
+Auf Mathias' Wort am Bundesurlaubsgesetz durchgespielt, Verfahren und Ergebnis in
+`pruefungen/rechtsprechung/`. 411 Entscheidungen der Bundesgerichte, 21 Leser,
+177 Meldungen, 61 Themen, alle 619 Zitate maschinell bestätigt; von 20 vorab
+bekannten Stellen 19 gefunden, eine zur Hälfte. Kein Jurist hat gelesen. Das
+bleibt ein Versuch: nichts davon steht in `befunde/` oder auf der Website.
+
 ## Prüfklassen
 
 | Klasse | Code-Entsprechung | Beweisbar | Deutsche Besonderheit |

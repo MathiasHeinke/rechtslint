@@ -1,0 +1,78 @@
+[
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wie viele Stunden je Urlaubstag zu vergüten sind, also der Zeitfaktor.",
+  "wortlaut_sagt": "Der Wortlaut regelt nur die Bemessung des Verdienstes nach dem Durchschnitt der letzten dreizehn Wochen, nicht den Umfang der zu vergütenden Arbeitszeit.",
+  "gericht_wendet_an": "Das Urlaubsentgelt ist Zeitfaktor mal Geldfaktor; der Zeitfaktor richtet sich nach der am Urlaubstag ausfallenden Arbeitszeit, einschließlich dort angefallener Mehrarbeitsstunden, der Geldfaktor nach dem Referenzprinzip.",
+  "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E377",
+    "zitat": "Der Zeitfaktor ergibt sich im bestehenden Arbeitsverhältnis aus dem durch den Urlaub ausfallenden Teil der Arbeitszeit."
+   },
+   {
+    "kennung": "E411",
+    "zitat": "Dabei sind auch Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Auf welchen Zeitraum es bei der Urlaubsabgeltung ankommt, wenn kein Urlaub mehr beginnt.",
+  "wortlaut_sagt": "Der Wortlaut knüpft den Berechnungszeitraum an den Beginn des Urlaubs und sagt nichts zur Abgeltung bei Beendigung.",
+  "gericht_wendet_an": "Bei der Abgeltung ist auf die gewöhnliche, gegebenenfalls hypothetische Vergütung in den 13 Wochen vor Beendigung des Arbeitsverhältnisses abzustellen; die Berechnung folgt den Grundsätzen des § 11.",
+  "wortlaut_zitat": "in den letzten dreizehn Wochen vor dem Beginn des Urlaubs",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E396",
+    "zitat": "bei der Ermittlung des Geldfaktors auf die gewöhnliche - im Fall der Klägerin hypothetische - Vergütung in den 13 Wochen vor Beendigung des Arbeitsverhältnisses abzustellen ist"
+   },
+   {
+    "kennung": "E377",
+    "zitat": "Der Anspruch auf Abgeltung des nicht in Anspruch genommenen gesetzlichen Mindesturlaubs ist gemäß § 7 Abs. 4 BUrlG, § 17 Abs. 3 BEEG nach Maßgabe von § 1 iVm. § 11 BUrlG zu berechnen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 2",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "mittel",
+  "frage": "Ob die Erfüllung des Urlaubsanspruchs die Zahlung vor Urlaubsantritt voraussetzt.",
+  "wortlaut_sagt": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+  "gericht_wendet_an": "Der Arbeitgeber erfüllt den Urlaubsanspruch auch, wenn er das Urlaubsentgelt vor Antritt zahlt oder dessen Zahlung vorbehaltlos zusagt; fehlt beides, gilt die Urlaubserteilung als Anerkennung der Zahlungspflicht dem Grunde nach.",
+  "wortlaut_zitat": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E380",
+    "zitat": "ihm das Urlaubsentgelt entweder nach § 11 BUrlG vor Antritt des Urlaubs zahlt oder dessen Zahlung vorbehaltlos zusagt"
+   },
+   {
+    "kennung": "E403",
+    "zitat": "ihm das Urlaubsentgelt entweder nach § 11 BUrlG vor Antritt des Urlaubs zahlt oder dessen Zahlung vorbehaltlos zusagt"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Ob Zuschläge wie der Nachtarbeitszuschlag zum durchschnittlichen Arbeitsverdienst zählen.",
+  "wortlaut_sagt": "Der Wortlaut nimmt nur den zusätzlich für Überstunden gezahlten Arbeitsverdienst aus und nennt Zuschläge nicht.",
+  "gericht_wendet_an": "Aus der Durchschnittsvergütung ist nur der zusätzlich für Überstunden gezahlte Verdienst herauszunehmen; der im Referenzzeitraum angefallene Nachtarbeitszuschlag zählt zur Arbeitsvergütung.",
+  "wortlaut_zitat": "mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E346",
+    "zitat": "Zur Arbeitsvergütung zählt daher auch der Nachtarbeitszuschlag, soweit er im Referenzzeitraum - wie hier - angefallen ist"
+   }
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "paragraf": "§ 10 (Satz 1)",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Wann besteht bei einer ambulanten Vorsorge- oder Rehabilitationsmaßnahme der vom Wortlaut vorausgesetzte Entgeltfortzahlungsanspruch?",
+    "wortlaut_sagt": "Die Nichtanrechnung auf den Urlaub gilt für Maßnahmen der medizinischen Vorsorge oder Rehabilitation, soweit ein Entgeltfortzahlungsanspruch nach den gesetzlichen Vorschriften besteht, ohne zu sagen, welche Maßnahmen diesen Anspruch auslösen.",
+    "gericht_wendet_an": "Das Gericht legt die in Bezug genommene Entgeltfortzahlungsvorschrift (§ 9 EFZG) so aus, dass eine ambulante Maßnahme nur dann einen Fortzahlungsanspruch auslöst, wenn sie in einer Vorsorge- oder Rehabilitationseinrichtung im Sinne des § 107 Abs. 2 SGB V durchgeführt wird; § 10 BUrlG nennt es dabei neben § 9 EFZG als Spezialregelung.",
+    "wortlaut_zitat": "soweit ein Anspruch auf Fortzahlung des Arbeitsentgelts nach den gesetzlichen Vorschriften über die Entgeltfortzahlung im Krankheitsfall besteht",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E185",
+        "zitat": "Deshalb löst eine ambulante Maßnahme der medizinischen Vorsorge oder Rehabilitation nur dann einen Entgeltfortzahlungsanspruch des Arbeitnehmers aus, wenn sie in einer Vorsorge- oder Rehabilitationseinrichtung iSd. § 107 Abs. 2 SGB V durchgeführt wird"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 10 (Satz 1)",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Kann die Nichtanrechnung nach § 10 BUrlG entsprechend auf andere urlaubsstörende Ereignisse angewandt werden?",
+    "wortlaut_sagt": "Die Vorschrift regelt nur die Nichtanrechnung von Maßnahmen der medizinischen Vorsorge oder Rehabilitation und sagt nichts zu einer entsprechenden Anwendung auf andere Ereignisse.",
+    "gericht_wendet_an": "Das Gericht behandelt §§ 9, 10 BUrlG als nicht verallgemeinerungsfähige Ausnahmevorschriften; eine entsprechende Anwendung auf andere urlaubsstörende Ereignisse kommt grundsätzlich nicht in Betracht, das Risiko trägt sonst der Arbeitnehmer.",
+    "wortlaut_zitat": "Maßnahmen der medizinischen Vorsorge oder Rehabilitation dürfen nicht auf den Urlaub angerechnet werden",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E293",
+        "zitat": "Ihre entsprechende Anwendung auf andere urlaubsstörende Ereignisse oder Tatbestände, aus denen sich eine Beseitigung der Arbeitspflicht des Arbeitnehmers ergibt, kommt grundsätzlich nicht in Betracht"
+      }
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Regelt § 11 nur die Höhe des Entgelts je Stunde oder auch, für wie viele Stunden Urlaubsentgelt zu zahlen ist?",
+  "wortlaut_sagt": "Das Urlaubsentgelt bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten dreizehn Wochen; zu den zu vergütenden Ausfallstunden sagt § 11 nichts.",
+  "gericht_wendet_an": "§ 11 Abs. 1 regelt nur den Geldfaktor; der Zeitfaktor (alle urlaubsbedingt ausfallenden Arbeitsstunden) folgt aus § 1 BUrlG und kann auch tariflich nicht zulasten des Arbeitnehmers verändert werden.",
+  "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E091",
+    "zitat": "Die in § 1 BUrlG begründete Verpflichtung des Arbeitgebers, grundsätzlich alle infolge der Arbeitsbefreiung ausfallenden Arbeitsstunden zu vergüten, hat weder in § 11 Abs. 1 BUrlG noch an anderer Stelle im BUrlG eine einschränkende Regelung erfahren."
+   },
+   {
+    "kennung": "E230",
+    "zitat": "der unter der Überschrift „Urlaubsentgelt“ ebenfalls lediglich den Geldfaktor für den aus §§ 1, 3 BUrlG folgenden gesetzlichen Urlaubsanspruch regelt"
+   },
+   {
+    "kennung": "E192",
+    "zitat": "Deshalb kann der Zeitfaktor, der zugleich auch den Multiplikator für das Urlaubsentgelt iSd. § 11 BUrlG darstellt, selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Was gehört zum „durchschnittlichen Arbeitsverdienst“, den der Arbeitnehmer „erhalten hat“?",
+  "wortlaut_sagt": "Maßgeblich ist der durchschnittliche Arbeitsverdienst der letzten dreizehn Wochen ohne zusätzlich für Überstunden gezahlten Verdienst; was Arbeitsverdienst ist, sagt der Text nicht.",
+  "gericht_wendet_an": "Arbeitsverdienst ist jede Gegenleistung für erbrachte Tätigkeit, die der Arbeitnehmer gesetzlich oder vertraglich zu erhalten hätte; Einmalzahlungen sind ausgenommen, variable erfolgsabhängige Vergütung und eine Treueprämie gehören dazu.",
+  "wortlaut_zitat": "dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E028",
+    "zitat": "Dazu zählt jede Form der Vergütung, die als Gegenleistung für erbrachte Tätigkeiten im Referenzzeitraum gezahlt wird. Ausgenommen sind für Überstunden geleistete Vergütungen (§ 11 Abs. 1 Satz 1 letzter Halbsatz BUrlG) und Einmalzahlungen"
+   },
+   {
+    "kennung": "E030",
+    "zitat": "Der Begriff „Arbeitsverdienst“ in § 11 Abs. 1 BUrlG dient als urlaubsrechtlicher Fachbegriff zur Bemessung des Urlaubsentgelts."
+   },
+   {
+    "kennung": "E312",
+    "zitat": "der variable erfolgsabhängige Gehaltsbestandteil nach §§ 1, 11 Abs. 1 Satz 1 BUrlG als Teil seines gewöhnlichen Arbeitsentgelts, zu berücksichtigen. Eine Nichtberücksichtigung verstieße gegen § 1 BUrlG."
+   },
+   {
+    "kennung": "E207",
+    "zitat": "Zu dem nach § 11 Abs. 1 Satz 1 BUrlG maßgeblichen durchschnittlichen Arbeitsverdienst gehört die nach § 4 Nr. 3.5 BM iVm. § 8 LTV iHv. 0,65 Euro brutto/Stunde geschuldete Treueprämie."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wie verhält sich das Urlaubsentgelt zum gesetzlichen Mindestlohn?",
+  "wortlaut_sagt": "Maßgeblich ist der durchschnittliche Arbeitsverdienst der letzten dreizehn Wochen; zum Mindestlohn sagt der Text nichts.",
+  "gericht_wendet_an": "Für urlaubsbedingt ausgefallene Stunden besteht Anspruch auf Vergütung mindestens in Höhe des Mindestlohns; auf die niedrigere vertragliche Vergütung wird nicht zurückgegriffen, Zulagen, die den Mindestlohn erst erfüllen, werden nicht zusätzlich addiert.",
+  "wortlaut_zitat": "durchschnittlichen Arbeitsverdienst",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E166",
+    "zitat": "Ein Rückgriff auf die niedrigere vertragliche Vergütung scheidet nach § 13 Abs. 1 Satz 3 BUrlG aus."
+   },
+   {
+    "kennung": "E226",
+    "zitat": "auch für die feiertags-, krankheits- und urlaubsbedingt ausgefallenen Arbeitsstunden Anspruch auf eine Vergütung in Höhe des gesetzlichen Mindestlohns"
+   },
+   {
+    "kennung": "E207",
+    "zitat": "Treueprämie und Schichtzulage sind nicht neben dem Mindestlohn zu zahlen, sondern erfüllen den Anspruch auf diesen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Welcher Referenzzeitraum gilt bei Urlaubsabgeltung, wenn es keinen Urlaubsbeginn gibt?",
+  "wortlaut_sagt": "Maßgeblich sind die letzten dreizehn Wochen vor dem Beginn des Urlaubs; bei Abgeltung gibt es keinen Urlaubsbeginn.",
+  "gericht_wendet_an": "Bei der Urlaubsabgeltung sind die letzten dreizehn Wochen vor Beendigung des Arbeitsverhältnisses maßgeblich; bei Leiharbeitnehmern auch dann, wenn sie in dieser Zeit nicht durchgehend überlassen waren.",
+  "wortlaut_zitat": "in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E166",
+    "zitat": "Im Fall der Urlaubsabgeltung sind dies die letzten dreizehn Wochen vor Beendigung des Arbeitsverhältnisses."
+   },
+   {
+    "kennung": "E279",
+    "zitat": "Der Abgeltungsanspruch gemäß § 7 Abs. 4 BUrlG ist entsprechend § 11 BUrlG zu berechnen"
+   },
+   {
+    "kennung": "E150",
+    "zitat": "Bei der Berechnung des Urlaubsabgeltungsanspruchs ist nach § 11 BUrlG das Entgelt zugrunde zu legen, das der Leiharbeitnehmer in den letzten 13 Wochen vor Beendigung des Arbeitsverhältnisses erzielte"
+   },
+   {
+    "kennung": "E202",
+    "zitat": "Maßgeblich ist das Entgelt, das die Klägerin in den letzten 13 Wochen vor der Beendigung des Leiharbeitsverhältnisses erzielte."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Gilt der Dreizehn-Wochen-Referenzzeitraum auch, wenn ein Tarifvertrag einen anderen Zeitraum oder ein anderes Verfahren vorsieht?",
+  "wortlaut_sagt": "Das Urlaubsentgelt bemisst sich nach dem Verdienst der letzten dreizehn Wochen vor Urlaubsbeginn.",
+  "gericht_wendet_an": "Aufgrund der Öffnung in § 13 Abs. 1 Satz 1 BUrlG können Tarifvertragsparteien den Referenzzeitraum verlängern, verkürzen oder auf abgerechnete Monate abstellen (zwölf Monate, drei Kalendermonate), auch für den gesetzlichen Mindesturlaub, oder das Lohnausfallprinzip wählen.",
+  "wortlaut_zitat": "in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E001",
+    "zitat": "Tarifvertragsparteien können das Referenzprinzip bei der Berechnung des Geldfaktors zugunsten des Lohnausfallprinzips verlassen"
+   },
+   {
+    "kennung": "E011",
+    "zitat": "Die Tarifvertragsparteien können den Referenzzeitraum verlängern oder verkürzen und auch auf abgerechnete Monate zurückgreifen"
+   },
+   {
+    "kennung": "E230",
+    "zitat": "Die Festlegung eines anderen Referenzzeitraums beim Geldfaktor ist von der Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG gedeckt"
+   },
+   {
+    "kennung": "E072",
+    "zitat": "eine nach § 13 Abs. 1 Satz 1 BUrlG tarifvertraglich mögliche Abweichung von § 11 Abs. 1 BUrlG mit zwölf Monaten als Bemessungszeitraum für das Urlaubsentgelt"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Wo liegt die Grenze tariflicher Abweichungen von der Bemessung nach § 11 und gilt sie auch für Mehrurlaub?",
+  "wortlaut_sagt": "§ 11 Abs. 1 nennt eine feste Bemessungsregel und enthält keine Aussage zu Grenzen abweichender Regelungen oder zum übergesetzlichen Urlaub.",
+  "gericht_wendet_an": "Tarifliche Bemessungsregeln für den gesetzlichen Mindesturlaub müssen mindestens das Entgelt sichern, das bei Weiterarbeit gewöhnlich verdient würde; Zuschläge dürfen nicht zielgerichtet herausgenommen werden. Für übergesetzlichen Mehrurlaub sind weitergehende Abweichungen frei, ohne eigene Regelung gilt § 11.",
+  "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E028",
+    "zitat": "Es muss mindestens das Entgelt sichergestellt sein, das bei Fortführung der Arbeit ohne urlaubsbedingte Freistellung gewöhnlich verdient würde."
+   },
+   {
+    "kennung": "E011",
+    "zitat": "Diese Befugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung von der Tätigkeit anfallen können."
+   },
+   {
+    "kennung": "E028",
+    "zitat": "Nur hinsichtlich des übergesetzlichen Mehrurlaubs sind die Arbeits- und Tarifvertragsparteien frei, weiter reichende Abweichungen von der Bemessungsabsicht des § 11 Abs. 1 BUrlG - wie hier - zu treffen."
+   },
+   {
+    "kennung": "E223",
+    "zitat": "denn die Parteien haben für den übergesetzlichen Urlaubsanspruch keine von den Bestimmungen des Bundesurlaubsgesetzes abweichenden Vereinbarungen über die Bemessung des Urlaubsentgelts getroffen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "frage": "Wie wird das Urlaubsentgelt eines Leiharbeitnehmers während der Überlassung bemessen?",
+  "wortlaut_sagt": "Das Urlaubsentgelt bemisst sich nach dem Verdienst der letzten dreizehn Wochen vor Urlaubsbeginn.",
+  "gericht_wendet_an": "Während der Überlassung berechnet sich das Urlaubsentgelt nach den beim Entleiher geltenden Bestimmungen; nur wenn dort keine mit § 13 BUrlG vereinbare Regelung besteht, gilt § 11 Abs. 1.",
+  "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E134",
+    "zitat": "Gewährt der Verleiher dem Leiharbeitnehmer während des Zeitraums einer Überlassung Urlaub, berechnet sich das Urlaubsentgelt nach den dafür beim Entleiher anzuwendenden Bestimmungen."
+   },
+   {
+    "kennung": "E163",
+    "zitat": "Fehlt es an einschlägigen tariflichen Urlaubsregelungen (§ 13 Abs. 1 Satz 1 und Satz 2 BUrlG) beim Entleiher, bleibt es bei der Bemessung des Urlaubsentgelts nach den Vorgaben des § 11 Abs. 1 BUrlG"
+   },
+   {
+    "kennung": "E141",
+    "zitat": "Bestehen bei der Entleiherin keine in Einklang mit § 13 BUrlG stehenden Regelungen des Urlaubsentgelts, ist, wie bei Stammarbeitnehmern auch, dessen Höhe nach den gesetzlichen Bestimmungen zu ermitteln."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 1",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "niedrig",
+  "frage": "Zählt Vergütung für Betriebsratsarbeit außerhalb der Arbeitszeit zum Arbeitsverdienst oder zu den ausgenommenen Überstunden?",
+  "wortlaut_sagt": "Ausgenommen ist nur der zusätzlich für Überstunden gezahlte Arbeitsverdienst.",
+  "gericht_wendet_an": "Die urlaubsbedingt ausfallende Zeit der Betriebsratsarbeit außerhalb der individuellen Arbeitszeit, für die nach § 37 Abs. 3 Satz 3 Halbs. 2 BetrVG eine Abgeltung zu leisten wäre, ist bei der Bemessung des Urlaubsentgelts einzubeziehen.",
+  "wortlaut_zitat": "mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E224",
+    "zitat": "ist bei der Bemessung des Urlaubsentgelts iSv. § 11 Abs. 1 BUrlG einzubeziehen."
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 3",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "frage": "Was ist „unverschuldete Arbeitsversäumnis“?",
+  "wortlaut_sagt": "Verdienstkürzungen im Berechnungszeitraum infolge unverschuldeter Arbeitsversäumnis bleiben außer Betracht; der Begriff ist nicht erläutert.",
+  "gericht_wendet_an": "Unverschuldete Arbeitsversäumnis liegt bei Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch und bei unbezahltem Sonderurlaub vor.",
+  "wortlaut_zitat": "Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgelts außer Betracht.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E111",
+    "zitat": "Unverschuldete Arbeitsversäumnis iSd. Norm liegt ua. vor bei Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch"
+   },
+   {
+    "kennung": "E149",
+    "zitat": "Unbezahlter Sonderurlaub stellt eine unverschuldete Arbeitsversäumnis iSd. § 11 Abs. 1 Satz 3 BUrlG dar"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 1 Satz 3",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "frage": "Dürfen Tarifverträge die Außerbetrachtlassung von Verdienstkürzungen wegen krankheitsbedingter Arbeitsversäumnis abbedingen?",
+  "wortlaut_sagt": "Der Text sagt nichts zur Abdingbarkeit von Satz 3.",
+  "gericht_wendet_an": "Tarifbestimmungen, die Satz 3 für krankheitsbedingte Arbeitsversäumnis abbedingen, werden weder von § 13 Abs. 1 Satz 1 noch von § 13 Abs. 2 BUrlG getragen.",
+  "wortlaut_zitat": "Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgelts außer Betracht.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E111",
+    "zitat": "werden diese Regelungen weder von der allgemeinen Öffnungsklausel für Tarifverträge in § 13 Abs. 1 Satz 1 BUrlG noch von der speziellen Öffnungsklausel für das Baugewerbe in § 13 Abs. 2 BUrlG getragen"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "hoch",
+  "frage": "Was folgt, wenn das Urlaubsentgelt nicht vor Urlaubsantritt ausgezahlt wird; ist der Urlaub dann nicht erfüllt?",
+  "wortlaut_sagt": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen; eine Rechtsfolge bei Verstoß fehlt.",
+  "gericht_wendet_an": "Der Urlaub ist erfüllt, wenn das Entgelt vor Antritt gezahlt oder dessen Zahlung vorbehaltlos zugesagt wird; wird nicht gezahlt, ist die Urlaubserteilung nach Treu und Glauben so zu verstehen, dass der Arbeitgeber die Zahlungspflicht dem Grunde nach streitlos stellt.",
+  "wortlaut_zitat": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E255",
+    "zitat": "Zahlt der Arbeitgeber dem Arbeitnehmer das Urlaubsentgelt nicht vor Urlaubsantritt aus, ist die Urlaubserteilung des Arbeitgebers jedenfalls im bestehenden Arbeitsverhältnis nach Treu und Glauben gesetzeskonform so zu verstehen (§ 157 BGB)"
+   },
+   {
+    "kennung": "E344",
+    "zitat": "und ihm das Urlaubsentgelt entweder nach § 11 BUrlG vor Antritt des Urlaubs zahlt oder dessen Zahlung vorbehaltlos zusagt"
+   },
+   {
+    "kennung": "E276",
+    "zitat": "entweder das Urlaubsentgelt ausgezahlt wird oder ein Anspruch auf Vergütung sicher sein muss"
+   }
+  ]
+ },
+ {
+  "paragraf": "§ 11 Abs. 2",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "frage": "Kann von der Fälligkeit vor Urlaubsantritt abgewichen werden?",
+  "wortlaut_sagt": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen; zur Abweichung sagt der Text nichts.",
+  "gericht_wendet_an": "Die Regelung ist arbeitsvertraglich nicht abdingbar; tariflich kann abgewichen werden.",
+  "wortlaut_zitat": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+  "rechtsprechung_geaendert": false,
+  "belege": [
+   {
+    "kennung": "E303",
+    "zitat": "Der Anspruch ist nach § 11 Abs. 2 BUrlG, der arbeitsvertraglich nicht abdingbar ist (BAG 20. August 2019 - 9 AZR 468/18 - Rn. 22; 30. Januar 2019 - 5 AZR 43/18 - Rn. 44), vorbehaltlich einer abweichenden tariflichen Regelung, grundsätzlich zu diesem Zeitpunkt fällig."
+   },
+   {
+    "kennung": "E276",
+    "zitat": "entsprechend dem arbeitsvertraglich nicht abdingbaren § 11 Abs. 2 BUrlG"
+   }
+  ]
+ }
+]

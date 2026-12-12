@@ -1,0 +1,250 @@
+[
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Was „bezahlten“ Erholungsurlaub bedeutet: nur Freistellung oder auch Vergütung, und welcher Teil davon zwingend ist.",
+    "wortlaut_sagt": "Der Anspruch geht auf bezahlten Erholungsurlaub, ohne Inhalt und Umfang der Bezahlung zu nennen.",
+    "gericht_wendet_an": "Das Gericht liest § 1 als Einheitsanspruch aus Freistellung und Bezahlung; der Zeitfaktor der Bezahlung ist unabdingbar, der Geldfaktor folgt dem Referenzprinzip des § 11.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E370",
+        "zitat": "Auch das Bundesurlaubsgesetz begründet mit § 1 BUrlG nicht nur einen Freistellungsanspruch, sondern auch einen Anspruch auf Bezahlung."
+      },
+      {
+        "kennung": "E377",
+        "zitat": "Der Zeitfaktor ergibt sich im bestehenden Arbeitsverhältnis aus dem durch den Urlaub ausfallenden Teil der Arbeitszeit. Er gehört zu dem unabdingbaren Teil der Bezahlung iSd. § 1 BUrlG"
+      },
+      {
+        "kennung": "E396",
+        "zitat": "Wie die infolge Urlaubs ausfallende Arbeitszeit zu vergüten ist (sog. Geldfaktor), bestimmt sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip"
+      },
+      {
+        "kennung": "E346",
+        "zitat": "Nach § 1 BUrlG hat der Arbeitnehmer in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub und demgemäß Anspruch auf Fortzahlung der Vergütung während des Urlaubs."
+      },
+      {
+        "kennung": "E391",
+        "zitat": "Das BUrlG begründet demnach mit dem Anspruch auf den gesetzlichen Mindesturlaub nicht nur einen Freistellungsanspruch, sondern auch einen Anspruch des Arbeitnehmers auf Bezahlung"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Wer „Arbeitnehmer“ im Sinne des Urlaubsanspruchs ist, insbesondere bei Fremdgeschäftsführern.",
+    "wortlaut_sagt": "Anspruch hat jeder Arbeitnehmer; wer das ist, sagt § 1 nicht.",
+    "gericht_wendet_an": "Das Gericht erkennt dem Fremdgeschäftsführer einer GmbH den Urlaubsanspruch zu, auch unabhängig vom nationalen Arbeitnehmerbegriff, aufgrund einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E368",
+        "zitat": "Der Fremdgeschäftsführer einer GmbH kann Arbeitnehmer im Sinne des BUrlG sein."
+      },
+      {
+        "kennung": "E368",
+        "zitat": "Dies folgt - unabhängig davon, ob die Klägerin nach nationalem Recht als Arbeitnehmerin anzusehen ist - aus einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung der Vorschrift."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "frage": "Ob Urlaubszeiten bei tariflichen Schwellenwerten für Mehrarbeitszuschläge als geleistete Arbeit zählen.",
+    "wortlaut_sagt": "Der Anspruch geht auf „bezahlten“ Erholungsurlaub; zur Behandlung bezahlter Urlaubszeiten in Tarifnormen sagt der Wortlaut nichts.",
+    "gericht_wendet_an": "Das Gericht legt den Begriff „bezahlten Erholungsurlaub“ unionsrechtskonform aus und liest Tarifnormen so, dass genommene Urlaubsstunden als geleistete Stunden mitzählen; sonst läge ein unzulässiger Anreiz zum Urlaubsverzicht vor.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E411",
+        "zitat": "Diese Vorgaben sind durch unionsrechtskonforme Auslegung des Begriffs „bezahlten Erholungsurlaub“ in § 1 BUrlG"
+      },
+      {
+        "kennung": "E345",
+        "zitat": "Nur ein Verständnis der Tarifnorm, wonach genommene Urlaubsstunden als „geleistete Stunden“ nach § 4.1.2. MTV mitzählen, ist im Hinblick auf § 1 BUrlG gesetzeskonform."
+      },
+      {
+        "kennung": "E345",
+        "zitat": "Arbeitnehmer dürfen nicht aus wirtschaftlichen Erwägungen davon abgehalten werden, ihren Anspruch auf Erholungsurlaub geltend zu machen."
+      },
+      {
+        "kennung": "E363",
+        "zitat": "Anders als Zeiten der Inanspruchnahme von Urlaub, bei denen es mit den Zielen von Art. 7 der Richtlinie 2003/88/EG unvereinbar wäre, wenn man sie nicht als „gearbeitet“ im Tarifsinne ansähe"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Ob und ab wann der Urlaubsanspruch verjährt.",
+    "wortlaut_sagt": "Der Wortlaut sagt nichts zur Verjährung des Anspruchs.",
+    "gericht_wendet_an": "Das Gericht wendet die Verjährung nach § 194 BGB auf den Mindesturlaub an, lässt sie bei unionsrechtskonformer Auslegung aber erst beginnen, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E356",
+        "zitat": "Die Verjährung beginnt danach erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub nachgekommen ist."
+      },
+      {
+        "kennung": "E356",
+        "zitat": "Der Anspruch des Arbeitnehmers auf den gesetzlichen Mindesturlaub unterliegt gemäß § 194 Abs. 1 BGB der Verjährung."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Welcher Urlaubsanspruch zuerst erfüllt wird, wenn mehrere Ansprüche aus verschiedenen Grundlagen bestehen und der Arbeitgeber nichts bestimmt.",
+    "wortlaut_sagt": "§ 1 begründet nur den gesetzlichen Anspruch und regelt kein Verhältnis zu tariflichem oder zusätzlichem Urlaub.",
+    "gericht_wendet_an": "Das Gericht wendet § 366 BGB an und tilgt ohne Tilgungsbestimmung zuerst die gesetzlichen Urlaubsansprüche, erst danach den übersteigenden Urlaub; Mindest- und Tarifurlaub stehen in Anspruchskonkurrenz.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E338",
+        "zitat": "findet die in § 366 Abs. 2 BGB vorgegebene Tilgungsreihenfolge mit der Maßgabe Anwendung, dass zuerst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende Urlaubsansprüche erfüllt werden."
+      },
+      {
+        "kennung": "E362",
+        "zitat": "Soweit sich gesetzlicher Mindesturlaub und Tarifurlaub überschneiden, liegt eine Anspruchskonkurrenz vor"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Ob für vertraglichen oder tariflichen Mehrurlaub dieselben Regeln gelten wie für den gesetzlichen Mindesturlaub.",
+    "wortlaut_sagt": "§ 1 begründet den Anspruch auf Erholungsurlaub; über Mehrurlaub über den Mindestumfang hinaus sagt er nichts.",
+    "gericht_wendet_an": "Das Gericht lässt die Parteien den Mehrurlaub frei regeln, nimmt aber ohne deutliche Anhaltspunkte einen Gleichlauf mit dem gesetzlichen Urlaubsanspruch an.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E354",
+        "zitat": "ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf vertraglichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E367",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E341",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf den vertraglichen Mehrurlaub auszugehen"
+      },
+      {
+        "kennung": "E357",
+        "zitat": "Die unionsrechtlichen Vorgaben betreffen ausschließlich den gesetzlichen Urlaubsanspruch von vier Wochen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Ob der Zusatzurlaub für schwerbehinderte Menschen den Regeln des gesetzlichen Urlaubs folgt.",
+    "wortlaut_sagt": "§ 1 nennt keinen Zusatzurlaub.",
+    "gericht_wendet_an": "Das Gericht wendet die Vorschriften über Entstehung, Übertragung, Kürzung und Abgeltung des Mindesturlaubs nach dem Grundsatz der urlaubsrechtlichen Akzessorietät auf den Zusatzurlaub an.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E339",
+        "zitat": "Der Zusatzurlaub für schwerbehinderte Menschen teilt - vorbehaltlich nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen - grundsätzlich das rechtliche Schicksal des gesetzlichen Mindesturlaubs"
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "frage": "Wie viele Urlaubstage bei geänderter Arbeitspflicht (Kurzarbeit, unbezahlte Freistellung) entstehen.",
+    "wortlaut_sagt": "Der Anspruch besteht in jedem Kalenderjahr; zur Dauer und zur Berücksichtigung ausgefallener Arbeitstage sagt § 1 nichts.",
+    "gericht_wendet_an": "Das Gericht bemisst den Urlaub nach Arbeitstagen und rechnet ihn bei unterjähriger Änderung der Tage mit Arbeitspflicht neu; Tage ohne Arbeitspflicht aus Kurzarbeit oder unbezahlter Freistellung werden nicht Tagen mit Arbeitspflicht gleichgestellt.",
+    "wortlaut_zitat": "in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E403",
+        "zitat": "Die Berechnung des Urlaubsanspruchs und dessen Erfüllung hat auf der Grundlage von Arbeitstagen und nicht von Kalendertagen zu erfolgen."
+      },
+      {
+        "kennung": "E372",
+        "zitat": "Erkrankt der Arbeitnehmer in einem Zeitraum, für den - wirksam - Kurzarbeit \"null\" eingeführt worden ist, sind die ausgefallenen Arbeitstage bei der Berechnung des Urlaubsumfangs nicht Zeiten mit Arbeitspflicht gleichzustellen."
+      },
+      {
+        "kennung": "E387",
+        "zitat": "Nach den §§ 1, 3 Abs. 1 BUrlG setzt das Entstehen des Urlaubsanspruchs - dem Grunde nach - allein das Bestehen des Arbeitsverhältnisses voraus."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Wie Urlaub zu behandeln ist, wenn ein Arbeitnehmer nach rechtswidriger Kündigung zwei Arbeitsverhältnisse hat.",
+    "wortlaut_sagt": "§ 1 gewährt jedem Arbeitnehmer Urlaub und trifft keine Regel für Doppelarbeitsverhältnisse.",
+    "gericht_wendet_an": "Das Gericht lässt gegenüber beiden Arbeitgebern ungeminderte Ansprüche entstehen, rechnet den beim neuen Arbeitgeber erhaltenen Urlaub aber analog § 11 Nr. 1 KSchG und § 615 Satz 2 BGB kalenderjahresbezogen auf den Anspruch gegen den alten an.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E373",
+        "zitat": "zur Vermeidung doppelter Urlaubsansprüche der Urlaub, den der Arbeitnehmer vom neuen Arbeitgeber erhalten hat, in entsprechender Anwendung von § 11 Nr. 1 KSchG und § 615 Satz 2 BGB auf den Urlaubs- bzw. Urlaubsabgeltungsanspruch gegen seinen alten Arbeitgeber anzurechnen."
+      },
+      {
+        "kennung": "E373",
+        "zitat": "Der Vergleich zwischen dem im Arbeitsverhältnis mit dem ursprünglichen Arbeitgeber entstandenen Urlaub mit dem im neuen Arbeitsverhältnis gewährten Urlaub ist deshalb abschnittsweise, dh. bezogen auf das jeweilige Kalenderjahr vorzunehmen."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "niedrig",
+    "frage": "Was „in jedem Kalenderjahr“ für Streitgegenstand und Fristenregime bedeutet.",
+    "wortlaut_sagt": "Der Anspruch besteht in jedem Kalenderjahr; welche prozessuale Einheit das Kalenderjahr bildet, sagt § 1 nicht.",
+    "gericht_wendet_an": "Das Gericht behandelt das jeweilige Kalenderjahr als Lebenssachverhalt und eigenen Streitgegenstand, auch bei der Abgeltung von Urlaub aus mehreren Jahren.",
+    "wortlaut_zitat": "in jedem Kalenderjahr",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E355",
+        "zitat": "Der durch das Gericht zu beurteilende Lebenssachverhalt ist demnach das jeweilige Kalenderjahr, aus dem der Arbeitnehmer einen Urlaubsanspruch gegen den Arbeitgeber herleitet"
+      },
+      {
+        "kennung": "E356",
+        "zitat": "Das Abgeltungsverlangen bildet hinsichtlich eines jeden Urlaubsjahrs einen eigenen Streitgegenstand."
+      }
+    ]
+  },
+  {
+    "paragraf": "§ 1",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "niedrig",
+    "frage": "Ob der Arbeitgeber den Arbeitnehmer während des Urlaubs kontaktieren darf.",
+    "wortlaut_sagt": "§ 1 gewährt Erholungsurlaub und sagt nichts zu Kontaktaufnahmen während des Urlaubs.",
+    "gericht_wendet_an": "Das Gericht leitet aus dem Erholungszweck kein absolutes Kontaktverbot ab; eine Kontaktaufnahme zur Anhörung ist zulässig.",
+    "wortlaut_zitat": "Anspruch auf bezahlten Erholungsurlaub",
+    "rechtsprechung_geaendert": false,
+    "belege": [
+      {
+        "kennung": "E405",
+        "zitat": "Daraus folgt jedoch kein absolutes Kontaktverbot mit dem Arbeitnehmer während des Urlaubs."
+      },
+      {
+        "kennung": "E405",
+        "zitat": "Das Bundesurlaubsgesetz regelt kein entsprechendes Verbot."
+      }
+    ]
+  }
+]
