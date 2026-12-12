@@ -58,10 +58,24 @@ Am Bundesurlaubsgesetz: 74 Themen, 585 von 585 Belegen bestätigt, von 142 Befun
 an Lauf 1 sind 70 behoben, 40 teilweise, 23 offen, 9 entfallen
 (`burlg/lauf-2/auszaehlung.md`). Die Akten selbst liegen nicht im Repo (Volltexte).
 
+## Schritt 9: Fremdes Gegenlesen von Lauf 2
+
+`gegenlesematerial.py` baut Gesetz, Bestandsliste, alle Volltexte und je Thema die
+Fassung des Laufs; der Auftrag steht in `burlg/lauf-2/gegenlesen/auftrag.md`. GPT-6.3
+Astra hat 36 von 74 Themen gelesen (dann war das Kontingent leer): 1 trägt, 29 tragen
+mit Einschränkung, 6 nicht, 171 Befunde, 49 schwer
+(`burlg/lauf-2/gegenlesen/auszaehlung.md`). Die alten Fehler sind seltener, der
+fremde Leser findet neue: fehlende Grenzen im Stand, behauptete Lücken unter „Offen“,
+Sätze, die weiter gehen als ihr Beleg. Die Belegprüfung sichert die Fundstelle, nicht
+die Aussage.
+
 ## Offen
 
 - Kein Jurist hat die Themen oder die Befunde der Gegenleser gelesen.
-- Lauf 2 ist von keiner anderen Modellfamilie gegengelesen.
+- Lauf 2 ist zur Hälfte fremd gegengelesen: 38 Themen (T01a bis T08, T33 bis T39,
+  T47a bis T61b) stehen aus; die 171 Befunde sind nicht eingearbeitet.
+- Zweiter Durchgang je Thema am Bestand („Was fehlt diesem Stand?“), mit den
+  Entscheidungen derselben Gesetzesstelle aus Nachbarthemen.
 - `lauf-1/themen.json` ist der Stand vor dem Gegenlesen und nicht berichtigt; der
   bessere Stand steht in `lauf-2/themen.json`.
 - Wenden: jede Entscheidung des Bestands, die eine Aufgabe-Formel und die genaue

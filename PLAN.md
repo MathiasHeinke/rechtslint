@@ -220,8 +220,10 @@ bekannten Stellen keine verfehlt. Gegengelesen von Gemini 4 Neon und GPT-6.2 Sol
 Volltext: 4 Themen tragen, 47 mit Einschränkung, 10 nicht. Das Verfahren findet die
 Stellen, der Satz zum geltenden Stand ist nicht verlässlich. Lauf 2 am selben Tag
 (Stand je Thema am Volltext, jeder Satz mit ganzem Satz als Beleg, 585 von 585
-bestätigt): von 142 Befunden 70 behoben, 40 teilweise, 23 offen; noch nicht fremd
-gegengelesen. Kein Jurist hat gelesen.
+bestätigt): von 142 Befunden 70 behoben, 40 teilweise, 23 offen. Fremd
+gegengelesen von GPT-6.3 Astra sind 36 der 74 Themen: 1 trägt, 29 mit Einschränkung,
+6 nicht; der Stand ist weiter nicht verlässlich (fehlende Grenzen, behauptete Lücken,
+Sätze weiter als ihr Beleg). Kein Jurist hat gelesen.
 Das bleibt ein Versuch: nichts davon steht in `befunde/` oder auf der Website.
 
 ## Prüfklassen
