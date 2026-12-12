@@ -1,0 +1,75 @@
+[
+ {
+  "nr": "T29",
+  "thema": "Ersatzurlaub bei Verzug des Arbeitgebers und seine Abgeltung",
+  "paragraf": "§ 7 Abs. 3 Satz 1",
+  "frage": "Wonach richten sich Ersatzurlaub und seine Abgeltung, wenn der Urlaub trotz rechtzeitigen Verlangens am Jahresende nicht gewährt wurde?",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "fund": false,
+  "rechtsgrundlage": "§ 249 Abs. 1 BGB (Naturalrestitution) iVm. §§ 275, 280, 283, 286, 287 BGB für den Ersatzurlaub; für die Abgeltung § 7 Abs. 4 BUrlG",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2019-02-19",
+  "stand": [
+   {
+    "satz": "Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nach § 7 Abs. 4 BUrlG und nicht nach allgemeinem Schuldrecht.",
+    "kennung": "E259",
+    "rn": "12",
+    "zitat": "Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nicht nach den Vorschriften des allgemeinen Schuldrechts, sondern nach den Vorgaben des § 7 Abs. 4 BUrlG."
+   },
+   {
+    "satz": "Der Ersatzurlaubsanspruch unterliegt aufgrund der Naturalrestitution nach § 249 Abs. 1 BGB den Modalitäten des verfallenen Urlaubs.",
+    "kennung": "E259",
+    "rn": "12",
+    "zitat": "Infolge des in § 249 Abs. 1 BGB festgelegten Grundsatzes der Naturalrestitution unterliegt der Anspruch eines Arbeitnehmers auf Ersatzurlaub den Modalitäten des verfallenen Urlaubs."
+   },
+   {
+    "satz": "Das gilt für die Inanspruchnahme wie für die Abgeltung des Ersatzurlaubs.",
+    "kennung": "E259",
+    "rn": "12",
+    "zitat": "Dies gilt sowohl für die Inanspruchnahme als auch für die Abgeltung des Ersatzurlaubs."
+   },
+   {
+    "satz": "Für eine Anwendung des § 251 Abs. 1 BGB (Geldersatz) bleibt kein Raum.",
+    "kennung": "E259",
+    "rn": "12",
+    "zitat": "Für eine Anwendung des § 251 Abs. 1 BGB bleibt kein Raum"
+   },
+   {
+    "satz": "Der Abgeltungsanspruch für Ersatzurlaub entsteht mit der rechtlichen Beendigung des Arbeitsverhältnisses.",
+    "kennung": "E215",
+    "rn": "Leitsatz",
+    "zitat": "Er entsteht mit der rechtlichen Beendigung des Arbeitsverhältnisses."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Der nicht erfüllte gesetzliche Urlaubsanspruch erlischt am Jahresende in der Regel nur, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, ihn wahrzunehmen, und der Arbeitnehmer ihn dennoch aus freien Stücken nicht genommen hat.",
+    "kennung": "E259",
+    "rn": "27",
+    "zitat": "Der nicht erfüllte Anspruch auf bezahlten Jahresurlaub erlischt in der Regel nur dann am Ende des Kalenderjahres, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, seinen Urlaubsanspruch wahrzunehmen, und der Arbeitnehmer den Urlaub dennoch aus freien Stücken nicht genommen hat."
+   },
+   {
+    "satz": "Die unionsrechtlich gebotenen Mitwirkungsobliegenheiten betreffen ausschließlich den gesetzlichen Urlaubsanspruch von vier Wochen; den tariflichen Mehrurlaub behandelt der Senat gleich, solange kein abweichender Regelungswille deutlich wird (E259 Rn. 36).",
+    "kennung": "E259",
+    "rn": "35",
+    "zitat": "Die unionsrechtlichen Vorgaben betreffen ausschließlich den gesetzlichen Urlaubsanspruch von vier Wochen."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Senat hält nicht mehr an der Annahme fest, der Ersatzurlaubsanspruch gehe nach § 251 Abs. 1 BGB in einen Geldanspruch über (E215).",
+    "kennung": "E215",
+    "rn": "11",
+    "zitat": "Soweit der Senat in der Vergangenheit angenommen hat, der an die Stelle des Ersatzurlaubsanspruchs tretende Schadensersatzanspruch in Geld ergäbe sich aus § 251 Abs. 1 BGB (vgl. BAG 6. August 2013 - 9 AZR 956/11 - Rn. 20; 20. April 2012 - 9 AZR 504/10 - Rn. 12), wird daran nicht festgehalten."
+   },
+   {
+    "satz": "Der Senat hat in dieser Entscheidung seine bisherige Rechtsprechung zu den Mitwirkungsobliegenheiten und zum Verfall nach § 7 Abs. 3 BUrlG weiterentwickelt.",
+    "kennung": "E259",
+    "rn": "27",
+    "zitat": "Der Senat entwickelt seine bisherige Rechtsprechung dementsprechend weiter."
+   }
+  ],
+  "offen": "Die Akte beantwortet nicht, ob und unter welchen Voraussetzungen nach E259 für den gesetzlichen Mindesturlaub ein Ersatzurlaubsanspruch wegen Verzugs überhaupt noch entsteht: E259 Rn. 16 beschreibt ihn als Teil der bisherigen Rechtsprechung, E241 Rn. 14 und E250 Rn. 18 (beide älter) wenden ihn noch an. Offen bleibt auch, ob Ausschlussfristen den Anspruch auf Abgeltung von Ersatzurlaub erfassen können (E241 Rn. 52 bejaht das für den Geldanspruch, E241 Leitsatz verneint es für den Ersatzurlaub selbst, E259 Rn. 12 spricht von den Modalitäten des verfallenen Urlaubs). Eine Gesetzesänderung nennt die Akte nicht."
+ }
+]

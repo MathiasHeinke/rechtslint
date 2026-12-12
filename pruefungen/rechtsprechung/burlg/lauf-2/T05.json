@@ -1,0 +1,38 @@
+[
+ {
+  "nr": "T05",
+  "thema": "Freizeitausgleich für Betriebsratstätigkeit ist kein Erholungsurlaub",
+  "paragraf": "§ 1",
+  "frage": "Ist der Freizeitausgleich nach § 37 Abs. 3 BetrVG Erholungsurlaub im Sinne von § 1 BUrlG?",
+  "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+  "fund": false,
+  "rechtsgrundlage": "§ 37 Abs. 3 BetrVG (mit § 106 GewO, § 315 BGB); § 1 BUrlG dient nur zur Abgrenzung",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2012-02-15",
+  "stand": [
+   {
+    "satz": "Die Arbeitsbefreiung wegen in der Freizeit geleisteter Betriebsratstätigkeit dient nicht dem Erholungszweck, ebenso wenig wie tarifvertraglicher Freizeitausgleich für Mehrarbeit Erholungsurlaub ist.",
+    "kennung": "E077",
+    "rn": "30",
+    "zitat": "Ebenso wenig wie etwa ein tarifvertraglich vorgesehener Freizeitausgleich für geleistete Mehrarbeit „Erholungsurlaub“ ist (vgl. BAG 17. Januar 1995 - 3 AZR 399/94 - zu I 2 d bb der Gründe mwN, BAGE 79, 104), dient die Arbeitsbefreiung wegen der in der Freizeit geleisteten Betriebsratstätigkeit dem Erholungszweck."
+   },
+   {
+    "satz": "Bei der Arbeitsbefreiung nach § 37 Abs. 3 BetrVG muss der Arbeitgeber die Wünsche des Betriebsratsmitglieds nicht entsprechend § 7 Abs. 1 Satz 1 BUrlG bevorzugt berücksichtigen.",
+    "kennung": "E077",
+    "rn": "26",
+    "zitat": "Entgegen der Auffassung des Klägers musste die Beklagte bei der Arbeitsbefreiung seine Wünsche nicht entsprechend § 7 Abs. 1 Satz 1 BUrlG bevorzugt berücksichtigen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Nicht ausgeschlossen ist, dass der Arbeitgeber ein geäußertes Anliegen des Betriebsratsmitglieds zur zeitlichen Lage der Arbeitsbefreiung berücksichtigen muss.",
+    "kennung": "E077",
+    "rn": "31",
+    "zitat": "Damit ist nicht ausgeschlossen, dass der Arbeitgeber ein von dem Betriebsratsmitglied geäußertes Anliegen der zeitlichen Lage der Arbeitsbefreiung nach § 37 Abs. 3 Satz 1 und Satz 3 Halbs. 1 BetrVG bei der Freistellung berücksichtigen muss."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung, die den Begriff Erholungsurlaub in § 1 BUrlG allgemein bestimmt. E017 (2010) nennt nur im Tarifzusammenhang Freistellung unter Entgeltfortzahlung (Rn. 26, bei dahinstehender Frage für arbeitnehmerähnliche Personen). E411 (2026-09-30) legt 'bezahlten Erholungsurlaub' unionsrechtskonform für die Mehrarbeitsschwelle eines Tarifvertrags aus, ohne die Abgrenzung zum Freizeitausgleich zu behandeln. Wendesignale und spätere Bezugnahmen fehlen."
+ }
+]

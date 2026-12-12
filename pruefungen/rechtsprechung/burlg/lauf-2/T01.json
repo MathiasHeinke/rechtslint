@@ -1,0 +1,141 @@
+[
+ {
+  "nr": "T01a",
+  "thema": "Entstehen des Urlaubsanspruchs ohne Arbeitsleistung (Krankheit, Ruhen, Freistellung)",
+  "paragraf": "§ 1",
+  "frage": "Entsteht der Anspruch auf bezahlten Erholungsurlaub dem Grunde nach auch für ein Kalenderjahr, in dem der Arbeitnehmer nicht arbeitet?",
+  "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+  "fund": false,
+  "rechtsgrundlage": "§§ 1, 3 Abs. 1 BUrlG selbst (für Krankheit zusätzlich unionsrechtskonforme Auslegung nach Art. 7 RL 2003/88/EG)",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2024-06-19",
+  "stand": [
+   {
+    "satz": "Das Entstehen des Urlaubsanspruchs setzt dem Grunde nach allein das Bestehen des Arbeitsverhältnisses voraus.",
+    "kennung": "E387",
+    "rn": "60",
+    "zitat": "Nach den §§ 1, 3 Abs. 1 BUrlG setzt das Entstehen des Urlaubsanspruchs - dem Grunde nach - allein das Bestehen des Arbeitsverhältnisses voraus."
+   },
+   {
+    "satz": "Weder § 1 BUrlG noch § 2 Satz 1 BUrlG nehmen Arbeitnehmer mit ruhendem Arbeitsverhältnis aus (ständige Rechtsprechung).",
+    "kennung": "E267",
+    "rn": "15",
+    "zitat": "Weder enthält § 1 BUrlG, nach dem ein Arbeitnehmer in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub hat, eine Ausnahmeregelung für den Fall des Ruhens des Arbeitsverhältnisses noch nimmt § 2 Satz 1 BUrlG Arbeitnehmer, deren Arbeitsverhältnis kraft Abrede der Arbeitsvertragsparteien oder aufgrund tariflicher Anordnung ruht, vom Geltungsbereich des Bundesurlaubsgesetzes aus (st. Rspr., vgl. zuletzt BAG 22. Januar 2019 - 9 AZR 10/17 - Rn. 28 mwN)."
+   },
+   {
+    "satz": "Krankheitsbedingte Ausfallzeiten sind bei der Berechnung nur dann wie Zeiten geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war.",
+    "kennung": "E372",
+    "rn": "21",
+    "zitat": "Bei unionsrechtskonformem Verständnis sind krankheitsbedingte Ausfallzeiten bei der Berechnung des Urlaubsanspruchs nur wie Zeiten mit geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Befindet sich der Arbeitnehmer das ganze Kalenderjahr im unbezahlten Sonderurlaub, steht ihm mangels Arbeitspflicht kein gesetzlicher Urlaubsanspruch zu (siehe T01b).",
+    "kennung": "E267",
+    "rn": "17",
+    "zitat": "Dies führt dazu, dass einem Arbeitnehmer, der sich im gesamten Kalenderjahr im unbezahlten Sonderurlaub befindet, mangels Arbeitspflicht kein gesetzlicher Anspruch auf Erholungsurlaub zusteht."
+   },
+   {
+    "satz": "Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.",
+    "kennung": "E387",
+    "rn": "65",
+    "zitat": "Der Arbeitnehmer erwirbt deshalb im Regelfall während einer solchen Freistellung, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, den Urlaubsanspruch, obwohl er nicht arbeitet"
+   },
+   {
+    "satz": "Wurde die Arbeitsleistung längere Zeit aus gesundheitlichen Gründen nicht erbracht, steht der Urlaubsanspruch nicht zur Disposition der Tarifvertragsparteien.",
+    "kennung": "E378",
+    "rn": "23",
+    "zitat": "Der Anspruch auf bezahlten Erholungsurlaub steht auch dann nicht zur Disposition der Tarifvertragsparteien, wenn die geschuldete Arbeitsleistung längere Zeit aus gesundheitlichen Gründen nicht erbracht wurde."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte nennt keine Entscheidung nach E387 zu Krankheit oder Ruhen als solchen; für die Krankheit stützt sich der Stand auf E372 (2023). Zum Ruhen aus anderen Gründen als Sonderurlaub (zum Beispiel Elternzeit nach BEEG) nennt die Akte nur E058 (2011) und keine jüngere Entscheidung."
+ },
+ {
+  "nr": "T01b",
+  "thema": "Umfang des Urlaubs bei fehlender Arbeitspflicht (Sonderurlaub, Altersteilzeit-Freistellung, Kurzarbeit Null, Freistellung)",
+  "paragraf": "§ 1",
+  "frage": "Wie wirkt sich der Wegfall der Arbeitspflicht im Kalenderjahr (unbezahlter Sonderurlaub, Freistellungsphase der Altersteilzeit, Kurzarbeit Null, unbezahlte Freistellung) auf den Urlaubsanspruch „in jedem Kalenderjahr“ aus?",
+  "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+  "fund": true,
+  "rechtsgrundlage": "§ 1 iVm. § 3 Abs. 1 BUrlG (Berechnung nach Tagen mit Arbeitspflicht), unionsrechtlich gestützt auf Art. 7 RL 2003/88/EG",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "stand_datum": "2025-08-19",
+  "stand": [
+   {
+    "satz": "Die Anzahl der Urlaubstage hängt von der Anzahl der Tage mit Arbeitspflicht ab.",
+    "kennung": "E387",
+    "rn": "60",
+    "zitat": "Ausgehend hiervon hängt die Anzahl der Urlaubstage von der Anzahl der Tage mit Arbeitspflicht ab."
+   },
+   {
+    "satz": "Wochentage ohne Arbeitspflicht sind nicht urlaubsrelevant.",
+    "kennung": "E403",
+    "rn": "27",
+    "zitat": "Wochentage, an denen keine Arbeitspflicht besteht, sind nicht urlaubsrelevant."
+   },
+   {
+    "satz": "Die Erfüllung des Urlaubsanspruchs setzt die Freistellung von der Arbeit und damit eine Arbeitspflicht im Freistellungszeitraum voraus.",
+    "kennung": "E403",
+    "rn": "16",
+    "zitat": "Das Landesarbeitsgericht ist zunächst zutreffend davon ausgegangen, dass die Erfüllung des Urlaubsanspruchs die Freistellung von der Arbeit und damit das Bestehen einer Arbeitspflicht im Freistellungszeitraum voraussetzt."
+   },
+   {
+    "satz": "Für Zeiten des unbezahlten Sonderurlaubs besteht grundsätzlich kein gesetzlicher Urlaubsanspruch.",
+    "kennung": "E268",
+    "rn": "Leitsatz",
+    "zitat": "Für Zeiten des unbezahlten Sonderurlaubs besteht grundsätzlich kein gesetzlicher Anspruch des Arbeitnehmers auf bezahlten Erholungsurlaub."
+   },
+   {
+    "satz": "In der Freistellungsphase der Altersteilzeit steht dem Arbeitnehmer mangels Arbeitspflicht kein gesetzlicher Urlaubsanspruch zu.",
+    "kennung": "E278",
+    "rn": "Leitsatz",
+    "zitat": "Einem Arbeitnehmer, der sich in der Freistellungsphase der Altersteilzeit befindet, steht mangels Arbeitspflicht kein gesetzlicher Anspruch auf Erholungsurlaub zu."
+   },
+   {
+    "satz": "Entfällt die Arbeitspflicht durch wirksam eingeführte Kurzarbeit an ganzen Arbeitstagen, ist der Urlaubsanspruch entsprechend § 3 Abs. 1 BUrlG umzurechnen.",
+    "kennung": "E372",
+    "rn": "13",
+    "zitat": "Eine Anpassung des Urlaubsanspruchs durch Umrechnung entsprechend § 3 Abs. 1 BUrlG ist auch dann vorzunehmen, wenn die Arbeitspflicht infolge einer wirksam eingeführten Kurzarbeit an ganzen Arbeitstagen entfällt."
+   },
+   {
+    "satz": "Erkrankt der Arbeitnehmer während wirksam eingeführter Kurzarbeit Null, sind die ausgefallenen Arbeitstage bei der Berechnung nicht Zeiten mit Arbeitspflicht gleichzustellen.",
+    "kennung": "E372",
+    "rn": "Leitsatz",
+    "zitat": "Erkrankt der Arbeitnehmer in einem Zeitraum, für den - wirksam - Kurzarbeit \"null\" eingeführt worden ist, sind die ausgefallenen Arbeitstage bei der Berechnung des Urlaubsumfangs nicht Zeiten mit Arbeitspflicht gleichzustellen."
+   },
+   {
+    "satz": "Im entschiedenen Fall einer fünfmonatigen unbezahlten Freistellung wegen fehlenden Immunitätsnachweises nach § 20a IfSG aF war der Freistellungszeitraum mit null Arbeitstagen anzusetzen und der Urlaubsanspruch neu zu berechnen.",
+    "kennung": "E387",
+    "rn": "64",
+    "zitat": "Der Zeitraum dieser Freistellung ist bei der Berechnung des Urlaubsanspruchs mit „null“ Arbeitstagen in Ansatz zu bringen und der Umfang des Urlaubsanspruchs der Klägerin unter Berücksichtigung der Freistellungszeit neu zu berechnen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Nach der vom Senat wiedergegebenen Rechtsprechung des EuGH gilt die Prämisse tatsächlicher Arbeit nicht, wenn das Nichtarbeiten nicht vorhersehbar und vom Willen des Arbeitnehmers unabhängig ist.",
+    "kennung": "E387",
+    "rn": "61",
+    "zitat": "Etwas anderes gilt nur, wenn der Umstand, dass der Arbeitnehmer nicht gearbeitet hat, nicht vorhersehbar und vom Willen des Arbeitnehmers unabhängig ist"
+   },
+   {
+    "satz": "Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.",
+    "kennung": "E387",
+    "rn": "65",
+    "zitat": "Der Arbeitnehmer erwirbt deshalb im Regelfall während einer solchen Freistellung, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, den Urlaubsanspruch, obwohl er nicht arbeitet"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Senat hält nicht mehr an der Annahme fest, der auf Zeiträume unbezahlten Sonderurlaubs entfallende Urlaubsanspruch sei nach der ausgesetzten Arbeitszeit zu berechnen und das Kalenderjahr nicht in Zeitabschnitte zu unterteilen (E149, E267).",
+    "kennung": "E267",
+    "rn": "17",
+    "zitat": "Soweit der Senat demgegenüber bisher angenommen hat, dass der auf Zeiträume eines unbezahlten Sonderurlaubs entfallende Urlaubsanspruch nach Maßgabe der ausgesetzten Arbeitszeit zu berechnen sei (BAG 6. Mai 2014 - 9 AZR 678/12 - Rn. 14, BAGE 148, 115) und im Falle eines unterjährigen Wechsels der Arbeitszeitverteilung der kalenderjährig bestimmte Urlaubsanspruch nicht in Zeitabschnitte unterteilt werden könne (BAG 14. März 2017 - 9 AZR 7/16 - Rn. 14), wird daran nicht festgehalten."
+   }
+  ],
+  "offen": "Die Akte nennt keine Entscheidung nach 2019 zum unbezahlten Sonderurlaub und zur Altersteilzeit-Freistellung als eigenem Streitgegenstand; für Kurzarbeit Null stehen E331 und E372, für die Freistellung wegen § 20a IfSG aF nur E387. Ob die Berechnung nach Tagen mit Arbeitspflicht auch für vertraglichen Mehrurlaub gilt, beantwortet die Akte nicht (E387 Rn. 64 betrifft einen Vertrag, der den Mehrurlaub wie den gesetzlichen Mindesturlaub behandelt). Kurzarbeit, die nicht ganze Arbeitstage ausfallen lässt, ist nicht behandelt."
+ }
+]

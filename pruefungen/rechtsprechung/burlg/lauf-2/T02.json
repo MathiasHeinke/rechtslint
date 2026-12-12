@@ -1,0 +1,81 @@
+[
+  {
+    "nr": "T02",
+    "thema": "Urlaubszeiten bei tariflichen Schwellenwerten für Mehrarbeitszuschläge",
+    "paragraf": "§ 1",
+    "frage": "Dürfen tarifliche Regelungen die Urlaubsnahme nachteilig behandeln, insbesondere indem Urlaubsstunden bei Schwellenwerten für Mehrarbeitszuschläge nicht mitzählen?",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+    "fund": true,
+    "rechtsgrundlage": "§ 1 BUrlG in unionsrechtskonformer Auslegung (Art. 7 Abs. 1 RL 2003/88/EG, Art. 31 Abs. 2 GRC)",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand_datum": "2026-09-30",
+    "stand": [
+      {
+        "satz": "Eine tarifliche Mehrarbeitsregelung ist in Übereinstimmung mit § 1 BUrlG in seinem unionsrechtlichen Verständnis so auszulegen, dass Zeiten bezahlten Erholungsurlaubs beim Erreichen des Schwellenwerts für zuschlagspflichtige Mehrarbeit einbezogen werden.",
+        "kennung": "E411",
+        "rn": "12",
+        "zitat": "Die Regelungen sind in Übereinstimmung mit § 1 BUrlG in seinem unionsrechtlichen Verständnis und damit gesetzeskonform dahin auszulegen, dass auch Zeiten bezahlten Erholungsurlaubs bei der Berechnung der monatlichen Anzahl von 173 Stunden, ab deren Überschreiten zuschlagspflichtige Mehrarbeit anfällt, einzubeziehen sind."
+      },
+      {
+        "satz": "Nur ein Verständnis der Tarifnorm, nach dem genommene Urlaubsstunden beim Erreichen der Schwelle mitzählen, ist im Hinblick auf § 1 BUrlG gesetzeskonform.",
+        "kennung": "E411",
+        "rn": "21",
+        "zitat": "Nur ein Verständnis von § 2 Ziff. 5 METV, nach dem auch genommene „Urlaubsstunden“ beim Erreichen der Schwelle von 173 Stunden mitzuzählen sind, wäre im Hinblick auf § 1 BUrlG gesetzeskonform."
+      },
+      {
+        "satz": "Die Auslegung stützt sich auf das unionsrechtskonforme Verständnis des Begriffs „bezahlten Erholungsurlaub“ in § 1 BUrlG.",
+        "kennung": "E411",
+        "rn": "16",
+        "zitat": "Diese Vorgaben sind durch unionsrechtskonforme Auslegung des Begriffs „bezahlten Erholungsurlaub“ in § 1 BUrlG (vgl. EuGH 6. November 2018 - C-684/16 - [Max-Planck-Gesellschaft zur Förderung der Wissenschaften] Rn. 58 f.) und eine - dadurch gebotene - gesetzeskonforme Auslegung von § 2 Ziff. 5 iVm. Ziff. 1 Satz 4 METV umzusetzen."
+      },
+      {
+        "satz": "Ein mit § 1 BUrlG nicht zu vereinbarender Anreiz, auf Urlaub zu verzichten, kann nach nationalem Recht auch in Tarifverträgen nicht wirksam vereinbart werden.",
+        "kennung": "E345",
+        "rn": "16",
+        "zitat": "Ein mit § 1 BUrlG nicht zu vereinbarender Anreiz, auf Urlaub zu verzichten, kann nach nationalem Recht auch in Tarifverträgen nicht wirksam vereinbart werden."
+      },
+      {
+        "satz": "Bei einem Tarifverständnis, nach dem Urlaubszeiten nicht als „gearbeitet“ gelten, wäre ein wirtschaftlicher Anreiz zum Urlaubsverzicht mit den Zielen von Art. 7 der Richtlinie 2003/88/EG nicht zu vereinbaren; dem ist durch gesetzeskonforme Auslegung zu begegnen.",
+        "kennung": "E363",
+        "rn": "18",
+        "zitat": "Dem ist durch eine gesetzeskonforme Auslegung zu begegnen, der zufolge auch Urlaubszeiten als „gearbeitet“ gelten."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Die gesetzeskonforme Auslegung der Schwellenregel erfasst in dieser Entscheidung auch den tariflichen Mehrurlaub, weil die Tarifnorm bei den berücksichtigungsfähigen Stunden nicht zwischen gesetzlichem und tariflichem Urlaub unterscheidet.",
+        "kennung": "E411",
+        "rn": "26",
+        "zitat": "Anders als die Beklagte meint, kann die gesetzeskonforme Auslegung von § 2 Ziff. 5 METV nicht auf den gesetzlichen Mindesturlaub aus § 1 BUrlG und den akzessorischen Zusatzurlaub für schwerbehinderte Menschen (§ 208 Abs. 1 Satz 1 SGB IX) beschränkt bleiben, sondern bezieht auch den tariflichen Mehrurlaub mit ein."
+      },
+      {
+        "satz": "Tarifvertragsparteien dürfen die Gewährung von tariflichem Mehrurlaub grundsätzlich von einer tatsächlichen Arbeitsleistung abhängig machen.",
+        "kennung": "E363",
+        "rn": "17",
+        "zitat": "Sie dürfen deshalb die Gewährung von tariflichem Mehrurlaub grundsätzlich von einer tatsächlichen Arbeitsleistung abhängig machen."
+      },
+      {
+        "satz": "Wegen Krankheit ausgefallene Arbeitsstunden sind nach dieser Entscheidung nicht als anrechnungsfähige Stunden zu behandeln.",
+        "kennung": "E411",
+        "rn": "30",
+        "zitat": "Die den Vorgaben des § 1 BUrlG entsprechende - gesetzeskonforme - Auslegung von § 2 Ziff. 5 METV gebietet es nicht, wegen Krankheit ausgefallene Arbeitsstunden im Rahmen von § 2 Ziff. 5 METV als anrechnungsfähige Stunden zu behandeln."
+      },
+      {
+        "satz": "Ob ein in der Tarifnorm angelegter Mechanismus geeignet sein kann, Arbeitnehmer vom Urlaub abzuhalten, hat nach dem EuGH das nationale Gericht zu prüfen.",
+        "kennung": "E411",
+        "rn": "15",
+        "zitat": "Ob ein solcher - in der Tarifnorm angelegter - Mechanismus geeignet sein kann, Arbeitnehmer davon abzuhalten, von ihrem Recht auf bezahlten Jahresurlaub Gebrauch zu machen, hat das nationale Gericht zu prüfen"
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Der 5. Senat hält an seiner früheren Annahme zu einer Vorgängerregelung des Tarifvertrags, Arbeitszeiten lägen nur bei erfüllten Hauptleistungspflichten vor, angesichts der unionsrechtlichen Vorgaben nicht mehr fest.",
+        "kennung": "E411",
+        "rn": "20",
+        "zitat": "Soweit der Senat für eine Vorgängerregelung zum hiesigen Tarifvertrag angenommen hat, Arbeitszeiten lägen nur dann vor, wenn die Hauptleistungspflichten erfüllt würden (vgl. BAG 11. Juni 2008 - 5 AZR 389/07 - Rn. 14), hält er - angesichts der unionsrechtlichen Vorgaben - hieran nicht mehr fest."
+      }
+    ],
+    "offen": "Die Akte beantwortet nicht, ob die Regel über Mehrarbeitszuschläge und Tarifnormen mit Anspruchsvoraussetzung „gearbeitet“ hinaus für andere tarifliche Schwellen oder Leistungen gilt; E411 legt eine einzelne Tarifnorm aus und stellt auf deren Wortlaut ab. Ob der Anreiz im Einzelfall tatsächlich besteht, bleibt Prüfung des nationalen Gerichts (E411 Rn. 15)."
+  }
+]

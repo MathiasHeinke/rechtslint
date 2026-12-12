@@ -1,0 +1,93 @@
+[
+  {
+    "nr": "T04",
+    "thema": "Zusatzurlaub schwerbehinderter Menschen folgt dem Mindesturlaub",
+    "paragraf": "§ 1",
+    "frage": "Folgt der Zusatzurlaub schwerbehinderter Menschen den Regeln des gesetzlichen Mindesturlaubs (Entstehen, Verfall, Abgeltung, Unabdingbarkeit)?",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+    "fund": false,
+    "rechtsgrundlage": "§ 208 Abs. 1 Satz 1 und Abs. 3 SGB IX (bis 31.12.2017 § 125 Abs. 1 Satz 1 und Abs. 3 SGB IX aF); das Bundesurlaubsgesetz wird nur über den Grundsatz der urlaubsrechtlichen Akzessorietät angewandt",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2022-04-26",
+    "stand": [
+      {
+        "satz": "Der Zusatzurlaub für schwerbehinderte Menschen teilt grundsätzlich das rechtliche Schicksal des gesetzlichen Mindesturlaubs, vorbehaltlich nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen.",
+        "kennung": "E339",
+        "rn": "14",
+        "zitat": "Der Zusatzurlaub für schwerbehinderte Menschen teilt - vorbehaltlich nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen - grundsätzlich das rechtliche Schicksal des gesetzlichen Mindesturlaubs (st. Rspr., vgl. zB BAG 10. März 2020 - 9 AZR 109/19 - Rn. 11; 22. Januar 2019 - 9 AZR 149/17 - Rn. 26)."
+      },
+      {
+        "satz": "Die Vorschriften über Entstehung, Übertragung, Kürzung und Abgeltung des gesetzlichen Mindesturlaubs sind nach dem Grundsatz der urlaubsrechtlichen Akzessorietät auf den Zusatzurlaub anzuwenden.",
+        "kennung": "E339",
+        "rn": "14",
+        "zitat": "Die Vorschriften über die Entstehung, Übertragung, Kürzung und Abgeltung des gesetzlichen Mindesturlaubs sind jedoch nach dem Grundsatz der urlaubsrechtlichen Akzessorietät auf den Anspruch schwerbehinderter Menschen auf Zusatzurlaub nach § 125 Abs. 1 Satz 1 SGB IX aF bzw. § 208 Abs. 1 Satz 1 SGB IX anzuwenden (vgl. hierzu im Einzelnen BAG 23. März 2010 - 9 AZR 128/09 - Rn. 66 ff., BAGE 134, 1)."
+      },
+      {
+        "satz": "Die Befristung des Zusatzurlaubs setzt wie die des gesetzlichen Mindesturlaubs grundsätzlich voraus, dass der Arbeitgeber seine Aufforderungs- und Hinweisobliegenheiten erfüllt hat.",
+        "kennung": "E339",
+        "rn": "13",
+        "zitat": "Die Befristung des Anspruchs auf Zusatzurlaub für schwerbehinderte Menschen nach § 125 Abs. 1 Satz 1 SGB IX aF bzw. § 208 Abs. 1 Satz 1 SGB IX setzt, wie die des gesetzlichen Mindesturlaubs, grundsätzlich voraus, dass der Arbeitgeber den Arbeitnehmer durch Erfüllung seiner Aufforderungs- und Hinweisobliegenheiten in die Lage versetzt hat, den Urlaubsanspruch zu verwirklichen (BAG 30. November 2021 - 9 AZR 143/21 - Rn. 16)."
+      },
+      {
+        "satz": "Der Anspruch auf Zusatzurlaub entsteht auch unabhängig davon, ob der Arbeitgeber von der Schwerbehinderteneigenschaft Kenntnis hatte.",
+        "kennung": "E339",
+        "rn": "8",
+        "zitat": "Der Anspruch auf Zusatzurlaub entsteht auch unabhängig davon, ob der Arbeitgeber von der Schwerbehinderteneigenschaft des Arbeitnehmers Kenntnis hatte (vgl. BAG 30. November 2021 - 9 AZR 143/21 - Rn. 11 mwN)."
+      },
+      {
+        "satz": "Der Zusatzurlaub bildet zusammen mit dem bezahlten Erholungsurlaub aus §§ 1, 3 Abs. 1 BUrlG den Mindesturlaub für schwerbehinderte Menschen, und wegen der urlaubsrechtlichen Akzessorietät gilt für ihn Entsprechendes wie für den gesetzlichen Mindesturlaub.",
+        "kennung": "E338",
+        "rn": "35",
+        "zitat": "Aufgrund seiner sog. urlaubsrechtlichen Akzessorietät gilt Entsprechendes für den Zusatzurlaub für schwerbehinderte Menschen, der zusammen mit dem bezahlten Erholungsurlaub aus §§ 1, 3 Abs. 1 BUrlG den Mindesturlaub für diese Personengruppe bildet."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Der Zusatzurlaub unterliegt nicht unionsrechtlichen Vorgaben; der nationale Gesetzgeber kann über den Mindestjahresurlaub von vier Wochen hinausgehende Urlaubs- und Abgeltungsansprüche frei regeln.",
+        "kennung": "E339",
+        "rn": "14",
+        "zitat": "Der Anspruch schwerbehinderter Menschen auf Zusatzurlaub nach § 125 Abs. 1 Satz 1 SGB IX aF bzw. § 208 Abs. 1 Satz 1 SGB IX unterliegt zwar nicht unionsrechtlichen Vorgaben, denn der nationale Gesetzgeber kann Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln."
+      },
+      {
+        "satz": "Hat der Arbeitgeber keine Kenntnis von der Schwerbehinderung und ist sie nicht offenkundig, verfällt der Zusatzurlaub auch dann nach § 7 Abs. 3 BUrlG, wenn der Arbeitgeber seinen Aufforderungs- und Hinweisobliegenheiten nicht nachgekommen ist.",
+        "kennung": "E339",
+        "rn": "17",
+        "zitat": "Hat der Arbeitgeber keine Kenntnis von der Schwerbehinderung des Arbeitnehmers und ist diese nicht offenkundig, verfällt der Anspruch auf Zusatzurlaub auch dann gem. § 7 Abs. 3 BUrlG mit Ablauf des Urlaubsjahrs oder eines zulässigen Übertragungszeitraums, wenn der Arbeitgeber seinen Aufforderungs- und Hinweisobliegenheiten nicht nachgekommen ist (BAG 30. November 2021 - 9 AZR 143/21 - Rn. 20 ff. mit ausführlicher Begründung)."
+      },
+      {
+        "satz": "Weist der Arbeitnehmer den Arbeitgeber nicht auf ein eingeleitetes Anerkennungsverfahren hin, muss er davon ausgehen, dass der Zusatzurlaub nach § 7 Abs. 3 BUrlG verfällt.",
+        "kennung": "E339",
+        "rn": "18",
+        "zitat": "Weist er den Arbeitgeber nicht auf das eingeleitete Antragsverfahren hin, muss er davon ausgehen, dass der Zusatzurlaub nach § 7 Abs. 3 BUrlG verfällt, weil er in dieser Situation nicht auf Veranlassung des Arbeitgebers davon abgehalten wird, seine Rechte geltend zu machen (vgl. BAG 30. November 2021 - 9 AZR 143/21 - Rn. 24 unter Hinweis auf EuGH 6. November 2018 - C-684/16 - [Max-Planck-Gesellschaft zur Förderung der Wissenschaften] Rn. 43)."
+      },
+      {
+        "satz": "Unterrichtet der objektiv schwerbehinderte Arbeitnehmer den Arbeitgeber über seinen noch nicht beschiedenen Anerkennungsantrag, setzen Befristung und Verfall des Zusatzurlaubs grundsätzlich die Erfüllung der Aufforderungs- und Hinweisobliegenheiten voraus.",
+        "kennung": "E339",
+        "rn": "19",
+        "zitat": "d) Unterrichtet der (objektiv schwerbehinderte) Arbeitnehmer den Arbeitgeber über seinen (noch nicht beschiedenen) Antrag auf Anerkennung der Schwerbehinderteneigenschaft, setzen Befristung und Verfall des Anspruchs auf Zusatzurlaub grundsätzlich die Erfüllung der Aufforderungs- und Hinweisobliegenheiten durch den Arbeitgeber voraus."
+      },
+      {
+        "satz": "Die Ungewissheit über das Ergebnis des Feststellungsverfahrens ist kein in der Person des Arbeitnehmers liegender Übertragungsgrund.",
+        "kennung": "E339",
+        "rn": "28",
+        "zitat": "Die Ungewissheit über das Ergebnis des versorgungsamtlichen Feststellungsverfahrens ist kein in der Person des Arbeitnehmers liegender Übertragungsgrund (BAG 21. Februar 1995 - 9 AZR 746/93 - zu I 3 b der Gründe; 13. Juni 1991 - 8 AZR 360/90 - zu 4 der Gründe)."
+      },
+      {
+        "satz": "Eine auch nur teilweise Überschneidung des Zusatzurlaubs mit sonstigen Urlaubsansprüchen ist rechtlich ausgeschlossen, es sei denn, der Arbeits- oder Tarifvertrag räumt den Zusatzurlaub konstitutiv ein.",
+        "kennung": "E338",
+        "rn": "32",
+        "zitat": "Eine auch nur teilweise Überschneidung des insoweit selbstständigen Anspruchs auf Zusatzurlaub mit sonstigen Urlaubsansprüchen ist damit rechtlich ausgeschlossen, es sei denn, der Arbeits- oder Tarifvertrag räumt dem schwerbehinderten Arbeitnehmer konstitutiv einen Anspruch auf Schwerbehindertenzusatzurlaub ein."
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Die Initiativlast bei der Gewährung und Inanspruchnahme des Zusatzurlaubs liegt nunmehr nicht mehr beim Arbeitnehmer, sondern beim Arbeitgeber.",
+        "kennung": "E339",
+        "rn": "20",
+        "zitat": "Anders verteilt ist nunmehr aber die Initiativlast bei der Gewährung und Inanspruchnahme des Zusatzurlaubs, die nicht mehr beim Arbeitnehmer (so noch BAG 26. Juni 1986 - 8 AZR 266/84 - zu I 2 a der Gründe, aaO; 28. Januar 1982 - 6 AZR 636/79 - zu 3 a der Gründe, BAGE 37, 379), sondern beim Arbeitgeber liegt."
+      }
+    ],
+    "offen": "Die Akte enthält zur Abgeltung des Zusatzurlaubs nur den Leitsatz von E013 (2010) und keine jüngere Entscheidung dazu. Zur Unabdingbarkeit (§ 13 BUrlG) beim Zusatzurlaub gibt es nur den Vorbehalt in E339 Rn. 14 und die Bemerkung in E329 Rn. 24, keine eigenständige Prüfung. Der Wortlaut des § 125/§ 208 SGB IX selbst steht nicht in der Akte."
+  }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "nr": "T31",
+  "thema": "Übertragung des Urlaubs auf das Folgejahr",
+  "paragraf": "§ 7 Abs. 3 Satz 2",
+  "frage": "Wie vollzieht sich die Übertragung des Urlaubs auf das nächste Kalenderjahr, und was gilt am Ende des Übertragungszeitraums?",
+  "wortlaut_zitat": "Eine Übertragung des Urlaubs auf das nächste Kalenderjahr ist nur statthaft, wenn dringende betriebliche oder in der Person des Arbeitnehmers liegende Gründe dies rechtfertigen.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 BUrlG selbst, richtlinienkonform ausgelegt nach Art. 7 der Richtlinie 2003/88/EG (Mitwirkungsobliegenheiten des Arbeitgebers)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2022-12-20",
+  "stand": [
+   {
+    "satz": "Liegen die Voraussetzungen einer Übertragung nach § 7 Abs. 3 Satz 2 BUrlG vor, wird der Urlaub „von selbst“ auf die ersten drei Monate des Folgejahres übertragen.",
+    "kennung": "E354",
+    "rn": "14",
+    "zitat": "Liegen die Voraussetzungen einer Übertragung des Urlaubs nach § 7 Abs. 3 Satz 2 oder Satz 4 BUrlG vor, wird der Urlaub „von selbst“ auf die ersten drei Monate des Folgejahres übertragen (vgl. BAG 24. März 2009 - 9 AZR 983/07 - Rn. 52, BAGE 130, 119)."
+   },
+   {
+    "satz": "Der übertragene Urlaubsanspruch kann grundsätzlich nur dann mit Ablauf des Übertragungszeitraums untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, den Urlaub noch im Übertragungszeitraum zu nehmen, und auf den Verfall hinweist.",
+    "kennung": "E354",
+    "rn": "14",
+    "zitat": "Der Urlaubsanspruch kann in diesem Fall grundsätzlich nur dann mit Ablauf des Übertragungszeitraums untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, seinen Urlaub noch innerhalb des Übertragungszeitraums zu nehmen, und ihn darauf hinweist, dass der Urlaubsanspruch anderenfalls erlischt (vgl. BAG 19. Februar 2019 - 9 AZR 423/16 - Rn. 43, BAGE 165, 376)."
+   },
+   {
+    "satz": "Die Erfüllung der Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung dafür, dass das Fristenregime des § 7 Abs. 3 BUrlG eingreift.",
+    "kennung": "E354",
+    "rn": "13",
+    "zitat": "Die Erfüllung der hieraus in richtlinienkonformer Auslegung abgeleiteten Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung für das Eingreifen des urlaubsrechtlichen Fristenregimes des § 7 Abs. 3 BUrlG (vgl. im Einzelnen BAG 19. Februar 2019 - 9 AZR 423/16 - Rn. 21 ff., BAGE 165, 376, zu den inhaltlichen Anforderungen an die Mitwirkungsobliegenheiten vgl. Rn. 39 ff.)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Während der Elternzeit gehen die Sonderregelungen des § 17 BEEG den Befristungsregelungen in § 7 Abs. 3 BUrlG vor, sodass der Urlaub weder im laufenden Jahr noch in den ersten drei Monaten des Folgejahrs gewährt und genommen werden muss.",
+    "kennung": "E377",
+    "rn": "14",
+    "zitat": "Der Urlaub muss weder nach § 7 Abs. 3 Satz 1 BUrlG im laufenden Kalenderjahr noch nach § 7 Abs. 3 Satz 2 und 3 BUrlG in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden."
+   },
+   {
+    "satz": "Ein Tarifvertrag kann auf Übertragungsgründe verzichten; im dort geprüften Manteltarifvertrag wurde dadurch das Urlaubsjahr bis zum 31. März des Folgejahres ausgedehnt.",
+    "kennung": "E367",
+    "rn": "16",
+    "zitat": "Dieser Verzicht auf Übertragungsgründe führt im Ergebnis dazu, dass das Urlaubsjahr über das Kalenderjahr bis zum 31. März des Folgejahres ausgedehnt wird (vgl. BAG 9. März 2021 - 9 AZR 310/20 - Rn. 16)."
+   },
+   {
+    "satz": "Für tariflichen Zusatzurlaub nahm das Gericht 2017 an, dass eine Übertragung auch erfolgt, wenn der Zusatzurlaub so spät im Jahr entstanden war, dass er faktisch nicht mehr genommen werden konnte.",
+    "kennung": "E225",
+    "rn": "39",
+    "zitat": "Das Landesarbeitsgericht wird allerdings beachten müssen, dass eine Übertragung auch dann erfolgte, wenn der Zusatzurlaub erst so spät im Jahr 2013 bzw. 2014 entstanden war, dass er faktisch nicht mehr genommen werden konnte (für den Zusatzurlaub nach § 27 Abs. 3.1 TVöD-K BAG 12. Dezember 2012 - 10 AZR 192/11 - Rn. 34)."
+   },
+   {
+    "satz": "In einem Fall von 2017 war die Arbeitnehmerin für das Vorliegen von Übertragungsgründen darlegungsbelastet.",
+    "kennung": "E216",
+    "rn": "71",
+    "zitat": "Zu Übertragungsgründen hat die insoweit darlegungsbelastete Klägerin schon keinen Vortrag gehalten."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte nennt keine jüngere Entscheidung, die selbst bestimmt, welche Gründe eine Übertragung des gesetzlichen Urlaubs nach Satz 2 rechtfertigen; die Beispiele (persönliche Gründe, spätes Entstehen) betreffen tariflichen Zusatzurlaub aus 2012 und 2017. E357 (2023-01-31) wiederholt die Mitwirkungslinie, ist aber jünger als E354 und wurde nicht zusätzlich zitiert. Eine Änderung der Rechtsprechung zur Übertragung selbst spricht keine Randnummer der Akte ausdrücklich aus."
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "nr": "T16",
+  "thema": "Keine Zwölftelung bei Ausscheiden in der zweiten Jahreshälfte",
+  "paragraf": "§ 5 Abs. 1 Buchst. c",
+  "frage": "Darf der gesetzliche Mindesturlaub gekürzt (gezwölftelt) werden, wenn der Arbeitnehmer nach erfüllter Wartezeit in der zweiten Jahreshälfte ausscheidet?",
+  "wortlaut_zitat": "c) wenn er nach erfüllter Wartezeit in der ersten Hälfte eines Kalenderjahrs aus dem Arbeitsverhältnis ausscheidet.",
+  "fund": true,
+  "rechtsgrundlage": "§ 5 Abs. 1 Buchst. c BUrlG im Umkehrschluss, § 13 Abs. 1 Satz 1 iVm. §§ 1, 3 Abs. 1 BUrlG",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2022-07-05",
+  "stand": [
+   {
+    "satz": "Endet das Arbeitsverhältnis nach erfüllter Wartezeit in der zweiten Jahreshälfte, findet die Regelung über den Teilurlaub nach dem Umkehrschluss aus § 5 Abs. 1 Buchst. c BUrlG keine Anwendung.",
+    "kennung": "E341",
+    "rn": "43",
+    "zitat": "Endet das Arbeitsverhältnis eines Arbeitnehmers nach erfüllter Wartezeit in der zweiten Jahreshälfte, folgt im Umkehrschluss aus § 5 Abs. 1 Buchst. c BUrlG, dass die Regelung über den Teilurlaub keine Anwendung findet (vgl. BAG 9. August 2016 - 9 AZR 51/16 - Rn. 16)."
+   },
+   {
+    "satz": "In diesem Fall verbleibt es, sofern nicht anderweitige Kürzungsregelungen eingreifen, beim ungekürzten Urlaubsanspruch.",
+    "kennung": "E341",
+    "rn": "43",
+    "zitat": "Es verbleibt in diesem Fall, sofern nicht anderweitige Kürzungsregelungen eingreifen, beim ungekürzten Urlaubsanspruch (BAG 19. März 2019 - 9 AZR 495/17 - Rn. 27, BAGE 166, 189)."
+   },
+   {
+    "satz": "Die Rechtsprechung leitet aus § 5 Abs. 1 Buchst. c BUrlG im Umkehrschluss ab, dass eine Zwölftelung des gesetzlichen Mindesturlaubs bei Beendigung in der zweiten Jahreshälfte nach erfüllter Wartezeit unzulässig ist.",
+    "kennung": "E282",
+    "rn": "24",
+    "zitat": "Daraus hat die Rechtsprechung im Umkehrschluss hergeleitet, dass eine Zwölftelung des gesetzlichen Mindesturlaubs nach §§ 1, 3 BUrlG bei Beendigung des Arbeitsverhältnisses in der zweiten Jahreshälfte nach erfüllter Wartezeit unzulässig ist (BAG 9. August 2016 - 9 AZR 51/16 - Rn. 16 mwN)."
+   },
+   {
+    "satz": "Eine tarifliche Zwölftelung des gesetzlichen Urlaubsanspruchs nach erfüllter Wartezeit ist nach § 13 Abs. 1 Satz 1 iVm. § 3 Abs. 1 BUrlG unzulässig.",
+    "kennung": "E136",
+    "rn": "18",
+    "zitat": "Eine tarifliche Zwölftelung des gesetzlichen Urlaubsanspruchs nach erfüllter Wartezeit ist nach § 13 Abs. 1 Satz 1 iVm. § 3 Abs. 1 BUrlG unzulässig (BAG 20. Januar 2009 - 9 AZR 650/07 - Rn. 21)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Beim vertraglichen Mehrurlaub steht dem Erlöschen bei einem unterjährigen Ausscheiden weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht entgegen.",
+    "kennung": "E271",
+    "rn": "63",
+    "zitat": "Soweit von der Kürzung nach § 11 (5) Satz 1 Arbeitsvertrag aber der vertragliche Mehrurlaub betroffen ist, steht dem Erlöschen des Mehrurlaubs bei einem unterjährigen Ausscheiden weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht entgegen (vgl. BAG 12. März 2013 - 9 AZR 292/11 - Rn. 15)."
+   },
+   {
+    "satz": "Der Anwendungsbereich des § 5 Abs. 1 Buchst. c BUrlG und des daraus hergeleiteten Umkehrschlusses ist auf die Beendigung des Arbeitsverhältnisses zugeschnitten und nicht auf die Elternzeit übertragbar.",
+    "kennung": "E266",
+    "rn": "28",
+    "zitat": "Der Anwendungsbereich des § 5 Abs. 1 Buchst. c BUrlG und des daraus hergeleiteten Umkehrschlusses ist auf die besondere Situation der Beendigung des Arbeitsverhältnisses zugeschnitten."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung nach 2022, die die Frage der zweiten Jahreshälfte selbst behandelt; E397 und E389 (erste Jahreshälfte) betreffen sie nicht. Eine Wende in dieser Linie ist nicht belegt. Offen bleibt, ob der Umkehrschluss auch dann gilt, wenn das Arbeitsverhältnis zum 30. Juni endet."
+ }
+]

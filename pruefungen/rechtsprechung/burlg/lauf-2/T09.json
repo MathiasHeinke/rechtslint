@@ -1,0 +1,105 @@
+[
+ {
+  "nr": "T09",
+  "thema": "Umrechnung der 24 Werktage auf die individuelle Arbeitswoche",
+  "paragraf": "§ 3 Abs. 1",
+  "frage": "Wie werden die 24 Werktage in Urlaubstage umgerechnet, wenn der Arbeitnehmer nicht an sechs Tagen in der Woche arbeitet?",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "fund": true,
+  "rechtsgrundlage": "§ 3 Abs. 1 BUrlG, ausgelegt nach Sinn und Zweck des Erholungsurlaubs (Abhängigkeit von den Tagen mit Arbeitspflicht)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "hoch",
+  "stand_datum": "2025-08-19",
+  "stand": [
+   {
+    "satz": "Der Urlaub wird nach der regelmäßigen vertraglichen Verteilung der Arbeitszeit berechnet: 24 Werktage mal Anzahl der Tage mit Arbeitspflicht, geteilt durch 312 Werktage.",
+    "kennung": "E403",
+    "rn": "27",
+    "zitat": "Die sich grundsätzlich an der im Arbeitsvertrag vorgesehenen - regelmäßigen - Verteilung der Arbeitszeit ausrichtende Berechnung des Urlaubsanspruchs erfolgt, indem der gesetzliche Mindesturlaub von jährlich 24 Werktagen (§ 3 Abs. 1 BUrlG) durch die Zahl der Arbeitstage im Jahr bei einer Sechstagewoche geteilt und mit der Zahl der für den Arbeitnehmer maßgeblichen Arbeitstage im Jahr multipliziert werden (24 Werktage x Anzahl der Tage mit Arbeitspflicht : 312 Werktage; BAG 5. Dezember 2023 - 9 AZR 364/22 - Rn. 12, BAGE 182, 219; 30. November 2021 - 9 AZR 225/21 - Rn. 10 ff., BAGE 176, 251)."
+   },
+   {
+    "satz": "Nach § 3 Abs. 1 BUrlG wird die Zahl der Urlaubstage ausgehend vom Erholungszweck in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt; das gewährleistet allen Arbeitnehmern eine gleichwertige Urlaubsdauer.",
+    "kennung": "E403",
+    "rn": "26",
+    "zitat": "Dies entspricht der Regelung in § 3 Abs. 1 BUrlG, nach der die Zahl der Urlaubstage ausgehend vom Erholungszweck des gesetzlichen Mindesturlaubs in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt wird, und gewährleistet für alle Arbeitnehmer eine gleichwertige Urlaubsdauer von vorliegend sechs Wochen pro Jahr und entspricht dem Urlaubszweck."
+   },
+   {
+    "satz": "Für jeden Arbeitstag, an dem der Arbeitnehmer urlaubsbedingt von der Arbeitsleistung befreit wird, hat er einen Arbeitstag Urlaub einzubringen.",
+    "kennung": "E403",
+    "rn": "27",
+    "zitat": "Für die Erfüllung des Urlaubsanspruchs bedeutet dies, dass ein Arbeitnehmer für jeden Arbeitstag, an dem er urlaubsbedingt von der Verpflichtung zur Erbringung der Arbeitsleistung befreit wird, einen Arbeitstag Urlaub einzubringen hat."
+   },
+   {
+    "satz": "Wochentage ohne Arbeitspflicht sind nicht urlaubsrelevant.",
+    "kennung": "E403",
+    "rn": "27",
+    "zitat": "Wochentage, an denen keine Arbeitspflicht besteht, sind nicht urlaubsrelevant."
+   },
+   {
+    "satz": "Ändern sich die Arbeitstage mit Arbeitspflicht im Lauf des Jahres, ist der gesetzliche Urlaubsanspruch nach den einzelnen Beschäftigungszeiträumen und den auf sie entfallenden Wochentagen mit Arbeitspflicht neu zu berechnen.",
+    "kennung": "E387",
+    "rn": "60",
+    "zitat": "Der gesetzliche Urlaubsanspruch ist dann unter Berücksichtigung der einzelnen Zeiträume der Beschäftigung und der auf sie entfallenden Wochentage mit Arbeitspflicht neu zu berechnen"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die Umrechnung ist auch vorzunehmen, wenn die Arbeitspflicht infolge wirksam eingeführter Kurzarbeit an ganzen Arbeitstagen entfällt.",
+    "kennung": "E372",
+    "rn": "13",
+    "zitat": "Eine Anpassung des Urlaubsanspruchs durch Umrechnung entsprechend § 3 Abs. 1 BUrlG ist auch dann vorzunehmen, wenn die Arbeitspflicht infolge einer wirksam eingeführten Kurzarbeit an ganzen Arbeitstagen entfällt."
+   },
+   {
+    "satz": "Krankheitsbedingte Ausfallzeiten sind nur dann wie Zeiten geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war.",
+    "kennung": "E372",
+    "rn": "21",
+    "zitat": "Bei unionsrechtskonformem Verständnis sind krankheitsbedingte Ausfallzeiten bei der Berechnung des Urlaubsanspruchs nur wie Zeiten mit geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war"
+   },
+   {
+    "satz": "Im entschiedenen Fall einer unbezahlten Freistellung wegen fehlenden Immunitätsnachweises ist der Freistellungszeitraum mit null Arbeitstagen anzusetzen und der Urlaub neu zu berechnen.",
+    "kennung": "E387",
+    "rn": "64",
+    "zitat": "Der Zeitraum dieser Freistellung ist bei der Berechnung des Urlaubsanspruchs mit „null“ Arbeitstagen in Ansatz zu bringen und der Umfang des Urlaubsanspruchs der Klägerin unter Berücksichtigung der Freistellungszeit neu zu berechnen."
+   },
+   {
+    "satz": "Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.",
+    "kennung": "E387",
+    "rn": "65",
+    "zitat": "Der Arbeitnehmer erwirbt deshalb im Regelfall während einer solchen Freistellung, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, den Urlaubsanspruch, obwohl er nicht arbeitet"
+   },
+   {
+    "satz": "Wer sich das gesamte Kalenderjahr im unbezahlten Sonderurlaub befindet, hat mangels Arbeitspflicht keinen gesetzlichen Urlaubsanspruch.",
+    "kennung": "E267",
+    "rn": "17",
+    "zitat": "Dies führt dazu, dass einem Arbeitnehmer, der sich im gesamten Kalenderjahr im unbezahlten Sonderurlaub befindet, mangels Arbeitspflicht kein gesetzlicher Anspruch auf Erholungsurlaub zusteht."
+   },
+   {
+    "satz": "Im entschiedenen Rettungsdienstfall zählt eine Schicht über zwei Kalendertage als zwei Tage.",
+    "kennung": "E403",
+    "rn": "34",
+    "zitat": "Eine Schicht, die sich über zwei Kalendertage erstreckt, ist als zwei Tage zu rechnen"
+   },
+   {
+    "satz": "Die Zählung von Schichten als Tage beruht in dieser Entscheidung auf dem tariflichen Tagesprinzip des § 26 Abs. 1 TVöD-V-VKA.",
+    "kennung": "E403",
+    "rn": "34",
+    "zitat": "Die Regelung in § 26 Abs. 1 TVöD-V-VKA normiert das sog. Tagesprinzip."
+   },
+   {
+    "satz": "Bei einem nicht auf eine Woche bezogenen Schichtrhythmus ist (in einer Entscheidung zum TVöD) der repräsentative Zeitabschnitt heranzuziehen, in dem die regelmäßige wöchentliche Arbeitszeit im Durchschnitt erreicht wird.",
+    "kennung": "E050",
+    "rn": "25",
+    "zitat": "Für die Berechnung ist deshalb der repräsentative Zeitabschnitt heranzuziehen, in dem die regelmäßige wöchentliche Arbeitszeit im Durchschnitt erreicht wird"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Senat gab 2019 ab, den Urlaub für unbezahlten Sonderurlaub nach der ausgesetzten Arbeitszeit zu berechnen und bei unterjährigem Wechsel der Arbeitszeitverteilung keine Zeitabschnitte zu bilden.",
+    "kennung": "E267",
+    "rn": "17",
+    "zitat": "Soweit der Senat demgegenüber bisher angenommen hat, dass der auf Zeiträume eines unbezahlten Sonderurlaubs entfallende Urlaubsanspruch nach Maßgabe der ausgesetzten Arbeitszeit zu berechnen sei (BAG 6. Mai 2014 - 9 AZR 678/12 - Rn. 14, BAGE 148, 115) und im Falle eines unterjährigen Wechsels der Arbeitszeitverteilung der kalenderjährig bestimmte Urlaubsanspruch nicht in Zeitabschnitte unterteilt werden könne (BAG 14. März 2017 - 9 AZR 7/16 - Rn. 14), wird daran nicht festgehalten."
+   }
+  ],
+  "offen": "Die Akte beantwortet nicht, wie bei Schichtrhythmen ohne Wochenbezug auf Grundlage des BUrlG selbst umzurechnen ist: Die Aussagen zu Schichten (E403 Rn. 34, E050 Rn. 25) betreffen tarifliche Regelungen. Zu Rundung und Teilurlaub trifft die Akte keine eigene Aussage; zur Gleichstellung von Ausfallzeiten bei Beschäftigungsverboten verweist sie nur auf eine spätere Fundstelle zu MuSchG (E389)."
+ }
+]

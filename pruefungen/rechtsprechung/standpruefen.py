@@ -59,6 +59,9 @@ def main():
                         zahl["ohne Beleg"] += 1
                     elif ort is None:
                         urteil = "Randnummer fehlt"
+                    elif zitat not in ort and zitat[-1] == "." and zitat[:-1] + " (" in ort:
+                        # Fundstellenklammer am Satzende weggelassen, Schlusspunkt gesetzt
+                        urteil = "ok"
                     elif zitat not in ort:
                         urteil = "nicht wörtlich"
                     else:

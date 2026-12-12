@@ -1,0 +1,44 @@
+[
+  {
+    "nr": "T41",
+    "thema": "Anderweitiger Verdienst im Urlaub: keine Anrechnung, keine Obliegenheit",
+    "paragraf": "§ 8",
+    "frage": "Wird anderweitiger Verdienst im Urlaub auf den Vergütungsanspruch angerechnet, auch wenn die Erwerbstätigkeit nach § 8 BUrlG urlaubsrechtswidrig war, und muss der Arbeitnehmer im Urlaub anderweitigen Verdienst suchen?",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "fund": false,
+    "rechtsgrundlage": "§ 615 Satz 2 BGB (Anrechnung anderweitigen Verdienstes, böswilliges Unterlassen); § 8 BUrlG wird nur als Begründung am Rand herangezogen.",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2021-05-19",
+    "stand": [
+      {
+        "satz": "Im Urlaub scheidet eine Anrechnung anderweitigen Verdienstes aus, und es besteht keine Obliegenheit des Arbeitnehmers, im Urlaub anderweitigen Verdienst zu erzielen.",
+        "kennung": "E308",
+        "rn": "30",
+        "zitat": "Während des Urlaubs scheidet nicht nur eine Anrechnung anderweitigen Verdienstes aus (BAG 23. Februar 2021 - 5 AZR 314/20 - Rn. 25; 17. Oktober 2012 - 10 AZR 809/11 - Rn. 36, BAGE 143, 203; 25. Februar 1988 - 8 AZR 596/85 - zu I 3 der Gründe, BAGE 57, 366), es besteht auch keine Obliegenheit des Arbeitnehmers, im Urlaub anderweitigen Verdienst zu erzielen."
+      },
+      {
+        "satz": "Einer Obliegenheit, im Urlaub anderweitigen Verdienst zu erzielen, stünde das Verbot der Erwerbstätigkeit im Urlaub nach § 8 BUrlG entgegen.",
+        "kennung": "E308",
+        "rn": "30",
+        "zitat": "Einer solchen stünde das Verbot der Erwerbstätigkeit während des Urlaubs nach § 8 BUrlG entgegen."
+      },
+      {
+        "satz": "Während des Urlaubs scheidet eine Anrechnung anderweitigen Verdienstes auch bei einem möglicherweise nach § 8 BUrlG urlaubsrechtswidrigen Erwerb aus.",
+        "kennung": "E305",
+        "rn": "25",
+        "zitat": "In Bezug auf den anrechenbaren Verdienst wäre der Urlaubszeitraum konkret zu bestimmen, weil während des Urlaubs trotz eines möglicherweise nach § 8 BUrlG urlaubsrechtswidrigen Erwerbs eine Anrechnung anderweitigen Verdienstes ausscheidet"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Während eines genehmigten Urlaubs muss der Arbeitnehmer dem Arbeitgeber seine Arbeitskraft nicht zur Verfügung stellen.",
+        "kennung": "E308",
+        "rn": "30",
+        "zitat": "Während eines genehmigten Urlaubs ist der Arbeitnehmer aber nicht verpflichtet, dem Arbeitgeber seine Arbeitskraft zur Verfügung zu stellen."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte sagt nicht, welche Rechtsfolgen ein Verstoß gegen § 8 BUrlG hat (Unterlassung, Kündigung, Schadensersatz, Fortbestand des Urlaubsentgelts). E305 Rn. 25 nennt den Gedanken nur als Begründung („möglicherweise ... urlaubsrechtswidrig“), nicht als Ergebnis zu § 8. E103 (Wettbewerbsverbot, HGB) betrifft eine Freistellung und liefert zu § 8 BUrlG nur den Hinweis in Rn. 36."
+  }
+]

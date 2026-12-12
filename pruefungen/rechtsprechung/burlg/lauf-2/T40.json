@@ -1,0 +1,89 @@
+[
+  {
+    "nr": "T40a",
+    "thema": "Erwerbstätigkeit im Urlaub: Begriff und Urlaubszweck",
+    "paragraf": "§ 8",
+    "frage": "Was ist eine Erwerbstätigkeit im Sinn des § 8 BUrlG, und wann widerspricht sie dem Urlaubszweck?",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "fund": true,
+    "rechtsgrundlage": "§ 8 BUrlG",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand_datum": "2025-12-04",
+    "stand": [
+      {
+        "satz": "Als Erwerbstätigkeit im Sinn des § 8 BUrlG gilt nach der Rechtsprechung des BAG, wie der 10. Senat des BSG sie wiedergibt, jede gegen Entgelt ausgeübte Tätigkeit, gleich in welchem Vertragsverhältnis.",
+        "kennung": "E369",
+        "rn": "32",
+        "zitat": "Als Erwerbstätigkeit iS des § 8 Bundesurlaubsgesetz (BUrlG) ist nach der Rechtsprechung des BAG jede gegen Entgelt ausgeübte Tätigkeit anzusehen ohne Rücksicht darauf, ob sie in einem Arbeitsverhältnis, freien Dienstverhältnis oder Werkvertragsverhältnis ausgeübt wird"
+      },
+      {
+        "satz": "Nicht jede Tätigkeit oder Beschäftigung, die Erholung, Entspannung oder selbstbestimmte Freizeitnutzung beeinträchtigen könnte, gefährdet den Urlaubszweck.",
+        "kennung": "E405",
+        "rn": "24",
+        "zitat": "So wird der Urlaubszweck nicht durch jedwede (Erwerbs-)Tätigkeit oder Beschäftigung gefährdet, die die Erholung und Entspannung des Arbeitnehmers sowie die Möglichkeit der selbstbestimmten Nutzung seiner Freizeit beeinträchtigen könnte"
+      }
+    ],
+    "grenzen": [],
+    "verlauf": [],
+    "offen": "Die Akte enthält kein BAG-Urteil, das den Begriff der Erwerbstätigkeit nach § 8 BUrlG selbst trägt: Die Definition steht nur als Wiedergabe in E369 (BSG, Elterngeld), der Satz zum Urlaubszweck in E405 (2. Senat, Kündigungserklärungsfrist) als Nebengedanke mit Verweis auf eine in der Akte nicht enthaltene Entscheidung vom 25. August 2020. E405 Rn. 24 lässt ausdrücklich offen, ob selbst eine zeitlich eng begrenzte Arbeitsleistung der Erfüllung des Urlaubsanspruchs an dem Tag nicht entgegensteht. Die Akte sagt nicht, welche Tätigkeit dem Urlaubszweck widerspricht und welche Folgen ein Verstoß hat."
+  },
+  {
+    "nr": "T40b",
+    "thema": "Keine Pflicht zu urlaubszweckgemäßem Verhalten oder zur Erholung",
+    "paragraf": "§ 8",
+    "frage": "Schuldet der Arbeitnehmer im Urlaub neben dem Verbot der Erwerbstätigkeit ein urlaubszweckgemäßes Verhalten oder Erholung?",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "fund": false,
+    "rechtsgrundlage": "§ 8 BUrlG selbst; das Gericht liest den Wortlaut so, wie er steht.",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2023-02-09",
+    "stand": [
+      {
+        "satz": "Abgesehen vom Verbot urlaubszweckwidriger Erwerbstätigkeit in § 8 BUrlG schuldet der Arbeitnehmer kein urlaubszweckgemäßes Verhalten.",
+        "kennung": "E361",
+        "rn": "26",
+        "zitat": "Der Arbeitnehmer schuldet - abgesehen von dem Verbot dem Urlaubszweck zuwiderlaufender Erwerbstätigkeit in § 8 BUrlG - kein urlaubszweckgemäßes Verhalten."
+      },
+      {
+        "satz": "Obwohl der gesetzliche Urlaubsanspruch das Ziel verfolgt, dem Arbeitnehmer Erholung zu ermöglichen, besteht keine Verpflichtung, sich zu erholen.",
+        "kennung": "E361",
+        "rn": "26",
+        "zitat": "Wenngleich mit dem gesetzlichen Urlaubsanspruch das Ziel verfolgt wird, dem Arbeitnehmer Erholung zu ermöglichen (vgl. BAG 3. Dezember 2019 - 9 AZR 33/19 - Rn. 26; BT-Drs. IV/785 S. 1 f.), besteht keine Verpflichtung, sich zu erholen"
+      }
+    ],
+    "grenzen": [],
+    "verlauf": [],
+    "offen": "Die Aussage steht in der Akte nur in E361 Rn. 26 (7. Senat, Befristung), dort als Nebengedanke gegenüber dem Vortrag des Klägers; eine Entscheidung des 9. Senats dazu enthält die Akte nicht. E405 Rn. 24 (2025) nennt nur, dass der Urlaub dem Arbeitnehmer Gelegenheit zur Erholung geben soll, und äußert sich zu einer Erholungspflicht nicht."
+  },
+  {
+    "nr": "T40c",
+    "thema": "Betriebsratsamt im Urlaub",
+    "paragraf": "§ 8",
+    "frage": "Ist die Wahrnehmung des Betriebsratsamts im Urlaub eine Erwerbstätigkeit nach § 8 BUrlG?",
+    "wortlaut_zitat": "Während des Urlaubs darf der Arbeitnehmer keine dem Urlaubszweck widersprechende Erwerbstätigkeit leisten.",
+    "fund": false,
+    "rechtsgrundlage": "§ 37 Abs. 1 BetrVG und § 25 Abs. 1 Satz 2 BetrVG (Verhinderung des Betriebsratsmitglieds); § 8 BUrlG wird nur zur Abgrenzung genannt.",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2011-09-08",
+    "stand": [
+      {
+        "satz": "Die Erfüllung von Betriebsratsaufgaben ist die Wahrnehmung eines Ehrenamts und keine dem Urlaubszweck entgegenstehende Erwerbstätigkeit im Sinn des § 8 BUrlG.",
+        "kennung": "E067",
+        "rn": "30",
+        "zitat": "Zwar handelt es sich bei der Erfüllung von Betriebsratsaufgaben um die Wahrnehmung eines Ehrenamts (§ 37 Abs. 1 BetrVG) und nicht um eine dem Urlaubszweck entgegenstehende Erwerbstätigkeit iSv. § 8 BUrlG."
+      },
+      {
+        "satz": "Die Wahrnehmung des Betriebsratsamts im Urlaub ist dem Betriebsratsmitglied typischerweise unzumutbar, auch wenn sie objektiv möglich sein sollte.",
+        "kennung": "E067",
+        "rn": "30",
+        "zitat": "Die Wahrnehmung des Betriebsratsamts während des Urlaubs ist dem Betriebsratsmitglied deshalb, auch wenn sie objektiv möglich sein sollte, typischerweise unzumutbar."
+      }
+    ],
+    "grenzen": [],
+    "verlauf": [],
+    "offen": "Die Akte enthält von E067 (2. Senat, 2011) nur die Belegstelle Rn. 30, keine Entscheidungsgründe im Zusammenhang; sie sagt nicht, ob eine spätere Entscheidung das Betriebsratsamt im Urlaub anders behandelt."
+  }
+]

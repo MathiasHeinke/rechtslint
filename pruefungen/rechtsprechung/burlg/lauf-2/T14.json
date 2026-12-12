@@ -1,0 +1,25 @@
+[{
+  "nr": "T14",
+  "thema": "Kurze Unterbrechung des Arbeitsverhältnisses als urlaubsrechtliche Einheit",
+  "paragraf": "§ 4",
+  "frage": "Unterbricht eine kurzfristige rechtliche Beendigung des Arbeitsverhältnisses die Wartezeit und löst sie eine Abgeltung aus, wenn die Fortsetzung schon vorher vereinbart war?",
+  "wortlaut_zitat": "Der volle Urlaubsanspruch wird erstmalig nach sechsmonatigem Bestehen des Arbeitsverhältnisses erworben.",
+  "fund": true,
+  "rechtsgrundlage": "§ 4 BUrlG, § 7 Abs. 4 BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2015-10-20",
+  "stand": [
+    {"satz": "Nicht jede kurzfristige Unterbrechung des Arbeitsverhältnisses unterbricht die Wartezeit.", "kennung": "E169", "rn": "14", "zitat": "Nicht jede kurzfristige Unterbrechung des Arbeitsverhältnisses führt zur Unterbrechung der Wartezeit"},
+    {"satz": "Beide Arbeitsverhältnisse sind urlaubsrechtlich als Einheit zu betrachten, wenn die Parteien vor Beendigung des ersten ein neues vereinbaren und nur eine kurzfristige Unterbrechung eintritt.", "kennung": "E169", "rn": "Leitsatz", "zitat": "Jedenfalls dann, wenn die Arbeitsvertragsparteien vor Beendigung ihres Arbeitsverhältnisses die Begründung eines neuen Arbeitsverhältnisses vereinbaren und nur eine kurzfristige Unterbrechung eintritt, sind beide Arbeitsverhältnisse urlaubsrechtlich als Einheit zu betrachten."},
+    {"satz": "In diesem Fall entsteht kein Abgeltungsanspruch, der im Kalenderjahr geschuldete Urlaub ist ungekürzt zu gewähren.", "kennung": "E169", "rn": "17", "zitat": "Schließlich gebietet das BUrlG die Auslegung, dass zumindest in den Fällen, in denen aufgrund vereinbarter Fortsetzung des Arbeitsverhältnisses bereits vor dessen zwischenzeitlicher Beendigung feststeht, dass das Arbeitsverhältnis nur für eine kurze Zeit unterbrochen wird, kein Abgeltungsanspruch entsteht, sondern der im Kalenderjahr geschuldete Urlaub ungekürzt zu gewähren ist."}
+  ],
+  "grenzen": [
+    {"satz": "Das Gericht stellt die Einheit ausdrücklich nur für den Fall der vorab vereinbarten Fortsetzung fest („jedenfalls“).", "kennung": "E169", "rn": "Leitsatz", "zitat": "Jedenfalls dann, wenn die Arbeitsvertragsparteien vor Beendigung ihres Arbeitsverhältnisses die Begründung eines neuen Arbeitsverhältnisses vereinbaren und nur eine kurzfristige Unterbrechung eintritt, sind beide Arbeitsverhältnisse urlaubsrechtlich als Einheit zu betrachten."},
+    {"satz": "Im entschiedenen Fall war die Unterbrechung eintägig und für die Wartezeit unerheblich.", "kennung": "E169", "rn": "13", "zitat": "Die eintägige Unterbrechung ist für die Erfüllung der Wartezeit des § 4 BUrlG und damit für das Entstehen eines Anspruchs des Klägers auf Vollurlaub unerheblich."}
+  ],
+  "verlauf": [
+    {"satz": "Der 9. Senat hält an seiner bisherigen Rechtsprechung, nach der das Arbeitsverhältnis rechtlich nicht unterbrochen werden durfte, nicht uneingeschränkt fest.", "kennung": "E169", "rn": "14", "zitat": "Die bisherige Rechtsprechung des Senats wird nicht uneingeschränkt aufrechterhalten."}
+  ],
+  "offen": "Die Akte nennt keine Obergrenze, bis zu welcher Dauer eine Unterbrechung noch kurzfristig ist, und beantwortet nicht, ob die Einheit auch ohne vorab vereinbarte Fortsetzung gilt. Spätere Entscheidungen zu dieser Frage enthält die Akte nicht."
+}]

@@ -1,0 +1,38 @@
+[
+ {
+  "nr": "T24",
+  "thema": "Zusammenhängender Urlaub und arbeitsfreie Einzeltage",
+  "paragraf": "§ 7 Abs. 2 Satz 1",
+  "frage": "Wird der Grundsatz des zusammenhängenden Urlaubs verletzt, wenn im Urlaubszeitraum einzelne Tage aus anderen Gründen arbeitsfrei sind?",
+  "wortlaut_zitat": "Der Urlaub ist zusammenhängend zu gewähren, es sei denn, daß dringende betriebliche oder in der Person des Arbeitnehmers liegende Gründe eine Teilung des Urlaubs erforderlich machen.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 2 Satz 1 BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2022-01-25",
+  "stand": [
+   {
+    "satz": "Der Grundsatz, dass Urlaub zusammenhängend zu gewähren ist, steht der Ausklammerung von Altersfreizeittagen aus einem Urlaubszeitraum nicht entgegen.",
+    "kennung": "E334",
+    "rn": "28",
+    "zitat": "Der Ausklammerung von Altersfreizeittagen aus einem Urlaubszeitraum steht auch nicht der in § 7 Abs. 2 Satz 1 BUrlG, § 12 I Nr. 9 MTV formulierte Grundsatz entgegen, dass Urlaub grundsätzlich zusammenhängend zu gewähren ist."
+   },
+   {
+    "satz": "Einzelne Tage im gewählten Urlaubszeitraum, an denen der Arbeitnehmer aus anderen Gründen von der Arbeitsleistung freigestellt ist (zB Freischichten, Feier- und Sonntage), beeinträchtigen das Ziel einer zusammenhängenden Freizeit nicht.",
+    "kennung": "E334",
+    "rn": "28",
+    "zitat": "Dass in dem vom Arbeitnehmer gewählten Urlaubszeitraum einzelne Tage liegen, an denen er aus anderen Gründen von der Arbeitsleistung freigestellt ist (zB Freischichten, Feier- und Sonntagen), beeinträchtigt nicht das gesundheitspolitische Ziel des Bundesurlaubsgesetzes, Arbeitnehmer zum Zwecke der Erholung und Entspannung eine zusammenhängende Freizeit zu ermöglichen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die Tarifvertragsparteien können eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe dies erforderlich machen.",
+    "kennung": "E374",
+    "rn": "33",
+    "zitat": "Die Tarifvertragsparteien können auch eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe iSd. § 7 Abs. 3 Satz 2 BUrlG dies erforderlich machen (vgl. auch BAG 13. Februar 1996 - 9 AZR 79/95 - zu I 1 der Gründe, BAGE 82, 161; ErfK/Gallner 23. Aufl. BUrlG § 13 Rn. 12)."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält nur E334 zu dieser Frage. Dort ging es um zusammengefasste Altersfreizeittage nach einem Tarifvertrag; ob und wie viele Einzeltage den Zusammenhang aufheben, bleibt unbeantwortet. Zur Mindestdauer des Urlaubsteils nach § 7 Abs. 2 Satz 2 enthält die Akte nichts."
+ }
+]

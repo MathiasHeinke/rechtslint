@@ -1,0 +1,26 @@
+[{
+  "nr": "T17",
+  "thema": "Teilurlaub bei Ausscheiden in der ersten Jahreshälfte",
+  "paragraf": "§ 5 Abs. 1 Buchst. c",
+  "frage": "Fällt ein Ausscheiden mit Ablauf des 30. Juni in die erste Jahreshälfte, und wie wirkt die Zwölftelung auf den zu Jahresbeginn entstandenen Urlaub?",
+  "wortlaut_zitat": "wenn er nach erfüllter Wartezeit in der ersten Hälfte eines Kalenderjahrs aus dem Arbeitsverhältnis ausscheidet.",
+  "fund": true,
+  "rechtsgrundlage": "§ 5 Abs. 1 Buchst. c BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+    {"satz": "Nach erfüllter Wartezeit entsteht bei einem Ausscheiden in der ersten Kalenderjahreshälfte nur ein Teilurlaubsanspruch.", "kennung": "E173", "rn": "12", "zitat": "Nach § 5 Abs. 1 Buchst. c BUrlG entsteht nur ein Teilurlaubsanspruch, wenn der Arbeitnehmer nach erfüllter Wartezeit in der ersten Hälfte eines Kalenderjahres aus dem Arbeitsverhältnis ausscheidet."},
+    {"satz": "Die erste Jahreshälfte umfasst ein Ausscheiden mit Ablauf des 30. Juni.", "kennung": "E173", "rn": "12", "zitat": "Dies umfasst auch ein Ausscheiden mit Ablauf des 30. Juni eines Kalenderjahres"},
+    {"satz": "Der zu Jahresbeginn erworbene Vollurlaub wandelt sich bei einem solchen Ausscheiden von Gesetzes wegen nachträglich in Teilurlaub um.", "kennung": "E079", "rn": "14", "zitat": "Der aus dem Jahr 2008 resultierende Anspruch auf Vollurlaub wandelte sich am 31. März 2008 von Gesetzes wegen nachträglich in einen Anspruch auf Teilurlaub im Umfang von fünf Arbeitstagen um (§ 5 Abs. 1 Buchst. c BUrlG)."},
+    {"satz": "Der Teilurlaub beträgt ein Zwölftel je vollem Beschäftigungsmonat des Jahres, Bruchteile werden nach § 5 Abs. 2 BUrlG aufgerundet.", "kennung": "E397", "rn": "15", "zitat": "2. Zum Zeitpunkt der Beendigung des Arbeitsverhältnisses am 30. April 2023 hatte der Kläger gemäß § 5 Abs. 1 Buchst. c BUrlG Anspruch auf Teilurlaub iHv. sieben Arbeitstagen als gesetzlichen Mindesturlaub für das Jahr 2023 (20 Arbeitstage/Jahr geteilt durch zwölf Monate multipliziert mit vier Kalendermonaten, aufgerundet gemäß § 5 Abs. 2 BUrlG)."}
+  ],
+  "grenzen": [
+    {"satz": "Beim Ausscheiden in der zweiten Jahreshälfte nach erfüllter Wartezeit darf der gesetzliche Urlaub vertraglich nicht gekürzt werden.", "kennung": "E271", "rn": "63", "zitat": "Den Arbeitsvertragsparteien ist es zwar gemäß § 5 Abs. 1 Buchst. c BUrlG iVm. § 13 Abs. 1 Satz 3 BUrlG verwehrt, den gesetzlichen Urlaubsanspruch nach erfüllter Wartezeit bei einem Ausscheiden in der zweiten Jahreshälfte zu kürzen"},
+    {"satz": "Vertraglicher Mehrurlaub kann bei unterjährigem Ausscheiden erlöschen, weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht stehen dem entgegen.", "kennung": "E271", "rn": "63", "zitat": "Soweit von der Kürzung nach § 11 (5) Satz 1 Arbeitsvertrag aber der vertragliche Mehrurlaub betroffen ist, steht dem Erlöschen des Mehrurlaubs bei einem unterjährigen Ausscheiden weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht entgegen"}
+  ],
+  "verlauf": [
+    {"satz": "Der 9. Senat hält nicht daran fest, dass der volle Urlaubsanspruch schon mit Ablauf der sechsmonatigen Wartezeit entsteht, soweit eine frühere Entscheidung so zu verstehen sein sollte.", "kennung": "E173", "rn": "14", "zitat": "Soweit dem Urteil des Fünften Senats des Bundesarbeitsgerichts vom 26. Januar 1967 (- 5 AZR 395/66 -) zu entnehmen sein sollte, dass der volle Urlaubsanspruch bereits mit Ablauf der sechsmonatigen Wartezeit entsteht, hält der nunmehr für das Urlaubsrecht zuständige Neunte Senat daran nicht fest."}
+  ],
+  "offen": "Die Akte enthält keine ausdrückliche Entscheidung, wie ein Ausscheiden am 1. Juli zu behandeln ist; die zweite Jahreshälfte wird nur im Umkehrschluss genannt. Die Zählung der vollen Monate bei Ausscheiden mitten im Monat ist nicht ausgeführt."
+}]

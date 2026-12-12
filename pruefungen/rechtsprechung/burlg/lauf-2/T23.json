@@ -1,0 +1,27 @@
+[{
+  "nr": "T23",
+  "thema": "Klageart beim Urlaubsanspruch",
+  "paragraf": "§ 7 Abs. 1 Satz 1",
+  "frage": "Kann der Arbeitnehmer auf Urlaub ohne Terminfestlegung klagen oder nur feststellen lassen?",
+  "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen",
+  "fund": false,
+  "rechtsgrundlage": "Prozessrecht: § 256 Abs. 1 ZPO (Feststellungsinteresse, Vorrang der Leistungsklage) und § 253 Abs. 2 Nr. 2 ZPO (Bestimmtheit des Antrags); § 7 Abs. 1 BUrlG wird nur als gesetzliches Modell der Terminfestlegung herangezogen",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2014-08-05",
+  "stand": [
+    {"satz": "Für ein Urlaubsjahr in der Vergangenheit ist die Feststellungsklage zulässig, wenn der Arbeitgeber den Anspruch bestreitet.", "kennung": "E153", "rn": "12", "zitat": "Da die Beklagte den Anspruch auf Urlaubstage aus dem Jahr 2010 als Ersatzurlaub in Abrede stellt, besteht das nach § 256 Abs. 1 ZPO erforderliche Feststellungsinteresse."},
+    {"satz": "Der Feststellungsklage steht der Vorrang der Leistungsklage nicht entgegen.", "kennung": "E153", "rn": "13", "zitat": "Dem Feststellungsbegehren steht auch nicht der Vorrang der Leistungsklage entgegen."},
+    {"satz": "Ein Leistungsantrag lässt den Urlaubsbeginn nicht festlegen.", "kennung": "E153", "rn": "13", "zitat": "Im Hinblick auf die voranschreitende Zeit lässt sich jedoch im Rahmen des Leistungsantrags der Zeitpunkt des Urlaubsbeginns nicht festlegen."},
+    {"satz": "Der Arbeitnehmer darf prozessual nicht gezwungen werden, die Lage des Urlaubs dem Arbeitgeber zu überlassen.", "kennung": "E153", "rn": "13", "zitat": "Der Arbeitnehmer darf auch nicht über das Prozessrecht dazu gezwungen werden, die Bestimmung der Lage des Urlaubs allein dem Arbeitgeber zu überlassen."},
+    {"satz": "Der Leistungsantrag auf Gewährung einer bestimmten Zahl von Urlaubstagen ist gegenüber dem Feststellungsantrag nicht vorrangig.", "kennung": "E153", "rn": "13", "zitat": "Vor diesem Hintergrund ist der Leistungsantrag auf Gewährung einer bestimmten Anzahl von Urlaubstagen nicht vorrangig gegenüber dem Feststellungsantrag"}
+  ],
+  "grenzen": [
+    {"satz": "Der Leistungsantrag ist zugleich nicht ausgeschlossen: Das Klagebegehren lässt sich grundsätzlich auch als Leistungsantrag fassen.", "kennung": "E153", "rn": "13", "zitat": "Zwar zeigt der Hilfsantrag, dass sich das Klagebegehren grundsätzlich auch in einen Leistungsantrag fassen lässt."},
+    {"satz": "Ein Leistungsantrag auf Urlaubsgewährung ab einem nicht näher genannten künftigen Zeitpunkt ist hinreichend bestimmt und zulässig.", "kennung": "E142", "rn": "12", "zitat": "Klagen, mit denen der Arbeitgeber zur Gewährung einer bestimmten Anzahl von Urlaubstagen ab einem in der Zukunft liegenden, nicht näher genannten Zeitpunkt verurteilt werden soll, sind zulässig"},
+    {"satz": "Der Arbeitgeber hat als Schuldner die Konkretisierungsbefugnis bei der Erteilung des Urlaubs.", "kennung": "E038", "rn": "20", "zitat": "Der Arbeitgeber hat als Schuldner die Konkretisierungsbefugnis bei der Erteilung des Urlaubs nach § 7 Abs. 1 BUrlG"},
+    {"satz": "Der Feststellungsantrag für ein vergangenes Urlaubsjahr erfasst den Urlaubsanspruch und gegebenenfalls einen Schadensersatzanspruch auf Gewährung von Urlaub.", "kennung": "E153", "rn": "12", "zitat": "Ein solcher Antrag ist dahin gehend zu verstehen, dass von ihm sowohl der Urlaubsanspruch als Primäranspruch erfasst wird als auch ggf. ein Schadensersatzanspruch auf Gewährung von Urlaub"}
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung nach 2014 zur Klageart. Die jüngeren Fundstellen (E357, E359, E360, E354) betreffen die Initiativlast des Arbeitgebers aus § 7 Abs. 1 Satz 1, nicht Feststellungs- oder Leistungsantrag. Ob der Vorrang der Leistungsklage heute anders beurteilt wird, ist der Akte nicht zu entnehmen."
+}]

@@ -1,0 +1,93 @@
+[
+ {
+  "nr": "T35",
+  "thema": "Urlaubsabgeltung bei Tod des Arbeitnehmers: Anspruch der Erben",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Entsteht ein Abgeltungsanspruch, den die Erben geltend machen können, wenn das Arbeitsverhältnis durch den Tod des Arbeitnehmers endet?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": true,
+  "rechtsgrundlage": "§ 1922 Abs. 1 BGB iVm. § 7 Abs. 4 BUrlG in richtlinienkonformer Auslegung (Art. 7 der Richtlinie 2003/88/EG, Art. 31 Abs. 2 GRC)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2019-01-22",
+  "stand": [
+   {
+    "satz": "Der Anspruch auf Vergütung als finanzieller Aspekt des beim Tod noch zustehenden Urlaubs erlischt mit dem Erbfall nicht.",
+    "kennung": "E254",
+    "rn": "11",
+    "zitat": "Der Anspruch auf Vergütung als finanzieller Aspekt des dem Erblasser bei Beendigung des Arbeitsverhältnisses noch zustehenden Anspruchs auf bezahlten Jahresurlaub ist mit Eintritt des Erbfalls nicht erloschen."
+   },
+   {
+    "satz": "Er besteht fort und ist an die Erben abzugelten.",
+    "kennung": "E254",
+    "rn": "11",
+    "zitat": "Er besteht fort und ist an die Erben abzugelten (§ 7 Abs. 4 BUrlG)."
+   },
+   {
+    "satz": "Die Erben können nach § 1922 Abs. 1 BGB iVm. § 7 Abs. 4 BUrlG die Abgeltung des bis zum Tod nicht erfüllten Urlaubsanspruchs verlangen.",
+    "kennung": "E254",
+    "rn": "11",
+    "zitat": "Die Klägerin konnte nach § 1922 Abs. 1 BGB iVm. § 7 Abs. 4 BUrlG die Abgeltung des gegenüber dem Erblasser bis zu dessen Tod nicht erfüllten Urlaubsanspruchs verlangen."
+   },
+   {
+    "satz": "Der Wortlaut von § 7 Abs. 4 BUrlG enthält keine gesonderte Regelung für den Fall, dass das Arbeitsverhältnis durch den Tod endet.",
+    "kennung": "E254",
+    "rn": "24",
+    "zitat": "Sie trifft keine Unterscheidung zwischen den Beendigungstatbeständen und enthält keine gesonderte Regelung über das rechtliche Schicksal der Vergütungskomponente des Anspruchs auf bezahlten Jahresurlaub, wenn das Arbeitsverhältnis durch den Tod des Arbeitnehmers endet."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die richtlinienkonforme Auslegung stützt das Gericht für den gesetzlichen Mindesturlaub.",
+    "kennung": "E254",
+    "rn": "12",
+    "zitat": "Für den gesetzlichen Mindesturlaub ergibt dies die richtlinienkonforme Auslegung der §§ 1, 7 Abs. 4 BUrlG"
+   },
+   {
+    "satz": "Auch der Zusatzurlaub für schwerbehinderte Menschen ist als Abgeltungsanspruch Teil der Erbmasse.",
+    "kennung": "E254",
+    "rn": "26",
+    "zitat": "Der finanzielle Aspekt des dem Erblasser nach § 125 Abs. 1 Satz 1 SGB IX aF zustehenden Zusatzurlaubs für schwerbehinderte Menschen ist als Abgeltungsanspruch ebenfalls Bestandteil der Erbmasse geworden."
+   },
+   {
+    "satz": "Dieselben Grundsätze gelten für tariflichen Mehr- und Zusatzurlaub nach TVöD.",
+    "kennung": "E254",
+    "rn": "27",
+    "zitat": "Die Grundsätze über die Vererbbarkeit des finanziellen Aspekts des gesetzlichen Mindesturlaubs bei Beendigung des Arbeitsverhältnisses durch Tod des Arbeitnehmers gelten ebenso für den tariflichen Mehrurlaub nach § 26 TVöD und den tariflichen Zusatzurlaub nach § 27 TVöD."
+   },
+   {
+    "satz": "Tarifvertragsparteien können über den gesetzlichen Mindesturlaub hinausgehenden Urlaub und dessen Abgeltung frei regeln.",
+    "kennung": "E254",
+    "rn": "28",
+    "zitat": "Tarifvertragsparteien können Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln (vgl. EuGH 3. Mai 2012 - C-337/10 - [Neidel] Rn. 34 ff. mwN; BAG 14. Februar 2017 - 9 AZR 386/16 - Rn. 14)."
+   },
+   {
+    "satz": "Für einen vom Bundesurlaubsgesetz abweichenden tariflichen Regelungswillen müssen deutliche Anhaltspunkte vorliegen.",
+    "kennung": "E254",
+    "rn": "28",
+    "zitat": "Für einen vom Bundesurlaubsgesetz abweichenden Regelungswillen der Tarifvertragsparteien müssen deutliche Anhaltspunkte vorliegen."
+   },
+   {
+    "satz": "Der Abgeltungsanspruch der Erben unterliegt einer tariflichen Ausschlussfrist.",
+    "kennung": "E254",
+    "rn": "34",
+    "zitat": "Mit dem Tod des Erblassers stand der Klägerin der Anspruch auf Bezahlung des Urlaubs nach § 1922 Abs. 1 BGB als ein mit einer Ausschlussfrist behafteter Abgeltungsanspruch zu."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Früher stand den Erben nach der Rechtsprechung des Senats kein Abgeltungsanspruch zu, wenn das Arbeitsverhältnis durch den Tod endete.",
+    "kennung": "E254",
+    "rn": "13",
+    "zitat": "Nach der bisherigen Rechtsprechung des Senats stand den Erben eines verstorbenen Arbeitnehmers kein Anspruch auf Urlaubsabgeltung nach § 7 Abs. 4 BUrlG zu, wenn das Arbeitsverhältnis durch den Tod des Arbeitnehmers endete (zuletzt BAG 18. Oktober 2016 - 9 AZR 45/16 (A) - und - 9 AZR 196/16 (A) - jeweils Rn. 14 mwN)."
+   },
+   {
+    "satz": "Der Senat gibt diese gegenteilige Rechtsprechung ausdrücklich auf.",
+    "kennung": "E254",
+    "rn": "12",
+    "zitat": "Der Senat hält an seiner gegenteiligen Rechtsprechung (zuletzt BAG 18. Oktober 2016 - 9 AZR 45/16 (A) - und - 9 AZR 196/16 (A) - jeweils Rn. 14) nicht weiter fest."
+   }
+  ],
+  "offen": "Die Akte nennt keine Gesetzesänderung. Sie enthält keine spätere Entscheidung, die die Vererbbarkeit erneut behandelt (die jüngeren Fundstellen betreffen andere Fragen). Offen bleibt, ob die Vorschriften wegen Art. 31 Abs. 2 GRC unangewendet blieben (E254 Rn. 21 lässt das ausdrücklich offen). Nicht beantwortet sind Fragen zu Höhe, Verjährung und Nachweis der Erbenstellung. Eine Randnummer E168 Rn. 18 (Wendesignale, 2015) nimmt Vererbbarkeit an, steht aber nicht unter den Entscheidungen des Themas und widerspricht E196 Rn. 14; sie bleibt unberücksichtigt."
+ }
+]

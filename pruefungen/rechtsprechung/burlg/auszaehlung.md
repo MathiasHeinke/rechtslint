@@ -9,6 +9,9 @@ Kurz: Das Verfahren findet die Stellen. Die Sätze, mit denen es den Stand der
 Rechtsprechung zusammenfasst, halten dem Gegenlesen durch zwei andere Modellfamilien
 überwiegend nicht ohne Einschränkung stand.
 
+Nachtrag: Lauf 2 hat den Stand je Thema am Volltext neu bestimmt; von den 142
+Befunden sind 70 behoben, 40 teilweise, 23 offen (`lauf-2/auszaehlung.md`).
+
 ## Zahlen
 
 | Größe | Wert |

@@ -1,0 +1,69 @@
+[
+ {
+  "nr": "T32",
+  "thema": "Verfall des Urlaubs bei fortdauernder Arbeitsunfähigkeit",
+  "paragraf": "§ 7 Abs. 3 Satz 3",
+  "frage": "Wann erlischt der gesetzliche Urlaub eines dauerhaft arbeitsunfähigen Arbeitnehmers, und kommt es dabei auf die Mitwirkungsobliegenheiten des Arbeitgebers an?",
+  "wortlaut_zitat": "Im Fall der Übertragung muß der Urlaub in den ersten drei Monaten des folgenden Kalenderjahrs gewährt und genommen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 1 und 3 BUrlG in richtlinienkonformer Auslegung nach Art. 7 Richtlinie 2003/88/EG (Rechtsprechung des EuGH)",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "stand_datum": "2023-01-31",
+  "stand": [
+   {
+    "satz": "Bei fortdauernder Arbeitsunfähigkeit kann der gesetzliche Mindesturlaub unter besonderen Umständen erst mit Ablauf des 31. März des zweiten Folgejahres untergehen.",
+    "kennung": "E357",
+    "rn": "13",
+    "zitat": "Ist der Arbeitnehmer infolge krankheitsbedingter Arbeitsunfähigkeit oder voller Erwerbsminderung daran gehindert, seinen Urlaub bis zum Ende des Urlaubsjahres zu nehmen, kann der Anspruch auf den gesetzlichen Mindesturlaub - bei fortdauernder Arbeitsunfähigkeit - unter besonderen Umständen mit Ablauf des 31. März des zweiten Folgejahres untergehen"
+   },
+   {
+    "satz": "War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten Folgejahres arbeitsunfähig, verfällt der Urlaub nach 15 Monaten unabhängig von den Mitwirkungsobliegenheiten des Arbeitgebers.",
+    "kennung": "E357",
+    "rn": "14",
+    "zitat": "War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten auf das Urlaubsjahr folgenden Kalenderjahres arbeitsunfähig, verfällt der Urlaubsanspruch 15 Monate nach Beendigung des Urlaubsjahres unabhängig davon, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist."
+   },
+   {
+    "satz": "Hat der Arbeitnehmer im Bezugszeitraum zunächst gearbeitet, verfällt der Urlaub nach 15 Monaten grundsätzlich nur, wenn der Arbeitgeber die Inanspruchnahme zuvor in gebotener Weise ermöglicht hat.",
+    "kennung": "E357",
+    "rn": "10",
+    "zitat": "Hat der Arbeitnehmer hingegen im Verlauf des Bezugszeitraums gearbeitet, bevor er arbeitsunfähig erkrankt ist, kann Urlaubsanspruch grundsätzlich nur dann nach Ablauf der 15 Monatsfrist verfallen, wenn der Arbeitgeber Inanspruchnahme des Urlaubs zuvor in gebotener Weise ermöglicht hat"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Tritt die Arbeitsunfähigkeit so früh im Urlaubsjahr ein, dass der Arbeitgeber seine Obliegenheiten nicht mehr erfüllen konnte, verfällt der Urlaub bei fortdauernder Erkrankung in jedem Fall 15 Monate nach Ende des Urlaubsjahres.",
+    "kennung": "E357",
+    "rn": "17",
+    "zitat": "Tritt die Arbeitsunfähigkeit des Arbeitnehmers so früh im Urlaubsjahr ein, dass es dem Arbeitgeber tatsächlich nicht möglich war, zuvor seine Obliegenheiten zu erfüllen, verfällt der Urlaubsanspruch bei fortdauernder Erkrankung mit Ablauf eines Übertragungszeitraums in jedem Fall 15 Monate nach Ende des Urlaubsjahres"
+   },
+   {
+    "satz": "Urlaub bleibt nur in dem Umfang erhalten, in dem der Arbeitnehmer ihn bis zum Eintritt der Arbeitsunfähigkeit tatsächlich hätte in Anspruch nehmen können.",
+    "kennung": "E357",
+    "rn": "20",
+    "zitat": "Urlaub kann außerdem nur in dem Umfang erhalten bleiben, in dem der Arbeitnehmer ihn bis zum Eintritt der krankheitsbedingten Arbeitsunfähigkeit tatsächlich hätte in Anspruch nehmen können."
+   },
+   {
+    "satz": "Der Arbeitgeber handelt ohne besondere Umstände nicht unverzüglich, wenn er die Mitwirkung erst später als eine Woche nach Urlaubsentstehung erfüllt.",
+    "kennung": "E357",
+    "rn": "19",
+    "zitat": "Ohne Vorliegen besonderer Umstände (wie zB Betriebsferien zu Jahresbeginn) handelt der Arbeitgeber nicht unverzüglich, wenn er seine Mitwirkungsobliegenheiten erst später als eine Woche nach Urlaubsentstehung erfüllt"
+   },
+   {
+    "satz": "Für tariflichen Mehrurlaub gelten die Grundsätze zu den Mitwirkungsobliegenheiten ebenfalls.",
+    "kennung": "E357",
+    "rn": "21",
+    "zitat": "Diese Grundsätze gelten im Hinblick auf die Mitwirkungsobliegenheiten des Arbeitgebers auch für den tariflichen Mehrurlaub."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Nach dem Urteil des EuGH vom 22. September 2022 (Fraport) hat das BAG die Voraussetzungen des Verfalls bei Langzeiterkrankung weiterentwickelt.",
+    "kennung": "E357",
+    "rn": "10",
+    "zitat": "Der Senat hat im Anschluss an das Urteil des Gerichtshofs vom 22. September 2022 (- C-518/20 und C-727/20 - [Fraport]) die Voraussetzungen, unter denen der Anspruch auf den gesetzlichen Mindesturlaub bei einer langandauernden Arbeitsunfähigkeit des Arbeitnehmers verfallen kann, weiterentwickelt."
+   }
+  ],
+  "offen": "Die 15-Monats-Frist steht nicht im Wortlaut, sondern folgt aus der Auslegung. Die Akte enthält keine Entscheidung, wie der Arbeitgeber die Mitwirkung nach Genesung nachholt; E402 (2025-07-15) steht nur als Bezugnahme in der Akte und wiederholt die Regel für durchgehende Arbeitsunfähigkeit."
+ }
+]

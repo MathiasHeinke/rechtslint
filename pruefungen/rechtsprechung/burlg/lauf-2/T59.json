@@ -1,0 +1,147 @@
+[
+  {
+    "nr": "T59a",
+    "thema": "Verzicht und Ausgleichsklausel über den Mindesturlaub im bestehenden Arbeitsverhältnis",
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "frage": "Kann der Arbeitnehmer im bestehenden Arbeitsverhältnis, etwa durch Ausgleichsklausel oder Prozessvergleich, auf den gesetzlichen Mindesturlaub oder den künftigen Abgeltungsanspruch verzichten?",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "fund": true,
+    "rechtsgrundlage": "§ 13 Abs. 1 Satz 3 BUrlG iVm. § 134 BGB, unionsrechtskonform nach Art. 7 Abs. 2 RL 2003/88/EG",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand_datum": "2025-06-03",
+    "stand": [
+      {
+        "satz": "Zu den abweichenden Vereinbarungen im Sinne von § 13 Abs. 1 Satz 3 BUrlG zählen Erlassverträge und konstitutive negative Schuldanerkenntnisse, durch die entstandene Mindesturlaubsansprüche im bestehenden Arbeitsverhältnis ausgeschlossen oder eingeschränkt werden sollen.",
+        "kennung": "E397",
+        "rn": "20",
+        "zitat": "Zu den abweichenden Vereinbarungen der Vertragsparteien iSv. § 13 Abs. 1 Satz 3 BUrlG zählen Erlassverträge nach § 397 Abs. 1 BGB und konstitutive negative Schuldanerkenntnisse nach § 397 Abs. 2 BGB, durch die bereits entstandene Ansprüche auf den gesetzlichen Mindesturlaub im bestehenden Arbeitsverhältnis ausgeschlossen oder eingeschränkt werden sollen."
+      },
+      {
+        "satz": "Im bestehenden Arbeitsverhältnis können die Parteien über den Anspruch auf gesetzlichen Mindesturlaub nicht wirksam durch Erlassvertrag oder konstitutives negatives Schuldanerkenntnis verfügen.",
+        "kennung": "E397",
+        "rn": "21",
+        "zitat": "Im bestehenden Arbeitsverhältnis können die Parteien über einen Anspruch auf gesetzlichen Mindesturlaub nicht wirksam durch Erlassvertrag oder konstitutives negatives Schuldanerkenntnis verfügen."
+      },
+      {
+        "satz": "Der gesetzliche Urlaubsanspruch darf auch nicht ausgeschlossen oder beschränkt werden, wenn das bestehende Arbeitsverhältnis durch gerichtlichen Abfindungsvergleich vollständig bereinigt werden soll.",
+        "kennung": "E397",
+        "rn": "19",
+        "zitat": "Der gesetzliche Anspruch auf bezahlten Erholungsurlaub darf auch dann nicht ausgeschlossen oder beschränkt werden, wenn das noch bestehende Arbeitsverhältnis durch gerichtlichen (Abfindungs-)Vergleich vollständig „bereinigt“ werden soll"
+      },
+      {
+        "satz": "Im laufenden Arbeitsverhältnis kann der Arbeitnehmer auch dann nicht über den erst künftig entstehenden Abgeltungsanspruch disponieren, wenn die Beendigung bereits feststeht.",
+        "kennung": "E397",
+        "rn": "23",
+        "zitat": "Im laufenden Arbeitsverhältnis kann der Arbeitnehmer selbst dann nicht über einen erst künftig - mit der rechtlichen Beendigung des Arbeitsverhältnisses - entstehenden Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs disponieren, wenn die Beendigung des Arbeitsverhältnisses bereits feststeht"
+      },
+      {
+        "satz": "Das Gesetz erlaubt eine Disposition vor Beendigung auch dann nicht, wenn sich abzeichnet oder feststeht, dass der Arbeitnehmer den Mindesturlaub wegen krankheitsbedingter Arbeitsunfähigkeit nicht nehmen kann.",
+        "kennung": "E397",
+        "rn": "25",
+        "zitat": "Eine Disposition der Parteien vor Beendigung des Arbeitsverhältnisses erlaubt das Gesetz auch nicht ausnahmsweise, wenn sich im Zeitpunkt des Vergleichs konkret abzeichnet oder bereits feststeht, dass der Arbeitnehmer seinen gesetzlichen Mindesturlaub wegen krankheitsbedingter Arbeitsunfähigkeit nicht in Anspruch nehmen kann."
+      },
+      {
+        "satz": "Das Verbot, den gesetzlichen Mindesturlaub abzugelten, entfällt erst mit der rechtlichen Beendigung des Arbeitsverhältnisses.",
+        "kennung": "E397",
+        "rn": "22",
+        "zitat": "Erst mit der rechtlichen Beendigung des Arbeitsverhältnisses entfällt das Verbot, den gesetzlichen Mindesturlaub abzugelten"
+      },
+      {
+        "satz": "Im entschiedenen Fall erlosch der Teilurlaubsanspruch auch nicht aufgrund der Ausgleichsklausel des Vergleichs.",
+        "kennung": "E397",
+        "rn": "28",
+        "zitat": "Der Anspruch des Klägers auf Teilurlaub aus dem Jahr 2023 ist auch nicht aufgrund der in Ziffer 9 des Vergleichs geregelten Ausgleichsklausel erloschen."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Anders als Erlassverträgen und negativen Schuldanerkenntnissen steht § 13 Abs. 1 Satz 3 BUrlG Vergleichen über die tatsächlichen Voraussetzungen des Urlaubs(abgeltungs)anspruchs nicht entgegen.",
+        "kennung": "E397",
+        "rn": "26",
+        "zitat": "Anders als Erlassverträgen und negativen Schuldanerkenntnissen (§ 397 BGB) steht § 13 Abs. 1 Satz 3 BUrlG Vergleichen über die tatsächlichen Voraussetzungen des Urlaubs(abgeltungs)anspruchs nicht entgegen"
+      },
+      {
+        "satz": "Bestand bei Vertragsschluss kein Streit im Tatsächlichen über die erfassten Urlaubsansprüche, besteht kein Raum für einen Tatsachenvergleich.",
+        "kennung": "E397",
+        "rn": "26",
+        "zitat": "Bestand jedoch zwischen den Arbeitsvertragsparteien bei Vertragsschluss kein Streit im Tatsächlichen über Urlaubsansprüche, die von der Vereinbarung erfasst werden, besteht kein Raum für einen Tatsachenvergleich"
+      },
+      {
+        "satz": "Allein aus einer gegen § 13 Abs. 1 Satz 3 BUrlG verstoßenden Verzichtserklärung konnte für den Arbeitgeber noch kein Vertrauenstatbestand entstehen, der Arbeitnehmer werde die Unwirksamkeit später nicht mehr geltend machen.",
+        "kennung": "E397",
+        "rn": "32",
+        "zitat": "Das Landesarbeitsgericht hat jedoch zutreffend erkannt, dass allein aus der gegen § 13 Abs. 1 Satz 3 BUrlG verstoßenden „Verzichtserklärung“ für die Beklagte noch kein Vertrauenstatbestand entstehen konnte, der Kläger werde später die Unwirksamkeit seiner Erklärung nicht mehr geltend machen"
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte äußert sich nicht zu Vergleichen über vertraglichen Mehrurlaub und nicht dazu, wie ein Aufhebungsvertrag zu behandeln ist, dessen Ausgleichsklausel mit der Beendigung zeitlich zusammenfällt. E258 (2019) Rn. 17 spricht ohne nähere Begründung von der Unverzichtbarkeit; die Begründung liefert erst E397 (2025)."
+  },
+  {
+    "nr": "T59b",
+    "thema": "Ausgleichsklausel und Vergleich über den entstandenen Abgeltungsanspruch",
+    "paragraf": "§ 13 Abs. 1 Satz 3",
+    "frage": "Kann der bereits entstandene Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs nach Ende des Arbeitsverhältnisses durch Vergleich mit Ausgleichsklausel erlöschen?",
+    "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+    "fund": true,
+    "rechtsgrundlage": "§ 13 Abs. 1 Satz 3 BUrlG, Art. 7 Abs. 2 RL 2003/88/EG",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand_datum": "2025-06-03",
+    "stand": [
+      {
+        "satz": "Eine Ausgleichsklausel in einem nach Beendigung geschlossenen Vergleich erfasst grundsätzlich auch den Urlaubsabgeltungsanspruch, wenn der Arbeitnehmer nach der Beendigung tatsächlich die Möglichkeit hatte, die Abgeltung in Anspruch zu nehmen.",
+        "kennung": "E119",
+        "rn": "Leitsatz",
+        "zitat": "Hatte der Arbeitnehmer nach der Beendigung des Arbeitsverhältnisses tatsächlich die Möglichkeit, die Abgeltung des ihm zustehenden gesetzlichen Mindesturlaubs in Anspruch zu nehmen, und schließt er einen Vergleich mit einer Ausgleichsklausel, der zufolge sämtliche Ansprüche aus dem Arbeitsverhältnis \"erledigt\" sind, erfasst diese grundsätzlich auch den Urlaubsabgeltungsanspruch."
+      },
+      {
+        "satz": "§ 13 Abs. 1 Satz 3 BUrlG steht dem Untergang des Urlaubsabgeltungsanspruchs nicht entgegen.",
+        "kennung": "E119",
+        "rn": "12",
+        "zitat": "§ 13 Abs. 1 Satz 3 BUrlG, dem zufolge von den Bestimmungen des Bundesurlaubsgesetzes, abgesehen von § 7 Abs. 2 Satz 2 BUrlG, zu Ungunsten des Arbeitnehmers nicht abgewichen werden kann, steht dem Untergang des Urlaubsabgeltungsanspruchs nicht entgegen."
+      },
+      {
+        "satz": "Nach der Beendigung des Arbeitsverhältnisses bedarf es des Schutzes des Arbeitnehmers durch § 13 Abs. 1 Satz 3 BUrlG nicht.",
+        "kennung": "E119",
+        "rn": "14",
+        "zitat": "Nach der Beendigung des Arbeitsverhältnisses bedarf es dieses Schutzes des Arbeitnehmers nicht."
+      },
+      {
+        "satz": "Das Verbot, den gesetzlichen Mindesturlaub abzugelten, entfällt erst mit der rechtlichen Beendigung des Arbeitsverhältnisses.",
+        "kennung": "E397",
+        "rn": "22",
+        "zitat": "Erst mit der rechtlichen Beendigung des Arbeitsverhältnisses entfällt das Verbot, den gesetzlichen Mindesturlaub abzugelten"
+      },
+      {
+        "satz": "E397 verweist demgegenüber auf die grundsätzlich zulässige rechtsgeschäftliche Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung.",
+        "kennung": "E397",
+        "rn": "17",
+        "zitat": "Im bestehenden Arbeitsverhältnis kann ein Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen (vgl. dagegen zur grundsätzlich zulässigen rechtsgeschäftlichen Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung BAG 14. Mai 2013 - 9 AZR 844/11 - Rn. 12 ff., BAGE 145, 107)."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Das Unionsrecht steht der Verfügung über die Ansprüche nicht entgegen, sofern der Arbeitnehmer die tatsächliche Möglichkeit hatte, sie vor deren Untergang zu realisieren.",
+        "kennung": "E119",
+        "rn": "16",
+        "zitat": "Unionsrecht steht damit der Annahme, der Arbeitnehmer dürfe über die ihm durch Art. 7 der Arbeitszeitrichtlinie verliehenen Rechte im Wege des Rechtsgeschäfts verfügen, nicht entgegen, sofern der Arbeitnehmer die tatsächliche Möglichkeit hatte, die Ansprüche vor deren Untergang zu realisieren."
+      },
+      {
+        "satz": "Welche Rechtsqualität und welchen Umfang die Erklärungen in einer Ausgleichsklausel haben, ist durch Auslegung zu ermitteln.",
+        "kennung": "E119",
+        "rn": "11",
+        "zitat": "Welche Rechtsqualität und welchen Umfang die Erklärungen in einer Ausgleichsklausel haben, ist durch Auslegung zu ermitteln"
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Der Senat hält an der früheren Rechtsprechung zur Unabdingbarkeit des Abgeltungsanspruchs nicht fest, soweit die Vereinbarung nach der Beendigung des Arbeitsverhältnisses zustande kommt.",
+        "kennung": "E119",
+        "rn": "12",
+        "zitat": "An dieser Rechtsprechung, die an die vom Senat aufgegebene Surrogatstheorie anknüpfte, wird nicht festgehalten, soweit die Vereinbarung nach der Beendigung des Arbeitsverhältnisses zustande kommt."
+      }
+    ],
+    "offen": "Die Grundlage des Stands ist E119 (2013); die jüngste Entscheidung E397 (2025) verweist nur in einer Klammer darauf und prüft die Frage nicht selbst. Die Akte nennt keine Entscheidung, die E119 nach 2013 anwendet. Ob die Ausgleichsklausel Dritte, insbesondere die Bundesagentur für Arbeit, bindet, ließ E119 Rn. 17 ausdrücklich offen. Zu Vergleichen über Mehrurlaub und zu Tarifbindung (E119 Rn. 15) äußert sich die Akte nicht abschließend."
+  }
+]

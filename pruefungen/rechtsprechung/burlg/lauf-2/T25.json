@@ -1,0 +1,87 @@
+[
+ {
+  "nr": "T25",
+  "thema": "Verfall von tariflichem Mehrurlaub: gesetzliches oder eigenes tarifliches Fristenregime",
+  "paragraf": "§ 7 Abs. 3",
+  "frage": "Folgt der über den gesetzlichen Mindesturlaub hinausgehende tarifliche Mehrurlaub dem Fristenregime des § 7 Abs. 3 BUrlG (einschließlich der Mitwirkungsobliegenheiten) oder einem eigenen tariflichen Regime?",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 3 BUrlG, soweit der Tarifvertrag nichts anderes regelt; Regelungsfreiheit der Tarifvertragsparteien für den Mehrurlaub (§ 13 BUrlG) und Auslegung des Tarifvertrags",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-08-19",
+  "stand": [
+   {
+    "satz": "Ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen der Tarifvertragsparteien ist von einem Gleichlauf von gesetzlichem Urlaub und tariflichem Mehrurlaub auszugehen.",
+    "kennung": "E296",
+    "rn": "12",
+    "zitat": "Für einen Regelungswillen der Tarifvertragsparteien, den tariflichen Mehrurlaub einem eigenen, von dem des gesetzlichen Mindesturlaubs abweichenden Fristenregime zu unterstellen, müssen deutliche Anhaltspunkte vorliegen. Fehlen solche, ist von einem Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen."
+   },
+   {
+    "satz": "Haben die Tarifvertragsparteien von ihrer Regelungsbefugnis keinen Gebrauch gemacht, greifen die gesetzlichen Befristungsvorschriften auch für den tariflichen Mehrurlaub ein.",
+    "kennung": "E296",
+    "rn": "14",
+    "zitat": "Haben die Tarifvertragsparteien - wie im vorliegenden Fall - von ihrer Regelungsbefugnis keinen Gebrauch gemacht, greifen die gesetzlichen Befristungsvorschriften auch für den tariflichen Mehrurlaub ein"
+   },
+   {
+    "satz": "Ein Gleichlauf mit § 7 Abs. 3 BUrlG ist nicht gewollt, wenn der Tarifvertrag zwischen gesetzlichem und tariflichem Urlaub unterscheidet oder sich vom gesetzlichen Fristenregime löst und eigenständige Regeln trifft.",
+    "kennung": "E297",
+    "rn": "21",
+    "zitat": "Ein Gleichlauf mit der Befristung des gesetzlichen Mindesturlaubs nach § 7 Abs. 3 BUrlG ist nicht gewollt, wenn die Tarifvertragsparteien entweder bei der Befristung und Übertragung bzw. beim Verfall des Urlaubs zwischen gesetzlichem Mindesturlaub und tariflichem Mehrurlaub unterschieden oder sich vom gesetzlichen Fristenregime gelöst und eigenständige, vom BUrlG abweichende Vereinbarungen getroffen haben"
+   },
+   {
+    "satz": "Der TVöD (§ 26 Abs. 2 TVöD-V-VKA) ordnet für den tariflichen Mehrurlaub die Geltung des Bundesurlaubsgesetzes mit bestimmten Maßgaben an.",
+    "kennung": "E403",
+    "rn": "37",
+    "zitat": "Die gegenüber § 37 TVöD-V-VKA speziellere Regelung in § 26 Abs. 2 TVöD-V-VKA ordnet auch für den tariflichen Mehrurlaub die Geltung der Bestimmungen des Bundesurlaubsgesetzes mit bestimmten Maßgaben an."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Eigene tarifliche Fristen für Übertragung und Verfall heißt nicht automatisch, dass auch die Mitwirkungsobliegenheiten des Arbeitgebers entfallen; dafür bedarf es deutlicher Anhaltspunkte.",
+    "kennung": "E297",
+    "rn": "32",
+    "zitat": "Für einen Regelungswillen der Tarifvertragsparteien, dem zufolge der tarifliche Mehrurlaub mit Ablauf des Kalenderjahres bzw. am Ende des Übertragungszeitraums unabhängig von der Erfüllung der Mitwirkungsobliegenheiten durch den Arbeitgeber verfällt, müssen deutliche Anhaltspunkte vorliegen. Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+   },
+   {
+    "satz": "Der abweichende Regelungswille muss sich auf den jeweils streitigen Regelungsgegenstand beziehen; ein Abweichen an anderer Stelle genügt nicht.",
+    "kennung": "E297",
+    "rn": "21",
+    "zitat": "Es genügt nicht, wenn in einem Tarifvertrag von Regelungen des Bundesurlaubsgesetzes abgewichen wird, die mit den im Streit stehenden Regelungen nicht in einem inneren Zusammenhang stehen"
+   },
+   {
+    "satz": "Abweichungen können Übertragungsvoraussetzungen und Befristung betreffen, ohne die Obliegenheit des Arbeitgebers zu berühren, den Arbeitnehmer in die Lage zu versetzen, den Mehrurlaub zu nehmen.",
+    "kennung": "E297",
+    "rn": "36",
+    "zitat": "Abweichungen vom Bundesurlaubsgesetz ergeben sich hinsichtlich der Voraussetzungen der Übertragung des Urlaubs aus § 10 Ziff. 6.7 Satz 2 MTV und der Befristung des übertragenen Urlaubs aus § 4 Abs. (4) ZTV II, nicht jedoch hinsichtlich der Obliegenheit des Arbeitgebers, dafür Sorge zu tragen, dass der Arbeitnehmer tatsächlich in der Lage ist, den tariflichen Mehrurlaub zu nehmen."
+   },
+   {
+    "satz": "Verlangt der Tarifvertrag eigenständig die Geltendmachung vor einem bestimmten Termin, trägt regelmäßig der Arbeitnehmer die Initiativlast für den Mehrurlaub.",
+    "kennung": "E294",
+    "rn": "Leitsatz",
+    "zitat": "Befristet ein Tarifvertrag den Anspruch auf tariflichen Mehrurlaub eigenständig und verlangt er zudem, dass der Arbeitnehmer den Mehrurlaub zur Meidung seines Verfalls vor einem bestimmten Termin geltend zu machen hat, trägt - abweichend von § 7 Abs. 1 Satz 1 BUrlG - regelmäßig nicht der Arbeitgeber, sondern der Arbeitnehmer die Initiativlast für die Verwirklichung des Mehrurlaubsanspruchs."
+   },
+   {
+    "satz": "Eine tarifliche Regelung, die den Verfall des gesetzlichen Mindesturlaubs zu Lasten des Arbeitnehmers vorsieht, ist nur insoweit unwirksam; für den Mehrurlaub bleibt sie wirksam.",
+    "kennung": "E297",
+    "rn": "26",
+    "zitat": "Der Verstoß gegen §§ 1, 2 und 3 Abs. 1 BUrlG führt lediglich zur Teilunwirksamkeit der tariflichen Regelung gemäß § 13 Abs. 1 Satz 1 BUrlG iVm. § 134 BGB."
+   },
+   {
+    "satz": "Bei langanhaltender Erkrankung kann der tarifliche Übertragungszeitraum (TV-L-Forst) kürzer sein als der gesetzliche von 15 Monaten.",
+    "kennung": "E392",
+    "rn": "31",
+    "zitat": "Im Falle einer langanhaltenden Erkrankung ist der für den tarifvertraglichen Mehrurlaub maßgebliche Übertragungszeitraum damit kürzer als der für den gesetzlichen Mindesturlaub nach unionsrechtskonformer Auslegung einschlägige Übertragungszeitraum von 15 Monaten nach Ablauf des Urlaubsjahres"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Seit 2017 gilt ein eigenständiges Fristenregime auch, wenn der Tarifvertrag nur auf die Übertragungsgründe verzichtet; E055 (2011) sah das noch anders.",
+    "kennung": "E205",
+    "rn": "15",
+    "zitat": "Ein eigenständiges Fristenregime ist auch dann anzunehmen, wenn der Tarifvertrag zwar nicht auf die Übertragung, aber auf das Vorliegen von Übertragungsgründen verzichtet (anders noch BAG 12. April 2011 - 9 AZR 80/10 - Rn. 29 ff., BAGE 137, 328)."
+   }
+  ],
+  "offen": "Ob ein bestimmter Tarifvertrag ein eigenes Regime schafft, bleibt Auslegung im Einzelfall; die Akte enthält keine Entscheidung nach E403 (2025-08-19) zur Gleichlaufvermutung selbst und keine zur Wirkung der Gesetzesfristen bei arbeitsvertraglichem statt tariflichem Mehrurlaub."
+ }
+]

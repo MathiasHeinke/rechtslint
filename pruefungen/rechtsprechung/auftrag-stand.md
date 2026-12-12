@@ -72,3 +72,22 @@ Eine JSON-Datei, Liste mit einem Objekt je Thema:
 Für ein Zitat aus einem Leitsatz steht unter `rn` das Wort `Leitsatz`. `grenzen` und
 `verlauf` dürfen leer sein. Prüfe vor der Abgabe jedes Zitat Zeichen für Zeichen an der
 genannten Randnummer.
+
+## Ablauf für einen Leser
+
+Arbeitsordner ist der Ordner dieser Datei. Du bekommst das Gesetz (zum Beispiel `burlg`)
+und eine Liste von Themen (zum Beispiel `T12 T13 T14`). Bearbeite sie nacheinander, jedes
+für sich:
+
+1. Lies die Akte `<gesetz>/akten/<Thema>.md` vollständig bis zum Ende. Die Abschnitte
+   „Wendesignale“, „Spätere Bezugnahmen“ und „Jüngere Fundstellen“ am Schluss sind so
+   wichtig wie der Anfang.
+2. Schreibe das Ergebnis nach `<gesetz>/lauf-2/<Thema>.json`.
+3. Prüfe mit einem kleinen Python-Aufruf, dass die Datei gültiges JSON ist und jedes
+   Zitat zeichengenau in der Akte steht (Leerraum darf abweichen). Berichtige, was nicht
+   stimmt, bevor du zum nächsten Thema gehst.
+
+Lies keine anderen Dateien: nichts unter `<gesetz>/lauf-1/` oder `<gesetz>/gegenlesen/`,
+nicht `auszaehlung.md`, nicht `vorab.md`, keine Ergebnisse anderer Themen. Kein Netz.
+Ändere nichts außer deinen Ergebnisdateien. Antworte am Ende mit einer Zeile je Thema:
+Fund ja oder nein, tragende Entscheidung, was offen blieb.

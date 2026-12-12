@@ -1,0 +1,81 @@
+[
+  {
+    "nr": "T06",
+    "thema": "Kalenderjahr als eigener Streitgegenstand und Fristenregime",
+    "paragraf": "§ 1",
+    "frage": "Was bedeutet „in jedem Kalenderjahr“ für den Streitgegenstand und für das Fristenregime bei Urlaubsansprüchen?",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+    "fund": false,
+    "rechtsgrundlage": "Streitgegenstand: § 253 Abs. 2 Nr. 2, § 260, § 520 Abs. 3 ZPO; Fristenregime: § 7 Abs. 3 BUrlG; Verjährung: § 194 Abs. 1, § 195, § 199 Abs. 1 Nr. 1 BGB",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2022-12-20",
+    "stand": [
+      {
+        "satz": "Anknüpfungspunkt für den Anspruch auf Erholungsurlaub ist nach § 1 BUrlG das Kalenderjahr.",
+        "kennung": "E356",
+        "rn": "11",
+        "zitat": "Anknüpfungspunkt für den Anspruch auf Erholungsurlaub ist gemäß § 1 BUrlG das Kalenderjahr."
+      },
+      {
+        "satz": "Das Abgeltungsverlangen bildet hinsichtlich eines jeden Urlaubsjahrs einen eigenen Streitgegenstand.",
+        "kennung": "E356",
+        "rn": "11",
+        "zitat": "Das Abgeltungsverlangen bildet hinsichtlich eines jeden Urlaubsjahrs einen eigenen Streitgegenstand."
+      },
+      {
+        "satz": "Auch das Feststellungsverlangen bildet hinsichtlich eines jeden einzelnen Urlaubsjahres einen eigenen Streitgegenstand, wenn Urlaub aus mehreren Kalenderjahren festgestellt werden soll.",
+        "kennung": "E355",
+        "rn": "17",
+        "zitat": "Begehrt ein Arbeitnehmer - wie der Kläger im Streitfall - die Feststellung von Urlaub, der aus mehreren Kalenderjahren stammt, bildet das Feststellungsverlangen hinsichtlich eines jeden einzelnen Urlaubsjahres einen eigenen Streitgegenstand"
+      },
+      {
+        "satz": "Bei Abgeltung von Teilurlaub aus mehreren Kalenderjahren muss der Arbeitnehmer klarstellen, wie viele Urlaubstage aus welchem Urlaubsjahr sein Zahlungsbegehren bilden.",
+        "kennung": "E356",
+        "rn": "12",
+        "zitat": "Nimmt der Arbeitnehmer den Arbeitgeber auf Abgeltung von Teilurlaub in Anspruch, der aus mehreren Kalenderjahren stammt, obliegt es ihm daher klarzustellen, wie viele Urlaubstage aus welchem Urlaubsjahr den Gegenstand seines Zahlungsbegehrens bilden."
+      },
+      {
+        "satz": "Der Anspruch auf den gesetzlichen Mindesturlaub erlischt bei unionsrechtskonformer Auslegung von § 7 BUrlG nur dann am Ende des Kalenderjahres oder eines zulässigen Übertragungszeitraums, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, den Urlaub wahrzunehmen, und der Arbeitnehmer ihn dennoch aus freien Stücken nicht genommen hat.",
+        "kennung": "E356",
+        "rn": "22",
+        "zitat": "Nach der Rechtsprechung des Senats erlischt der Anspruch auf den gesetzlichen Mindesturlaub (§§ 1, 3 Abs. 1 BUrlG) bei einer mit Art. 7 der Richtlinie 2003/88/EG im Einklang stehenden Auslegung von § 7 BUrlG nur dann am Ende des Kalenderjahres (§ 7 Abs. 3 Satz 1 BUrlG) oder eines zulässigen Übertragungszeitraums (§ 7 Abs. 3 Satz 2 und Satz 4 BUrlG), wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, seinen Urlaubsanspruch wahrzunehmen, und der Arbeitnehmer den Urlaub dennoch aus freien Stücken nicht genommen hat."
+      },
+      {
+        "satz": "Die Verjährungsfrist für den gesetzlichen Mindesturlaub beginnt nach unionsrechtskonformer Auslegung des § 199 Abs. 1 Nr. 1 BGB mit dem Schluss des Jahres, in dem der Arbeitgeber seine Mitwirkungsobliegenheiten erfüllt hat.",
+        "kennung": "E356",
+        "rn": "31",
+        "zitat": "Nach der unionsrechtskonformen Auslegung des § 199 Abs. 1 Nr. 1 BGB beginnt die Verjährungsfrist mit dem Schluss des Jahres, in dem der Arbeitgeber seine Mitwirkungsobliegenheiten im Zusammenhang mit der Gewährung und Inanspruchnahme des gesetzlichen Mindesturlaubs erfüllt hat."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Der arbeitsvertragliche Mehrurlaub teilt in verjährungsrechtlicher Hinsicht das Schicksal des gesetzlichen Urlaubs, wenn die Parteien beim Mehrurlaub weder Initiativlast noch Mitwirkungsobliegenheiten abweichend geregelt haben.",
+        "kennung": "E356",
+        "rn": "50",
+        "zitat": "Dies hat zur Folge, dass der Mehrurlaub in verjährungsrechtlicher Hinsicht das Schicksal des gesetzlichen Urlaubs teilt."
+      },
+      {
+        "satz": "Bei durchgehender Arbeitsunfähigkeit seit Beginn des Urlaubsjahres bis zum 31. März des zweiten Folgejahres verfällt der Urlaubsanspruch weiterhin nach 15 Monaten, unabhängig von der Erfüllung der Mitwirkungsobliegenheiten.",
+        "kennung": "E355",
+        "rn": "43",
+        "zitat": "War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten auf das Urlaubsjahr folgenden Kalenderjahres arbeitsunfähig bzw. voll erwerbsgemindert, verfällt der Urlaubsanspruch weiterhin nach Ablauf der 15 Monatsfrist unabhängig davon, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist."
+      },
+      {
+        "satz": "Ob, unter welchen Voraussetzungen und ab welchem Zeitpunkt die Verjährungsfrist beim Urlaubsabgeltungsanspruch begann, hat der Senat nicht entschieden.",
+        "kennung": "E356",
+        "rn": "52",
+        "zitat": "Es bedarf im Streitfall keiner Entscheidung des Senats, ob, unter welchen Voraussetzungen und ab welchem Zeitpunkt die Verjährungsfrist im Hinblick auf den Urlaubsabgeltungsanspruch begann."
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Die bisherigen Grundsätze des Senats zum Verfall gesetzlicher Urlaubsansprüche bei fortdauernder Arbeitsunfähigkeit sind aufgrund der Vorgaben des EuGH weiterzuentwickeln.",
+        "kennung": "E355",
+        "rn": "42",
+        "zitat": "Diese Grundsätze, von denen auch das Landesarbeitsgericht bei seiner klageabweisenden Entscheidung ausgegangen ist, sind aufgrund der oben dargestellten Vorgaben des Gerichtshofs in der Entscheidung vom 22. September 2022 (- C-518/20 und C-727/20 - [Fraport] Rn. 38 ff.) weiterzuentwickeln."
+      }
+    ],
+    "offen": "Die Akte enthält keine Entscheidung nach Dezember 2022 zu Streitgegenstand oder Verjährung. Offen bleibt der Verjährungsbeginn beim Urlaubsabgeltungsanspruch (E356 Rn. 52). Die Fundstellen zu § 1 nach 2022 betreffen andere Fragen. Ob § 1 BUrlG die Kalenderjahrsbindung für die Verjährung selbst trägt, sagt die Akte nicht; das Gericht stützt den Verjährungsbeginn auf § 199 Abs. 1 Nr. 1 BGB."
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "nr": "T11a",
+    "thema": "Urlaubsumfang bei Beschäftigungsverbot und Elternzeit",
+    "paragraf": "§ 3 Abs. 1",
+    "frage": "Wie wird der Urlaubsumfang berechnet, wenn Zeiten mutterschutzrechtlicher Beschäftigungsverbote oder der Elternzeit vorliegen?",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "fund": false,
+    "rechtsgrundlage": "§ 24 Satz 1 MuSchG (Beschäftigungsverbote) und § 17 Abs. 1 Satz 1 BEEG (Elternzeit)",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2024-08-20",
+    "stand": [
+      {
+        "satz": "Ausfallzeiten wegen eines Beschäftigungsverbots werden bei der Urlaubsberechnung Zeiten tatsächlicher Arbeitsleistung gleichgestellt, während § 3 Abs. 1 BUrlG die Urlaubstage nach der Zahl der Tage mit Arbeitspflicht bestimmt.",
+        "kennung": "E389",
+        "rn": "13",
+        "zitat": "Während § 3 Abs. 1 BUrlG die Zahl der Urlaubstage ausgehend vom Erholungszweck grundsätzlich in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt, stellt § 17 MuSchG aF bzw. § 24 Satz 1 MuSchG Ausfallzeiten wegen eines Beschäftigungsverbots bei der Urlaubsberechnung Zeiten tatsächlicher Arbeitsleistung gleich"
+      },
+      {
+        "satz": "Die Elternzeit wird zunächst uneingeschränkt berücksichtigt; der Arbeitgeber darf den Urlaubsumfang für jeden vollen Kalendermonat der Elternzeit durch Kürzung an die ausgesetzte Arbeitspflicht anpassen.",
+        "kennung": "E377",
+        "rn": "11",
+        "zitat": "Die Regelung in § 17 Abs. 1 Satz 1 BEEG berücksichtigt über die Vorgaben der Richtlinie 2003/88/EG hinaus und abweichend von § 3 BUrlG die Zeiten der Inanspruchnahme von Elternzeit zunächst bei der Berechnung des Urlaubsanspruchs uneingeschränkt, räumt dem Arbeitgeber jedoch das Recht ein, den Urlaubsumfang für jeden vollen Kalendermonat der Elternzeit im Wege der Kürzung an die ausgesetzte Arbeitspflicht des Arbeitnehmers anzupassen"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Die Gleichstellung der Beschäftigungsverbote erfasst bei unionsrechtskonformem Verständnis auch den Mehrurlaub.",
+        "kennung": "E389",
+        "rn": "13",
+        "zitat": "Bei unionsrechtskonformem Verständnis erfasst diese Ausnahmeregelung nicht nur den gesetzlichen Mindesturlaub, sondern auch einen diesen übersteigenden Mehrurlaub"
+      },
+      {
+        "satz": "Die Gleichstellung gilt unterschiedslos für Ausfallzeiten aufgrund genereller oder individueller Beschäftigungsverbote.",
+        "kennung": "E389",
+        "rn": "14",
+        "zitat": "Die Beschäftigungsfiktion erfasst unterschiedslos Ausfallzeiten, die auf generellen oder individuellen Beschäftigungsverboten beruhen"
+      },
+      {
+        "satz": "Die Kürzung wegen Elternzeit setzt eine rechtsgeschäftliche Erklärung des Arbeitgebers voraus, die dem Arbeitnehmer zugehen muss.",
+        "kennung": "E377",
+        "rn": "19",
+        "zitat": "Dazu ist eine hierauf gerichtete rechtsgeschäftliche Erklärung erforderlich, die dem Arbeitnehmer zugehen muss."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte betrifft nur Mutterschutz-Beschäftigungsverbote und Elternzeit; zu anderen Ruhenszeiten und zu § 3 Abs. 1 BUrlG außerhalb dieser Fälle enthält sie keine eigene Entscheidung des Themas."
+  },
+  {
+    "nr": "T11b",
+    "thema": "Kürzung des Urlaubs wegen Elternzeit nach Beendigung des Arbeitsverhältnisses",
+    "paragraf": "§ 3 Abs. 1 (iVm. § 7 Abs. 4)",
+    "frage": "Kann der Arbeitgeber den Urlaub wegen Elternzeit noch kürzen, wenn das Arbeitsverhältnis bereits beendet ist und ein Abgeltungsanspruch besteht?",
+    "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+    "fund": false,
+    "rechtsgrundlage": "§ 17 Abs. 1 Satz 1 BEEG (Kürzungsrecht), § 17 Abs. 3 BEEG",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2024-04-16",
+    "stand": [
+      {
+        "satz": "Der Arbeitgeber muss die Kürzungserklärung im bestehenden Arbeitsverhältnis abgeben.",
+        "kennung": "E377",
+        "rn": "21",
+        "zitat": "Möchte der Arbeitgeber den Anspruch des Arbeitnehmers auf Erholungsurlaub nach § 17 Abs. 1 Satz 1 BEEG kürzen, muss er die entsprechende Erklärung im bestehenden Arbeitsverhältnis abgeben."
+      },
+      {
+        "satz": "Nach Beendigung des Arbeitsverhältnisses mit Abgeltungsanspruch kann das Kürzungsrecht nicht mehr ausgeübt werden.",
+        "kennung": "E377",
+        "rn": "21",
+        "zitat": "Es kann nicht mehr ausgeübt werden, wenn das Arbeitsverhältnis beendet ist und der Arbeitnehmer Anspruch auf Urlaubsabgeltung hat"
+      },
+      {
+        "satz": "Der Kürzungsbefugnis des Arbeitgebers unterliegt allein der Erholungsurlaub, nicht der auf Geldzahlung gerichtete Abgeltungsanspruch.",
+        "kennung": "E377",
+        "rn": "22",
+        "zitat": "Das Gesetz unterstellt allein den „Erholungsurlaub“ der Kürzungsbefugnis des Arbeitgebers, nicht dagegen den auf Geldzahlung gerichteten Abgeltungsanspruch"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Im bestehenden Arbeitsverhältnis kann der Arbeitgeber den Urlaub vor, während und nach dem Ende der Elternzeit kürzen, nicht aber vor der Erklärung des Arbeitnehmers, Elternzeit in Anspruch zu nehmen.",
+        "kennung": "E265",
+        "rn": "Leitsatz",
+        "zitat": "Er kann den Urlaub vor, während und nach dem Ende der Elternzeit kürzen, nicht jedoch vor der Erklärung des Arbeitnehmers, Elternzeit in Anspruch zu nehmen."
+      },
+      {
+        "satz": "Die Kürzungserklärung kann ausdrücklich oder stillschweigend abgegeben werden.",
+        "kennung": "E377",
+        "rn": "19",
+        "zitat": "Die Kürzungserklärung kann ausdrücklich oder stillschweigend abgegeben werden"
+      },
+      {
+        "satz": "Das Ausweisen einer bestimmten Zahl von Urlaubstagen in Entgeltabrechnungen ist ohne weitere Anhaltspunkte regelmäßig keine Kürzungserklärung.",
+        "kennung": "E265",
+        "rn": "38",
+        "zitat": "In dem Ausweisen einer bestimmten Anzahl von Urlaubstagen in Entgeltabrechnungen liegt ohne Vorliegen weiterer Anhaltspunkte regelmäßig keine Kürzungserklärung iSv. § 17 Abs. 1 Satz 1 BEEG."
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Früher konnte der Arbeitgeber die Kürzung auch erst im Rechtsstreit um die Urlaubsabgeltung erklären.",
+        "kennung": "E167",
+        "rn": "14",
+        "zitat": "Selbst die Abgabe der Erklärung erst im Rechtsstreit um die Zahlung der Urlaubsabgeltung ist als wirksam angesehen worden"
+      },
+      {
+        "satz": "Die frühere Rechtsprechung zur Kürzungsbefugnis nach Beendigung des Arbeitsverhältnisses beruhte auf der vom Senat vollständig aufgegebenen Surrogatstheorie.",
+        "kennung": "E167",
+        "rn": "17",
+        "zitat": "Die bisherige Rechtsprechung zur Kürzungsbefugnis des Arbeitgebers auch nach Beendigung des Arbeitsverhältnisses beruhte auf der vom Senat vollständig aufgegebenen Surrogatstheorie."
+      }
+    ],
+    "offen": "Die Akte enthält keine Entscheidung zu einer Kürzungserklärung, die nach Beendigung, aber vor Entstehung des Abgeltungsanspruchs zugeht; E167 stützt die Regel auf den klaren Wortlaut des § 17 Abs. 1 Satz 1 BEEG."
+  }
+]

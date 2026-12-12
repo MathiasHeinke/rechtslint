@@ -1,0 +1,21 @@
+[{
+"nr":"T27","thema":"Verjährung des Urlaubsanspruchs","paragraf":"§ 7 Abs. 3",
+"frage":"Verjährt der gesetzliche Urlaubsanspruch und wann beginnt die Verjährungsfrist?",
+"wortlaut_zitat":"Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+"fund":false,
+"rechtsgrundlage":"§§ 194 Abs. 1, 195, 199 Abs. 1 Nr. 1 BGB in unionsrechtskonformer Auslegung (Art. 7 RL 2003/88/EG); § 7 BUrlG regelt nur Verfall, nicht Verjährung",
+"klasse":null,"gewicht":null,
+"stand_datum":"2022-12-20",
+"stand":[
+{"satz":"Der gesetzliche Mindesturlaub unterliegt grundsätzlich der Verjährung.","kennung":"E356","rn":"38","zitat":"Der Anspruch des Arbeitnehmers auf den gesetzlichen Mindesturlaub unterliegt zwar grundsätzlich der Verjährung."},
+{"satz":"Die Verjährung beginnt erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der Urlaubsgewährung nachgekommen ist.","kennung":"E356","rn":"42","zitat":"Die Verjährung beginnt danach erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub nachgekommen ist."},
+{"satz":"Für vertraglichen Mehrurlaub gilt dasselbe, wenn die Parteien nichts Abweichendes vereinbart haben.","kennung":"E356","rn":"31","zitat":"Dasselbe gilt für den arbeitsvertraglichen Mehrurlaub, wenn die Parteien - wie im Streitfall - nichts Abweichendes vereinbart haben."},
+{"satz":"§ 7 Abs. 3 Satz 1 und 3 BUrlG bestimmen Verfalls-, nicht Verjährungsfristen.","kennung":"E356","rn":"45","zitat":"Die Vorschriften des § 7 Abs. 3 Satz 1 und Satz 3 BUrlG bestimmen Verfalls-, nicht aber Verjährungsfristen."}
+],
+"grenzen":[
+{"satz":"Der andere Verjährungsbeginn gilt, soweit der unionsrechtlich garantierte Mindesturlaub in Rede steht.","kennung":"E356","rn":"42","zitat":"Die Vorgaben des Unionsrechts, die der EuGH in seiner Entscheidung vom 22. September 2022 (- C-120/21 -) konkretisiert hat, erfordern bei unionsrechtskonformer Auslegung der §§ 1, 3 Abs. 1 BUrlG einen „anderen Verjährungsbeginn“ iSd. § 199 Abs. 1 Nr. 1 BGB, soweit der Anspruch des Arbeitnehmers auf den unionsrechtlich garantierten Mindesturlaub in Rede steht."},
+{"satz":"Für den Urlaubsabgeltungsanspruch ließ der Senat Beginn und Voraussetzungen der Verjährung offen.","kennung":"E356","rn":"52","zitat":"Es bedarf im Streitfall keiner Entscheidung des Senats, ob, unter welchen Voraussetzungen und ab welchem Zeitpunkt die Verjährungsfrist im Hinblick auf den Urlaubsabgeltungsanspruch begann."}
+],
+"verlauf":[],
+"offen":"Verjährung des Abgeltungsanspruchs (Rn. 52 offen gelassen); keine jüngere Entscheidung der Akte behandelt die Verjährung."
+}]

@@ -1,0 +1,80 @@
+[
+ {
+  "nr": "T54",
+  "thema": "Mehrurlaub: frei regelbar, ohne deutliche Abweichung Gleichlauf mit dem Mindesturlaub",
+  "paragraf": "§ 13 Abs. 1",
+  "frage": "Gilt die Unabdingbarkeit und gelten die Regeln des BUrlG auch für vertraglichen oder tariflichen Urlaub über den gesetzlichen Mindesturlaub hinaus?",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 BUrlG (Unabdingbarkeit nur für den gesetzlichen Mindesturlaub); der Gleichlauf folgt aus der Auslegung der tariflichen oder vertraglichen Regelung",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-04-16",
+  "stand": [
+   {
+    "satz": "Die Tarifvertragsparteien können Urlaubsansprüche, die den Mindestjahresurlaub von vier Wochen übersteigen, grundsätzlich frei regeln.",
+    "kennung": "E378",
+    "rn": "18",
+    "zitat": "Grundsätzlich können die Tarifvertragsparteien Urlaubs- und Urlaubsabgeltungsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln"
+   },
+   {
+    "satz": "Soweit die tarifliche Regelung nicht den gesetzlichen Mindesturlaub betrifft, sind die Tarifvertragsparteien weder an das Bundesurlaubsgesetz noch an die unionsrechtlichen Vorgaben gebunden.",
+    "kennung": "E378",
+    "rn": "18",
+    "zitat": "Bei der Gewichtung der Organisationsinteressen des Arbeitgebers und dem Erholungsinteresse des Arbeitnehmers sind die Tarifvertragsparteien, soweit die Regelungen nicht den gesetzlichen Mindesturlaub betreffen, weder an das Bundesurlaubsgesetz noch die unionsrechtlichen Vorgaben aus Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC gebunden"
+   },
+   {
+    "satz": "Auch die Arbeitsvertragsparteien können Urlaubsansprüche über den Mindestjahresurlaub von vier Wochen hinaus frei regeln; der gesetzliche Mindesturlaub ist arbeitsvertraglichen Dispositionen zuungunsten des Arbeitnehmers entzogen.",
+    "kennung": "E354",
+    "rn": "24",
+    "zitat": "Während der Anspruch auf den gesetzlichen Mindesturlaub arbeitsvertraglichen Dispositionen entzogen ist, die sich zuungunsten des Arbeitnehmers auswirken (§ 13 Abs. 1 Satz 3 BUrlG), können die Arbeitsvertragsparteien Urlaubsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln"
+   },
+   {
+    "satz": "Der tarifliche Urlaubsanspruch ist kein eigenständiger Anspruch, soweit er sich mit dem gesetzlichen Anspruch deckt.",
+    "kennung": "E378",
+    "rn": "36",
+    "zitat": "Der tarifvertragliche Urlaubsanspruch ist gegenüber dem gesetzlichen Anspruch auf bezahlten Erholungsurlaub kein eigenständiger Anspruch, soweit sich beide Ansprüche decken"
+   },
+   {
+    "satz": "Für einen abweichenden Regelungswillen der Tarifvertragsparteien müssen deutliche Anhaltspunkte vorliegen; fehlen sie, ist von einem Gleichlauf von gesetzlichem Urlaub und tariflichem Mehrurlaub auszugehen.",
+    "kennung": "E367",
+    "rn": "14",
+    "zitat": "Für einen Regelungswillen der Tarifvertragsparteien, den tariflichen Mehrurlaub abweichend von den gesetzlichen Bestimmungen zu regeln, müssen deutliche Anhaltspunkte vorliegen. Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf tariflichen Mehrurlaub auszugehen"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Eine Verminderung des gesetzlichen Mindesturlaubs, auch durch Tarifvertrag, lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.",
+    "kennung": "E378",
+    "rn": "23",
+    "zitat": "Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu."
+   },
+   {
+    "satz": "Die Nichtigkeit einer Tarifbestimmung nach § 13 Abs. 1 Satz 3 BUrlG ist auf den gesetzlichen Mindesturlaub beschränkt und lässt die Tarifnorm im Übrigen unberührt.",
+    "kennung": "E378",
+    "rn": "24",
+    "zitat": "Entgegen der Auffassung des Klägers ist die Nichtigkeit der Tarifbestimmung (§ 13 Abs. 1 Satz 3 BUrlG) auf den gesetzlichen Mindesturlaub beschränkt und lässt die Wirksamkeit der Tarifnorm des § 17 Nr. 5 Abs. 2 MTV im Übrigen unberührt."
+   },
+   {
+    "satz": "Im bestehenden Arbeitsverhältnis kann der Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen.",
+    "kennung": "E397",
+    "rn": "17",
+    "zitat": "Im bestehenden Arbeitsverhältnis kann ein Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen"
+   },
+   {
+    "satz": "Die Tarifvertragsparteien können den Mehrurlaub nur teilweise mit dem gesetzlichen Mindesturlaub synchronisieren und teilweise abweichend regeln.",
+    "kennung": "E367",
+    "rn": "14",
+    "zitat": "Den Tarifvertragsparteien steht es frei, den tariflichen Mehrurlaub nur teilweise mit dem gesetzlichen Mindesturlaub zu synchronisieren und teilweise abweichend zu regeln."
+   },
+   {
+    "satz": "Eine Abweichung des Tarifvertrags von Regelungen des BUrlG, die mit der streitigen Frage nicht in innerem Zusammenhang steht, genügt nicht, um den Gleichlauf aufzuheben.",
+    "kennung": "E367",
+    "rn": "14",
+    "zitat": "Es genügt nicht, wenn in einem Tarifvertrag von Regelungen des Bundesurlaubsgesetzes abgewichen wird, die mit den im Streit stehenden Regelungen nicht in einem inneren Zusammenhang stehen"
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Wende auf diesem Feld und keine Gesetzesänderung. Entschieden sind überwiegend Tarifverträge; für Arbeitsverträge steht in der Akte die Regel von 2022 (E354), die jüngste Entscheidung dazu stammt nicht aus dem Jahr der jüngsten Tarifentscheidung. Offen bleibt, was für Mehrurlaub gilt, wenn weder Tarif- noch Arbeitsvertrag eine Aussage zu der konkreten Frage treffen, außer dem genannten Gleichlauf, und welche Regeln des BUrlG im Einzelnen dem Gleichlauf unterliegen."
+ }
+]

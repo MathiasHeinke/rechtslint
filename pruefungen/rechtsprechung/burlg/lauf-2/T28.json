@@ -1,0 +1,93 @@
+[
+  {
+    "nr": "T28",
+    "thema": "Verfall nur nach Aufforderung und Hinweis des Arbeitgebers",
+    "paragraf": "§ 7 Abs. 3 Satz 1",
+    "frage": "Erlischt nicht genommener Urlaub am Jahresende oder Ende des Übertragungszeitraums auch dann, wenn der Arbeitgeber den Arbeitnehmer nicht zur Urlaubsnahme aufgefordert und auf den Verfall hingewiesen hat?",
+    "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+    "fund": true,
+    "rechtsgrundlage": "§ 7 Abs. 1 Satz 1 und Abs. 3 BUrlG in richtlinienkonformer Auslegung (Art. 7 der Richtlinie 2003/88/EG, Art. 31 Abs. 2 GRC)",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand_datum": "2025-07-15",
+    "stand": [
+      {
+        "satz": "Die Befristung des Urlaubsanspruchs nach § 7 Abs. 3 BUrlG setzt bei richtlinienkonformer Auslegung grundsätzlich voraus, dass der Arbeitgeber konkret und in völliger Transparenz dafür Sorge trägt, dass der Arbeitnehmer tatsächlich in der Lage ist, seinen bezahlten Jahresurlaub zu nehmen.",
+        "kennung": "E359",
+        "rn": "47",
+        "zitat": "Die Befristung des Urlaubsanspruchs nach § 7 Abs. 3 BUrlG setzt bei einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung von § 7 BUrlG grundsätzlich voraus, dass der Arbeitgeber konkret und in völliger Transparenz dafür Sorge trägt, dass der Arbeitnehmer tatsächlich in der Lage ist, seinen bezahlten Jahresurlaub zu nehmen (siehe Rn. 28)."
+      },
+      {
+        "satz": "Dazu muss der Arbeitgeber den Arbeitnehmer erforderlichenfalls förmlich auffordern, seinen Urlaub zu nehmen, und ihm klar und rechtzeitig mitteilen, dass der Urlaub mit Ablauf des Kalenderjahres oder Übertragungszeitraums verfällt, wenn er ihn nicht beantragt.",
+        "kennung": "E359",
+        "rn": "47",
+        "zitat": "Dazu muss er den Arbeitnehmer - erforderlichenfalls förmlich - auffordern, seinen Urlaub zu nehmen, und ihm klar und rechtzeitig mitteilen, dass der Urlaub mit Ablauf des Kalenderjahres oder Übertragungszeitraumes verfällt, wenn er ihn nicht beantragt."
+      },
+      {
+        "satz": "In richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG trifft den Arbeitgeber die Initiativlast bei der Verwirklichung des Urlaubsanspruchs.",
+        "kennung": "E359",
+        "rn": "47",
+        "zitat": "In richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG trifft den Arbeitgeber die Initiativlast bei der Verwirklichung des Urlaubsanspruchs."
+      },
+      {
+        "satz": "Die Erfüllung der Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung für das Eingreifen des urlaubsrechtlichen Fristenregimes.",
+        "kennung": "E359",
+        "rn": "47",
+        "zitat": "Die Erfüllung der hieraus abgeleiteten Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung für das Eingreifen des urlaubsrechtlichen Fristenregimes (vgl. BAG 26. April 2022 - 9 AZR 367/21 - Rn. 11)."
+      },
+      {
+        "satz": "Hat der Arbeitgeber den Mitwirkungsobliegenheiten nicht entsprochen, tritt der am 31. Dezember nicht verfallene Urlaub zu dem Urlaubsanspruch hinzu, der am 1. Januar des Folgejahres entsteht.",
+        "kennung": "E359",
+        "rn": "47",
+        "zitat": "Hat der Arbeitgeber diesen Mitwirkungsobliegenheiten nicht entsprochen, tritt der am 31. Dezember des Urlaubsjahres nicht verfallene Urlaub zu dem Urlaubsanspruch hinzu, der am 1. Januar des Folgejahres entsteht."
+      },
+      {
+        "satz": "Bei einer Übertragung kann der Urlaubsanspruch mit Ablauf des Übertragungszeitraums grundsätzlich nur untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, den Urlaub noch im Übertragungszeitraum zu nehmen, und darauf hinweist, dass der Anspruch sonst erlischt.",
+        "kennung": "E354",
+        "rn": "14",
+        "zitat": "Der Urlaubsanspruch kann in diesem Fall grundsätzlich nur dann mit Ablauf des Übertragungszeitraums untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, seinen Urlaub noch innerhalb des Übertragungszeitraums zu nehmen, und ihn darauf hinweist, dass der Urlaubsanspruch anderenfalls erlischt (vgl. BAG 19. Februar 2019 - 9 AZR 423/16 - Rn. 43, BAGE 165, 376)."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten Folgejahres arbeitsunfähig oder voll erwerbsgemindert, verfällt der Urlaubsanspruch nach Ablauf der 15 Monatsfrist unabhängig davon, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist.",
+        "kennung": "E354",
+        "rn": "21",
+        "zitat": "War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten auf das Urlaubsjahr folgenden Kalenderjahres arbeitsunfähig bzw. voll erwerbsgemindert, verfällt der Urlaubsanspruch weiterhin nach Ablauf der 15 Monatsfrist unabhängig davon, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist."
+      },
+      {
+        "satz": "Hat der Arbeitnehmer im Bezugszeitraum tatsächlich gearbeitet, bevor er arbeitsunfähig wurde, setzt das Erlöschen nach dem 15-monatigen Übertragungszeitraum grundsätzlich voraus, dass der Arbeitgeber seine Mitwirkungsobliegenheiten rechtzeitig erfüllt hat.",
+        "kennung": "E354",
+        "rn": "19",
+        "zitat": "Das Erlöschen des Urlaubsanspruchs nach Ablauf des 15-monatigen Übertragungszeitraums setzt deshalb auch in dieser Konstellation grundsätzlich voraus, dass der Arbeitgeber den Arbeitnehmer durch Erfüllung der Mitwirkungsobliegenheiten rechtzeitig in die Lage versetzt hat, seinen Anspruch geltend zu machen (EuGH 22. September 2022 - C-518/20 und C-727/20 - [Fraport] Rn. 45)."
+      },
+      {
+        "satz": "Nach Beendigung des Arbeitsverhältnisses trifft den Arbeitgeber nicht mehr die Obliegenheit, daran mitzuwirken, dass der Arbeitnehmer seinen Urlaub tatsächlich in Anspruch nimmt.",
+        "kennung": "E359",
+        "rn": "42",
+        "zitat": "Ist das Arbeitsverhältnis beendet, trifft den Arbeitgeber nicht mehr die Obliegenheit, daran mitzuwirken, dass der Arbeitnehmer seinen Urlaub tatsächlich in Anspruch nimmt."
+      },
+      {
+        "satz": "Für vertraglichen Mehrurlaub ist ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen von einem Gleichlauf mit dem gesetzlichen Urlaubsanspruch auszugehen.",
+        "kennung": "E359",
+        "rn": "50",
+        "zitat": "Fehlen solche, ist von einem diesbezüglichen Gleichlauf des gesetzlichen Urlaubsanspruchs und des Anspruchs auf vertraglichen Mehrurlaub auszugehen (vgl. BAG 19. Februar 2019 - 9 AZR 321/16 - Rn. 52)."
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Der Neunte Senat hat mit der Entscheidung vom 19. Februar 2019 seine bisherige Rechtsprechung zu den Mitwirkungsobliegenheiten und zum Verfall weiterentwickelt.",
+        "kennung": "E257",
+        "rn": "22",
+        "zitat": "Der Senat entwickelt seine bisherige Rechtsprechung dementsprechend weiter."
+      },
+      {
+        "satz": "Die bisherigen Grundsätze zum Verfall bei fortdauernder Arbeitsunfähigkeit sind aufgrund der Vorgaben des EuGH vom 22. September 2022 weiterzuentwickeln.",
+        "kennung": "E354",
+        "rn": "20",
+        "zitat": "Diese Grundsätze, von denen auch das Landesarbeitsgericht bei seiner klageabweisenden Entscheidung ausgegangen ist, sind aufgrund der oben dargestellten Vorgaben des Gerichtshofs in der Entscheidung vom 22. September 2022 (- C-518/20 und C-727/20 - [Fraport] Rn. 38 ff.) weiterzuentwickeln."
+      }
+    ],
+    "offen": "Die Akte nennt keine Entscheidung nach 2023 zur Hauptfrage; E402 (2025-07-15) bestätigt nur die Ausnahme bei durchgehender Arbeitsunfähigkeit bis 15 Monate nach Urlaubsende, ihr Satz ist länger als 600 Zeichen, deshalb ist E354 Rn. 21 zitiert. Der Fall fehlender Kenntnis des Arbeitgebers von einer Schwerbehinderung ist in dieser Akte nicht behandelt (siehe Akte T04). Die EuGH-Entscheidung vom 6. November 2018 steht nur in der Wiedergabe von E359 in der Akte."
+  }
+]

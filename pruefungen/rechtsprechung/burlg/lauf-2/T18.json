@@ -1,0 +1,68 @@
+[
+ {
+  "nr": "T18",
+  "thema": "Bruchteile von Urlaubstagen",
+  "paragraf": "§ 5 Abs. 2",
+  "frage": "Was gilt für Bruchteile von Urlaubstagen, die weniger als einen halben Tag ergeben, und für Bruchteile außerhalb von Teilurlaub?",
+  "wortlaut_zitat": "Bruchteile von Urlaubstagen, die mindestens einen halben Tag ergeben, sind auf volle Urlaubstage aufzurunden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 5 Abs. 2 BUrlG selbst (Umkehrschluss); kein anderes Gesetz",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+   {
+    "satz": "Ein Urlaubsanspruch von weniger als einem halben Urlaubstag wird weder auf- noch abgerundet, wenn nicht gesetzliche, tarif- oder arbeitsvertragliche Bestimmungen Abweichendes regeln.",
+    "kennung": "E228",
+    "rn": "Leitsatz",
+    "zitat": "Hat ein Arbeitnehmer Anspruch auf Urlaub, der weniger als einen halben Urlaubstag beträgt, ist der Anspruch weder auf volle Urlaubstage auf- noch auf volle Urlaubstage abzurunden, sofern nicht gesetzliche, tarif- oder arbeitsvertragliche Bestimmungen Abweichendes regeln."
+   },
+   {
+    "satz": "Der Vorschrift ist im Umkehrschluss nur zu entnehmen, dass ein Urlaubsanspruch von weniger als einem halben Tag nicht aufzurunden ist, nicht aber, dass er ersatzlos entfällt.",
+    "kennung": "E228",
+    "rn": "32",
+    "zitat": "Nach der Rechtsprechung des Bundesarbeitsgerichts ist der Vorschrift im Umkehrschluss nur zu entnehmen, dass ein Urlaubsanspruch, der weniger als einen halben Tag umfasst, nicht aufzurunden ist, nicht aber, dass er ersatzlos entfällt"
+   },
+   {
+    "satz": "§ 5 Abs. 2 BUrlG schließt nicht aus, dass einem Arbeitnehmer ein nach Bruchteilen bemessener Urlaubsanspruch zusteht.",
+    "kennung": "E228",
+    "rn": "32",
+    "zitat": "§ 5 Abs. 2 BUrlG schließt darüber hinaus nicht aus, dass einem Arbeitnehmer ein Urlaubsanspruch zusteht, der sich nach Bruchteilen bemisst."
+   },
+   {
+    "satz": "§ 5 Abs. 2 BUrlG beantwortet allein die Frage, ob und unter welchen Voraussetzungen Teilurlaub nach § 5 Abs. 1 BUrlG zu runden ist.",
+    "kennung": "E228",
+    "rn": "31",
+    "zitat": "Zum anderen beantwortet die Bestimmung allein die Frage, ob und unter welchen Voraussetzungen Teilurlaub nach § 5 Abs. 1 BUrlG zu runden ist"
+   },
+   {
+    "satz": "Ein Abgeltungsanspruch aus Bruchteilen von Urlaubstagen (im entschiedenen Fall 6,25 Arbeitstage) wird nicht gerundet, weil es an einer Rechtsgrundlage für die Rundung fehlt.",
+    "kennung": "E228",
+    "rn": "30",
+    "zitat": "Für eine Rundung fehlt es an der erforderlichen Rechtsgrundlage."
+   },
+   {
+    "satz": "Beim Teilurlaub nach § 5 Abs. 1 Buchst. c BUrlG wurde in einem Einzelfall der errechnete Bruchteil gemäß § 5 Abs. 2 BUrlG auf sieben Arbeitstage aufgerundet.",
+    "kennung": "E397",
+    "rn": "15",
+    "zitat": "Zum Zeitpunkt der Beendigung des Arbeitsverhältnisses am 30. April 2023 hatte der Kläger gemäß § 5 Abs. 1 Buchst. c BUrlG Anspruch auf Teilurlaub iHv. sieben Arbeitstagen als gesetzlichen Mindesturlaub für das Jahr 2023 (20 Arbeitstage/Jahr geteilt durch zwölf Monate multipliziert mit vier Kalendermonaten, aufgerundet gemäß § 5 Abs. 2 BUrlG)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Ein Bruchteil, der aus der Anwendung des § 17 Abs. 1 Satz 1 BEEG (Kürzung wegen Elternzeit) folgt, ist kein Teilurlaub im Sinne des § 5 Abs. 1 BUrlG.",
+    "kennung": "E266",
+    "rn": "39",
+    "zitat": "Der Urlaub, der der Klägerin noch zustand, war kein Teilurlaub iSd. § 5 Abs. 1 BUrlG, sondern resultierte daraus, dass die Anwendung von § 17 Abs. 1 Satz 1 BEEG zu einem verbleibenden bruchteiligen Urlaubsanspruch von 2,5 Arbeitstagen führte"
+   },
+   {
+    "satz": "Das Bundesurlaubsgesetz enthält abgesehen von § 5 Abs. 2 keine Rundungsvorschriften.",
+    "kennung": "E234",
+    "rn": "13",
+    "zitat": "Dieses enthält abgesehen von der vorliegend nicht einschlägigen Vorschrift des § 5 Abs. 2 BUrlG keine Rundungsvorschriften."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte nennt keine Entscheidung dazu, welche Rundungsregel für Bruchteile unter einem halben Tag gilt, wenn Tarif- oder Arbeitsvertrag Abweichendes regelt; sie sagt nichts zur Rundung bei Urlaubsabgeltung von Teilurlaub und nichts dazu, ob mehrere Bruchteile aus verschiedenen Quellen vor der Rundung zusammenzurechnen sind."
+ }
+]

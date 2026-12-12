@@ -1,0 +1,49 @@
+[
+ {
+  "nr": "T15",
+  "thema": "Wartezeit: Entstehen des Vollurlaubs",
+  "paragraf": "§ 4",
+  "frage": "Wann entsteht der volle Urlaubsanspruch: mit Ablauf der sechsmonatigen Wartezeit oder erst zu Beginn des Urlaubsjahres, und was gilt bei Beginn des Arbeitsverhältnisses am 1. Juli?",
+  "wortlaut_zitat": "Der volle Urlaubsanspruch wird erstmalig nach sechsmonatigem Bestehen des Arbeitsverhältnisses erworben.",
+  "fund": true,
+  "rechtsgrundlage": "§ 4 BUrlG in Verbindung mit § 5 Abs. 1 Buchst. a BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-04-16",
+  "stand": [
+   {
+    "satz": "Der Anspruch auf den gesetzlichen Mindesturlaub entsteht nach Ablauf der Wartezeit zu Beginn eines jeden Urlaubsjahres.",
+    "kennung": "E377",
+    "rn": "31",
+    "zitat": "Der Anspruch auf den gesetzlichen Mindesturlaub entsteht nach Ablauf der Wartezeit (§ 4 BUrlG) zu Beginn eines jeden Urlaubsjahres"
+   },
+   {
+    "satz": "Der volle Urlaubsanspruch entsteht nach sechsmonatigem Bestehen des Arbeitsverhältnisses jeweils am 1. Januar eines Kalenderjahres.",
+    "kennung": "E357",
+    "rn": "18",
+    "zitat": "Der volle Urlaubsanspruch entsteht gemäß § 4 BUrlG nach sechsmonatigem Bestehen des Arbeitsverhältnisses jeweils am 1. Januar eines Kalenderjahres."
+   },
+   {
+    "satz": "Der Ablauf der Wartezeit und das Entstehen des Vollurlaubsanspruchs fallen nicht zusammen.",
+    "kennung": "E173",
+    "rn": "11",
+    "zitat": "Die Formulierung „nach sechsmonatigem Bestehen“ zeigt, dass der volle Urlaubsanspruch nicht bereits „mit dem sechsmonatigen Bestehen“ erworben wird und der Ablauf der Wartezeit und das Entstehen des Vollurlaubsanspruchs damit nicht zusammenfallen"
+   },
+   {
+    "satz": "Bei Begründung des Arbeitsverhältnisses mit Wirkung zum 1. Juli eines Jahres kann der Arbeitnehmer in diesem Jahr keinen Vollurlaubsanspruch erwerben.",
+    "kennung": "E173",
+    "rn": "Leitsatz",
+    "zitat": "Wird ein Arbeitsverhältnis mit Wirkung zum 1. Juli eines Jahres begründet, kann der Arbeitnehmer in diesem Jahr nach § 4 BUrlG keinen Vollurlaubsanspruch erwerben."
+   },
+   {
+    "satz": "Statt des Vollurlaubs entsteht in diesem Fall nur ein Teilurlaubsanspruch nach § 5 Abs. 1 Buchst. a BUrlG.",
+    "kennung": "E173",
+    "rn": "10",
+    "zitat": "Entgegen der Ansicht des Klägers hat er im Jahr 2013 keinen vollen Urlaubsanspruch, sondern nur einen Teilurlaubsanspruch gemäß § 5 Abs. 1 Buchst. a BUrlG erworben."
+   }
+  ],
+  "grenzen": [],
+  "verlauf": [],
+  "offen": "E125 (2013) sagt, mit Ablauf der Wartezeit entstehe der volle Urlaubsanspruch für das gesamte Urlaubsjahr; E173 (2015) sagt, Ablauf der Wartezeit und Entstehen fielen nicht zusammen. Eine Randnummer, die E125 ausdrücklich aufgibt, steht nicht in der Akte. Zeitpunkt des Vollurlaubs im Jahr, in dem die Wartezeit mitten im Jahr abläuft (Beginn nicht am 1. Juli), beantwortet die Akte nicht ausdrücklich. Eine Gesetzesänderung nennt die Akte nicht."
+ }
+]

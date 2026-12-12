@@ -1,0 +1,68 @@
+[
+ {
+  "nr": "T12",
+  "thema": "Tarifliche Bemessung des Urlaubs in Kalendertagen",
+  "paragraf": "§ 3 Abs. 1",
+  "frage": "Darf ein Tarifvertrag den Urlaub in Kalendertagen statt in Werk- oder Arbeitstagen bemessen, ohne gegen § 3 Abs. 1 zu verstoßen?",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 1 iVm. § 3 Abs. 1 BUrlG; Tarifvertrag",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-08-19",
+  "stand": [
+   {
+    "satz": "Eine tarifliche Festlegung des Urlaubsanspruchs in Kalendertagen ist nach dem 4. Senat keine nach § 13 Abs. 1 Satz 1 BUrlG verbotene Abweichung von § 3 BUrlG.",
+    "kennung": "E243",
+    "rn": "33",
+    "zitat": "Bei einer solchen Festlegung des Urlaubsanspruchs in Kalendertagen handelt es sich nicht um eine den Tarifvertragsparteien nach § 13 Abs. 1 Satz 1 BUrlG verbotene Abweichung von § 3 BUrlG."
+   },
+   {
+    "satz": "Der Urlaubsanspruch wird bei einer solchen tariflichen Festlegung nach dem 4. Senat nicht zuungunsten der Arbeitnehmer verkürzt, sondern nur anders berechnet.",
+    "kennung": "E243",
+    "rn": "33",
+    "zitat": "Der Urlaubsanspruch wird nicht zuungunsten der Arbeitnehmer verkürzt, sondern nur anders berechnet."
+   },
+   {
+    "satz": "Bei wechselnder Verteilung der Arbeitszeit erfolgt die Umrechnung tariflicher Urlaubsansprüche grundsätzlich in gleicher Weise wie im gesetzlichen Urlaubsrecht.",
+    "kennung": "E243",
+    "rn": "32",
+    "zitat": "Bei wechselnder Verteilung der Arbeitszeit erfolgt die Umrechnung von tariflichen Urlaubsansprüchen grundsätzlich in gleicher Weise wie im gesetzlichen Urlaubsrecht."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Eine Berechnung des Jahresurlaubs mit 42 Kalendertagen verstieß in der jüngsten Entscheidung der Akte gegen § 26 Abs. 1 Satz 2 und 3 TVöD-V-VKA und gegen § 3 Abs. 1 BUrlG.",
+    "kennung": "E403",
+    "rn": "23",
+    "zitat": "Diese Berechnung verstößt gegen die Vorgaben aus § 26 Abs. 1 Satz 2 und 3 TVöD-V-VKA und § 3 Abs. 1 BUrlG."
+   },
+   {
+    "satz": "Nach § 3 Abs. 1 BUrlG wird die Zahl der Urlaubstage in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt.",
+    "kennung": "E403",
+    "rn": "26",
+    "zitat": "Dies entspricht der Regelung in § 3 Abs. 1 BUrlG, nach der die Zahl der Urlaubstage ausgehend vom Erholungszweck des gesetzlichen Mindesturlaubs in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt wird, und gewährleistet für alle Arbeitnehmer eine gleichwertige Urlaubsdauer von vorliegend sechs Wochen pro Jahr und entspricht dem Urlaubszweck."
+   },
+   {
+    "satz": "Die Tarifvertragsparteien dürfen nur dann ein gemischtes System von Urlaubs- und Freischichttagen schaffen, wenn der Mindesturlaub der §§ 1, 3 Abs. 1 BUrlG unberührt bleibt.",
+    "kennung": "E243",
+    "rn": "33",
+    "zitat": "Das Bundesarbeitsgericht hat angenommen, dass die Tarifvertragsparteien - sofern der Mindesturlaub der §§ 1, 3 Abs. 1 BUrlG unberührt bleibt - für Arbeitnehmer in einer Schichtplanung, die alle Wochentage umfasst, ein „gemischtes“ System von Urlaubs- und Freischichttagen schaffen können."
+   },
+   {
+    "satz": "Von der tariflichen Abweichungsmöglichkeit ausgenommen sind die §§ 1, 2 und 3 Abs. 1 BUrlG.",
+    "kennung": "E374",
+    "rn": "33",
+    "zitat": "Ausgenommen hiervon sind lediglich die Bestimmungen der §§ 1, 2 und § 3 Abs. 1 BUrlG."
+   },
+   {
+    "satz": "Die Umrechnung gilt nicht, wenn der Tarifvertrag abweichende Regelungen vorsieht; beim MTV MaA Nr. 2 sah der 4. Senat das so.",
+    "kennung": "E243",
+    "rn": "32",
+    "zitat": "Dies gilt aber nicht, wenn der Tarifvertrag hiervon abweichende Regelungen vorsieht (BAG 5. September 2002 - 9 AZR 244/01 - zu B II 1 b bb der Gründe, BAGE 102, 321), was beim MTV MaA Nr. 2 der Fall ist, weil die weiteren tariflichen Regelungen zum Erholungsurlaub jeweils auf Kalender- und nicht auf Arbeitstage abstellen."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält von E403 nur Rn. 23 und 26. Sie sagt nicht, ob E403 die Linie von E243 und E244 (Kalendertage zulässig) einschränkt oder auf die Besonderheiten des TVöD beschränkt bleibt; ausdrücklich aufgegeben wird sie nicht. Unbeantwortet bleibt auch, wo die Grenze liegt, wenn die Kalendertagebemessung unter 24 Werktagen gleichwertiger Dauer bleibt."
+ }
+]

@@ -1,0 +1,586 @@
+thema	feld	kennung	rn	pruefung	satz
+T01a	stand	E387	60	ok	Das Entstehen des Urlaubsanspruchs setzt dem Grunde nach allein das Bestehen des Arbeitsverhältnisses voraus.
+T01a	stand	E267	15	ok	Weder § 1 BUrlG noch § 2 Satz 1 BUrlG nehmen Arbeitnehmer mit ruhendem Arbeitsverhältnis aus (ständige Rechtsprechung).
+T01a	stand	E372	21	ok	Krankheitsbedingte Ausfallzeiten sind bei der Berechnung nur dann wie Zeiten geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war.
+T01a	grenzen	E267	17	ok	Befindet sich der Arbeitnehmer das ganze Kalenderjahr im unbezahlten Sonderurlaub, steht ihm mangels Arbeitspflicht kein gesetzlicher Urlaubsanspruch zu (siehe T01b).
+T01a	grenzen	E387	65	ok	Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.
+T01a	grenzen	E378	23	ok	Wurde die Arbeitsleistung längere Zeit aus gesundheitlichen Gründen nicht erbracht, steht der Urlaubsanspruch nicht zur Disposition der Tarifvertragsparteien.
+T01b	stand	E387	60	ok	Die Anzahl der Urlaubstage hängt von der Anzahl der Tage mit Arbeitspflicht ab.
+T01b	stand	E403	27	ok	Wochentage ohne Arbeitspflicht sind nicht urlaubsrelevant.
+T01b	stand	E403	16	ok	Die Erfüllung des Urlaubsanspruchs setzt die Freistellung von der Arbeit und damit eine Arbeitspflicht im Freistellungszeitraum voraus.
+T01b	stand	E268	Leitsatz	ok	Für Zeiten des unbezahlten Sonderurlaubs besteht grundsätzlich kein gesetzlicher Urlaubsanspruch.
+T01b	stand	E278	Leitsatz	ok	In der Freistellungsphase der Altersteilzeit steht dem Arbeitnehmer mangels Arbeitspflicht kein gesetzlicher Urlaubsanspruch zu.
+T01b	stand	E372	13	ok	Entfällt die Arbeitspflicht durch wirksam eingeführte Kurzarbeit an ganzen Arbeitstagen, ist der Urlaubsanspruch entsprechend § 3 Abs. 1 BUrlG umzurechnen.
+T01b	stand	E372	Leitsatz	ok	Erkrankt der Arbeitnehmer während wirksam eingeführter Kurzarbeit Null, sind die ausgefallenen Arbeitstage bei der Berechnung nicht Zeiten mit Arbeitspflicht gleichzustellen.
+T01b	stand	E387	64	ok	Im entschiedenen Fall einer fünfmonatigen unbezahlten Freistellung wegen fehlenden Immunitätsnachweises nach § 20a IfSG aF war der Freistellungszeitraum mit null Arbeitstagen anzusetzen und der Urlaubsanspruch neu zu berechnen.
+T01b	grenzen	E387	61	ok	Nach der vom Senat wiedergegebenen Rechtsprechung des EuGH gilt die Prämisse tatsächlicher Arbeit nicht, wenn das Nichtarbeiten nicht vorhersehbar und vom Willen des Arbeitnehmers unabhängig ist.
+T01b	grenzen	E387	65	ok	Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.
+T01b	verlauf	E267	17	ok	Der Senat hält nicht mehr an der Annahme fest, der auf Zeiträume unbezahlten Sonderurlaubs entfallende Urlaubsanspruch sei nach der ausgesetzten Arbeitszeit zu berechnen und das Kalenderjahr nicht in Zeitabschnitte zu unterteilen (E149, E267).
+T02	stand	E411	12	ok	Eine tarifliche Mehrarbeitsregelung ist in Übereinstimmung mit § 1 BUrlG in seinem unionsrechtlichen Verständnis so auszulegen, dass Zeiten bezahlten Erholungsurlaubs beim Erreichen des Schwellenwerts für zuschlagspflichtige Mehrarbeit einbezogen werden.
+T02	stand	E411	21	ok	Nur ein Verständnis der Tarifnorm, nach dem genommene Urlaubsstunden beim Erreichen der Schwelle mitzählen, ist im Hinblick auf § 1 BUrlG gesetzeskonform.
+T02	stand	E411	16	ok	Die Auslegung stützt sich auf das unionsrechtskonforme Verständnis des Begriffs „bezahlten Erholungsurlaub“ in § 1 BUrlG.
+T02	stand	E345	16	ok	Ein mit § 1 BUrlG nicht zu vereinbarender Anreiz, auf Urlaub zu verzichten, kann nach nationalem Recht auch in Tarifverträgen nicht wirksam vereinbart werden.
+T02	stand	E363	18	ok	Bei einem Tarifverständnis, nach dem Urlaubszeiten nicht als „gearbeitet“ gelten, wäre ein wirtschaftlicher Anreiz zum Urlaubsverzicht mit den Zielen von Art. 7 der Richtlinie 2003/88/EG nicht zu vereinbaren; dem ist durch gesetzeskonforme Auslegung zu begegnen.
+T02	grenzen	E411	26	ok	Die gesetzeskonforme Auslegung der Schwellenregel erfasst in dieser Entscheidung auch den tariflichen Mehrurlaub, weil die Tarifnorm bei den berücksichtigungsfähigen Stunden nicht zwischen gesetzlichem und tariflichem Urlaub unterscheidet.
+T02	grenzen	E363	17	ok	Tarifvertragsparteien dürfen die Gewährung von tariflichem Mehrurlaub grundsätzlich von einer tatsächlichen Arbeitsleistung abhängig machen.
+T02	grenzen	E411	30	ok	Wegen Krankheit ausgefallene Arbeitsstunden sind nach dieser Entscheidung nicht als anrechnungsfähige Stunden zu behandeln.
+T02	grenzen	E411	15	ok	Ob ein in der Tarifnorm angelegter Mechanismus geeignet sein kann, Arbeitnehmer vom Urlaub abzuhalten, hat nach dem EuGH das nationale Gericht zu prüfen.
+T02	verlauf	E411	20	ok	Der 5. Senat hält an seiner früheren Annahme zu einer Vorgängerregelung des Tarifvertrags, Arbeitszeiten lägen nur bei erfüllten Hauptleistungspflichten vor, angesichts der unionsrechtlichen Vorgaben nicht mehr fest.
+T03	stand	E373	39	ok	Der Anspruch auf bezahlten Urlaub ist ein einheitlicher Anspruch auf Freistellung und auf Fortzahlung des Arbeitsentgelts.
+T03	stand	E411	24	ok	Das Urlaubsentgelt errechnet sich nach dem Bundesurlaubsgesetz aus Zeitfaktor mal Geldfaktor.
+T03	stand	E411	24	ok	Der Zeitfaktor gehört zum unabdingbaren Teil der Bezahlung nach § 1 BUrlG und bestimmt sich nach der am Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit.
+T03	stand	E396	16	ok	Die Höhe der Vergütung je Zeiteinheit (Geldfaktor) bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern keine andere zulässige Berechnung greift.
+T03	grenzen	E373	39	ok	Die Aufrechterhaltung des Vergütungsanspruchs für die ausfallende Arbeitszeit (Zeitfaktor) wird für die Dauer des gesetzlichen Mindesturlaubs festgestellt.
+T03	grenzen	E028	Leitsatz	ok	Tarifvertragsparteien haben für abweichende Bemessungsregeln beim gesetzlichen Mindesturlaub nur einen eingeschränkten Gestaltungsspielraum.
+T03	grenzen	E396	18	ok	Zeiten unverschuldeter Arbeitsversäumnis im Referenzzeitraum umfassen auch den Bezug von Rente wegen voller Erwerbsminderung.
+T03	grenzen	E396	19	ok	Ob das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat das Gericht ausdrücklich offengelassen.
+T04	stand	E339	14	ok	Der Zusatzurlaub für schwerbehinderte Menschen teilt grundsätzlich das rechtliche Schicksal des gesetzlichen Mindesturlaubs, vorbehaltlich nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen.
+T04	stand	E339	14	ok	Die Vorschriften über Entstehung, Übertragung, Kürzung und Abgeltung des gesetzlichen Mindesturlaubs sind nach dem Grundsatz der urlaubsrechtlichen Akzessorietät auf den Zusatzurlaub anzuwenden.
+T04	stand	E339	13	ok	Die Befristung des Zusatzurlaubs setzt wie die des gesetzlichen Mindesturlaubs grundsätzlich voraus, dass der Arbeitgeber seine Aufforderungs- und Hinweisobliegenheiten erfüllt hat.
+T04	stand	E339	8	ok	Der Anspruch auf Zusatzurlaub entsteht auch unabhängig davon, ob der Arbeitgeber von der Schwerbehinderteneigenschaft Kenntnis hatte.
+T04	stand	E338	35	ok	Der Zusatzurlaub bildet zusammen mit dem bezahlten Erholungsurlaub aus §§ 1, 3 Abs. 1 BUrlG den Mindesturlaub für schwerbehinderte Menschen, und wegen der urlaubsrechtlichen Akzessorietät gilt für ihn Entsprechendes wie für den gesetzlichen Mindesturlaub.
+T04	grenzen	E339	14	ok	Der Zusatzurlaub unterliegt nicht unionsrechtlichen Vorgaben; der nationale Gesetzgeber kann über den Mindestjahresurlaub von vier Wochen hinausgehende Urlaubs- und Abgeltungsansprüche frei regeln.
+T04	grenzen	E339	17	ok	Hat der Arbeitgeber keine Kenntnis von der Schwerbehinderung und ist sie nicht offenkundig, verfällt der Zusatzurlaub auch dann nach § 7 Abs. 3 BUrlG, wenn der Arbeitgeber seinen Aufforderungs- und Hinweisobliegenheiten nicht nachgekommen ist.
+T04	grenzen	E339	18	ok	Weist der Arbeitnehmer den Arbeitgeber nicht auf ein eingeleitetes Anerkennungsverfahren hin, muss er davon ausgehen, dass der Zusatzurlaub nach § 7 Abs. 3 BUrlG verfällt.
+T04	grenzen	E339	19	ok	Unterrichtet der objektiv schwerbehinderte Arbeitnehmer den Arbeitgeber über seinen noch nicht beschiedenen Anerkennungsantrag, setzen Befristung und Verfall des Zusatzurlaubs grundsätzlich die Erfüllung der Aufforderungs- und Hinweisobliegenheiten voraus.
+T04	grenzen	E339	28	ok	Die Ungewissheit über das Ergebnis des Feststellungsverfahrens ist kein in der Person des Arbeitnehmers liegender Übertragungsgrund.
+T04	grenzen	E338	32	ok	Eine auch nur teilweise Überschneidung des Zusatzurlaubs mit sonstigen Urlaubsansprüchen ist rechtlich ausgeschlossen, es sei denn, der Arbeits- oder Tarifvertrag räumt den Zusatzurlaub konstitutiv ein.
+T04	verlauf	E339	20	ok	Die Initiativlast bei der Gewährung und Inanspruchnahme des Zusatzurlaubs liegt nunmehr nicht mehr beim Arbeitnehmer, sondern beim Arbeitgeber.
+T05	stand	E077	30	ok	Die Arbeitsbefreiung wegen in der Freizeit geleisteter Betriebsratstätigkeit dient nicht dem Erholungszweck, ebenso wenig wie tarifvertraglicher Freizeitausgleich für Mehrarbeit Erholungsurlaub ist.
+T05	stand	E077	26	ok	Bei der Arbeitsbefreiung nach § 37 Abs. 3 BetrVG muss der Arbeitgeber die Wünsche des Betriebsratsmitglieds nicht entsprechend § 7 Abs. 1 Satz 1 BUrlG bevorzugt berücksichtigen.
+T05	grenzen	E077	31	ok	Nicht ausgeschlossen ist, dass der Arbeitgeber ein geäußertes Anliegen des Betriebsratsmitglieds zur zeitlichen Lage der Arbeitsbefreiung berücksichtigen muss.
+T06	stand	E356	11	ok	Anknüpfungspunkt für den Anspruch auf Erholungsurlaub ist nach § 1 BUrlG das Kalenderjahr.
+T06	stand	E356	11	ok	Das Abgeltungsverlangen bildet hinsichtlich eines jeden Urlaubsjahrs einen eigenen Streitgegenstand.
+T06	stand	E355	17	ok	Auch das Feststellungsverlangen bildet hinsichtlich eines jeden einzelnen Urlaubsjahres einen eigenen Streitgegenstand, wenn Urlaub aus mehreren Kalenderjahren festgestellt werden soll.
+T06	stand	E356	12	ok	Bei Abgeltung von Teilurlaub aus mehreren Kalenderjahren muss der Arbeitnehmer klarstellen, wie viele Urlaubstage aus welchem Urlaubsjahr sein Zahlungsbegehren bilden.
+T06	stand	E356	22	ok	Der Anspruch auf den gesetzlichen Mindesturlaub erlischt bei unionsrechtskonformer Auslegung von § 7 BUrlG nur dann am Ende des Kalenderjahres oder eines zulässigen Übertragungszeitraums, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, den Urlaub wahrzunehmen, und der Arbeitnehmer ihn dennoch aus freien Stücken nicht genommen hat.
+T06	stand	E356	31	ok	Die Verjährungsfrist für den gesetzlichen Mindesturlaub beginnt nach unionsrechtskonformer Auslegung des § 199 Abs. 1 Nr. 1 BGB mit dem Schluss des Jahres, in dem der Arbeitgeber seine Mitwirkungsobliegenheiten erfüllt hat.
+T06	grenzen	E356	50	ok	Der arbeitsvertragliche Mehrurlaub teilt in verjährungsrechtlicher Hinsicht das Schicksal des gesetzlichen Urlaubs, wenn die Parteien beim Mehrurlaub weder Initiativlast noch Mitwirkungsobliegenheiten abweichend geregelt haben.
+T06	grenzen	E355	43	ok	Bei durchgehender Arbeitsunfähigkeit seit Beginn des Urlaubsjahres bis zum 31. März des zweiten Folgejahres verfällt der Urlaubsanspruch weiterhin nach 15 Monaten, unabhängig von der Erfüllung der Mitwirkungsobliegenheiten.
+T06	grenzen	E356	52	ok	Ob, unter welchen Voraussetzungen und ab welchem Zeitpunkt die Verjährungsfrist beim Urlaubsabgeltungsanspruch begann, hat der Senat nicht entschieden.
+T06	verlauf	E355	42	ok	Die bisherigen Grundsätze des Senats zum Verfall gesetzlicher Urlaubsansprüche bei fortdauernder Arbeitsunfähigkeit sind aufgrund der Vorgaben des EuGH weiterzuentwickeln.
+T07	stand	E405	24	ok	Das Bundesurlaubsgesetz regelt kein Verbot der Kontaktaufnahme des Arbeitgebers während des Urlaubs.
+T07	stand	E405	24	ok	Das Gesetz enthält keine ausdrückliche Regelung zur Zulässigkeit der Kontaktaufnahme, und ein Kontaktverbot ergibt sich auch nicht aus Auslegung.
+T07	stand	E405	25	ok	Das Unionsrecht kennt bisher kein Recht auf Nichterreichbarkeit während des Urlaubs.
+T07	stand	E405	22	ok	Der Arbeitgeber darf allein wegen des gewährten Urlaubs nicht gehindert sein, an den Arbeitnehmer heranzutreten, um zu klären, ob dieser zur Mitwirkung an der Aufklärung des Sachverhalts bereit ist (Entscheidung im Zusammenhang mit der Anhörung vor einer außerordentlichen Kündigung).
+T07	stand	E405	23	ok	Der Erholungszweck des Urlaubs kann die Möglichkeit der Kontaktaufnahme einschränken, schließt sie aber nicht völlig aus.
+T07	stand	E405	30	ok	Für einen Kontaktversuch kommt es nicht darauf an, dass der Arbeitnehmer im Urlaub nicht verpflichtet ist, über sein dienstliches Mobiltelefon erreichbar zu sein.
+T07	stand	E405	27	ok	Ob und wie der Arbeitnehmer auf einen Kontaktversuch reagiert, bleibt letztlich seiner Entscheidung überlassen.
+T07	grenzen	E405	27	ok	Erreicht der Arbeitgeber den Arbeitnehmer nicht oder lehnt dieser unter Hinweis auf den Urlaub eine Äußerung ab, liegen regelmäßig besondere Umstände vor, die die Anhörung während des Urlaubs ausschließen.
+T07	grenzen	E405	21	ok	Je nach Fallgestaltung kann es dem Arbeitgeber unmöglich oder unzumutbar sein, den Arbeitnehmer im Urlaub zum Zweck einer Anhörung zu kontaktieren.
+T07	grenzen	E405	21	ok	Unmöglichkeit kann vorliegen, wenn der Arbeitnehmer bekanntermaßen in einer entlegenen Region ohne Erreichbarkeit ist oder dem Arbeitgeber die Kontaktdaten nicht bekannt sind.
+T07	grenzen	E405	23	ok	Aus §§ 1, 3 Abs. 1 BUrlG kann nicht abgeleitet werden, dass der Arbeitgeber stets eine bis zu vierwöchige Urlaubsabwesenheit abwarten dürfe.
+T07	grenzen	E405	29	ok	Für die angemessene Frist zum Kontaktversuch bestehen keine starren Grenzen, und eine kürzere Urlaubsabwesenheit darf zur Anhörung abgewartet werden.
+T07	grenzen	E405	30	ok	Im entschiedenen Einzelfall war das Abwarten einer mehr als dreiwöchigen Abwesenheit bis zur Kontaktaufnahme nicht mehr hinnehmbar.
+T08	stand	E368	30	ok	Der Abgeltungsanspruch einer Fremdgeschäftsführerin folgt aus einer mit Art. 7 der Richtlinie 2003/88/EG konformen Auslegung des § 7 Abs. 4 BUrlG, unabhängig davon, ob sie nach nationalem Recht Arbeitnehmerin ist.
+T08	stand	E368	32	ok	Für die Auslegung des Arbeitnehmerbegriffs in § 2 BUrlG sind die vom Gerichtshof der Europäischen Union entwickelten Grundsätze heranzuziehen.
+T08	stand	E368	32	ok	Der unionsrechtliche Arbeitnehmerbegriff ist maßgeblich, wenn eine unionsrechtliche Regelung angewandt und richtlinienkonform umgesetzt oder ausgelegt werden muss.
+T08	stand	E368	33	ok	Nach der Rechtsprechung des Gerichtshofs ist es nicht ausgeschlossen, dass das Mitglied eines Leitungsorgans einer Kapitalgesellschaft Arbeitnehmer im Sinne des Unionsrechts ist, auch bei geringerer Abhängigkeit als nach deutschem Recht üblich.
+T08	stand	E368	33	ok	Ob ein Geschäftsführer Arbeitnehmer im Sinne des Unionsrechts ist, hängt von Bestellungsbedingungen, Aufgaben, Rahmen, Befugnissen, Kontrolle in der Gesellschaft und den Abberufungsumständen ab.
+T08	stand	E368	Leitsatz	ok	Der Fremdgeschäftsführer einer GmbH kann Arbeitnehmer im Sinne des BUrlG sein.
+T08	grenzen	E368	33	ok	In die Gesamtwürdigung ist einzubeziehen, in welchem Umfang der geschäftsführende Gesellschafter über seine Anteile an der Willensbildung der Gesellschaft mitwirkt.
+T08	grenzen	E368	34	ok	Im entschiedenen Fall waren keine Anhaltspunkte dafür ersichtlich, dass die Geschäftsführerin Mehrheitsgesellschafterin war oder eine Sperrminorität besaß.
+T08	grenzen	E335	22	ok	Der Geschäftsführer einer GmbH wird in aller Regel auf der Grundlage eines freien Dienstvertrags tätig, nicht eines Arbeitsvertrags; ein Arbeitnehmerstatus nach nationalem Recht kommt allenfalls in extremen Ausnahmefällen in Betracht.
+T08	grenzen	E368	21	ok	Für den Arbeitnehmerbegriff des § 5 ArbGG (Rechtsweg) gilt der nationale, nicht der unionsrechtliche Begriff.
+T09	stand	E403	27	ok	Der Urlaub wird nach der regelmäßigen vertraglichen Verteilung der Arbeitszeit berechnet: 24 Werktage mal Anzahl der Tage mit Arbeitspflicht, geteilt durch 312 Werktage.
+T09	stand	E403	26	ok	Nach § 3 Abs. 1 BUrlG wird die Zahl der Urlaubstage ausgehend vom Erholungszweck in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt; das gewährleistet allen Arbeitnehmern eine gleichwertige Urlaubsdauer.
+T09	stand	E403	27	ok	Für jeden Arbeitstag, an dem der Arbeitnehmer urlaubsbedingt von der Arbeitsleistung befreit wird, hat er einen Arbeitstag Urlaub einzubringen.
+T09	stand	E403	27	ok	Wochentage ohne Arbeitspflicht sind nicht urlaubsrelevant.
+T09	stand	E387	60	ok	Ändern sich die Arbeitstage mit Arbeitspflicht im Lauf des Jahres, ist der gesetzliche Urlaubsanspruch nach den einzelnen Beschäftigungszeiträumen und den auf sie entfallenden Wochentagen mit Arbeitspflicht neu zu berechnen.
+T09	grenzen	E372	13	ok	Die Umrechnung ist auch vorzunehmen, wenn die Arbeitspflicht infolge wirksam eingeführter Kurzarbeit an ganzen Arbeitstagen entfällt.
+T09	grenzen	E372	21	ok	Krankheitsbedingte Ausfallzeiten sind nur dann wie Zeiten geleisteter Arbeit zu behandeln, wenn die Erkrankung kausal für den Wegfall der Arbeitspflicht war.
+T09	grenzen	E387	64	ok	Im entschiedenen Fall einer unbezahlten Freistellung wegen fehlenden Immunitätsnachweises ist der Freistellungszeitraum mit null Arbeitstagen anzusetzen und der Urlaub neu zu berechnen.
+T09	grenzen	E387	65	ok	Bei einer einseitigen Freistellung durch den Arbeitgeber, die nicht von überwiegenden berechtigten Interessen des Arbeitgebers getragen ist, erwirbt der Arbeitnehmer im Regelfall den Urlaubsanspruch, obwohl er nicht arbeitet.
+T09	grenzen	E267	17	ok	Wer sich das gesamte Kalenderjahr im unbezahlten Sonderurlaub befindet, hat mangels Arbeitspflicht keinen gesetzlichen Urlaubsanspruch.
+T09	grenzen	E403	34	ok	Im entschiedenen Rettungsdienstfall zählt eine Schicht über zwei Kalendertage als zwei Tage.
+T09	grenzen	E403	34	ok	Die Zählung von Schichten als Tage beruht in dieser Entscheidung auf dem tariflichen Tagesprinzip des § 26 Abs. 1 TVöD-V-VKA.
+T09	grenzen	E050	25	ok	Bei einem nicht auf eine Woche bezogenen Schichtrhythmus ist (in einer Entscheidung zum TVöD) der repräsentative Zeitabschnitt heranzuziehen, in dem die regelmäßige wöchentliche Arbeitszeit im Durchschnitt erreicht wird.
+T09	verlauf	E267	17	ok	Der Senat gab 2019 ab, den Urlaub für unbezahlten Sonderurlaub nach der ausgesetzten Arbeitszeit zu berechnen und bei unterjährigem Wechsel der Arbeitszeitverteilung keine Zeitabschnitte zu bilden.
+T10	stand	E362	22	ok	Nimmt der Arbeitgeber bei der Urlaubsgewährung keine Tilgungsbestimmung vor, werden nach der Tilgungsreihenfolge des § 366 Abs. 2 BGB mit der Maßgabe zuerst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende Urlaubsansprüche erfüllt.
+T10	stand	E362	21	ok	Beruhen Urlaubsansprüche eines Kalenderjahres auf unterschiedlichen Anspruchsgrundlagen, für die unterschiedliche Regelungen gelten, sind sie selbständige Urlaubsansprüche.
+T10	stand	E362	21	ok	§ 366 BGB findet Anwendung, wenn die Urlaubsgewährung nicht zur Erfüllung sämtlicher Urlaubsansprüche ausreicht.
+T10	stand	E338	22	ok	§ 366 Abs. 1 BGB räumt dem Schuldner, hier dem Arbeitgeber, ein Bestimmungsrecht ein, in welcher Reihenfolge geleistet wird.
+T10	stand	E362	24	ok	Die bezahlte Freistellung von der Arbeit als solche ist nicht als Bestimmung zu verstehen, dass bestimmte Urlaubsansprüche vorrangig erfüllt werden sollen.
+T10	stand	E362	24	ok	Die Tilgungsbestimmung muss bei Leistung getroffen werden.
+T10	stand	E362	22	ok	Für den Zusatzurlaub für schwerbehinderte Menschen gilt wegen der urlaubsrechtlichen Akzessorietät Entsprechendes wie für den gesetzlichen Mindesturlaub, er wird also vor übergesetzlichem Urlaub erfüllt.
+T10	grenzen	E362	14	ok	Soweit sich gesetzlicher Mindesturlaub und Tarifurlaub überschneiden, liegt eine Anspruchskonkurrenz vor.
+T10	grenzen	E362	24	ok	Eine nachträgliche Bestimmung der Tilgungsreihenfolge kommt nicht in Betracht; zu etwaigen Ausnahmen verweist das Gericht nur auf Schrifttum.
+T10	verlauf	E338	20	ok	Der Neunte Senat hält im Ergebnis daran fest, dass ohne Tilgungsbestimmung zunächst gesetzliche und erst dann übergesetzliche Urlaubsansprüche erfüllt werden.
+T10	verlauf	E338	20	ok	Der Senat will die bisherige Rechtsprechung zur Anwendbarkeit des § 366 BGB nuancieren und weiterentwickeln.
+T10	verlauf	E362	21	ok	Nach der weiterentwickelten Rechtsprechung des Senats ist im Verhältnis von gesetzlichen Urlaubsansprüchen zu arbeits- und tarifvertraglichem Mehrurlaub nicht von einer einheitlichen Forderung auszugehen.
+T11a	stand	E389	13	ok	Ausfallzeiten wegen eines Beschäftigungsverbots werden bei der Urlaubsberechnung Zeiten tatsächlicher Arbeitsleistung gleichgestellt, während § 3 Abs. 1 BUrlG die Urlaubstage nach der Zahl der Tage mit Arbeitspflicht bestimmt.
+T11a	stand	E377	11	ok	Die Elternzeit wird zunächst uneingeschränkt berücksichtigt; der Arbeitgeber darf den Urlaubsumfang für jeden vollen Kalendermonat der Elternzeit durch Kürzung an die ausgesetzte Arbeitspflicht anpassen.
+T11a	grenzen	E389	13	ok	Die Gleichstellung der Beschäftigungsverbote erfasst bei unionsrechtskonformem Verständnis auch den Mehrurlaub.
+T11a	grenzen	E389	14	ok	Die Gleichstellung gilt unterschiedslos für Ausfallzeiten aufgrund genereller oder individueller Beschäftigungsverbote.
+T11a	grenzen	E377	19	ok	Die Kürzung wegen Elternzeit setzt eine rechtsgeschäftliche Erklärung des Arbeitgebers voraus, die dem Arbeitnehmer zugehen muss.
+T11b	stand	E377	21	ok	Der Arbeitgeber muss die Kürzungserklärung im bestehenden Arbeitsverhältnis abgeben.
+T11b	stand	E377	21	ok	Nach Beendigung des Arbeitsverhältnisses mit Abgeltungsanspruch kann das Kürzungsrecht nicht mehr ausgeübt werden.
+T11b	stand	E377	22	ok	Der Kürzungsbefugnis des Arbeitgebers unterliegt allein der Erholungsurlaub, nicht der auf Geldzahlung gerichtete Abgeltungsanspruch.
+T11b	grenzen	E265	Leitsatz	ok	Im bestehenden Arbeitsverhältnis kann der Arbeitgeber den Urlaub vor, während und nach dem Ende der Elternzeit kürzen, nicht aber vor der Erklärung des Arbeitnehmers, Elternzeit in Anspruch zu nehmen.
+T11b	grenzen	E377	19	ok	Die Kürzungserklärung kann ausdrücklich oder stillschweigend abgegeben werden.
+T11b	grenzen	E265	38	ok	Das Ausweisen einer bestimmten Zahl von Urlaubstagen in Entgeltabrechnungen ist ohne weitere Anhaltspunkte regelmäßig keine Kürzungserklärung.
+T11b	verlauf	E167	14	ok	Früher konnte der Arbeitgeber die Kürzung auch erst im Rechtsstreit um die Urlaubsabgeltung erklären.
+T11b	verlauf	E167	17	ok	Die frühere Rechtsprechung zur Kürzungsbefugnis nach Beendigung des Arbeitsverhältnisses beruhte auf der vom Senat vollständig aufgegebenen Surrogatstheorie.
+T12	stand	E243	33	ok	Eine tarifliche Festlegung des Urlaubsanspruchs in Kalendertagen ist nach dem 4. Senat keine nach § 13 Abs. 1 Satz 1 BUrlG verbotene Abweichung von § 3 BUrlG.
+T12	stand	E243	33	ok	Der Urlaubsanspruch wird bei einer solchen tariflichen Festlegung nach dem 4. Senat nicht zuungunsten der Arbeitnehmer verkürzt, sondern nur anders berechnet.
+T12	stand	E243	32	ok	Bei wechselnder Verteilung der Arbeitszeit erfolgt die Umrechnung tariflicher Urlaubsansprüche grundsätzlich in gleicher Weise wie im gesetzlichen Urlaubsrecht.
+T12	grenzen	E403	23	ok	Eine Berechnung des Jahresurlaubs mit 42 Kalendertagen verstieß in der jüngsten Entscheidung der Akte gegen § 26 Abs. 1 Satz 2 und 3 TVöD-V-VKA und gegen § 3 Abs. 1 BUrlG.
+T12	grenzen	E403	26	ok	Nach § 3 Abs. 1 BUrlG wird die Zahl der Urlaubstage in Abhängigkeit von der Anzahl der Tage mit Arbeitspflicht bestimmt.
+T12	grenzen	E243	33	ok	Die Tarifvertragsparteien dürfen nur dann ein gemischtes System von Urlaubs- und Freischichttagen schaffen, wenn der Mindesturlaub der §§ 1, 3 Abs. 1 BUrlG unberührt bleibt.
+T12	grenzen	E374	33	ok	Von der tariflichen Abweichungsmöglichkeit ausgenommen sind die §§ 1, 2 und 3 Abs. 1 BUrlG.
+T12	grenzen	E243	32	ok	Die Umrechnung gilt nicht, wenn der Tarifvertrag abweichende Regelungen vorsieht; beim MTV MaA Nr. 2 sah der 4. Senat das so.
+T13	stand	E112	22	ok	Ein gesetzlicher Feiertag, an dem Arbeitspflicht besteht, ist urlaubsrechtlich wie ein Werktag zu behandeln.
+T13	stand	E112	22	ok	Muss ein Arbeitnehmer während eines geplanten Urlaubszeitraums dienstplanmäßig an einem Feiertag arbeiten, bedarf es auch für diesen Tag einer Freistellung von der Arbeitspflicht, und er zählt als Urlaubstag.
+T13	stand	E255	39	ok	An einem gesetzlichen Feiertag, für den nicht ausnahmsweise eine Arbeitsleistung angeordnet worden ist, kann kein Urlaub gewährt werden; fällt ein solcher Feiertag in einen Urlaubszeitraum, besteht der Entgeltanspruch nach § 2 Abs. 1 EFZG.
+T13	stand	E198	20	ok	Ein Anspruch nach § 2 Abs. 1 EFZG besteht, wenn ein gesetzlicher Feiertag während eines Urlaubszeitraums anfällt.
+T13	stand	E112	47	ok	Die Behandlung von Urlaub an gesetzlichen Feiertagen folgt nach E112 aus dem gesetzlichen Charakter des Urlaubsanspruchs und nicht aus dem TVöD.
+T13	grenzen	E112	22	ok	§ 3 Abs. 2 BUrlG soll nach E112 lediglich eine Verkürzung des Urlaubsanspruchs durch Einbeziehung von Tagen verhindern, an denen keine Arbeitspflicht besteht.
+T13	grenzen	E112	44	ok	Für einen Arbeitnehmer, der an einem Feiertag dienstplanmäßig zu arbeiten hätte und dort Urlaub nimmt, besteht nach E112 kein Anspruch auf Entgeltfortzahlung nach § 2 EFZG, weil die Arbeitszeit wegen des Urlaubs und nicht wegen des Feiertags ausfällt.
+T13	grenzen	E112	44	ok	Ob einem Arbeitnehmer, der an einem Feiertag mit dienstplanmäßiger Arbeitspflicht Urlaub nimmt, wegen § 1 BUrlG ein Anspruch auf Freizeitausgleich zusteht, war nicht Streitgegenstand.
+T14	stand	E169	14	ok	Nicht jede kurzfristige Unterbrechung des Arbeitsverhältnisses unterbricht die Wartezeit.
+T14	stand	E169	Leitsatz	ok	Beide Arbeitsverhältnisse sind urlaubsrechtlich als Einheit zu betrachten, wenn die Parteien vor Beendigung des ersten ein neues vereinbaren und nur eine kurzfristige Unterbrechung eintritt.
+T14	stand	E169	17	ok	In diesem Fall entsteht kein Abgeltungsanspruch, der im Kalenderjahr geschuldete Urlaub ist ungekürzt zu gewähren.
+T14	grenzen	E169	Leitsatz	ok	Das Gericht stellt die Einheit ausdrücklich nur für den Fall der vorab vereinbarten Fortsetzung fest („jedenfalls“).
+T14	grenzen	E169	13	ok	Im entschiedenen Fall war die Unterbrechung eintägig und für die Wartezeit unerheblich.
+T14	verlauf	E169	14	ok	Der 9. Senat hält an seiner bisherigen Rechtsprechung, nach der das Arbeitsverhältnis rechtlich nicht unterbrochen werden durfte, nicht uneingeschränkt fest.
+T15	stand	E377	31	ok	Der Anspruch auf den gesetzlichen Mindesturlaub entsteht nach Ablauf der Wartezeit zu Beginn eines jeden Urlaubsjahres.
+T15	stand	E357	18	ok	Der volle Urlaubsanspruch entsteht nach sechsmonatigem Bestehen des Arbeitsverhältnisses jeweils am 1. Januar eines Kalenderjahres.
+T15	stand	E173	11	ok	Der Ablauf der Wartezeit und das Entstehen des Vollurlaubsanspruchs fallen nicht zusammen.
+T15	stand	E173	Leitsatz	ok	Bei Begründung des Arbeitsverhältnisses mit Wirkung zum 1. Juli eines Jahres kann der Arbeitnehmer in diesem Jahr keinen Vollurlaubsanspruch erwerben.
+T15	stand	E173	10	ok	Statt des Vollurlaubs entsteht in diesem Fall nur ein Teilurlaubsanspruch nach § 5 Abs. 1 Buchst. a BUrlG.
+T16	stand	E341	43	ok	Endet das Arbeitsverhältnis nach erfüllter Wartezeit in der zweiten Jahreshälfte, findet die Regelung über den Teilurlaub nach dem Umkehrschluss aus § 5 Abs. 1 Buchst. c BUrlG keine Anwendung.
+T16	stand	E341	43	ok	In diesem Fall verbleibt es, sofern nicht anderweitige Kürzungsregelungen eingreifen, beim ungekürzten Urlaubsanspruch.
+T16	stand	E282	24	ok	Die Rechtsprechung leitet aus § 5 Abs. 1 Buchst. c BUrlG im Umkehrschluss ab, dass eine Zwölftelung des gesetzlichen Mindesturlaubs bei Beendigung in der zweiten Jahreshälfte nach erfüllter Wartezeit unzulässig ist.
+T16	stand	E136	18	ok	Eine tarifliche Zwölftelung des gesetzlichen Urlaubsanspruchs nach erfüllter Wartezeit ist nach § 13 Abs. 1 Satz 1 iVm. § 3 Abs. 1 BUrlG unzulässig.
+T16	grenzen	E271	63	ok	Beim vertraglichen Mehrurlaub steht dem Erlöschen bei einem unterjährigen Ausscheiden weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht entgegen.
+T16	grenzen	E266	28	ok	Der Anwendungsbereich des § 5 Abs. 1 Buchst. c BUrlG und des daraus hergeleiteten Umkehrschlusses ist auf die Beendigung des Arbeitsverhältnisses zugeschnitten und nicht auf die Elternzeit übertragbar.
+T17	stand	E173	12	ok	Nach erfüllter Wartezeit entsteht bei einem Ausscheiden in der ersten Kalenderjahreshälfte nur ein Teilurlaubsanspruch.
+T17	stand	E173	12	ok	Die erste Jahreshälfte umfasst ein Ausscheiden mit Ablauf des 30. Juni.
+T17	stand	E079	14	ok	Der zu Jahresbeginn erworbene Vollurlaub wandelt sich bei einem solchen Ausscheiden von Gesetzes wegen nachträglich in Teilurlaub um.
+T17	stand	E397	15	ok	Der Teilurlaub beträgt ein Zwölftel je vollem Beschäftigungsmonat des Jahres, Bruchteile werden nach § 5 Abs. 2 BUrlG aufgerundet.
+T17	grenzen	E271	63	ok	Beim Ausscheiden in der zweiten Jahreshälfte nach erfüllter Wartezeit darf der gesetzliche Urlaub vertraglich nicht gekürzt werden.
+T17	grenzen	E271	63	ok	Vertraglicher Mehrurlaub kann bei unterjährigem Ausscheiden erlöschen, weder § 13 Abs. 1 Satz 3 BUrlG noch Unionsrecht stehen dem entgegen.
+T17	verlauf	E173	14	ok	Der 9. Senat hält nicht daran fest, dass der volle Urlaubsanspruch schon mit Ablauf der sechsmonatigen Wartezeit entsteht, soweit eine frühere Entscheidung so zu verstehen sein sollte.
+T18	stand	E228	Leitsatz	ok	Ein Urlaubsanspruch von weniger als einem halben Urlaubstag wird weder auf- noch abgerundet, wenn nicht gesetzliche, tarif- oder arbeitsvertragliche Bestimmungen Abweichendes regeln.
+T18	stand	E228	32	ok	Der Vorschrift ist im Umkehrschluss nur zu entnehmen, dass ein Urlaubsanspruch von weniger als einem halben Tag nicht aufzurunden ist, nicht aber, dass er ersatzlos entfällt.
+T18	stand	E228	32	ok	§ 5 Abs. 2 BUrlG schließt nicht aus, dass einem Arbeitnehmer ein nach Bruchteilen bemessener Urlaubsanspruch zusteht.
+T18	stand	E228	31	ok	§ 5 Abs. 2 BUrlG beantwortet allein die Frage, ob und unter welchen Voraussetzungen Teilurlaub nach § 5 Abs. 1 BUrlG zu runden ist.
+T18	stand	E228	30	ok	Ein Abgeltungsanspruch aus Bruchteilen von Urlaubstagen (im entschiedenen Fall 6,25 Arbeitstage) wird nicht gerundet, weil es an einer Rechtsgrundlage für die Rundung fehlt.
+T18	stand	E397	15	ok	Beim Teilurlaub nach § 5 Abs. 1 Buchst. c BUrlG wurde in einem Einzelfall der errechnete Bruchteil gemäß § 5 Abs. 2 BUrlG auf sieben Arbeitstage aufgerundet.
+T18	grenzen	E266	39	ok	Ein Bruchteil, der aus der Anwendung des § 17 Abs. 1 Satz 1 BEEG (Kürzung wegen Elternzeit) folgt, ist kein Teilurlaub im Sinne des § 5 Abs. 1 BUrlG.
+T18	grenzen	E234	13	ok	Das Bundesurlaubsgesetz enthält abgesehen von § 5 Abs. 2 keine Rundungsvorschriften.
+T19	stand	E373	20	ok	Bei aufeinanderfolgenden Arbeitsverhältnissen schließt § 6 Abs. 1 BUrlG den Anspruch im neuen Arbeitsverhältnis nur dann ganz oder teilweise aus, wenn der Urlaub im früheren Arbeitsverhältnis schon erfüllt worden ist und im neuen Arbeitsverhältnis kein Anspruch auf mehr Urlaubstage entsteht.
+T19	stand	E173	13	ok	Nach der gesetzlichen Regelung erwirbt ein Arbeitnehmer, der im selben Jahr bei zwei Arbeitgebern nacheinander beschäftigt war, nicht zweimal einen vollen Urlaubsanspruch von 24 Werktagen.
+T19	grenzen	E155	37	ok	Dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand, genügt für den Ausschluss nicht.
+T19	grenzen	E305	32	ok	§ 6 Abs. 1 BUrlG kommt nur zur Anwendung, wenn der Arbeitnehmer aus dem bisherigen Arbeitsverhältnis ausgeschieden ist und im selben Kalenderjahr ein neues begründet.
+T19	grenzen	E373	20	ok	§ 6 Abs. 1 BUrlG erfasst nicht den Fall, dass der Arbeitnehmer nach einer Kündigung ein anderes Arbeitsverhältnis eingeht und das erste Arbeitsverhältnis fortbesteht.
+T20	stand	E155	38	ok	§ 6 Abs. 1 BUrlG ist nach dem BAG eine negative Anspruchsvoraussetzung.
+T20	stand	E155	38	ok	Der Arbeitnehmer muss darlegen und gegebenenfalls beweisen, dass die Anrechnungsvoraussetzungen des § 6 Abs. 1 BUrlG nicht vorliegen.
+T20	stand	E155	40	ok	Es gelten die Grundsätze der abgestuften Darlegungs- und Beweislast.
+T20	stand	E155	40	ok	Bestreitet der Arbeitgeber den Vortrag des Arbeitnehmers, auch mit Nichtwissen, muss der Arbeitnehmer seine Darlegungen substanziieren.
+T20	stand	E155	40	ok	Als Beweismittel kommt neben anderen insbesondere die Urlaubsbescheinigung nach § 6 Abs. 2 BUrlG in Betracht.
+T20	stand	E155	40	ok	Legt der Arbeitnehmer eine Urlaubsbescheinigung vor, muss der Arbeitgeber deren besonderen Beweiswert durch konkreten Sachvortrag erschüttern.
+T20	grenzen	E155	37	ok	Bei aufeinanderfolgenden Arbeitsverhältnissen schließt § 6 Abs. 1 BUrlG den Anspruch im neuen Arbeitsverhältnis nur aus, wenn früher Urlaub erfüllt wurde und im neuen Arbeitsverhältnis kein höherer Anspruch entsteht.
+T20	grenzen	E155	37	ok	Es genügt nicht, dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand.
+T20	grenzen	E373	20	ok	Ein Doppelarbeitsverhältnis wird von § 6 Abs. 1 BUrlG nicht erfasst.
+T21	stand	E373	16	ok	In einem Doppelarbeitsverhältnis entstehen Urlaubsansprüche in beiden Arbeitsverhältnissen.
+T21	stand	E373	20	ok	§ 6 Abs. 1 BUrlG erfasst den Fall nicht, dass der Arbeitnehmer nach einer Kündigung ein anderweitiges Arbeitsverhältnis eingeht und das zuerst begründete Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist.
+T21	stand	E373	24	ok	Kann der Arbeitnehmer die Arbeitspflichten aus beiden Arbeitsverhältnissen nicht kumulativ erfüllen, ist die Verdopplung von Urlaubsansprüchen durch Anrechnung zu vermeiden, abgeleitet aus § 11 Nr. 1 KSchG und § 615 Satz 2 BGB.
+T21	grenzen	E080	19	ok	Bei mehreren zeitlich nicht kollidierenden Arbeitsverhältnissen ist grundsätzlich jeder Arbeitgeber zur Urlaubsgewährung verpflichtet.
+T21	grenzen	E373	26	ok	Die Anrechnung setzt einen kausalen Zusammenhang zwischen dem kündigungsbedingten Freiwerden von der Arbeitspflicht und dem Erwerb von Urlaubsansprüchen im neuen Arbeitsverhältnis voraus.
+T21	grenzen	E373	31	ok	Im neuen Arbeitsverhältnis gewährter Urlaub, der den Anspruch gegen den ursprünglichen Arbeitgeber für dasselbe Jahr übersteigt, mindert den Anspruch im Folgejahr nicht.
+T21	grenzen	E373	36	ok	Fehlen deutliche Anhaltspunkte für einen entgegenstehenden Willen der Vertragsparteien, ist neben dem gesetzlichen Mindesturlaub auch der vertragliche Mehrurlaub anzurechnen.
+T21	verlauf	E080	17	ok	Der Neunte Senat hält nicht mehr an der Rechtsprechung des Achten Senats von 1991 fest, die eine Anrechnungsbefugnis des Arbeitgebers verneinte, weil Urlaub keine Vergütung sei.
+T22a	stand	E334	18	ok	Ein dem Arbeitgeber mitgeteilter Urlaubswunsch ist nicht Voraussetzung für dessen Recht, die zeitliche Lage des Urlaubs festzulegen.
+T22a	stand	E334	18	ok	Eine ohne Wunsch des Arbeitnehmers erfolgte Festlegung ist rechtswirksam, wenn der Arbeitnehmer auf die Erklärung hin keinen anderweitigen Urlaubswunsch äußert.
+T22a	stand	E359	47	ok	Den Arbeitgeber trifft in richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG die Initiativlast bei der Verwirklichung des Urlaubsanspruchs.
+T22a	stand	E199	32	ok	Für ein konkretes Verlangen des Arbeitnehmers, Urlaub zu gewähren, ist nach der Rechtsprechung des 9. Senats zumindest erforderlich, dass der Arbeitgeber nach den Grundsätzen des § 133 BGB davon ausgehen muss, der Arbeitnehmer wünsche ab einem bestimmten Zeitpunkt Erholungsurlaub.
+T22a	grenzen	E374	27	ok	Ein Tarifvertrag kann die Voraussetzungen der Gewährung und Inanspruchnahme von Urlaub gegenüber § 7 Abs. 1 Satz 1 BUrlG eigenständig regeln; für die Tarifbestimmung im TVK nahm der 9. Senat das an.
+T22b	stand	E057	19	ok	Urlaubsgewährung ist nach § 7 Abs. 1 BUrlG die Befreiung von der Arbeitspflicht für einen bestimmten zukünftigen Zeitraum.
+T22b	stand	E386	15	ok	Der Arbeitgeber schuldet bezahlte Freistellung zum Zwecke der Erholung und Entspannung, jedoch keinen bestimmten Urlaubserfolg.
+T22b	stand	E334	19	ok	Die Freistellungserklärung bewirkt nach § 362 Abs. 1 BGB das Erlöschen des Urlaubsanspruchs nur, soweit für den Freistellungszeitraum eine Arbeitspflicht besteht.
+T22b	stand	E057	27	ok	Die Erklärung muss hinreichend deutlich erkennen lassen, dass eine Befreiung von der Arbeitspflicht zur Erfüllung des Urlaubsanspruchs gewährt wird.
+T22b	stand	E057	27	ok	Erklärt sich der Arbeitgeber nicht mit der erforderlichen Deutlichkeit, geht dies zu seinen Lasten.
+T22b	grenzen	E293	Leitsatz	ok	Bei vorsorglicher Urlaubsgewährung im Zusammenhang mit einer fristlosen Kündigung muss der Arbeitgeber den Arbeitnehmer unmissverständlich und endgültig von der Arbeitspflicht befreien und das Urlaubsentgelt vor Antritt zahlen oder vorbehaltlos zusagen.
+T22b	grenzen	E293	Leitsatz	ok	Ist der Fortbestand des Arbeitsverhältnisses ungewiss, kommt es nicht darauf an, ob der Arbeitnehmer das Bestehen seiner Arbeitspflicht kennt, sondern darauf, dass er die Gewissheit hat, nicht zur Arbeit herangezogen zu werden.
+T22b	grenzen	E386	15	ok	Treten nach der Urlaubsbewilligung zusätzlich Umstände eines anderen Freistellungstatbestands ein, kann die mit der Erfüllungshandlung suspendierte Leistungspflicht nach dem 9. Senat nicht nochmals entfallen.
+T23	stand	E153	12	ok	Für ein Urlaubsjahr in der Vergangenheit ist die Feststellungsklage zulässig, wenn der Arbeitgeber den Anspruch bestreitet.
+T23	stand	E153	13	ok	Der Feststellungsklage steht der Vorrang der Leistungsklage nicht entgegen.
+T23	stand	E153	13	ok	Ein Leistungsantrag lässt den Urlaubsbeginn nicht festlegen.
+T23	stand	E153	13	ok	Der Arbeitnehmer darf prozessual nicht gezwungen werden, die Lage des Urlaubs dem Arbeitgeber zu überlassen.
+T23	stand	E153	13	ok	Der Leistungsantrag auf Gewährung einer bestimmten Zahl von Urlaubstagen ist gegenüber dem Feststellungsantrag nicht vorrangig.
+T23	grenzen	E153	13	ok	Der Leistungsantrag ist zugleich nicht ausgeschlossen: Das Klagebegehren lässt sich grundsätzlich auch als Leistungsantrag fassen.
+T23	grenzen	E142	12	ok	Ein Leistungsantrag auf Urlaubsgewährung ab einem nicht näher genannten künftigen Zeitpunkt ist hinreichend bestimmt und zulässig.
+T23	grenzen	E038	20	ok	Der Arbeitgeber hat als Schuldner die Konkretisierungsbefugnis bei der Erteilung des Urlaubs.
+T23	grenzen	E153	12	ok	Der Feststellungsantrag für ein vergangenes Urlaubsjahr erfasst den Urlaubsanspruch und gegebenenfalls einen Schadensersatzanspruch auf Gewährung von Urlaub.
+T24	stand	E334	28	ok	Der Grundsatz, dass Urlaub zusammenhängend zu gewähren ist, steht der Ausklammerung von Altersfreizeittagen aus einem Urlaubszeitraum nicht entgegen.
+T24	stand	E334	28	ok	Einzelne Tage im gewählten Urlaubszeitraum, an denen der Arbeitnehmer aus anderen Gründen von der Arbeitsleistung freigestellt ist (zB Freischichten, Feier- und Sonntage), beeinträchtigen das Ziel einer zusammenhängenden Freizeit nicht.
+T24	grenzen	E374	33	ok	Die Tarifvertragsparteien können eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe dies erforderlich machen.
+T25	stand	E296	12	ok	Ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen der Tarifvertragsparteien ist von einem Gleichlauf von gesetzlichem Urlaub und tariflichem Mehrurlaub auszugehen.
+T25	stand	E296	14	ok	Haben die Tarifvertragsparteien von ihrer Regelungsbefugnis keinen Gebrauch gemacht, greifen die gesetzlichen Befristungsvorschriften auch für den tariflichen Mehrurlaub ein.
+T25	stand	E297	21	ok	Ein Gleichlauf mit § 7 Abs. 3 BUrlG ist nicht gewollt, wenn der Tarifvertrag zwischen gesetzlichem und tariflichem Urlaub unterscheidet oder sich vom gesetzlichen Fristenregime löst und eigenständige Regeln trifft.
+T25	stand	E403	37	ok	Der TVöD (§ 26 Abs. 2 TVöD-V-VKA) ordnet für den tariflichen Mehrurlaub die Geltung des Bundesurlaubsgesetzes mit bestimmten Maßgaben an.
+T25	grenzen	E297	32	ok	Eigene tarifliche Fristen für Übertragung und Verfall heißt nicht automatisch, dass auch die Mitwirkungsobliegenheiten des Arbeitgebers entfallen; dafür bedarf es deutlicher Anhaltspunkte.
+T25	grenzen	E297	21	ok	Der abweichende Regelungswille muss sich auf den jeweils streitigen Regelungsgegenstand beziehen; ein Abweichen an anderer Stelle genügt nicht.
+T25	grenzen	E297	36	ok	Abweichungen können Übertragungsvoraussetzungen und Befristung betreffen, ohne die Obliegenheit des Arbeitgebers zu berühren, den Arbeitnehmer in die Lage zu versetzen, den Mehrurlaub zu nehmen.
+T25	grenzen	E294	Leitsatz	ok	Verlangt der Tarifvertrag eigenständig die Geltendmachung vor einem bestimmten Termin, trägt regelmäßig der Arbeitnehmer die Initiativlast für den Mehrurlaub.
+T25	grenzen	E297	26	ok	Eine tarifliche Regelung, die den Verfall des gesetzlichen Mindesturlaubs zu Lasten des Arbeitnehmers vorsieht, ist nur insoweit unwirksam; für den Mehrurlaub bleibt sie wirksam.
+T25	grenzen	E392	31	ok	Bei langanhaltender Erkrankung kann der tarifliche Übertragungszeitraum (TV-L-Forst) kürzer sein als der gesetzliche von 15 Monaten.
+T25	verlauf	E205	15	ok	Seit 2017 gilt ein eigenständiges Fristenregime auch, wenn der Tarifvertrag nur auf die Übertragungsgründe verzichtet; E055 (2011) sah das noch anders.
+T26	stand	E389	16	ok	Nach dem MuSchG kann die Frau Urlaub, den sie vor einem Beschäftigungsverbot nicht oder nicht vollständig erhalten hat, nach dessen Ende im laufenden oder im nächsten Urlaubsjahr beanspruchen.
+T26	stand	E389	16	ok	Diese mutterschutzrechtliche Regel ist eine Ausnahme vom Grundsatz des § 7 Abs. 3 Satz 1.
+T26	stand	E389	17	ok	Bei nahtlos aufeinanderfolgenden Beschäftigungsverboten kann die Arbeitnehmerin den gesamten bis dahin aufgelaufenen Urlaub nach dem Ende des letzten Verbots im laufenden oder im nächsten Urlaubsjahr beanspruchen.
+T26	stand	E389	18	ok	Die mutterschutzrechtliche Regel unterscheidet nicht nach der Art des Beschäftigungsverbots und nicht nach dem Grund, aus dem der Urlaub zuvor nicht genommen werden konnte.
+T26	stand	E389	15	ok	Bei nahtlos aufeinanderfolgenden Beschäftigungsverboten verfällt der Urlaub deshalb nicht nach § 7 Abs. 3 BUrlG.
+T26	stand	E389	19	ok	Bei aufeinanderfolgenden Mutterschutzfristen und Elternzeiten treten dieselben Rechtsfolgen ein wie bei nahtlos aufeinanderfolgenden Beschäftigungsverboten.
+T26	stand	E341	32	ok	Das Fristenregime des § 7 Abs. 3 findet während der Elternzeit keine Anwendung.
+T26	stand	E265	16	ok	Die Vorschriften des § 17 BEEG sind eine abschließende Sonderregelung für die mit der Elternzeit zusammenhängenden Urlaubsansprüche.
+T26	stand	E341	34	ok	Urlaub, den der Arbeitnehmer vor der Elternzeit nicht oder nicht vollständig erhalten hat, ist nach der Elternzeit im laufenden oder im nächsten Urlaubsjahr zu gewähren.
+T26	grenzen	E389	14	ok	Der Begriff des Beschäftigungsverbots ist im MuSchG abschließend gesetzlich definiert.
+T26	grenzen	E377	34	ok	Die mutterschutzrechtliche und die elternzeitrechtliche Regel verschieben das für das Fristenregime des § 7 Abs. 3 maßgebliche Urlaubsjahr auf die Zeit nach den Mutterschutzfristen bzw. der Elternzeit.
+T26	grenzen	E341	33	ok	Der Arbeitgeber kann den Urlaub für jeden vollen Kalendermonat der Elternzeit um ein Zwölftel kürzen.
+T26	grenzen	E341	39	ok	Die Kürzung setzt voraus, dass der Arbeitgeber sein Kürzungsrecht ausübt.
+T26	grenzen	E341	38	ok	Die Kürzung ist nicht mehr möglich, wenn das Arbeitsverhältnis beendet ist und Anspruch auf Urlaubsabgeltung besteht.
+T26	grenzen	E341	35	ok	Ob der der Kürzung unterliegende und nicht von § 17 Abs. 2 BEEG erfasste Urlaubsanspruch nach Ende der Elternzeit befristet ist, hat der Senat offengelassen.
+T26	verlauf	E167	17	ok	Die frühere Rechtsprechung zur Kürzungsbefugnis des Arbeitgebers auch nach Beendigung des Arbeitsverhältnisses beruhte auf der vom Senat vollständig aufgegebenen Surrogatstheorie.
+T27	stand	E356	38	ok	Der gesetzliche Mindesturlaub unterliegt grundsätzlich der Verjährung.
+T27	stand	E356	42	ok	Die Verjährung beginnt erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der Urlaubsgewährung nachgekommen ist.
+T27	stand	E356	31	ok	Für vertraglichen Mehrurlaub gilt dasselbe, wenn die Parteien nichts Abweichendes vereinbart haben.
+T27	stand	E356	45	ok	§ 7 Abs. 3 Satz 1 und 3 BUrlG bestimmen Verfalls-, nicht Verjährungsfristen.
+T27	grenzen	E356	42	ok	Der andere Verjährungsbeginn gilt, soweit der unionsrechtlich garantierte Mindesturlaub in Rede steht.
+T27	grenzen	E356	52	ok	Für den Urlaubsabgeltungsanspruch ließ der Senat Beginn und Voraussetzungen der Verjährung offen.
+T28	stand	E359	47	ok	Die Befristung des Urlaubsanspruchs nach § 7 Abs. 3 BUrlG setzt bei richtlinienkonformer Auslegung grundsätzlich voraus, dass der Arbeitgeber konkret und in völliger Transparenz dafür Sorge trägt, dass der Arbeitnehmer tatsächlich in der Lage ist, seinen bezahlten Jahresurlaub zu nehmen.
+T28	stand	E359	47	ok	Dazu muss der Arbeitgeber den Arbeitnehmer erforderlichenfalls förmlich auffordern, seinen Urlaub zu nehmen, und ihm klar und rechtzeitig mitteilen, dass der Urlaub mit Ablauf des Kalenderjahres oder Übertragungszeitraums verfällt, wenn er ihn nicht beantragt.
+T28	stand	E359	47	ok	In richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG trifft den Arbeitgeber die Initiativlast bei der Verwirklichung des Urlaubsanspruchs.
+T28	stand	E359	47	ok	Die Erfüllung der Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung für das Eingreifen des urlaubsrechtlichen Fristenregimes.
+T28	stand	E359	47	ok	Hat der Arbeitgeber den Mitwirkungsobliegenheiten nicht entsprochen, tritt der am 31. Dezember nicht verfallene Urlaub zu dem Urlaubsanspruch hinzu, der am 1. Januar des Folgejahres entsteht.
+T28	stand	E354	14	ok	Bei einer Übertragung kann der Urlaubsanspruch mit Ablauf des Übertragungszeitraums grundsätzlich nur untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, den Urlaub noch im Übertragungszeitraum zu nehmen, und darauf hinweist, dass der Anspruch sonst erlischt.
+T28	grenzen	E354	21	ok	War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten Folgejahres arbeitsunfähig oder voll erwerbsgemindert, verfällt der Urlaubsanspruch nach Ablauf der 15 Monatsfrist unabhängig davon, ob der Arbeitgeber seinen Mitwirkungsobliegenheiten nachgekommen ist.
+T28	grenzen	E354	19	ok	Hat der Arbeitnehmer im Bezugszeitraum tatsächlich gearbeitet, bevor er arbeitsunfähig wurde, setzt das Erlöschen nach dem 15-monatigen Übertragungszeitraum grundsätzlich voraus, dass der Arbeitgeber seine Mitwirkungsobliegenheiten rechtzeitig erfüllt hat.
+T28	grenzen	E359	42	ok	Nach Beendigung des Arbeitsverhältnisses trifft den Arbeitgeber nicht mehr die Obliegenheit, daran mitzuwirken, dass der Arbeitnehmer seinen Urlaub tatsächlich in Anspruch nimmt.
+T28	grenzen	E359	50	ok	Für vertraglichen Mehrurlaub ist ohne deutliche Anhaltspunkte für einen abweichenden Regelungswillen von einem Gleichlauf mit dem gesetzlichen Urlaubsanspruch auszugehen.
+T28	verlauf	E257	22	ok	Der Neunte Senat hat mit der Entscheidung vom 19. Februar 2019 seine bisherige Rechtsprechung zu den Mitwirkungsobliegenheiten und zum Verfall weiterentwickelt.
+T28	verlauf	E354	20	ok	Die bisherigen Grundsätze zum Verfall bei fortdauernder Arbeitsunfähigkeit sind aufgrund der Vorgaben des EuGH vom 22. September 2022 weiterzuentwickeln.
+T29	stand	E259	12	ok	Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nach § 7 Abs. 4 BUrlG und nicht nach allgemeinem Schuldrecht.
+T29	stand	E259	12	ok	Der Ersatzurlaubsanspruch unterliegt aufgrund der Naturalrestitution nach § 249 Abs. 1 BGB den Modalitäten des verfallenen Urlaubs.
+T29	stand	E259	12	ok	Das gilt für die Inanspruchnahme wie für die Abgeltung des Ersatzurlaubs.
+T29	stand	E259	12	ok	Für eine Anwendung des § 251 Abs. 1 BGB (Geldersatz) bleibt kein Raum.
+T29	stand	E215	Leitsatz	ok	Der Abgeltungsanspruch für Ersatzurlaub entsteht mit der rechtlichen Beendigung des Arbeitsverhältnisses.
+T29	grenzen	E259	27	ok	Der nicht erfüllte gesetzliche Urlaubsanspruch erlischt am Jahresende in der Regel nur, wenn der Arbeitgeber den Arbeitnehmer zuvor in die Lage versetzt hat, ihn wahrzunehmen, und der Arbeitnehmer ihn dennoch aus freien Stücken nicht genommen hat.
+T29	grenzen	E259	35	ok	Die unionsrechtlich gebotenen Mitwirkungsobliegenheiten betreffen ausschließlich den gesetzlichen Urlaubsanspruch von vier Wochen; den tariflichen Mehrurlaub behandelt der Senat gleich, solange kein abweichender Regelungswille deutlich wird (E259 Rn. 36).
+T29	verlauf	E215	11	ok	Der Senat hält nicht mehr an der Annahme fest, der Ersatzurlaubsanspruch gehe nach § 251 Abs. 1 BGB in einen Geldanspruch über (E215).
+T29	verlauf	E259	27	ok	Der Senat hat in dieser Entscheidung seine bisherige Rechtsprechung zu den Mitwirkungsobliegenheiten und zum Verfall nach § 7 Abs. 3 BUrlG weiterentwickelt.
+T30	stand	E373	32	ok	Nach dem jüngsten Senatsurteil der Akte ist eine Urlaubsgewährung im Vorgriff auf das nächste Urlaubsjahr nicht zulässig.
+T30	stand	E373	32	ok	Die Bindung des Urlaubs an das Kalenderjahr soll sicherstellen, dass der Erholungszweck in jedem Jahr erfüllt wird.
+T30	grenzen	E057	Leitsatz	ok	Älter: Der 9. Senat hielt 2011 bei einer jahresübergreifenden Kündigungsfrist eine Freistellungserklärung zur Urlaubserfüllung im Vorgriff auf das Urlaubsjahr für zulässig, soweit kein abweichender Festlegungswunsch des Arbeitnehmers verbindlich ist.
+T30	grenzen	E057	18	ok	Älter: In diesem Fall trat der Erfüllungserfolg erst ein, wenn der Arbeitnehmer den Urlaub im Folgejahr tatsächlich antrat.
+T31	stand	E354	14	ok	Liegen die Voraussetzungen einer Übertragung nach § 7 Abs. 3 Satz 2 BUrlG vor, wird der Urlaub „von selbst“ auf die ersten drei Monate des Folgejahres übertragen.
+T31	stand	E354	14	ok	Der übertragene Urlaubsanspruch kann grundsätzlich nur dann mit Ablauf des Übertragungszeitraums untergehen, wenn der Arbeitgeber den Arbeitnehmer rechtzeitig auffordert, den Urlaub noch im Übertragungszeitraum zu nehmen, und auf den Verfall hinweist.
+T31	stand	E354	13	ok	Die Erfüllung der Mitwirkungsobliegenheiten des Arbeitgebers ist grundsätzlich Voraussetzung dafür, dass das Fristenregime des § 7 Abs. 3 BUrlG eingreift.
+T31	grenzen	E377	14	ok	Während der Elternzeit gehen die Sonderregelungen des § 17 BEEG den Befristungsregelungen in § 7 Abs. 3 BUrlG vor, sodass der Urlaub weder im laufenden Jahr noch in den ersten drei Monaten des Folgejahrs gewährt und genommen werden muss.
+T31	grenzen	E367	16	ok	Ein Tarifvertrag kann auf Übertragungsgründe verzichten; im dort geprüften Manteltarifvertrag wurde dadurch das Urlaubsjahr bis zum 31. März des Folgejahres ausgedehnt.
+T31	grenzen	E225	39	ok	Für tariflichen Zusatzurlaub nahm das Gericht 2017 an, dass eine Übertragung auch erfolgt, wenn der Zusatzurlaub so spät im Jahr entstanden war, dass er faktisch nicht mehr genommen werden konnte.
+T31	grenzen	E216	71	ok	In einem Fall von 2017 war die Arbeitnehmerin für das Vorliegen von Übertragungsgründen darlegungsbelastet.
+T32	stand	E357	13	ok	Bei fortdauernder Arbeitsunfähigkeit kann der gesetzliche Mindesturlaub unter besonderen Umständen erst mit Ablauf des 31. März des zweiten Folgejahres untergehen.
+T32	stand	E357	14	ok	War der Arbeitnehmer seit Beginn des Urlaubsjahres durchgehend bis zum 31. März des zweiten Folgejahres arbeitsunfähig, verfällt der Urlaub nach 15 Monaten unabhängig von den Mitwirkungsobliegenheiten des Arbeitgebers.
+T32	stand	E357	10	ok	Hat der Arbeitnehmer im Bezugszeitraum zunächst gearbeitet, verfällt der Urlaub nach 15 Monaten grundsätzlich nur, wenn der Arbeitgeber die Inanspruchnahme zuvor in gebotener Weise ermöglicht hat.
+T32	grenzen	E357	17	ok	Tritt die Arbeitsunfähigkeit so früh im Urlaubsjahr ein, dass der Arbeitgeber seine Obliegenheiten nicht mehr erfüllen konnte, verfällt der Urlaub bei fortdauernder Erkrankung in jedem Fall 15 Monate nach Ende des Urlaubsjahres.
+T32	grenzen	E357	20	ok	Urlaub bleibt nur in dem Umfang erhalten, in dem der Arbeitnehmer ihn bis zum Eintritt der Arbeitsunfähigkeit tatsächlich hätte in Anspruch nehmen können.
+T32	grenzen	E357	19	ok	Der Arbeitgeber handelt ohne besondere Umstände nicht unverzüglich, wenn er die Mitwirkung erst später als eine Woche nach Urlaubsentstehung erfüllt.
+T32	grenzen	E357	21	ok	Für tariflichen Mehrurlaub gelten die Grundsätze zu den Mitwirkungsobliegenheiten ebenfalls.
+T32	verlauf	E357	10	ok	Nach dem Urteil des EuGH vom 22. September 2022 (Fraport) hat das BAG die Voraussetzungen des Verfalls bei Langzeiterkrankung weiterentwickelt.
+T33	stand	E402	9	ok	Der Abgeltungsanspruch setzt offene Urlaubsansprüche zum Zeitpunkt der rechtlichen Beendigung des Arbeitsverhältnisses voraus, die wegen der Beendigung nicht mehr erfüllt werden können.
+T33	stand	E397	14	ok	Unter Beendigung des Arbeitsverhältnisses ist die rechtliche Beendigung zu verstehen.
+T33	stand	E377	25	ok	Von weiteren Voraussetzungen, etwa der Arbeitsfähigkeit bei Beendigung, darf der Abgeltungsanspruch nicht abhängig gemacht werden.
+T33	stand	E377	25	ok	Der Abgeltungsanspruch ist als reiner Geldanspruch anzusehen; die Surrogatstheorie ist aufgegeben.
+T33	stand	E377	26	ok	Der Abgeltungsanspruch verlangt keine Geltendmachung, sondern setzt allein die Beendigung des Arbeitsverhältnisses voraus.
+T33	stand	E377	26	ok	§ 7 Abs. 4 enthält keine Regelung über den Verfall des Abgeltungsanspruchs.
+T33	stand	E222	29	ok	Der Abgeltungsanspruch entsteht mit der Beendigung des Arbeitsverhältnisses und wird grundsätzlich zu diesem Zeitpunkt fällig.
+T33	stand	E266	34	ok	Als reiner Geldanspruch hängt der Abgeltungsanspruch nicht von der Arbeitsfähigkeit ab und unterliegt nicht dem Fristenregime des BUrlG.
+T33	stand	E090	23	ok	Der Abgeltungsanspruch kann an der Nichtwahrung tariflicher Ausschlussfristen scheitern, und das ist mit Art. 7 der Arbeitszeitrichtlinie vereinbar.
+T33	stand	E168	18	ok	Der Abgeltungsanspruch geht mit dem Tod des Arbeitnehmers nicht unter und ist vererbbar.
+T33	grenzen	E090	31	ok	Eine einzelvertragliche Ausschlussfrist von weniger als drei Monaten für alle Ansprüche aus dem Arbeitsverhältnis benachteiligt den Arbeitnehmer unangemessen.
+T33	grenzen	E090	20	ok	Die Zuerkennung eines nicht nach § 7 Abs. 3 befristeten Abgeltungsanspruchs ist keine ungerechtfertigte Besserstellung des ausscheidenden Arbeitnehmers.
+T33	grenzen	E266	34	ok	Der Abgeltungsanspruch unterliegt nicht der Kürzung nach § 17 Abs. 1 Satz 1 BEEG.
+T33	verlauf	E018	17	ok	Der 9. Senat hat die Surrogatstheorie zunächst für den Fall der Arbeitsunfähigkeit bis zum Ende des Übertragungszeitraums aufgegeben.
+T33	verlauf	E062	16	ok	Die bisherige Rechtsprechung zur Unanwendbarkeit tariflicher Ausschlussfristen auf den Abgeltungsanspruch wurde aufgegeben.
+T33	verlauf	E090	15	ok	Der 9. Senat gab die Surrogatstheorie insgesamt auf, auch für arbeitsfähig ausscheidende Arbeitnehmer.
+T33	verlauf	E167	17	ok	Die frühere Rechtsprechung zur Kürzungsbefugnis des Arbeitgebers auch nach Beendigung des Arbeitsverhältnisses beruhte auf der aufgegebenen Surrogatstheorie.
+T33	verlauf	E168	18	ok	Die frühere Rechtsprechung, nur ein Schadensersatzanspruch sei vererblich, wird nach der Aufgabe der Surrogatstheorie nicht mehr festgehalten.
+T34	stand	E396	14	ok	Der Abgeltungsanspruch ist entsprechend § 11 BUrlG zu berechnen.
+T34	stand	E396	14	ok	Die Höhe ergibt sich wie beim Urlaubsentgelt aus Zeitfaktor mal Geldfaktor.
+T34	stand	E396	14	ok	Maßgeblich sind die Verhältnisse im Zeitpunkt der rechtlichen Beendigung.
+T34	stand	E396	16	ok	Referenzzeitraum ist der durchschnittliche Arbeitsverdienst der letzten 13 Wochen vor Beendigung des Arbeitsverhältnisses.
+T34	grenzen	E396	17	ok	Hat der Arbeitnehmer im Referenzzeitraum unverschuldet nicht gearbeitet, ist sein gewöhnlicher Arbeitsverdienst für die geschuldete regelmäßige Arbeitszeit zugrunde zu legen.
+T34	grenzen	E396	18	ok	Zu den Zeiten unverschuldeter Arbeitsversäumnis zählt auch der Bezug von Rente wegen voller Erwerbsminderung.
+T34	grenzen	E377	41	ok	Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch Abwesenheitszeiten infolge Elternzeit.
+T34	grenzen	E396	19	ok	Ob das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat das BAG offengelassen.
+T34	grenzen	E396	21	ok	Bei gleichmäßiger täglicher Arbeitszeit und konstanter Tagesvergütung bedarf es keiner ins Detail gehenden Berechnung.
+T34	grenzen	E377	38	ok	Die Grundsätze gelten auch für den übergesetzlichen Urlaub, wenn die Parteien keine abweichenden Vereinbarungen getroffen haben.
+T34	verlauf	E377	25	ok	Der Senat hat die Surrogatstheorie vollständig aufgegeben.
+T35	stand	E254	11	ok	Der Anspruch auf Vergütung als finanzieller Aspekt des beim Tod noch zustehenden Urlaubs erlischt mit dem Erbfall nicht.
+T35	stand	E254	11	ok	Er besteht fort und ist an die Erben abzugelten.
+T35	stand	E254	11	ok	Die Erben können nach § 1922 Abs. 1 BGB iVm. § 7 Abs. 4 BUrlG die Abgeltung des bis zum Tod nicht erfüllten Urlaubsanspruchs verlangen.
+T35	stand	E254	24	ok	Der Wortlaut von § 7 Abs. 4 BUrlG enthält keine gesonderte Regelung für den Fall, dass das Arbeitsverhältnis durch den Tod endet.
+T35	grenzen	E254	12	ok	Die richtlinienkonforme Auslegung stützt das Gericht für den gesetzlichen Mindesturlaub.
+T35	grenzen	E254	26	ok	Auch der Zusatzurlaub für schwerbehinderte Menschen ist als Abgeltungsanspruch Teil der Erbmasse.
+T35	grenzen	E254	27	ok	Dieselben Grundsätze gelten für tariflichen Mehr- und Zusatzurlaub nach TVöD.
+T35	grenzen	E254	28	ok	Tarifvertragsparteien können über den gesetzlichen Mindesturlaub hinausgehenden Urlaub und dessen Abgeltung frei regeln.
+T35	grenzen	E254	28	ok	Für einen vom Bundesurlaubsgesetz abweichenden tariflichen Regelungswillen müssen deutliche Anhaltspunkte vorliegen.
+T35	grenzen	E254	34	ok	Der Abgeltungsanspruch der Erben unterliegt einer tariflichen Ausschlussfrist.
+T35	verlauf	E254	13	ok	Früher stand den Erben nach der Rechtsprechung des Senats kein Abgeltungsanspruch zu, wenn das Arbeitsverhältnis durch den Tod endete.
+T35	verlauf	E254	12	ok	Der Senat gibt diese gegenteilige Rechtsprechung ausdrücklich auf.
+T36	stand	E397	14	ok	Maßgeblich ist die rechtliche Beendigung des Arbeitsverhältnisses.
+T36	stand	E397	22	ok	Das Arbeitsverhältnis endet erst mit der Beendigung des Arbeitsvertrags.
+T36	stand	E389	10	ok	Der Abgeltungsanspruch setzt voraus, dass bei rechtlicher Beendigung offene Urlaubsansprüche bestehen, die wegen der Beendigung nicht mehr erfüllt werden können.
+T36	stand	E100	19	ok	Ein Altersteilzeitarbeitsverhältnis endet zum vereinbarten Endtermin und nicht schon mit dem Übergang in die Freistellungsphase.
+T36	stand	E215	11	ok	Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nach § 7 Abs. 4 BUrlG.
+T36	grenzen	E397	35	ok	Der Abgeltungsanspruch entsteht mit der Beendigung und wird dann fällig; § 7 Abs. 4 BUrlG bestimmt aber keine Leistungszeit nach dem Kalender.
+T36	grenzen	E397	21	ok	Im bestehenden Arbeitsverhältnis kann über den gesetzlichen Mindesturlaub nicht durch Erlassvertrag oder negatives Schuldanerkenntnis verfügt werden.
+T36	grenzen	E397	23	ok	Auch über den erst künftig entstehenden Abgeltungsanspruch kann im laufenden Arbeitsverhältnis nicht verfügt werden, selbst wenn die Beendigung feststeht.
+T36	grenzen	E258	11	ok	Wer mit dem Ende des Urlaubsjahres oder Übertragungszeitraums ausscheidet und dessen Urlaub wegen Fristablaufs verfällt, hat keinen Abgeltungsanspruch.
+T36	verlauf	E215	11	ok	Der Ersatzurlaubsanspruch in Geld folgt nicht mehr aus § 251 Abs. 1 BGB; daran hält der Senat nicht mehr fest.
+T37	stand	E389	28	ok	Der Abgeltungsanspruch entsteht mit der Beendigung des Arbeitsverhältnisses und wird zu diesem Zeitpunkt fällig.
+T37	stand	E389	28	ok	§ 7 Abs. 4 BUrlG bestimmt keine Leistungszeit im Sinne des § 286 Abs. 2 Nr. 1 BGB.
+T37	stand	E094	Leitsatz	ok	Mangels Zeitbestimmung nach dem Kalender gerät der Arbeitgeber grundsätzlich nicht schon mit der Beendigung, sondern erst durch Mahnung in Verzug.
+T37	stand	E222	29	ok	Für die sofortige Fälligkeit gilt, wenn es keine Sonderregelungen gibt, der Grundsatz sofortiger Fälligkeit der Leistung.
+T37	grenzen	E222	29	ok	Ein Auseinanderfallen von Entstehungs- und Fälligkeitszeitpunkt kann nur unter besonderen Umständen angenommen werden.
+T37	grenzen	E222	29	ok	Der Grundsatz der Fälligkeit mit Beendigung gilt auch bei krankheitsbedingter Arbeitsunfähigkeit bei Beendigung.
+T37	grenzen	E222	30	ok	Ein Kündigungsschutzverfahren und dessen Beendigung durch Vergleich haben auf Entstehung und Fälligkeit keinen Einfluss.
+T37	grenzen	E148	15	ok	Im entschiedenen Fall bestimmte ein Tarifvertrag einen späteren Fälligkeitszeitpunkt als das Entstehen.
+T37	verlauf	E094	45	ok	Das BAG hält nicht mehr an der Annahme fest, der Arbeitgeber gerate ohne Weiteres mit Beendigung des Arbeitsverhältnisses in Verzug.
+T38a	stand	E328	12	ok	Der Urlaubsabgeltungsanspruch ist eine nach § 55 Abs. 2 Satz 2 InsO in voller Höhe zu erfüllende Masseverbindlichkeit, wenn der starke vorläufige Insolvenzverwalter die Arbeitsleistung zum Zeitpunkt der Beendigung des Arbeitsverhältnisses noch in Anspruch genommen hat.
+T38a	stand	E303	3	ok	Nimmt der starke vorläufige Insolvenzverwalter oder der Insolvenzverwalter nach Anzeige der Masseunzulänglichkeit die Arbeitsleistung in Anspruch, sind Urlaubsvergütung und Urlaubsabgeltung uneingeschränkt als Masse- bzw. Neumasseverbindlichkeiten zu berichtigen, wenn der Urlaub in diesem Zeitraum gewährt wird oder unmittelbar im Anschluss das Arbeitsverhältnis endet.
+T38a	stand	E328	19	ok	§ 55 Abs. 2 Satz 2 InsO setzt für die Einordnung als Masseverbindlichkeit nur die grundsätzliche Inanspruchnahme der Arbeitsleistung des Arbeitnehmers voraus.
+T38a	stand	E303	9	ok	Wird die Arbeitsleistung in Anspruch genommen, sind offene Urlaubsansprüche aus dem laufenden Jahr wie aus Vorjahren entweder in natura mit Urlaubsentgelt als (Neu)Masseverbindlichkeit zu erfüllen oder im gleichen Rang abzugelten, wenn das Arbeitsverhältnis unmittelbar im Anschluss beendet wird.
+T38a	grenzen	E303	15	ok	Für die insolvenzrechtliche Einordnung des Urlaubsabgeltungsanspruchs sind grundsätzlich die Verhältnisse bei Beendigung des Arbeitsverhältnisses maßgeblich.
+T38a	grenzen	E295	41	ok	§ 55 Abs. 2 Satz 2 InsO bezieht sich allein auf eine Leistung an den starken vorläufigen Insolvenzverwalter mit Verfügungsbefugnis.
+T38a	grenzen	E295	47	ok	Die Maßgeblichkeit des Beendigungsstichtags kann wie jede Stichtagsregelung zu Härten führen.
+T38a	verlauf	E303	3	ok	Der Neunte Senat hält an seiner früheren Rechtsprechung zur nur anteiligen Einordnung der Urlaubsvergütung und Urlaubsabgeltung nicht fest.
+T38a	verlauf	E328	16	ok	Der Neunte Senat hat auf die Anfrage des Sechsten Senats erklärt, an seiner bisherigen Auffassung nicht festzuhalten, und sich der Ansicht des Sechsten Senats auch in Bezug auf § 55 Abs. 2 Satz 2 InsO angeschlossen.
+T38b	stand	E303	10	ok	§ 1 BUrlG lässt im bestehenden Arbeitsverhältnis eine Aufspaltung des Anspruchs auf bezahlten Erholungsurlaub in einen Freistellungsanspruch und die mit dem Urlaub verbundenen Geldansprüche nicht zu.
+T38b	stand	E303	9	ok	Weder § 209 Abs. 2 Nr. 3 InsO noch § 55 Abs. 2 Satz 2 InsO sehen die nur anteilige Zuordnung der geldwerten Urlaubsansprüche als Masse- bzw. Neumasseverbindlichkeiten vor.
+T38b	stand	E303	7	ok	Die nur quotale Einordnung von Urlaubsvergütung und Urlaubsabgeltung als (Neu)Masseverbindlichkeit hat keine insolvenzrechtliche Grundlage, wenn Arbeitsleistung in Anspruch genommen und der Urlaub in diesem Zeitraum gewährt wird oder das Arbeitsverhältnis unmittelbar im Anschluss endet.
+T38b	stand	E328	20	ok	Der zeitanteiligen Aufteilung des Urlaubsabgeltungsanspruchs steht entgegen, dass dieser Anspruch keinem insolvenzrechtlichen Zeitraum zuordenbar ist.
+T38b	stand	E303	16	ok	Urlaubsvergütung und Urlaubsabgeltung sind nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar, weil sie keine Gegenleistung für eine bestimmte Arbeitsleistung sind.
+T38b	stand	E303	22	ok	Auch Ansprüche auf Urlaubsvergütung und Urlaubsabgeltung aus Vorjahresurlaub sind im Anwendungsbereich von § 209 Abs. 2 Nr. 3 InsO oder § 55 Abs. 2 Satz 2 InsO nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar.
+T38b	grenzen	E303	21	ok	Urlaubsentgelt und Urlaubsabgeltung können erst dann einem bestimmten Zeitabschnitt vor oder nach Eröffnung des Insolvenzverfahrens zugeordnet werden, wenn der Arbeitnehmer die Auszahlung des Geldbetrags verlangen kann.
+T38b	grenzen	E328	20	ok	Eine rechnerische Aufteilung des Urlaubsabgeltungsanspruchs gibt § 55 Abs. 2 Satz 2 InsO nicht vor, sodass sich die Frage nicht stellt, ob eine Aufteilung unionsrechtlich zulässig wäre.
+T38b	verlauf	E303	12	ok	Der Neunte Senat hat die strikte Trennung von Befreiung von der Arbeitspflicht und Fortzahlung der Vergütung aufgegeben.
+T38b	verlauf	E303	3	ok	Der Neunte Senat hält an seiner früheren Rechtsprechung zur nur anteiligen Einordnung nicht fest.
+T39	stand	E359	17	ok	Der Abgeltungsanspruch verjährt.
+T39	stand	E359	17	ok	Die dreijährige Verjährungsfrist beginnt in der Regel mit dem Ende des Jahres, in dem der Arbeitnehmer ausscheidet.
+T39	stand	E359	Leitsatz	ok	Der Fristbeginn mit dem Ende des Beendigungsjahres gilt unabhängig davon, ob der Arbeitgeber zuvor seinen Mitwirkungsobliegenheiten genügt hat.
+T39	grenzen	E359	17	ok	Die Frist ist gehemmt, solange die Erhebung einer Klage wegen des Eigentumsschutzes und des Anspruchs auf effektiven Rechtsschutz als unzumutbar erscheint.
+T39	grenzen	E359	36	ok	Altfälle: Stand der Durchsetzung die frühere Verfallsrechtsprechung des Senats entgegen, begann die Frist ausnahmsweise erst mit dem Ende des Jahres 2018.
+T39	grenzen	E359	62	ok	Im entschiedenen Fall begann die Frist für den Urlaub des Beendigungsjahres 2015 mit dem Ende des Jahres 2015.
+T39	grenzen	E359	42	ok	Nach Beendigung des Arbeitsverhältnisses trifft den Arbeitgeber die Mitwirkungsobliegenheit nicht mehr.
+T40a	stand	E369	32	ok	Als Erwerbstätigkeit im Sinn des § 8 BUrlG gilt nach der Rechtsprechung des BAG, wie der 10. Senat des BSG sie wiedergibt, jede gegen Entgelt ausgeübte Tätigkeit, gleich in welchem Vertragsverhältnis.
+T40a	stand	E405	24	ok	Nicht jede Tätigkeit oder Beschäftigung, die Erholung, Entspannung oder selbstbestimmte Freizeitnutzung beeinträchtigen könnte, gefährdet den Urlaubszweck.
+T40b	stand	E361	26	ok	Abgesehen vom Verbot urlaubszweckwidriger Erwerbstätigkeit in § 8 BUrlG schuldet der Arbeitnehmer kein urlaubszweckgemäßes Verhalten.
+T40b	stand	E361	26	ok	Obwohl der gesetzliche Urlaubsanspruch das Ziel verfolgt, dem Arbeitnehmer Erholung zu ermöglichen, besteht keine Verpflichtung, sich zu erholen.
+T40c	stand	E067	30	ok	Die Erfüllung von Betriebsratsaufgaben ist die Wahrnehmung eines Ehrenamts und keine dem Urlaubszweck entgegenstehende Erwerbstätigkeit im Sinn des § 8 BUrlG.
+T40c	stand	E067	30	ok	Die Wahrnehmung des Betriebsratsamts im Urlaub ist dem Betriebsratsmitglied typischerweise unzumutbar, auch wenn sie objektiv möglich sein sollte.
+T41	stand	E308	30	ok	Im Urlaub scheidet eine Anrechnung anderweitigen Verdienstes aus, und es besteht keine Obliegenheit des Arbeitnehmers, im Urlaub anderweitigen Verdienst zu erzielen.
+T41	stand	E308	30	ok	Einer Obliegenheit, im Urlaub anderweitigen Verdienst zu erzielen, stünde das Verbot der Erwerbstätigkeit im Urlaub nach § 8 BUrlG entgegen.
+T41	stand	E305	25	ok	Während des Urlaubs scheidet eine Anrechnung anderweitigen Verdienstes auch bei einem möglicherweise nach § 8 BUrlG urlaubsrechtswidrigen Erwerb aus.
+T41	grenzen	E308	30	ok	Während eines genehmigten Urlaubs muss der Arbeitnehmer dem Arbeitgeber seine Arbeitskraft nicht zur Verfügung stellen.
+T42	stand	E379	10	ok	Quarantänezeiten fallen weder unter § 9 BUrlG noch rechtfertigen sie dessen entsprechende Anwendung.
+T42	stand	E379	17	ok	Die Voraussetzungen des § 9 BUrlG sind bei Quarantäne eines nicht arbeitsunfähig kranken Arbeitnehmers nicht erfüllt.
+T42	stand	E379	13	ok	Mit der Festlegung des Urlaubszeitraums auf Wunsch des Arbeitnehmers hat der Arbeitgeber das zu seiner Leistung Erforderliche getan.
+T42	stand	E379	14	ok	Nach der Bewilligung eintretende Umstände, die der Arbeitgeber nicht unmittelbar beeinflusst, fallen regelmäßig in die Risikosphäre des Arbeitnehmers.
+T42	stand	E379	15	ok	Beeinträchtigter Urlaub ist nur nachzugewähren, soweit Gesetzgeber oder Tarifvertragsparteien das Risiko dem Arbeitgeber auferlegt haben.
+T42	grenzen	E379	28	ok	Für Absonderungen im Urlaub gilt seit der Neuregelung vom 16.09.2022 mit Wirkung für die Zukunft § 59 Abs. 1 IfSG: Absonderungstage werden nicht auf den Jahresurlaub angerechnet.
+T42	grenzen	E379	15	ok	Die Aussage gilt für den Zeitraum bis zu dieser Neuregelung.
+T42	grenzen	E379	27	ok	Ob die frühere abweichende BGH-Rechtsprechung zu seuchenpolizeilichen Tätigkeitsverboten mit der Auffassung des Senats im Einklang steht, ließ der Senat offen.
+T42	verlauf	E379	29	ok	Der Senat hält nicht mehr daran fest, dass der durch die Leistungshandlung konkretisierte Urlaubsanspruch bei nachträglichem Ereignis nach § 275 Abs. 1 BGB ersatzlos untergeht.
+T43a	stand	E386	18	ok	Der durch Erkrankung unterbrochene Urlaub wird zu einem späteren Zeitpunkt gewährt.
+T43a	stand	E386	18	ok	§ 9 BUrlG ist systematisch eine spezialgesetzliche Ausnahme von § 362 Abs. 1 BGB zugunsten des Arbeitnehmers.
+T43a	stand	E386	18	ok	In diesem gesetzlich geregelten Fall hat der Arbeitnehmer keinen Anspruch auf Urlaubsentgelt, sondern auf Entgeltfortzahlung im Krankheitsfall.
+T43a	stand	E142	23	ok	Der Arbeitnehmer soll den Urlaub, wenn er initiativ wird, danach erneut beanspruchen können.
+T43a	grenzen	E142	23	ok	Wird der Arbeitnehmer nicht initiativ, bleibt es dabei, dass der Arbeitgeber von der Leistungspflicht frei wird.
+T43b	stand	E324	31	ok	Die Gewährung von Urlaub setzt nach der Rechtsprechung Arbeitsfähigkeit voraus.
+T43b	stand	E142	16	ok	Wer arbeitsunfähig krank ist, kann durch Urlaubserteilung von seiner Arbeitspflicht nicht mehr befreit werden.
+T43b	stand	E142	23	ok	§ 9 BUrlG regelt den Fall, dass der Arbeitgeber vor dem Eintritt der Arbeitsunfähigkeit Urlaub gewährt hat.
+T43b	stand	E324	31	ok	Bei fortdauernder krankheitsbedingter Arbeitsunfähigkeit war eine Befreiung von der Arbeitspflicht durch Urlaubsgewährung rechtlich unmöglich.
+T43b	grenzen	E142	23	ok	§ 9 BUrlG führt nicht dazu, dass der Arbeitnehmer den Urlaub während der Arbeitsunfähigkeit nehmen kann.
+T43b	grenzen	E324	31	ok	Urlaub dient der Erhaltung der Arbeitsfähigkeit, nicht ihrer Wiederherstellung oder der Wiedereingliederung.
+T43b	grenzen	E142	26	ok	Ob sich der Arbeitnehmer trotz seiner Krankheit hätte erholen können, ist unerheblich, weil es nur auf die Möglichkeit der Erfüllungshandlung des Arbeitgebers ankommt.
+T43b	grenzen	E142	25	ok	Der Urlaubsanspruch ist auch dann erfüllbar, wenn der Arbeitnehmer andere Arbeitsleistungen hätte erbringen können, die der Arbeitgeber nach dem Arbeitsvertrag als vertragsgemäß hätte annehmen müssen.
+T44	stand	E185	18	ok	Der Entgeltfortzahlungsanspruch bei einer Kur richtet sich nach § 9 Abs. 1 Satz 1 EFZG; er setzt eine von einem Sozialleistungsträger bewilligte Maßnahme voraus, die in einer Einrichtung der medizinischen Vorsorge oder Rehabilitation durchgeführt wird.
+T44	stand	E185	19	ok	Auch ambulante Maßnahmen können den Anspruch auslösen.
+T44	stand	E185	23	ok	Eine ambulante Maßnahme löst den Anspruch nur aus, wenn sie in einer Vorsorge- oder Rehabilitationseinrichtung im Sinne des § 107 Abs. 2 SGB V durchgeführt wird.
+T44	grenzen	E185	24	ok	Entfallen ist nur das Erfordernis, in der Einrichtung untergebracht und verpflegt zu werden, nicht das Erfordernis, sich dort behandeln zu lassen.
+T44	grenzen	E185	18	ok	Wo ein Entgeltfortzahlungsanspruch fehlt, hindert § 10 BUrlG die Gewährung von Urlaub für die Dauer der Maßnahme nicht.
+T45	stand	E163	26	ok	Urlaub ist eine wesentliche, dem Gebot der Gleichbehandlung unterliegende Arbeitsbedingung im Sinne von § 10 Abs. 4 AÜG.
+T45	stand	E163	26	ok	Gewährt der Verleiher dem Leiharbeitnehmer während einer Überlassung Urlaub, berechnet sich das Urlaubsentgelt nach den dafür beim Entleiher anzuwendenden Bestimmungen.
+T45	stand	E163	26	ok	Fehlt es beim Entleiher an einschlägigen tariflichen Urlaubsregelungen, bleibt es bei der Bemessung nach § 11 Abs. 1 BUrlG.
+T45	stand	E141	52	ok	Erhielten Stammarbeitnehmer des Entleihers Urlaubsentgelt nach den gesetzlichen Bestimmungen, kann der Leiharbeitnehmer für den im Überlassungszeitraum gewährten Urlaub Urlaubsentgelt nach § 11 BUrlG verlangen.
+T45	grenzen	E170	37	ok	Für außerhalb der Überlassungszeiträume gewährten Urlaub ist das Urlaubsentgelt nach § 11 BUrlG aus dem Entgelt der letzten 13 Wochen vor Urlaubsantritt zu berechnen, unabhängig davon, ob der Leiharbeitnehmer in diesem Zeitraum durchgehend überlassen wurde.
+T45	grenzen	E141	60	ok	Die Urlaubsabgeltung ist bei durchgehender Überlassung an einen Entleiher nach § 7 Abs. 4, § 11 BUrlG zu berechnen.
+T45	grenzen	E163	27	ok	Im entschiedenen Fall fehlte Vortrag des Klägers dazu, welche Bestimmungen zur Berechnung des Urlaubsentgelts beim Entleiher Anwendung finden.
+T46	stand	E411	24	ok	Das Urlaubsentgelt errechnet sich aus Zeitfaktor mal Geldfaktor.
+T46	stand	E411	24	ok	Der Zeitfaktor, der zum unabdingbaren Teil der Bezahlung nach § 1 BUrlG gehört, bestimmt sich nach der am Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit.
+T46	stand	E411	24	ok	Der Arbeitgeber hat die Stunden zu vergüten, die der Arbeitnehmer ohne die Befreiung von der Arbeitspflicht gearbeitet hätte.
+T46	stand	E411	24	ok	Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, sind beim Zeitfaktor zwingend zu berücksichtigen.
+T46	stand	E411	24	ok	Die Vergütung der ausfallenden Zeit je Zeiteinheit (Geldfaktor) richtet sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip.
+T46	grenzen	E249	31	ok	Der Zeitfaktor kann selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden.
+T46	grenzen	E230	16	ok	Die zwingende Berücksichtigung von Mehrarbeitsstunden beim Zeitfaktor ist für den gesetzlichen Mindesturlaub festgestellt.
+T46	grenzen	E411	24	ok	Die Ausklammerung von Überstunden beim Geldfaktor steht grundsätzlich im Einklang mit dem Unionsrecht.
+T46	grenzen	E411	24	ok	Bei vorhersehbaren, gewöhnlichen und wesentlichen Überstunden liegen Überstunden im Sinne des § 11 Abs. 1 Satz 1 BUrlG nur vor, wenn die vertragliche Arbeitszeit lediglich gelegentlich anlassbezogen überschritten wird.
+T46	grenzen	E224	Leitsatz	ok	Die urlaubsbedingt ausfallende Zeit von Betriebsratsarbeit außerhalb der individuellen Arbeitszeit, für die eine Abgeltung zu leisten wäre, ist bei der Bemessung des Urlaubsentgelts einzubeziehen.
+T47a	stand	E411	24	ok	Die Höhe der Urlaubsvergütung je Zeiteinheit bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger Vereinbarungen zu erfolgen hat.
+T47a	stand	E028	16	ok	Zum Arbeitsverdienst zählt jede Form der Vergütung, die als Gegenleistung für erbrachte Tätigkeiten im Referenzzeitraum gezahlt wird.
+T47a	stand	E030	23	ok	Der Begriff Arbeitsverdienst kennzeichnet die Gegenleistung, die der Arbeitgeber dem Arbeitnehmer für die im Abrechnungszeitraum erbrachten Dienste nach § 611 BGB geschuldet und vergütet hat.
+T47a	stand	E312	29	ok	Im entschiedenen Fall war der variable erfolgsabhängige Gehaltsbestandteil bei der Bemessung des Urlaubsentgelts als Teil des gewöhnlichen Arbeitsentgelts zu berücksichtigen, gleichgültig ob gesetzlicher Mindesturlaub oder vertraglicher Mehrurlaub genommen wurde.
+T47a	stand	E207	27	ok	Im entschiedenen Fall war eine erhöhte Treueprämie bei der Berechnung des Urlaubsentgelts zu berücksichtigen.
+T47a	grenzen	E028	16	ok	Vom Arbeitsverdienst ausgenommen sind Einmalzahlungen.
+T47a	grenzen	E312	38	ok	Dass bei der Festlegung der Zielvorgaben Urlaubszeiten berücksichtigt sind, rechtfertigt es nicht, den individuellen variablen Gehaltsbestandteil außer Betracht zu lassen.
+T47a	grenzen	E028	Leitsatz	ok	Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen.
+T47b	stand	E346	32	ok	Aus der Durchschnittsvergütung des Bemessungszeitraums ist nur der zusätzlich für Überstunden gezahlte Arbeitsverdienst herauszunehmen.
+T47b	stand	E346	32	ok	Zur Arbeitsvergütung zählt auch der Nachtarbeitszuschlag, soweit er im Referenzzeitraum angefallen ist.
+T47b	stand	E411	24	ok	Die Ausklammerung von Überstunden(-zuschlägen) bei der Berechnung des Geldfaktors steht grundsätzlich im Einklang mit dem Unionsrecht.
+T47b	grenzen	E411	24	ok	Etwas anderes gilt, wenn der Arbeitnehmer arbeitsvertraglich zu weitgehend vorhersehbaren und gewöhnlichen Überstunden verpflichtet ist, deren Vergütung einen wesentlichen Teil des gesamten Arbeitsentgelts ausmacht.
+T47b	grenzen	E411	24	ok	Aufgrund unionsrechtskonformer Auslegung liegen Überstunden im Sinne von § 11 Abs. 1 Satz 1 BUrlG nur vor, wenn der Arbeitnehmer die vertragliche Arbeitszeit nur gelegentlich anlassbezogen überschreitet.
+T48	stand	E226	20	ok	Für den gesetzlichen und, sofern keine abweichende Regelung gilt, für den übergesetzlichen Urlaubsanspruch ist der gesetzliche Mindestlohn als das dem Arbeitnehmer zumindest zustehende gewöhnliche Arbeitsentgelt der Berechnung des Urlaubsentgelts zugrunde zu legen.
+T48	stand	E226	20	ok	Wie die infolge Urlaubs ausfallenden Arbeitsstunden zu vergüten sind (Geldfaktor), bestimmt sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip.
+T48	stand	E226	20	ok	Die Einführung des gesetzlichen Mindestlohns zum 1. Januar 2015 war, sofern die vertragliche oder tarifliche Vergütung geringer ist, eine nicht nur vorübergehende Verdiensterhöhung, so dass nach § 11 Abs. 1 Satz 2 BUrlG von dem erhöhten Verdienst auszugehen ist.
+T48	stand	E226	20	ok	Dies gilt auch, soweit der Berechnungszeitraum in das Jahr 2014 hineinreicht.
+T48	stand	E226	20	ok	Ein Rückgriff auf die niedrigere vertragliche oder tarifliche Vergütung scheidet nach § 13 Abs. 1 Satz 3 BUrlG aus.
+T48	grenzen	E226	19	ok	Der Mindestlohn gilt für den übergesetzlichen Urlaub nur, sofern die Parteien dafür keine vom Bundesurlaubsgesetz abweichende Vereinbarung über die Bemessung des Urlaubsentgelts getroffen haben.
+T48	grenzen	E396	16	ok	Eine vom durchschnittlichen Arbeitsverdienst der letzten 13 Wochen abweichende Berechnung kommt in Betracht, wenn sie aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat.
+T48	grenzen	E226	22	ok	Eine im Austauschverhältnis gezahlte Ausgleichszulage ist nicht zusätzlich zum gesetzlichen Mindestlohn zu zahlen, sondern erfüllt den Anspruch auf diesen.
+T48	grenzen	E207	40	ok	Für den Branchenmindestlohn nach dem TV Mindestbedingungen kommt eine Addition von Mindestlohn, Treueprämie und Schichtzulage bei der Berechnung des Durchschnittsverdiensts der letzten dreizehn Wochen nicht in Betracht.
+T48	grenzen	E166	31	ok	Für die Urlaubsabgeltung war im Fall des Mindestlohntarifvertrags der Berechnung die tarifliche Mindeststundenvergütung zugrunde zu legen, weil diese die Höhe des Verdienstes im Referenzzeitraum bestimmt hatte.
+T49a	stand	E377	42	ok	Unverschuldet ist die Versäumnis der Arbeit, wenn der Arbeitnehmer durch einen in seiner Person liegenden Grund ohne sein Verschulden an der Arbeitsleistung gehindert ist.
+T49a	stand	E377	42	ok	Ohne Rechtsverstoß liegt kein Verschulden vor.
+T49a	stand	E377	41	ok	Abwesenheitszeiten infolge Elternzeit zählen zur unverschuldeten Arbeitsversäumnis.
+T49a	stand	E396	19	ok	Die Inanspruchnahme von Erwerbsminderungsrente führt jedenfalls nicht zu einer verschuldeten Arbeitsversäumnis.
+T49a	stand	E396	17	ok	Bei unverschuldeter Versäumnis im Referenzzeitraum ist der gewöhnliche Arbeitsverdienst für die nach dem Arbeitsvertrag geschuldete regelmäßige Arbeitszeit zugrunde zu legen.
+T49a	grenzen	E111	16	ok	Aus dem Jahr 2013: Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch ist unter anderem eine unverschuldete Arbeitsversäumnis.
+T49a	grenzen	E149	24	ok	Aus dem Jahr 2014: Unbezahlter Sonderurlaub galt als unverschuldete Arbeitsversäumnis.
+T49a	grenzen	E396	19	ok	Ob das Unionsrecht eine Kürzung bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat der Senat offengelassen.
+T49b	stand	E192	22	ok	Tarifverträge dürfen die Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung mindern.
+T49b	stand	E111	18	ok	Eine tarifliche Abbedingung von § 11 Abs. 1 Satz 3 BUrlG für krankheitsbedingte Arbeitsversäumnis wird weder von § 13 Abs. 1 Satz 1 noch von § 13 Abs. 2 BUrlG getragen.
+T49b	grenzen	E192	22	ok	Die Tarifvertragsparteien können jede Berechnungsmethode wählen, die ein Urlaubsentgelt sicherstellt, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können.
+T49b	grenzen	E111	15	ok	Im entschiedenen Fall war die tarifliche Verminderung jedenfalls für den gesetzlichen Mindesturlaubsanspruch unwirksam.
+T50	stand	E403	17	ok	Der Urlaubsanspruch ist erfüllt, wenn der Arbeitgeber freistellt und das Urlaubsentgelt vor Antritt zahlt oder dessen Zahlung vorbehaltlos zusagt.
+T50	stand	E403	17	ok	Fehlen Zahlung und Zusage, versteht sich die Urlaubserteilung regelmäßig als Zusage, dem Grunde nach zur Zahlung von Urlaubsentgelt verpflichtet zu sein.
+T50	stand	E293	Leitsatz	ok	Nach einer fristlosen Kündigung kann der Arbeitgeber Urlaub vorsorglich für den Fall gewähren, dass die Kündigung das Arbeitsverhältnis nicht auflöst (E293, 2020).
+T50	stand	E293	Leitsatz	ok	Dazu muss er unmissverständlich und endgültig freistellen und das Urlaubsentgelt vor Antritt zahlen oder vorbehaltlos zusagen (E293, 2020).
+T50	stand	E293	Leitsatz	ok	Die Ungewissheit über den Fortbestand des Arbeitsverhältnisses nach erhobener Kündigungsschutzklage steht der Erfüllung nicht entgegen (E293, 2020).
+T50	grenzen	E255	Leitsatz	ok	Die Auslegung als Zusage gilt jedenfalls im bestehenden Arbeitsverhältnis und nur, sofern dem nicht konkrete Anhaltspunkte entgegenstehen (E255, 2019).
+T50	verlauf	E303	12	ok	Der 9. Senat hat die strikte Trennung von Befreiung von der Arbeitspflicht und Fortzahlung der Vergütung aufgegeben (E303, 2021).
+T51	stand	E303	21	ok	Das Urlaubsentgelt ist nach § 11 Abs. 2 BUrlG grundsätzlich bei Antritt des Urlaubs fällig; die Vorschrift ist arbeitsvertraglich nicht abdingbar, eine abweichende tarifliche Regelung bleibt vorbehalten.
+T51	stand	E386	13	ok	Der Urlaubsanspruch ist erfüllt, wenn der Arbeitgeber den Arbeitnehmer freistellt und ihm das Urlaubsentgelt vor Antritt zahlt oder dessen Zahlung vorbehaltlos zusagt.
+T51	grenzen	E386	13	ok	Fehlt Zahlung oder vorbehaltlose Zusage, ist die Urlaubserteilung regelmäßig so zu verstehen, dass der Arbeitgeber den Zahlungsanspruch dem Grunde nach streitlos stellt.
+T51	verlauf	E303	12	ok	Der Senat hat die strikte Trennung von Freistellung und Vergütung aufgegeben.
+T52a	stand	E277	11	ok	Der Wortlaut bestimmt den Referenzzeitraum nicht eindeutig.
+T52a	stand	E277	10	ok	Maßgebend ist der Zeitraum vom 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres.
+T52a	stand	E277	14	ok	Das Gericht stützt dies unter anderem auf den Zeitpunkt der Auszahlung bei der letzten Entgeltzahlung vor Urlaubsantritt (§ 12 Nr. 3 BUrlG), der eine überwiegend zurückliegende Berechnung voraussetze.
+T52a	grenzen	E277	18	ok	Das Unionsrecht ist für die Auslegung des § 12 Nr. 1 BUrlG nicht maßgebend.
+T52b	stand	E277	9	ok	Der bei Beendigung des Heimarbeitsverhältnisses nicht genommene Urlaub ist nach § 12 Nr. 1 BUrlG und nicht nach § 7 Abs. 4 BUrlG abzugelten.
+T52b	stand	E277	49	ok	Im entschiedenen Fall betrug die Abgeltung 9,1 vom Hundert des im Zeitraum vom 1. Mai 2014 bis zum 30. April 2015 erzielten Entgelts.
+T53	stand	E360	Leitsatz	ok	Der Anspruch des Arbeitnehmers auf Abgeltung des gesetzlichen Mindesturlaubs kann als reiner Geldanspruch tarifvertraglichen Ausschlussfristen unterliegen.
+T53	stand	E340	9	ok	Der Urlaubsabgeltungsanspruch kann als reiner Geldanspruch grundsätzlich auch arbeitsvertraglichen Ausschlussfristen unterliegen.
+T53	stand	E299	36	ok	Bei Kündigung durch den Arbeitgeber trägt der Arbeitnehmer das Risiko, den Abgeltungsanspruch rechtzeitig geltend zu machen, regelmäßig auch dann, wenn er die Kündigung zunächst bestritten hat.
+T53	grenzen	E360	Leitsatz	ok	Für Arbeitsverhältnisse, die vor dem 6. November 2018 endeten und bei denen die Geltendmachung wegen der früheren Senatsrechtsprechung unzumutbar war, begann die Ausschlussfrist frühestens am 7. November 2018.
+T53	grenzen	E360	68	ok	Die dreimonatige tarifliche Ausschlussfrist beginnt in der Regel mit der Fälligkeit des Anspruchs.
+T53	grenzen	E340	24	ok	Eine arbeitsvertragliche Ausschlussfrist von nicht weniger als drei Monaten ab Fälligkeit benachteiligt den Arbeitnehmer nicht unangemessen.
+T53	grenzen	E307	22	ok	In einem Einzelfall war eine arbeitsvertragliche Ausschlussfristenklausel wegen Verstoßes gegen § 202 Abs. 1 BGB insgesamt unwirksam und konnte auch für den Urlaubsabgeltungsanspruch nicht aufrechterhalten bleiben.
+T53	verlauf	E062	16	ok	Der 9. Senat hat seine frühere Rechtsprechung zur Unanwendbarkeit tariflicher Ausschlussfristen auf den Abgeltungsanspruch aufgegeben.
+T53	verlauf	E075	18	ok	Die ältere Auslegungsregel, tarifliche Ausschlussfristen erfassten Urlaubsabgeltungsansprüche im Zweifel nicht, wird nicht fortgeführt.
+T54	stand	E378	18	ok	Die Tarifvertragsparteien können Urlaubsansprüche, die den Mindestjahresurlaub von vier Wochen übersteigen, grundsätzlich frei regeln.
+T54	stand	E378	18	ok	Soweit die tarifliche Regelung nicht den gesetzlichen Mindesturlaub betrifft, sind die Tarifvertragsparteien weder an das Bundesurlaubsgesetz noch an die unionsrechtlichen Vorgaben gebunden.
+T54	stand	E354	24	ok	Auch die Arbeitsvertragsparteien können Urlaubsansprüche über den Mindestjahresurlaub von vier Wochen hinaus frei regeln; der gesetzliche Mindesturlaub ist arbeitsvertraglichen Dispositionen zuungunsten des Arbeitnehmers entzogen.
+T54	stand	E378	36	ok	Der tarifliche Urlaubsanspruch ist kein eigenständiger Anspruch, soweit er sich mit dem gesetzlichen Anspruch deckt.
+T54	stand	E367	14	ok	Für einen abweichenden Regelungswillen der Tarifvertragsparteien müssen deutliche Anhaltspunkte vorliegen; fehlen sie, ist von einem Gleichlauf von gesetzlichem Urlaub und tariflichem Mehrurlaub auszugehen.
+T54	grenzen	E378	23	ok	Eine Verminderung des gesetzlichen Mindesturlaubs, auch durch Tarifvertrag, lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.
+T54	grenzen	E378	24	ok	Die Nichtigkeit einer Tarifbestimmung nach § 13 Abs. 1 Satz 3 BUrlG ist auf den gesetzlichen Mindesturlaub beschränkt und lässt die Tarifnorm im Übrigen unberührt.
+T54	grenzen	E397	17	ok	Im bestehenden Arbeitsverhältnis kann der Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen.
+T54	grenzen	E367	14	ok	Die Tarifvertragsparteien können den Mehrurlaub nur teilweise mit dem gesetzlichen Mindesturlaub synchronisieren und teilweise abweichend regeln.
+T54	grenzen	E367	14	ok	Eine Abweichung des Tarifvertrags von Regelungen des BUrlG, die mit der streitigen Frage nicht in innerem Zusammenhang steht, genügt nicht, um den Gleichlauf aufzuheben.
+T55a	stand	E411	24	ok	Beim Zeitfaktor des Urlaubsentgelts sind Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen.
+T55a	stand	E256	36	ok	Treffen Tarifverträge für den gesetzlichen Mindesturlaub Bemessungsregelungen, ist zumindest die Vergütung sicherzustellen, die der Arbeitnehmer ohne die Freistellung beanspruchen könnte.
+T55a	stand	E028	Leitsatz	ok	Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen.
+T55a	stand	E192	22	ok	Tarifverträge dürfen die aus § 1 BUrlG folgende Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung der weiterzuzahlenden Vergütung mindern.
+T55a	stand	E192	22	ok	Die Tarifvertragsparteien können jede Berechnungsmethode wählen, die geeignet ist, ein Urlaubsentgelt sicherzustellen, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können.
+T55a	stand	E192	22	ok	Ob die tariflichen Regelungen sich im Rahmen des § 13 Abs. 1 BUrlG halten, wird abstrakt danach beurteilt, ob die Gesamtheit der tariflichen Regelungen zur Höhe des Urlaubsentgelts (Zeit- und Geldfaktor) die Grenzen überschreitet.
+T55a	stand	E011	27	ok	Die tarifliche Befugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung anfallen können.
+T55a	stand	E230	16	ok	Eine vom zwingenden Berücksichtigen der Mehrarbeitsstunden im Zeitfaktor abweichende tarifliche Vorschrift ist unwirksam, soweit der gesetzliche Mindesturlaub betroffen ist.
+T55a	stand	E249	31	ok	Der Zeitfaktor kann selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden.
+T55a	stand	E028	20	ok	Nur hinsichtlich des übergesetzlichen Mehrurlaubs sind die Arbeits- und Tarifvertragsparteien frei, weiter reichende Abweichungen von der Bemessung nach § 11 Abs. 1 BUrlG zu treffen.
+T55a	stand	E111	15	ok	Sinn und Zweck der Tariföffnungsklauseln in § 13 BUrlG ist es nicht, Arbeitgeber von den Kosten des bezahlten Erholungsurlaubs bzw. der Urlaubsabgeltung zum Nachteil der Arbeitnehmer zu entlasten.
+T55a	grenzen	E028	20	ok	Beim übergesetzlichen Mehrurlaub kommen die gesetzlichen Bestimmungen wieder zur Geltung, wenn eigenständige Regelungen fehlen.
+T55a	grenzen	E223	18	ok	Das Urlaubsentgelt für gesetzlichen und übergesetzlichen Urlaub richtet sich nach §§ 1, 11 Abs. 1 Satz 1 BUrlG, wenn für den übergesetzlichen Urlaub keine abweichenden Vereinbarungen über die Bemessung getroffen sind.
+T55a	grenzen	E230	16	ok	Tarifvertragsparteien wollen im Zweifel eine mit dem Gesetz vereinbare Regelung treffen, weshalb eine Tarifnorm im Zweifel gesetzeskonform auszulegen ist.
+T55a	grenzen	E192	22	ok	In den abstrakten Günstigkeitsvergleich sind über das BUrlG hinaus gewährte zusätzliche Leistungen wie ein zusätzliches Urlaubsgeld oder zusätzliche Urlaubstage nicht einzubeziehen.
+T55b	stand	E411	24	ok	Der Geldfaktor bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat.
+T55b	stand	E230	17	ok	Die Festlegung eines anderen Referenzzeitraums beim Geldfaktor ist von der Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG gedeckt.
+T55b	stand	E011	16	ok	Die Tarifvertragsparteien können den Referenzzeitraum verlängern oder verkürzen und auch auf abgerechnete Monate zurückgreifen.
+T55b	stand	E001	46	ok	Tarifvertragsparteien können das Referenzprinzip bei der Berechnung des Geldfaktors zugunsten des Lohnausfallprinzips verlassen.
+T55b	stand	E001	46	ok	Ein Referenzzeitraum von zwölf Monaten ist auch dann unbedenklich, wenn das für den gesetzlichen Mindesturlaub zu zahlende Entgelt betroffen ist.
+T55b	stand	E230	21	ok	Zur Bestimmung des Geldfaktors ist das berücksichtigungsfähige Entgelt im Referenzzeitraum zwingend durch die gesamte Anzahl der Arbeitsstunden zu teilen, in denen es erzielt wurde.
+T55b	grenzen	E011	27	ok	Die Tarifbefugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung anfallen können.
+T55b	grenzen	E179	24	ok	Tarifliche Ausnahmevorschriften sind eng auszulegen.
+T56	stand	E360	71	ok	Von Vorschriften des BUrlG, die in § 13 Abs. 1 nicht genannt sind, darf in Tarifverträgen nicht zu Lasten der Arbeitnehmer abgewichen werden, soweit sich ihr Regelungsgehalt bereits unmittelbar aus den §§ 1, 2 und 3 Abs. 1 BUrlG ergibt.
+T56	stand	E360	72	ok	Die Unabdingbarkeit des gesetzlichen Mindesturlaubs erstreckt sich auf den Urlaubsabgeltungsanspruch nach § 7 Abs. 4 BUrlG.
+T56	stand	E378	23	ok	Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.
+T56	stand	E188	16	ok	Den Tarifvertragsparteien wäre es verwehrt, den gesetzlichen Urlaubsanspruch bei einem Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte zu kürzen.
+T56	grenzen	E153	19	ok	Greift eine abweichende Tarifnorm mittelbar in den Regelungsbereich der §§ 1, 2 und 3 Abs. 1 BUrlG ein, ist sie insoweit unwirksam.
+T56	grenzen	E374	33	ok	Tarifvertragsparteien können eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe dies erforderlich machen.
+T57	stand	E378	23	ok	Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.
+T57	stand	E297	26	ok	Der Verstoß gegen §§ 1, 2 und 3 Abs. 1 BUrlG führt lediglich zur Teilunwirksamkeit der tariflichen Regelung nach § 13 Abs. 1 Satz 1 BUrlG in Verbindung mit § 134 BGB.
+T57	stand	E378	24	ok	Die Nichtigkeit der Tarifbestimmung ist auf den gesetzlichen Mindesturlaub beschränkt und lässt die Wirksamkeit der Tarifnorm im Übrigen unberührt.
+T57	stand	E378	24	ok	§ 139 BGB findet auf Tarifverträge keine Anwendung.
+T57	stand	E378	24	ok	Maßgebend ist, ob der Tarifvertrag ohne die unwirksame Bestimmung noch eine sinnvolle, in sich geschlossene Regelung enthält.
+T57	stand	E378	24	ok	Dieser Grundsatz gilt auch, wenn die Tarifnorm nicht zwischen gesetzlichem Mindesturlaub und Mehrurlaub differenziert.
+T57	stand	E297	26	ok	Im Übrigen bleibt die tarifliche Regelung wirksam, weil sich der Schutzbereich der §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG nicht auf den tariflichen Mehrurlaub erstreckt.
+T57	grenzen	E378	24	ok	Eine Unwirksamkeit des gesamten Tarifvertrags kann bei Nichtigkeit einzelner Tarifbestimmungen nur ausnahmsweise angenommen werden.
+T57	grenzen	E378	24	ok	Im entschiedenen Fall behält die Tarifnorm selbst bei teilweiser Unwirksamkeit bezogen auf den tariflichen Mehrurlaub eine sinnvolle, in sich geschlossene Regelung.
+T57	grenzen	E378	36	ok	Im entschiedenen Fall bleibt der gesetzliche Mindesturlaub von der unwirksamen Tarifregelung unberührt.
+T58	stand	E033	27	ok	Weder Begriff noch Anforderungen der Tariffähigkeit einer Arbeitnehmervereinigung sind gesetzlich geregelt.
+T58	stand	E033	30	ok	Die Arbeitnehmervereinigung muss frei gebildet, gegnerfrei, unabhängig und überbetrieblich organisiert sein und das geltende Tarifrecht als verbindlich anerkennen.
+T58	stand	E033	32	ok	Eine tariffähige Arbeitnehmervereinigung muss sozial mächtig und von ihrem organisatorischen Aufbau her in der Lage sein, die Aufgaben einer Tarifvertragspartei zu erfüllen.
+T58	stand	E033	39	ok	Es genügt eine mitgliedsbezogene Durchsetzungsfähigkeit in einem zumindest nicht unerheblichen Teil des beanspruchten Zuständigkeitsbereichs.
+T58	stand	E033	43	ok	Die Tariffähigkeit entsteht nicht durch den Abschluss von Tarifverträgen, sondern ist dafür Wirksamkeitsvoraussetzung.
+T58	stand	E033	43	ok	Das Gericht führt § 13 Abs. 1 BUrlG unter den entsprechenden Klauseln auf, mit denen Gesetze Tarifvorbehalte oder -öffnungen vorsehen.
+T58	grenzen	E033	35	ok	Die Tariffähigkeit bestimmt sich nach einer Gewichtung der Kriterien entsprechend den Umständen des Einzelfalls.
+T58	grenzen	E033	43	ok	Bei einer jungen Koalition belegt die Zahl abgeschlossener Tarifverträge allein ohne Angaben zu Mitgliedern und Leistungsfähigkeit die Tariffähigkeit nicht.
+T58	grenzen	E033	41	ok	Abschlüsse einer Tarifgemeinschaft sind kein zuverlässiges Indiz für die Durchsetzungskraft der einzelnen Mitglieder der Tarifgemeinschaft.
+T59a	stand	E397	20	ok	Zu den abweichenden Vereinbarungen im Sinne von § 13 Abs. 1 Satz 3 BUrlG zählen Erlassverträge und konstitutive negative Schuldanerkenntnisse, durch die entstandene Mindesturlaubsansprüche im bestehenden Arbeitsverhältnis ausgeschlossen oder eingeschränkt werden sollen.
+T59a	stand	E397	21	ok	Im bestehenden Arbeitsverhältnis können die Parteien über den Anspruch auf gesetzlichen Mindesturlaub nicht wirksam durch Erlassvertrag oder konstitutives negatives Schuldanerkenntnis verfügen.
+T59a	stand	E397	19	ok	Der gesetzliche Urlaubsanspruch darf auch nicht ausgeschlossen oder beschränkt werden, wenn das bestehende Arbeitsverhältnis durch gerichtlichen Abfindungsvergleich vollständig bereinigt werden soll.
+T59a	stand	E397	23	ok	Im laufenden Arbeitsverhältnis kann der Arbeitnehmer auch dann nicht über den erst künftig entstehenden Abgeltungsanspruch disponieren, wenn die Beendigung bereits feststeht.
+T59a	stand	E397	25	ok	Das Gesetz erlaubt eine Disposition vor Beendigung auch dann nicht, wenn sich abzeichnet oder feststeht, dass der Arbeitnehmer den Mindesturlaub wegen krankheitsbedingter Arbeitsunfähigkeit nicht nehmen kann.
+T59a	stand	E397	22	ok	Das Verbot, den gesetzlichen Mindesturlaub abzugelten, entfällt erst mit der rechtlichen Beendigung des Arbeitsverhältnisses.
+T59a	stand	E397	28	ok	Im entschiedenen Fall erlosch der Teilurlaubsanspruch auch nicht aufgrund der Ausgleichsklausel des Vergleichs.
+T59a	grenzen	E397	26	ok	Anders als Erlassverträgen und negativen Schuldanerkenntnissen steht § 13 Abs. 1 Satz 3 BUrlG Vergleichen über die tatsächlichen Voraussetzungen des Urlaubs(abgeltungs)anspruchs nicht entgegen.
+T59a	grenzen	E397	26	ok	Bestand bei Vertragsschluss kein Streit im Tatsächlichen über die erfassten Urlaubsansprüche, besteht kein Raum für einen Tatsachenvergleich.
+T59a	grenzen	E397	32	ok	Allein aus einer gegen § 13 Abs. 1 Satz 3 BUrlG verstoßenden Verzichtserklärung konnte für den Arbeitgeber noch kein Vertrauenstatbestand entstehen, der Arbeitnehmer werde die Unwirksamkeit später nicht mehr geltend machen.
+T59b	stand	E119	Leitsatz	ok	Eine Ausgleichsklausel in einem nach Beendigung geschlossenen Vergleich erfasst grundsätzlich auch den Urlaubsabgeltungsanspruch, wenn der Arbeitnehmer nach der Beendigung tatsächlich die Möglichkeit hatte, die Abgeltung in Anspruch zu nehmen.
+T59b	stand	E119	12	ok	§ 13 Abs. 1 Satz 3 BUrlG steht dem Untergang des Urlaubsabgeltungsanspruchs nicht entgegen.
+T59b	stand	E119	14	ok	Nach der Beendigung des Arbeitsverhältnisses bedarf es des Schutzes des Arbeitnehmers durch § 13 Abs. 1 Satz 3 BUrlG nicht.
+T59b	stand	E397	22	ok	Das Verbot, den gesetzlichen Mindesturlaub abzugelten, entfällt erst mit der rechtlichen Beendigung des Arbeitsverhältnisses.
+T59b	stand	E397	17	ok	E397 verweist demgegenüber auf die grundsätzlich zulässige rechtsgeschäftliche Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung.
+T59b	grenzen	E119	16	ok	Das Unionsrecht steht der Verfügung über die Ansprüche nicht entgegen, sofern der Arbeitnehmer die tatsächliche Möglichkeit hatte, sie vor deren Untergang zu realisieren.
+T59b	grenzen	E119	11	ok	Welche Rechtsqualität und welchen Umfang die Erklärungen in einer Ausgleichsklausel haben, ist durch Auslegung zu ermitteln.
+T59b	verlauf	E119	12	ok	Der Senat hält an der früheren Rechtsprechung zur Unabdingbarkeit des Abgeltungsanspruchs nicht fest, soweit die Vereinbarung nach der Beendigung des Arbeitsverhältnisses zustande kommt.
+T60	stand	E397	18	ok	§ 13 Abs. 1 Satz 3 BUrlG stellt sicher, dass der Arbeitnehmer im laufenden Arbeitsverhältnis Anspruch auf den gesetzlichen Mindesturlaub hat.
+T60	stand	E397	18	ok	Der Schutzzweck würde verfehlt, wenn Urlaub oder Urlaubsabgeltung während des Arbeitsverhältnisses durch Vereinbarung ausgeschlossen oder beschränkt werden könnte.
+T60	stand	E397	17	ok	Im bestehenden Arbeitsverhältnis kann der Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen.
+T60	stand	E069	45	ok	Die finanzielle Abgeltung des nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis ist grundsätzlich verboten.
+T60	grenzen	E397	17	ok	Eine rechtsgeschäftliche Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung ist nach dem Verweis grundsätzlich zulässig.
+T60	grenzen	E359	50	ok	Über den gesetzlichen Mindesturlaub hinausgehende Urlaubsansprüche können die Arbeitsvertragsparteien frei regeln.
+T60	grenzen	E360	72	ok	Der gesetzliche Mindestschutz ist auch einer tariflichen Ausgestaltung zu Ungunsten der Arbeitnehmer entzogen.
+T61a	stand	E111	22	ok	Im Baugewerbe kann § 1 BUrlG tariflich zulasten des einzelnen Arbeitnehmers geändert werden, soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist.
+T61a	stand	E111	22	ok	Zu prüfen ist, ob die tariflichen Regelungen inhaltlich sicherstellen, dass bei kurzen Arbeitsverhältnissen zusammenhängende Urlaubsansprüche gewährt werden können.
+T61a	stand	E111	15	ok	Die Öffnungsklausel dient nicht dazu, Arbeitgeber von den Kosten des bezahlten Urlaubs oder der Abgeltung zum Nachteil der Arbeitnehmer zu entlasten.
+T61a	grenzen	E111	22	ok	Das Baugewerbe ist nur insofern privilegiert, als die Fluktuationsvoraussetzung vermutet wird; die übrigen Tatbestandsmerkmale sind im Einzelfall zu prüfen.
+T61a	grenzen	E111	23	ok	Im entschiedenen Fall war die Verminderung der Urlaubsvergütung wegen früherer Arbeitsunfähigkeit ohne Entgeltfortzahlung nicht erforderlich, um einen zusammenhängenden Jahresurlaub zu ermöglichen.
+T61b	stand	E390	37	ok	§ 13 Abs. 2 BUrlG definiert das Baugewerbe nicht, sondern nimmt Bezug auf das allgemeine Verständnis.
+T61b	stand	E390	37	ok	Die Norm stellt auf die besonderen Bedingungen und die besondere Schutzbedürftigkeit der Arbeitnehmer der Bauwirtschaft ab, nicht auf eine Absicht zur Erzielung von Überschüssen.
+T61b	stand	E390	38	ok	Bei der begrifflichen Definition des Baugewerbes kommt es auf die für andere Wirtschaftszweige genannten Voraussetzungen nicht an.
+T61b	stand	E390	38	ok	Für das Baugewerbe wird die Fluktuation vermutet.
+T61b	grenzen	E111	22	ok	Die Vermutung betrifft nur die Fluktuationsvoraussetzung; die übrigen Tatbestandsmerkmale sind im Einzelfall zu prüfen.
+T61b	grenzen	E390	36	ok	Im entschiedenen Fall stand der Begriff des Baugewerbes der Anwendung des VTV auf den Betrieb der Beklagten nicht entgegen.

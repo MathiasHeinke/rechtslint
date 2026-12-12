@@ -1,0 +1,41 @@
+[{
+  "nr": "T52a",
+  "thema": "Berechnungszeitraum des Urlaubsentgelts für Heimarbeiter",
+  "paragraf": "§ 12 Nr. 1",
+  "frage": "Welches Jahr bildet den Berechnungszeitraum vom 1. Mai bis zum 30. April des folgenden Jahres für das Urlaubsentgelt eines Heimarbeiters?",
+  "wortlaut_zitat": "in der Zeit vom 1. Mai bis zum 30. April des folgenden Jahres oder bis zur Beendigung des Beschäftigungsverhältnisses verdienten Arbeitsentgelts",
+  "fund": true,
+  "rechtsgrundlage": "§ 12 Nr. 1 BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2019-08-20",
+  "stand": [
+    {"satz": "Der Wortlaut bestimmt den Referenzzeitraum nicht eindeutig.", "kennung": "E277", "rn": "11", "zitat": "Der Wortlaut des § 12 Nr. 1 BUrlG bestimmt den Referenzzeitraum für die Berechnung des Urlaubsentgelts nicht eindeutig."},
+    {"satz": "Maßgebend ist der Zeitraum vom 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres.", "kennung": "E277", "rn": "10", "zitat": "Maßgebend ist der Zeitraum vom 1. Mai des dem Urlaubsjahr vorausgehenden Jahres bis zum 30. April des Urlaubsjahres."},
+    {"satz": "Das Gericht stützt dies unter anderem auf den Zeitpunkt der Auszahlung bei der letzten Entgeltzahlung vor Urlaubsantritt (§ 12 Nr. 3 BUrlG), der eine überwiegend zurückliegende Berechnung voraussetze.", "kennung": "E277", "rn": "14", "zitat": "Dieser Vorschrift liegt die Annahme des Gesetzgebers zugrunde, dass bereits bei Urlaubsantritt das dem Heimarbeiter zustehende Urlaubsentgelt im Regelfall zutreffend berechnet werden kann."}
+  ],
+  "grenzen": [
+    {"satz": "Das Unionsrecht ist für die Auslegung des § 12 Nr. 1 BUrlG nicht maßgebend.", "kennung": "E277", "rn": "18", "zitat": "Das Unionsrecht ist für die Auslegung des § 12 Nr. 1 BUrlG nicht maßgebend."}
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält nur diese eine Entscheidung zum Berechnungszeitraum. Sie beantwortet nicht, wie der Zeitraum zu bemessen ist, wenn das Beschäftigungsverhältnis vor dem 30. April des Urlaubsjahres endet (Alternative „oder bis zur Beendigung des Beschäftigungsverhältnisses“)."
+},
+{
+  "nr": "T52b",
+  "thema": "Urlaubsabgeltung für Heimarbeiter nach Beendigung des Heimarbeitsverhältnisses",
+  "paragraf": "§ 12 Nr. 1",
+  "frage": "Nach welcher Vorschrift ist der bei Ende des Heimarbeitsverhältnisses nicht genommene Urlaub abzugelten, obwohl § 12 die Anwendung des § 7 Abs. 4 ausnimmt?",
+  "wortlaut_zitat": "gelten die vorstehenden Bestimmungen mit Ausnahme der §§ 4 bis 6, 7 Abs. 3 und 4 und § 11 nach Maßgabe der folgenden Bestimmungen",
+  "fund": true,
+  "rechtsgrundlage": "§ 12 Nr. 1 BUrlG",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2019-08-20",
+  "stand": [
+    {"satz": "Der bei Beendigung des Heimarbeitsverhältnisses nicht genommene Urlaub ist nach § 12 Nr. 1 BUrlG und nicht nach § 7 Abs. 4 BUrlG abzugelten.", "kennung": "E277", "rn": "9", "zitat": "Der bis zur Beendigung des Heimarbeitsverhältnisses nicht genommene Urlaub ist nicht nach der allgemeinen Vorschrift des § 7 Abs. 4 BUrlG, sondern nach der speziellen Bestimmung des § 12 Nr. 1 BUrlG, die eine eigenständige Abgeltungsregelung enthält, abzugelten"},
+    {"satz": "Im entschiedenen Fall betrug die Abgeltung 9,1 vom Hundert des im Zeitraum vom 1. Mai 2014 bis zum 30. April 2015 erzielten Entgelts.", "kennung": "E277", "rn": "49", "zitat": "Auf der Grundlage eines im Zeitraum vom 1. Mai 2014 bis zum 30. April 2015 erzielten Entgelts iHv. insgesamt 12.122,24 Euro beläuft sich der Abgeltungsanspruch des Klägers auf einen Bruttobetrag iHv. 1.103,12 Euro brutto (9,1 vH von 12.122,24 Euro brutto)."}
+  ],
+  "grenzen": [],
+  "verlauf": [],
+  "offen": "Die Akte enthält nur diese eine Entscheidung. Sie beantwortet nicht, ob die Abgeltung bei Beendigung während des laufenden Jahres anteilig zu kürzen ist und wie ein Zwischenmeister oder Hausgewerbetreibender abzugelten ist (§ 12 Nr. 4 und 5)."
+}]

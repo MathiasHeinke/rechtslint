@@ -1,0 +1,50 @@
+[
+  {
+    "nr": "T19",
+    "thema": "Arbeitgeberwechsel im Kalenderjahr: kein doppelter Vollurlaub",
+    "paragraf": "§ 6 Abs. 1",
+    "frage": "Wie weit schließt § 6 Abs. 1 BUrlG den Urlaubsanspruch im neuen Arbeitsverhältnis aus, wenn der Arbeitnehmer im selben Kalenderjahr den Arbeitgeber wechselt?",
+    "wortlaut_zitat": "Der Anspruch auf Urlaub besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist.",
+    "fund": false,
+    "rechtsgrundlage": "§ 6 Abs. 1 BUrlG selbst; das Gericht legt das „soweit“ im Sinn des Wortlauts aus. Die Anrechnung im Doppelarbeitsverhältnis, die § 6 nicht erfasst, stützt es auf § 11 Nr. 1 KSchG und § 615 Satz 2 BGB (siehe T21).",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2023-12-05",
+    "stand": [
+      {
+        "satz": "Bei aufeinanderfolgenden Arbeitsverhältnissen schließt § 6 Abs. 1 BUrlG den Anspruch im neuen Arbeitsverhältnis nur dann ganz oder teilweise aus, wenn der Urlaub im früheren Arbeitsverhältnis schon erfüllt worden ist und im neuen Arbeitsverhältnis kein Anspruch auf mehr Urlaubstage entsteht.",
+        "kennung": "E373",
+        "rn": "20",
+        "zitat": "Bei aufeinanderfolgenden Arbeitsverhältnissen wird durch § 6 Abs. 1 BUrlG nur dann der Anspruch im neuen Arbeitsverhältnis ganz oder teilweise ausgeschlossen, wenn Urlaubsansprüche des Arbeitnehmers bereits im früheren Arbeitsverhältnis erfüllt worden sind und auch im neuen Arbeitsverhältnis kein Urlaubsanspruch auf eine höhere Anzahl von Urlaubstagen als im früheren Arbeitsverhältnis entsteht."
+      },
+      {
+        "satz": "Nach der gesetzlichen Regelung erwirbt ein Arbeitnehmer, der im selben Jahr bei zwei Arbeitgebern nacheinander beschäftigt war, nicht zweimal einen vollen Urlaubsanspruch von 24 Werktagen.",
+        "kennung": "E173",
+        "rn": "13",
+        "zitat": "Die gesetzliche Regelung geht damit nicht davon aus, dass ein Arbeitnehmer, der bei einem Arbeitgeber vom 1. Januar bis zum 30. Juni und bei einem anderen Arbeitgeber vom 1. Juli bis zum 31. Dezember desselben Jahres beschäftigt war, zweimal einen vollen Urlaubsanspruch im Umfang von jeweils 24 Werktagen erwirbt"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand, genügt für den Ausschluss nicht.",
+        "kennung": "E155",
+        "rn": "37",
+        "zitat": "Es genügt allerdings nicht, dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand"
+      },
+      {
+        "satz": "§ 6 Abs. 1 BUrlG kommt nur zur Anwendung, wenn der Arbeitnehmer aus dem bisherigen Arbeitsverhältnis ausgeschieden ist und im selben Kalenderjahr ein neues begründet.",
+        "kennung": "E305",
+        "rn": "32",
+        "zitat": "Der dort geregelte Ausschluss von Doppelansprüchen kommt nur zur Anwendung, wenn der Arbeitnehmer aus seinem bisherigen Arbeitsverhältnis ausgeschieden ist und anschließend im selben Kalenderjahr ein neues Arbeitsverhältnis begründet."
+      },
+      {
+        "satz": "§ 6 Abs. 1 BUrlG erfasst nicht den Fall, dass der Arbeitnehmer nach einer Kündigung ein anderes Arbeitsverhältnis eingeht und das erste Arbeitsverhältnis fortbesteht.",
+        "kennung": "E373",
+        "rn": "20",
+        "zitat": "Die Regelung des § 6 Abs. 1 BUrlG erfasst jedoch nicht den - hier vorliegenden - Fall, dass ein Arbeitnehmer nach einer Kündigung des Arbeitgebers ein anderweitiges Arbeitsverhältnis eingegangen ist und festgestellt wird, dass das zuerst begründete Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte sagt nichts zur Bescheinigung nach § 6 Abs. 2, zur Beweislast für den gewährten oder abgegoltenen Urlaub beim früheren Arbeitgeber und dazu, wie ein Gewährungs- oder Abgeltungsnachweis geführt wird. Unter Teilurlaub und Wartezeit (§ 4, § 5) enthält sie nur E173 Rn. 11 bis 14."
+  }
+]

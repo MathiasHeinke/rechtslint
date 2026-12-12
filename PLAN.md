@@ -218,7 +218,10 @@ Auf Mathias' Wort am Bundesurlaubsgesetz durchgespielt, Verfahren und Ergebnis i
 177 Meldungen, 61 Themen, alle 619 Zitate maschinell bestätigt; von 20 vorab
 bekannten Stellen keine verfehlt. Gegengelesen von Gemini 4 Neon und GPT-6.2 Sol am
 Volltext: 4 Themen tragen, 47 mit Einschränkung, 10 nicht. Das Verfahren findet die
-Stellen, der Satz zum geltenden Stand ist nicht verlässlich. Kein Jurist hat gelesen.
+Stellen, der Satz zum geltenden Stand ist nicht verlässlich. Lauf 2 am selben Tag
+(Stand je Thema am Volltext, jeder Satz mit ganzem Satz als Beleg, 585 von 585
+bestätigt): von 142 Befunden 70 behoben, 40 teilweise, 23 offen; noch nicht fremd
+gegengelesen. Kein Jurist hat gelesen.
 Das bleibt ein Versuch: nichts davon steht in `befunde/` oder auf der Website.
 
 ## Prüfklassen

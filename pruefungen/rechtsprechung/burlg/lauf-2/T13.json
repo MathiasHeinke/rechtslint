@@ -1,0 +1,68 @@
+[
+  {
+    "nr": "T13",
+    "thema": "Urlaub an gesetzlichen Feiertagen",
+    "paragraf": "§ 3 Abs. 2",
+    "frage": "Kann an einem gesetzlichen Feiertag mit Arbeitspflicht Urlaub gewährt werden und zählt er als Urlaubstag?",
+    "wortlaut_zitat": "Als Werktage gelten alle Kalendertage, die nicht Sonn- oder gesetzliche Feiertage sind.",
+    "fund": true,
+    "rechtsgrundlage": "§ 3 Abs. 2 BUrlG, teleologisch ausgelegt unter Heranziehung von § 9 ArbZG und § 2 EFZG",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand_datum": "2019-01-30",
+    "stand": [
+      {
+        "satz": "Ein gesetzlicher Feiertag, an dem Arbeitspflicht besteht, ist urlaubsrechtlich wie ein Werktag zu behandeln.",
+        "kennung": "E112",
+        "rn": "22",
+        "zitat": "Sofern an einem gesetzlichen Feiertag Arbeitspflicht besteht, ist er urlaubsrechtlich wie ein Werktag zu behandeln (st. Rspr., zuletzt BAG 15. November 2005 - 9 AZR 626/04 - Rn. 40 mwN, AP BGB § 611 Arbeitnehmerähnlichkeit Nr. 12 = EzA BUrlG § 2 Nr. 5)."
+      },
+      {
+        "satz": "Muss ein Arbeitnehmer während eines geplanten Urlaubszeitraums dienstplanmäßig an einem Feiertag arbeiten, bedarf es auch für diesen Tag einer Freistellung von der Arbeitspflicht, und er zählt als Urlaubstag.",
+        "kennung": "E112",
+        "rn": "22",
+        "zitat": "Soweit ein Arbeitnehmer während eines geplanten Urlaubszeitraums dienstplanmäßig an einem Feiertag arbeiten müsste, bedarf es auch für diesen Tag einer Freistellung von der Arbeitspflicht; er zählt als Urlaubstag (vgl. im Ergebnis ebenso: BAG 11. August 1998 - 9 AZR 111/97 - zu I 2 b der Gründe)."
+      },
+      {
+        "satz": "An einem gesetzlichen Feiertag, für den nicht ausnahmsweise eine Arbeitsleistung angeordnet worden ist, kann kein Urlaub gewährt werden; fällt ein solcher Feiertag in einen Urlaubszeitraum, besteht der Entgeltanspruch nach § 2 Abs. 1 EFZG.",
+        "kennung": "E255",
+        "rn": "39",
+        "zitat": "Nach der Wertung des § 3 Abs. 2 BUrlG, wonach an einem gesetzlichen Feiertag, für den nicht ausnahmsweise eine Arbeitsleistung angeordnet worden ist, kein Urlaub gewährt werden kann, besteht der Anspruch auf Entgeltzahlung nach § 2 Abs. 1 EFZG auch dann, wenn ein gesetzlicher Feiertag während eines Urlaubszeitraums anfällt"
+      },
+      {
+        "satz": "Ein Anspruch nach § 2 Abs. 1 EFZG besteht, wenn ein gesetzlicher Feiertag während eines Urlaubszeitraums anfällt.",
+        "kennung": "E198",
+        "rn": "20",
+        "zitat": "Ein Anspruch nach § 2 Abs. 1 EFZG besteht aber dann, wenn ein gesetzlicher Feiertag während eines Urlaubszeitraums anfällt."
+      },
+      {
+        "satz": "Die Behandlung von Urlaub an gesetzlichen Feiertagen folgt nach E112 aus dem gesetzlichen Charakter des Urlaubsanspruchs und nicht aus dem TVöD.",
+        "kennung": "E112",
+        "rn": "47",
+        "zitat": "Diese Behandlung von Urlaub an gesetzlichen Feiertagen folgt ohnehin nicht aus dem TVöD, sondern aus dem gesetzlichen Charakter des Urlaubsanspruchs (Befreiung von der Arbeitspflicht)."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "§ 3 Abs. 2 BUrlG soll nach E112 lediglich eine Verkürzung des Urlaubsanspruchs durch Einbeziehung von Tagen verhindern, an denen keine Arbeitspflicht besteht.",
+        "kennung": "E112",
+        "rn": "22",
+        "zitat": "Ausgehend von dem gesetzlichen Regelfall, dass § 9 ArbZG die Beschäftigung der Arbeitnehmer an gesetzlichen Feiertagen verbietet, soll diese Vorschrift lediglich eine Verkürzung des Urlaubsanspruchs durch Einbeziehung von Tagen verhindern, an denen keine Arbeitspflicht besteht (vgl. im Ergebnis ebenso: zB ErfK/Gallner 13. Aufl. § 3 BUrlG Rn. 19; Leinemann/Linck Urlaubsrecht 2. Aufl. § 3 BUrlG Rn. 27; Powietzka/Rolf BUrlG § 3 Rn. 21; Schaub/Linck ArbR-Hdb. 14. Aufl. § 104 Rn. 45; Hk-BUrlG/Hohmeister 2. Aufl. § 3 Rn. 24 ff.)."
+      },
+      {
+        "satz": "Für einen Arbeitnehmer, der an einem Feiertag dienstplanmäßig zu arbeiten hätte und dort Urlaub nimmt, besteht nach E112 kein Anspruch auf Entgeltfortzahlung nach § 2 EFZG, weil die Arbeitszeit wegen des Urlaubs und nicht wegen des Feiertags ausfällt.",
+        "kennung": "E112",
+        "rn": "44",
+        "zitat": "Ein Anspruch auf Entgeltfortzahlung nach § 2 EFZG besteht nicht, weil die Arbeitszeit nicht wegen des Feiertags, sondern wegen des Urlaubs ausfällt."
+      },
+      {
+        "satz": "Ob einem Arbeitnehmer, der an einem Feiertag mit dienstplanmäßiger Arbeitspflicht Urlaub nimmt, wegen § 1 BUrlG ein Anspruch auf Freizeitausgleich zusteht, war nicht Streitgegenstand.",
+        "kennung": "E112",
+        "rn": "44",
+        "zitat": "Ob dem Arbeitnehmer wegen des Anspruchs auf bezahlten Urlaub gemäß § 1 BUrlG dennoch ein Anspruch auf Freizeitausgleich zusteht, ist nicht Streitgegenstand."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte enthält zur Frage, ob ein Feiertag mit Arbeitspflicht als Urlaubstag zählt, nur E112 (2013, tariflicher Urlaub nach TVöD und Gesetzesrecht); die jüngeren Entscheidungen E198 und E255 (2016, 2019) behandeln den Entgeltanspruch nach § 2 EFZG und sprechen die Frage nur in Wertungen an. Offen bleibt, was eine „ausnahmsweise angeordnete Arbeitsleistung“ ist (Dienstplan, Anordnung im Einzelfall) und ob bei Feiertagsurlaub mit Arbeitspflicht Freizeitausgleich oder Zuschläge zustehen."
+  }
+]

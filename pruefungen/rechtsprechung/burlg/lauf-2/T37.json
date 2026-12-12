@@ -1,0 +1,75 @@
+[
+ {
+  "nr": "T37",
+  "thema": "Entstehung, Fälligkeit und Verzug des Abgeltungsanspruchs",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Wann entsteht und wann wird der Urlaubsabgeltungsanspruch fällig, und gerät der Arbeitgeber mit Beendigung des Arbeitsverhältnisses in Verzug?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": false,
+  "rechtsgrundlage": "Entstehen folgt aus dem Wortlaut des § 7 Abs. 4 BUrlG; Fälligkeit aus § 271 Abs. 1 BGB, Verzug aus § 286 Abs. 1 und Abs. 2 Nr. 1 BGB",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2024-08-20",
+  "stand": [
+   {
+    "satz": "Der Abgeltungsanspruch entsteht mit der Beendigung des Arbeitsverhältnisses und wird zu diesem Zeitpunkt fällig.",
+    "kennung": "E389",
+    "rn": "28",
+    "zitat": "Der Anspruch eines Arbeitnehmers auf Abgeltung des nicht erfüllten Urlaubs entsteht mit der Beendigung des Arbeitsverhältnisses und wird zu diesem Zeitpunkt fällig."
+   },
+   {
+    "satz": "§ 7 Abs. 4 BUrlG bestimmt keine Leistungszeit im Sinne des § 286 Abs. 2 Nr. 1 BGB.",
+    "kennung": "E389",
+    "rn": "28",
+    "zitat": "§ 7 Abs. 4 BUrlG enthält jedoch keine Bestimmung einer Leistungszeit iSd. § 286 Abs. 2 Nr. 1 BGB"
+   },
+   {
+    "satz": "Mangels Zeitbestimmung nach dem Kalender gerät der Arbeitgeber grundsätzlich nicht schon mit der Beendigung, sondern erst durch Mahnung in Verzug.",
+    "kennung": "E094",
+    "rn": "Leitsatz",
+    "zitat": "Für die Leistung der Urlaubsabgeltung ist im Sinne von § 286 Abs. 2 Nr. 1 BGB keine Zeit nach dem Kalender bestimmt, sodass der Arbeitgeber grundsätzlich noch nicht mit der Beendigung des Arbeitsverhältnisses, sondern erst durch Mahnung in Verzug kommt."
+   },
+   {
+    "satz": "Für die sofortige Fälligkeit gilt, wenn es keine Sonderregelungen gibt, der Grundsatz sofortiger Fälligkeit der Leistung.",
+    "kennung": "E222",
+    "rn": "29",
+    "zitat": "Fehlen Sonderregelungen, gilt der Grundsatz sofortiger Fälligkeit der Leistung"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Ein Auseinanderfallen von Entstehungs- und Fälligkeitszeitpunkt kann nur unter besonderen Umständen angenommen werden.",
+    "kennung": "E222",
+    "rn": "29",
+    "zitat": "Ein Auseinanderfallen von Entstehungs- und Fälligkeitszeitpunkt kann nur unter besonderen Umständen angenommen werden."
+   },
+   {
+    "satz": "Der Grundsatz der Fälligkeit mit Beendigung gilt auch bei krankheitsbedingter Arbeitsunfähigkeit bei Beendigung.",
+    "kennung": "E222",
+    "rn": "29",
+    "zitat": "Dies gilt auch in Fällen, in denen der Arbeitnehmer bei Beendigung des Arbeitsverhältnisses krankheitsbedingt arbeitsunfähig ist"
+   },
+   {
+    "satz": "Ein Kündigungsschutzverfahren und dessen Beendigung durch Vergleich haben auf Entstehung und Fälligkeit keinen Einfluss.",
+    "kennung": "E222",
+    "rn": "30",
+    "zitat": "Das vom Kläger eingeleitete Kündigungsschutzverfahren und dessen Beendigung durch gerichtlichen Vergleich haben auf die Entstehung des Urlaubsabgeltungsanspruchs und dessen Fälligkeit keinen Einfluss."
+   },
+   {
+    "satz": "Im entschiedenen Fall bestimmte ein Tarifvertrag einen späteren Fälligkeitszeitpunkt als das Entstehen.",
+    "kennung": "E148",
+    "rn": "15",
+    "zitat": "Der RTV bestimmt entgegen der Auffassung des Landesarbeitsgerichts einen vom Entstehen der Forderung abweichenden späteren Fälligkeitszeitpunkt."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Das BAG hält nicht mehr an der Annahme fest, der Arbeitgeber gerate ohne Weiteres mit Beendigung des Arbeitsverhältnisses in Verzug.",
+    "kennung": "E094",
+    "rn": "45",
+    "zitat": "Soweit der Senat in der Vergangenheit angenommen hat, der Arbeitgeber gerate ohne Weiteres bereits mit Beendigung des Arbeitsverhältnisses in Verzug, hält er daran nicht mehr fest."
+   }
+  ],
+  "offen": "Die Fälligkeit (§ 271 Abs. 1 BGB) und der Verzug (§ 286 BGB) folgen aus dem BGB, nicht aus dem BUrlG. Die Akte enthält keine neuere Entscheidung, die das Mahnungserfordernis ausdrücklich bestätigt; E397 Rn. 35 wird nur in E404 genannt, ohne Wortlaut. E176 Rn. 58 (5. Senat, 2015) spricht Verzugszinsen ab dem Tag nach der Fälligkeit zu und beruft sich auf § 286 Abs. 2 Nr. 1 BGB, ohne eine Mahnung zu erwähnen; die Akte löst das Verhältnis zu E094 nicht auf."
+ }
+]

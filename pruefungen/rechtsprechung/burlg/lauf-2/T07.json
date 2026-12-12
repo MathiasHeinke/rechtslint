@@ -1,0 +1,98 @@
+[
+ {
+  "nr": "T07",
+  "thema": "Kontaktaufnahme des Arbeitgebers während des Urlaubs",
+  "paragraf": "§ 1",
+  "frage": "Darf der Arbeitgeber den Arbeitnehmer während des Erholungsurlaubs kontaktieren?",
+  "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+  "fund": false,
+  "rechtsgrundlage": "§ 626 Abs. 2 BGB (Wertung der Kündigungserklärungsfrist) und § 241 Abs. 2 BGB (Rücksichtnahme); das BUrlG wird nur herangezogen, um ein Kontaktverbot zu verneinen",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2025-12-04",
+  "stand": [
+   {
+    "satz": "Das Bundesurlaubsgesetz regelt kein Verbot der Kontaktaufnahme des Arbeitgebers während des Urlaubs.",
+    "kennung": "E405",
+    "rn": "24",
+    "zitat": "Das Bundesurlaubsgesetz regelt kein entsprechendes Verbot."
+   },
+   {
+    "satz": "Das Gesetz enthält keine ausdrückliche Regelung zur Zulässigkeit der Kontaktaufnahme, und ein Kontaktverbot ergibt sich auch nicht aus Auslegung.",
+    "kennung": "E405",
+    "rn": "24",
+    "zitat": "Es enthält weder eine ausdrückliche Regelung über die Zulässigkeit einer Kontaktaufnahme während des Urlaubs noch ergibt sich ein Kontaktverbot im Wege der Auslegung."
+   },
+   {
+    "satz": "Das Unionsrecht kennt bisher kein Recht auf Nichterreichbarkeit während des Urlaubs.",
+    "kennung": "E405",
+    "rn": "25",
+    "zitat": "Das Unionsrecht kennt bisher kein Recht auf Nichterreichbarkeit während des Urlaubs"
+   },
+   {
+    "satz": "Der Arbeitgeber darf allein wegen des gewährten Urlaubs nicht gehindert sein, an den Arbeitnehmer heranzutreten, um zu klären, ob dieser zur Mitwirkung an der Aufklärung des Sachverhalts bereit ist (Entscheidung im Zusammenhang mit der Anhörung vor einer außerordentlichen Kündigung).",
+    "kennung": "E405",
+    "rn": "22",
+    "zitat": "Im Fall des Erholungsurlaubs kann insbesondere nicht angenommen werden, dass der Arbeitgeber allein wegen des gewährten Urlaubs nicht an den Arbeitnehmer herantreten darf, um zu klären, ob dieser ungeachtet dessen bereit ist, an der Aufklärung des Sachverhalts mitzuwirken"
+   },
+   {
+    "satz": "Der Erholungszweck des Urlaubs kann die Möglichkeit der Kontaktaufnahme einschränken, schließt sie aber nicht völlig aus.",
+    "kennung": "E405",
+    "rn": "23",
+    "zitat": "Die Gewährleistung des Erholungszwecks des Urlaubs kann die Kontaktaufnahmemöglichkeit des Arbeitgebers einschränken, was diese aber nicht völlig ausschließt"
+   },
+   {
+    "satz": "Für einen Kontaktversuch kommt es nicht darauf an, dass der Arbeitnehmer im Urlaub nicht verpflichtet ist, über sein dienstliches Mobiltelefon erreichbar zu sein.",
+    "kennung": "E405",
+    "rn": "30",
+    "zitat": "Für einen Kontaktversuch kommt es nicht darauf an, dass der Kläger während der Ruhe- und Urlaubszeit nicht verpflichtet ist, über sein dienstliches Mobiltelefon erreichbar zu sein."
+   },
+   {
+    "satz": "Ob und wie der Arbeitnehmer auf einen Kontaktversuch reagiert, bleibt letztlich seiner Entscheidung überlassen.",
+    "kennung": "E405",
+    "rn": "27",
+    "zitat": "Dabei ist es letztlich der Disposition des Arbeitnehmers überlassen zu entscheiden, ob und wie er auf einen entsprechenden Kontaktversuch des Arbeitgebers reagiert."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Erreicht der Arbeitgeber den Arbeitnehmer nicht oder lehnt dieser unter Hinweis auf den Urlaub eine Äußerung ab, liegen regelmäßig besondere Umstände vor, die die Anhörung während des Urlaubs ausschließen.",
+    "kennung": "E405",
+    "rn": "27",
+    "zitat": "Wenn der Arbeitgeber den Arbeitnehmer nicht erreicht oder dieser mit Hinweis auf den Urlaub eine Äußerung ablehnt, liegen regelmäßig besondere Umstände vor, die seine Anhörung während des Urlaubs ausschließen"
+   },
+   {
+    "satz": "Je nach Fallgestaltung kann es dem Arbeitgeber unmöglich oder unzumutbar sein, den Arbeitnehmer im Urlaub zum Zweck einer Anhörung zu kontaktieren.",
+    "kennung": "E405",
+    "rn": "21",
+    "zitat": "Auch in Fällen der urlaubsbedingten Abwesenheit des betreffenden Arbeitnehmers vom Betrieb kann es dem Arbeitgeber - je nach Fallgestaltung - unmöglich oder unzumutbar sein, diesen zum Zwecke einer Anhörung zu kontaktieren."
+   },
+   {
+    "satz": "Unmöglichkeit kann vorliegen, wenn der Arbeitnehmer bekanntermaßen in einer entlegenen Region ohne Erreichbarkeit ist oder dem Arbeitgeber die Kontaktdaten nicht bekannt sind.",
+    "kennung": "E405",
+    "rn": "21",
+    "zitat": "Eine Unmöglichkeit der Kontaktaufnahme kann vorliegen, wenn sich der Arbeitnehmer während seines Urlaubs bekanntermaßen in einer entlegenen Region befindet, die keine Erreichbarkeit etwa per Telefon, E-Mail, Mitteilungsdiensten oder Post bietet oder dem Arbeitgeber die hierfür erforderlichen Kontaktdaten nicht bekannt sind."
+   },
+   {
+    "satz": "Aus §§ 1, 3 Abs. 1 BUrlG kann nicht abgeleitet werden, dass der Arbeitgeber stets eine bis zu vierwöchige Urlaubsabwesenheit abwarten dürfe.",
+    "kennung": "E405",
+    "rn": "23",
+    "zitat": "Anders als von der Beklagten angenommen, kann aus den §§ 1, 3 Abs. 1 BUrlG nicht abgeleitet werden, dass der Arbeitgeber stets eine bis zu vierwöchige Urlaubsabwesenheit des Arbeitnehmers abwarten dürfe."
+   },
+   {
+    "satz": "Für die angemessene Frist zum Kontaktversuch bestehen keine starren Grenzen, und eine kürzere Urlaubsabwesenheit darf zur Anhörung abgewartet werden.",
+    "kennung": "E405",
+    "rn": "29",
+    "zitat": "Zutreffend geht das Landesarbeitsgericht davon aus, dass für die Dauer einer „angemessenen Frist“, binnen welcher der Arbeitgeber an den im Urlaub befindlichen Arbeitnehmer versuchen muss heranzutreten, um die Mitwirkung an der Aufklärung des möglichen Kündigungssachverhalts zu erreichen, keine starren Grenzen bestehen und eine kürzere Urlaubsabwesenheit zur Anhörung des Arbeitnehmers abgewartet werden darf."
+   },
+   {
+    "satz": "Im entschiedenen Einzelfall war das Abwarten einer mehr als dreiwöchigen Abwesenheit bis zur Kontaktaufnahme nicht mehr hinnehmbar.",
+    "kennung": "E405",
+    "rn": "30",
+    "zitat": "Die Annahme, ein Abwarten der vorliegend mehr als dreiwöchigen Abwesenheit bis zur Kontaktaufnahme mit dem Kläger sei nicht mehr hinnehmbar, ist revisionsrechtlich nicht zu beanstanden."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält nur eine Entscheidung (Anhörung vor einer außerordentlichen Kündigung). Ob und in welchem Umfang der Arbeitgeber den Arbeitnehmer im Urlaub aus anderen Anlässen kontaktieren darf (etwa Betriebsablauf, Vertretung, Weisungen zur Hauptleistung), beantwortet sie nicht; ob eine zeitlich eng begrenzte Arbeitsleistung im Urlaub dessen Erfüllung entgegensteht, lässt die Entscheidung ausdrücklich offen (Rn. 24)."
+ }
+]

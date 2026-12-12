@@ -1,0 +1,176 @@
+[
+ {
+  "nr": "T55a",
+  "thema": "Grenzen tariflicher Abweichung von § 11 BUrlG bei der Bemessung des Urlaubsentgelts",
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "frage": "Wo liegt die Grenze tariflicher Abweichungen von der Bemessung des Urlaubsentgelts nach § 11 BUrlG, nach welchem Maßstab wird sie geprüft, und gilt sie auch für Mehrurlaub?",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 1 iVm. § 1 BUrlG (unabdingbarer Anspruch auf bezahlten Mindesturlaub), unionsrechtskonform nach Art. 7 Abs. 1 RL 2003/88/EG",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "stand_datum": "2026-09-30",
+  "stand": [
+   {
+    "satz": "Beim Zeitfaktor des Urlaubsentgelts sind Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen.",
+    "kennung": "E411",
+    "rn": "24",
+    "zitat": "Dabei sind auch Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen"
+   },
+   {
+    "satz": "Treffen Tarifverträge für den gesetzlichen Mindesturlaub Bemessungsregelungen, ist zumindest die Vergütung sicherzustellen, die der Arbeitnehmer ohne die Freistellung beanspruchen könnte.",
+    "kennung": "E256",
+    "rn": "36",
+    "zitat": "Soweit Tarifverträge für den gesetzlichen Mindesturlaub Bemessungsregelungen treffen, ist zumindest die Vergütung sicherzustellen, die der Arbeitnehmer ohne die Freistellung beanspruchen könnte"
+   },
+   {
+    "satz": "Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen.",
+    "kennung": "E028",
+    "rn": "Leitsatz",
+    "zitat": "Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen."
+   },
+   {
+    "satz": "Tarifverträge dürfen die aus § 1 BUrlG folgende Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung der weiterzuzahlenden Vergütung mindern.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Tarifverträge dürfen die aus § 1 BUrlG folgende Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung der weiterzuzahlenden Vergütung mindern."
+   },
+   {
+    "satz": "Die Tarifvertragsparteien können jede Berechnungsmethode wählen, die geeignet ist, ein Urlaubsentgelt sicherzustellen, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Die Tarifvertragsparteien können jedoch jede Berechnungsmethode wählen, die geeignet ist, ein Urlaubsentgelt sicherzustellen, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können"
+   },
+   {
+    "satz": "Ob die tariflichen Regelungen sich im Rahmen des § 13 Abs. 1 BUrlG halten, wird abstrakt danach beurteilt, ob die Gesamtheit der tariflichen Regelungen zur Höhe des Urlaubsentgelts (Zeit- und Geldfaktor) die Grenzen überschreitet.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Bei der Prüfung der Frage, ob die Tarifvertragsparteien Regelungen getroffen haben, die sich im Rahmen des § 13 Abs. 1 BUrlG halten, ist abstrakt darauf abzustellen, ob die Gesamtheit der tariflichen Regelungen, die die Höhe des Urlaubsentgelts bestimmen (Zeit- und Geldfaktor), die aufgezeigten Grenzen überschreitet oder nicht."
+   },
+   {
+    "satz": "Die tarifliche Befugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung anfallen können.",
+    "kennung": "E011",
+    "rn": "27",
+    "zitat": "Diese Befugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung von der Tätigkeit anfallen können."
+   },
+   {
+    "satz": "Eine vom zwingenden Berücksichtigen der Mehrarbeitsstunden im Zeitfaktor abweichende tarifliche Vorschrift ist unwirksam, soweit der gesetzliche Mindesturlaub betroffen ist.",
+    "kennung": "E230",
+    "rn": "16",
+    "zitat": "Eine hiervon abweichende tarifliche Vorschrift ist unwirksam, soweit der gesetzliche Mindesturlaub betroffen ist"
+   },
+   {
+    "satz": "Der Zeitfaktor kann selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden.",
+    "kennung": "E249",
+    "rn": "31",
+    "zitat": "Deshalb kann der Zeitfaktor, der zugleich auch den Multiplikator für das Urlaubsentgelt iSd. § 11 BUrlG darstellt, selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden."
+   },
+   {
+    "satz": "Nur hinsichtlich des übergesetzlichen Mehrurlaubs sind die Arbeits- und Tarifvertragsparteien frei, weiter reichende Abweichungen von der Bemessung nach § 11 Abs. 1 BUrlG zu treffen.",
+    "kennung": "E028",
+    "rn": "20",
+    "zitat": "Nur hinsichtlich des übergesetzlichen Mehrurlaubs sind die Arbeits- und Tarifvertragsparteien frei, weiter reichende Abweichungen von der Bemessungsabsicht des § 11 Abs. 1 BUrlG - wie hier - zu treffen."
+   },
+   {
+    "satz": "Sinn und Zweck der Tariföffnungsklauseln in § 13 BUrlG ist es nicht, Arbeitgeber von den Kosten des bezahlten Erholungsurlaubs bzw. der Urlaubsabgeltung zum Nachteil der Arbeitnehmer zu entlasten.",
+    "kennung": "E111",
+    "rn": "15",
+    "zitat": "Sinn und Zweck der Tariföffnungsklauseln in § 13 BUrlG ist es nicht, Arbeitgeber von den mit dem bezahlten Erholungsurlaub bzw. der Urlaubsabgeltung verbundenen Kosten zum Nachteil der Arbeitnehmer zu entlasten."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Beim übergesetzlichen Mehrurlaub kommen die gesetzlichen Bestimmungen wieder zur Geltung, wenn eigenständige Regelungen fehlen.",
+    "kennung": "E028",
+    "rn": "20",
+    "zitat": "Die gesetzlichen Bestimmungen kommen allerdings dann wieder zur Geltung, wenn hinsichtlich des Mehrurlaubs eigenständige Regelungen fehlen"
+   },
+   {
+    "satz": "Das Urlaubsentgelt für gesetzlichen und übergesetzlichen Urlaub richtet sich nach §§ 1, 11 Abs. 1 Satz 1 BUrlG, wenn für den übergesetzlichen Urlaub keine abweichenden Vereinbarungen über die Bemessung getroffen sind.",
+    "kennung": "E223",
+    "rn": "18",
+    "zitat": "Die Berechnung des Urlaubsentgeltanspruchs der Klägerin erfolgt für den gesetzlichen und den übergesetzlichen Urlaub nach § 611 Abs. 1 BGB iVm. §§ 1, 11 Abs. 1 Satz 1 BUrlG, denn die Parteien haben für den übergesetzlichen Urlaubsanspruch keine von den Bestimmungen des Bundesurlaubsgesetzes abweichenden Vereinbarungen über die Bemessung des Urlaubsentgelts getroffen"
+   },
+   {
+    "satz": "Tarifvertragsparteien wollen im Zweifel eine mit dem Gesetz vereinbare Regelung treffen, weshalb eine Tarifnorm im Zweifel gesetzeskonform auszulegen ist.",
+    "kennung": "E230",
+    "rn": "16",
+    "zitat": "Diese Auslegung entspricht dem Grundsatz, dass Tarifvertragsparteien im Zweifel eine mit dem Gesetz vereinbare Regelung treffen wollen"
+   },
+   {
+    "satz": "In den abstrakten Günstigkeitsvergleich sind über das BUrlG hinaus gewährte zusätzliche Leistungen wie ein zusätzliches Urlaubsgeld oder zusätzliche Urlaubstage nicht einzubeziehen.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Nicht einzubeziehen in diesen abstrakten Günstigkeitsvergleich sind über das BUrlG hinaus gewährte zusätzliche Leistungen, wie zB ein zusätzliches Urlaubsgeld oder eine die Mindestdauer überschießende Anzahl von Urlaubstagen"
+   }
+  ],
+  "verlauf": [],
+  "offen": "E411 Rn. 24 legt „Überstunden“ in § 11 Abs. 1 Satz 1 BUrlG unionsrechtskonform aus (nur gelegentliche Überschreitung); der Text der Akte bricht dort ab, und sie sagt nicht, ob und wie sich das auf tarifliche Bemessungsregeln auswirkt. Die Akte beantwortet auch nicht, wie weit tarifliche Pauschalen für den Geldfaktor beim Mindesturlaub reichen dürfen."
+ },
+ {
+  "nr": "T55b",
+  "thema": "Tariflich abweichender Referenzzeitraum und abweichendes Berechnungsverfahren beim Geldfaktor",
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "frage": "Gilt der Dreizehn-Wochen-Referenzzeitraum auch, wenn ein Tarifvertrag einen anderen Zeitraum oder ein anderes Verfahren vorsieht?",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "fund": false,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 1 BUrlG selbst: § 11 ist nicht von der Abweichungssperre erfasst; der Wortlaut führt zum selben Ergebnis, kein anderes Gesetz",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2026-09-30",
+  "stand": [
+   {
+    "satz": "Der Geldfaktor bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat.",
+    "kennung": "E411",
+    "rn": "24",
+    "zitat": "Danach bemisst sich Höhe der Vergütung, die je Zeiteinheit zu zahlen ist, nach dem durchschnittlichen Arbeitsverdienst (mit Ausnahme des zusätzlich für Überstunden gezahlten Verdienstes), den der Arbeitnehmer in den letzten 13 Wochen vor dem Beginn des Urlaubs erhalten hat, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat"
+   },
+   {
+    "satz": "Die Festlegung eines anderen Referenzzeitraums beim Geldfaktor ist von der Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG gedeckt.",
+    "kennung": "E230",
+    "rn": "17",
+    "zitat": "Die Festlegung eines anderen Referenzzeitraums beim Geldfaktor ist von der Öffnungsklausel in § 13 Abs. 1 Satz 1 BUrlG gedeckt"
+   },
+   {
+    "satz": "Die Tarifvertragsparteien können den Referenzzeitraum verlängern oder verkürzen und auch auf abgerechnete Monate zurückgreifen.",
+    "kennung": "E011",
+    "rn": "16",
+    "zitat": "Die Tarifvertragsparteien können den Referenzzeitraum verlängern oder verkürzen und auch auf abgerechnete Monate zurückgreifen"
+   },
+   {
+    "satz": "Tarifvertragsparteien können das Referenzprinzip bei der Berechnung des Geldfaktors zugunsten des Lohnausfallprinzips verlassen.",
+    "kennung": "E001",
+    "rn": "46",
+    "zitat": "Tarifvertragsparteien können das Referenzprinzip bei der Berechnung des Geldfaktors zugunsten des Lohnausfallprinzips verlassen"
+   },
+   {
+    "satz": "Ein Referenzzeitraum von zwölf Monaten ist auch dann unbedenklich, wenn das für den gesetzlichen Mindesturlaub zu zahlende Entgelt betroffen ist.",
+    "kennung": "E001",
+    "rn": "46",
+    "zitat": "Ein Referenzzeitraum von zwölf Monaten ist auch dann unbedenklich, wenn das für den gesetzlichen Mindesturlaub zu zahlende Entgelt betroffen ist"
+   },
+   {
+    "satz": "Zur Bestimmung des Geldfaktors ist das berücksichtigungsfähige Entgelt im Referenzzeitraum zwingend durch die gesamte Anzahl der Arbeitsstunden zu teilen, in denen es erzielt wurde.",
+    "kennung": "E230",
+    "rn": "21",
+    "zitat": "Hierfür ist es zwingend erforderlich, das berücksichtigungsfähige Entgelt im Referenzzeitraum durch die gesamte Anzahl der Arbeitsstunden zu teilen, in denen dieses Entgelt erzielt wurde"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die Tarifbefugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung anfallen können.",
+    "kennung": "E011",
+    "rn": "27",
+    "zitat": "Diese Befugnis wird durch Berechnungsvorschriften überschritten, die zielgerichtet zum Zweck der Kürzung des Entgelts solche Bestandteile aus der Berechnung herausnehmen, die ohne die urlaubsbedingte Freistellung von der Tätigkeit anfallen können."
+   },
+   {
+    "satz": "Tarifliche Ausnahmevorschriften sind eng auszulegen.",
+    "kennung": "E179",
+    "rn": "24",
+    "zitat": "Tarifliche Ausnahmevorschriften sind eng auszulegen"
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte nennt keine Entscheidung, die einen tariflichen Referenzzeitraum für gesetzlichen Mindesturlaub als unzulässig verwirft; sie sagt nicht, ob die Maßgabe zu „Überstunden“ in E411 Rn. 24 (im Text abgebrochen) auch einen tariflich abweichenden Referenzzeitraum betrifft."
+ }
+]

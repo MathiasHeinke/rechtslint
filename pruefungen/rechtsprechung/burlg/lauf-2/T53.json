@@ -1,0 +1,75 @@
+[
+ {
+  "nr": "T53",
+  "thema": "Ausschlussfristen für den Abgeltungsanspruch",
+  "paragraf": "§ 13 Abs. 1",
+  "frage": "Darf der Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs trotz der Unabdingbarkeit Ausschlussfristen unterliegen?",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 i.V.m. § 7 Abs. 4 BUrlG",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "stand_datum": "2023-01-31",
+  "stand": [
+   {
+    "satz": "Der Anspruch des Arbeitnehmers auf Abgeltung des gesetzlichen Mindesturlaubs kann als reiner Geldanspruch tarifvertraglichen Ausschlussfristen unterliegen.",
+    "kennung": "E360",
+    "rn": "Leitsatz",
+    "zitat": "Der Anspruch des Arbeitnehmers auf Abgeltung des gesetzlichen Mindesturlaubs (§ 7 Abs. 4 BUrlG) kann als reiner Geldanspruch tarifvertraglichen Ausschlussfristen unterliegen."
+   },
+   {
+    "satz": "Der Urlaubsabgeltungsanspruch kann als reiner Geldanspruch grundsätzlich auch arbeitsvertraglichen Ausschlussfristen unterliegen.",
+    "kennung": "E340",
+    "rn": "9",
+    "zitat": "Der Anspruch eines Arbeitnehmers auf Urlaubsabgeltung kann als reiner Geldanspruch grundsätzlich Ausschlussfristen unterliegen."
+   },
+   {
+    "satz": "Bei Kündigung durch den Arbeitgeber trägt der Arbeitnehmer das Risiko, den Abgeltungsanspruch rechtzeitig geltend zu machen, regelmäßig auch dann, wenn er die Kündigung zunächst bestritten hat.",
+    "kennung": "E299",
+    "rn": "36",
+    "zitat": "Endet das Arbeitsverhältnis infolge einer arbeitgeberseitigen Kündigung, ist das Risiko, den mit Beendigung entstehenden Urlaubsabgeltungsanspruch, der nicht den Regelungen von § 7 Abs. 1 und Abs. 3 BUrlG unterliegt, rechtzeitig geltend zu machen, regelmäßig auch dann vom Arbeitnehmer zu tragen, wenn er - wie im Streitfall - die Wirksamkeit der Kündigung zunächst in Abrede gestellt hat."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Für Arbeitsverhältnisse, die vor dem 6. November 2018 endeten und bei denen die Geltendmachung wegen der früheren Senatsrechtsprechung unzumutbar war, begann die Ausschlussfrist frühestens am 7. November 2018.",
+    "kennung": "E360",
+    "rn": "Leitsatz",
+    "zitat": "Endete das Arbeitsverhältnis vor der Verkündung der Entscheidung des Gerichtshofs der Europäischen Union (EuGH) vom 6. November 2018 (- C-684/16 - [Max-Planck-Gesellschaft zur Förderung der Wissenschaften]) und war es dem Arbeitnehmer im Hinblick auf die vormalige Rechtsprechung des Senats zum Verfall von Urlaubsansprüchen zuvor nicht zumutbar, den Arbeitgeber auf Urlaubsabgeltung in Anspruch zu nehmen, begann die Ausschlussfrist im Hinblick auf den unabdingbaren Schutz, den der Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs genießt, frühestens am 7. November 2018."
+   },
+   {
+    "satz": "Die dreimonatige tarifliche Ausschlussfrist beginnt in der Regel mit der Fälligkeit des Anspruchs.",
+    "kennung": "E360",
+    "rn": "68",
+    "zitat": "Die dreimonatige Ausschlussfrist beginnt in der Regel mit der Fälligkeit des Anspruchs ( § 18 Abs. 1 Satz 1 MTV )."
+   },
+   {
+    "satz": "Eine arbeitsvertragliche Ausschlussfrist von nicht weniger als drei Monaten ab Fälligkeit benachteiligt den Arbeitnehmer nicht unangemessen.",
+    "kennung": "E340",
+    "rn": "24",
+    "zitat": "Eine arbeitsvertragliche Ausschlussfristenregelung, die eine Geltendmachung innerhalb einer Frist von nicht weniger als drei Monaten ab Fälligkeit verlangt, benachteiligt den Arbeitnehmer nicht unangemessen entgegen den Geboten von Treu und Glauben"
+   },
+   {
+    "satz": "In einem Einzelfall war eine arbeitsvertragliche Ausschlussfristenklausel wegen Verstoßes gegen § 202 Abs. 1 BGB insgesamt unwirksam und konnte auch für den Urlaubsabgeltungsanspruch nicht aufrechterhalten bleiben.",
+    "kennung": "E307",
+    "rn": "22",
+    "zitat": "Der Verstoß gegen § 202 Abs. 1 BGB hat die Gesamtunwirksamkeit von § 12 des Arbeitsvertrags zur Folge und führt zum ersatzlosen Wegfall der Klausel unter Aufrechterhaltung des Arbeitsvertrags im Übrigen (§ 306 Abs. 1 und Abs. 2 BGB)."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der 9. Senat hat seine frühere Rechtsprechung zur Unanwendbarkeit tariflicher Ausschlussfristen auf den Abgeltungsanspruch aufgegeben.",
+    "kennung": "E062",
+    "rn": "16",
+    "zitat": "Die bisherige Rechtsprechung zur Unanwendbarkeit von tariflichen Ausschlussfristen kann nicht mehr aufrechterhalten werden."
+   },
+   {
+    "satz": "Die ältere Auslegungsregel, tarifliche Ausschlussfristen erfassten Urlaubsabgeltungsansprüche im Zweifel nicht, wird nicht fortgeführt.",
+    "kennung": "E075",
+    "rn": "18",
+    "zitat": "Soweit die ältere Rechtsprechung des Senats annahm, tarifliche Ausschlussfristen seien dahingehend auszulegen, dass Urlaubsabgeltungsansprüche im Zweifel von ihnen nicht erfasst werden, so wird daran nicht festgehalten."
+   }
+  ],
+  "offen": "Die Akte nennt keine Mindestlänge für tarifliche Ausschlussfristen außer dem Leitsatz von E075, dass sie deutlich kürzer als ein Jahr sein können; für arbeitsvertragliche Fristen nennt sie nur die Untergrenze von drei Monaten ab Fälligkeit. Ob der Fristbeginn bei Arbeitsverhältnissen, die nach dem 6. November 2018 enden, anders zu bestimmen ist als ab Fälligkeit, beantwortet die Akte nur für die Tarifnorm in E360. Eine Gesetzesänderung nennt die Akte nicht."
+ }
+]

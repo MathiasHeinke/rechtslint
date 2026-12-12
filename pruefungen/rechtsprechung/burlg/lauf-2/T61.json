@@ -1,0 +1,47 @@
+[{
+  "nr": "T61a",
+  "thema": "Erforderlichkeit tariflicher Abweichungen im Baugewerbe",
+  "paragraf": "§ 13 Abs. 2 Satz 1",
+  "frage": "Wann ist eine tarifliche Abweichung im Baugewerbe zur Sicherung eines zusammenhängenden Jahresurlaubs erforderlich?",
+  "wortlaut_zitat": "soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 2 Satz 1 BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2013-01-15",
+  "stand": [
+    {"satz": "Im Baugewerbe kann § 1 BUrlG tariflich zulasten des einzelnen Arbeitnehmers geändert werden, soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist.", "kennung": "E111", "rn": "22", "zitat": "Wortlaut und Zusammenhang des § 13 Abs. 2 Satz 1 BUrlG sind darauf gerichtet, ua. im Baugewerbe auch § 1 BUrlG einer tariflichen Änderung zulasten des einzelnen Arbeitnehmers zugänglich zu machen, soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist"},
+    {"satz": "Zu prüfen ist, ob die tariflichen Regelungen inhaltlich sicherstellen, dass bei kurzen Arbeitsverhältnissen zusammenhängende Urlaubsansprüche gewährt werden können.", "kennung": "E111", "rn": "22", "zitat": "Zu prüfen ist, ob die tariflichen Regelungen inhaltlich sicherstellen, dass im Falle kurzer Arbeitsverhältnisse zusammenhängende Urlaubsansprüche gewährt werden können"},
+    {"satz": "Die Öffnungsklausel dient nicht dazu, Arbeitgeber von den Kosten des bezahlten Urlaubs oder der Abgeltung zum Nachteil der Arbeitnehmer zu entlasten.", "kennung": "E111", "rn": "15", "zitat": "Sinn und Zweck der Tariföffnungsklauseln in § 13 BUrlG ist es nicht, Arbeitgeber von den mit dem bezahlten Erholungsurlaub bzw. der Urlaubsabgeltung verbundenen Kosten zum Nachteil der Arbeitnehmer zu entlasten."}
+  ],
+  "grenzen": [
+    {"satz": "Das Baugewerbe ist nur insofern privilegiert, als die Fluktuationsvoraussetzung vermutet wird; die übrigen Tatbestandsmerkmale sind im Einzelfall zu prüfen.", "kennung": "E111", "rn": "22", "zitat": "Das Baugewerbe ist nach § 13 Abs. 2 BUrlG nur insofern privilegiert, als vermutet wird, dass es sich um einen Wirtschaftszweig handelt, in dem als Folge häufigen Ortswechsels der von den Betrieben zu leistenden Arbeit Arbeitsverhältnisse von kürzerer Dauer als einem Jahr in erheblichem Umfang üblich sind."},
+    {"satz": "Im entschiedenen Fall war die Verminderung der Urlaubsvergütung wegen früherer Arbeitsunfähigkeit ohne Entgeltfortzahlung nicht erforderlich, um einen zusammenhängenden Jahresurlaub zu ermöglichen.", "kennung": "E111", "rn": "23", "zitat": "Die Verminderung der Urlaubsvergütung aufgrund vorangegangener Zeiten der Arbeitsunfähigkeit ohne Entgeltfortzahlung ist nicht erforderlich, um einen zusammenhängenden Jahresurlaub zu ermöglichen"}
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält zur Erforderlichkeit nur diese eine Entscheidung (2013) zu einer Berechnungsregel des Urlaubsentgelts; E390 (2024) behandelt die Frage nicht. Sie beantwortet nicht, welche Abweichungen außerhalb dieses Falls erforderlich sind, und ob das Urlaubskassenverfahren für sich die Erforderlichkeit begründet."
+},
+{
+  "nr": "T61b",
+  "thema": "Begriff des Baugewerbes in § 13 Abs. 2",
+  "paragraf": "§ 13 Abs. 2 Satz 1",
+  "frage": "Was ist unter dem Baugewerbe im Sinne von § 13 Abs. 2 zu verstehen?",
+  "wortlaut_zitat": "Für das Baugewerbe oder sonstige Wirtschaftszweige, in denen als Folge häufigen Ortswechsels der von den Betrieben zu leistenden Arbeit Arbeitsverhältnisse von kürzerer Dauer als einem Jahr in erheblichem Umfange üblich sind, kann durch Tarifvertrag von den vorstehenden Vorschriften über die in Absatz 1 Satz 1 vorgesehene Grenze hinaus abgewichen werden, soweit dies zur Sicherung eines zusammenhängenden Jahresurlaubs für alle Arbeitnehmer erforderlich ist.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 2 Satz 1 BUrlG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-10-23",
+  "stand": [
+    {"satz": "§ 13 Abs. 2 BUrlG definiert das Baugewerbe nicht, sondern nimmt Bezug auf das allgemeine Verständnis.", "kennung": "E390", "rn": "37", "zitat": "§ 13 Abs. 2 BUrlG definiert den Begriff des Baugewerbes nicht, sondern nimmt erkennbar Bezug auf das allgemeine Verständnis."},
+    {"satz": "Die Norm stellt auf die besonderen Bedingungen und die besondere Schutzbedürftigkeit der Arbeitnehmer der Bauwirtschaft ab, nicht auf eine Absicht zur Erzielung von Überschüssen.", "kennung": "E390", "rn": "37", "zitat": "Die Norm stellt erkennbar auf die besonderen Bedingungen in der Bauwirtschaft und die besondere Schutzbedürftigkeit der Arbeitnehmer der Bauwirtschaft, nicht aber auf eine Absicht zur Erzielung von Überschüssen ab."},
+    {"satz": "Bei der begrifflichen Definition des Baugewerbes kommt es auf die für andere Wirtschaftszweige genannten Voraussetzungen nicht an.", "kennung": "E390", "rn": "38", "zitat": "Soweit es um die begriffliche Definition des Baugewerbes in § 13 Abs. 2 BurlG geht, kommt es auf die dort für andere Wirtschaftszweige genannten Voraussetzungen nicht an."},
+    {"satz": "Für das Baugewerbe wird die Fluktuation vermutet.", "kennung": "E390", "rn": "38", "zitat": "Für das Baugewerbe wird die Fluktuation vermutet"}
+  ],
+  "grenzen": [
+    {"satz": "Die Vermutung betrifft nur die Fluktuationsvoraussetzung; die übrigen Tatbestandsmerkmale sind im Einzelfall zu prüfen.", "kennung": "E111", "rn": "22", "zitat": "Die übrigen Tatbestandsmerkmale sind im Einzelfall zu prüfen."},
+    {"satz": "Im entschiedenen Fall stand der Begriff des Baugewerbes der Anwendung des VTV auf den Betrieb der Beklagten nicht entgegen.", "kennung": "E390", "rn": "36", "zitat": "(c) Der Anwendung des VTV auf den Betrieb der Beklagten steht der vom Gesetzgeber in § 13 Abs. 2 BUrlG verwendete und nach Inhalt und Zweck der Norm zu bestimmende Begriff des Baugewerbes nicht entgegen."}
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält von E390 nur einen Auszug; welche Tätigkeiten im Einzelnen zum Baugewerbe zählen, ergibt sich aus ihr nicht. E390 nennt als Beispiel Instandhaltungsarbeiten an konzerneigenen Immobilien, entscheidet aber nur den Fall. Eine Randnummer, die eine frühere Linie ausdrücklich aufgibt, enthält die Akte nicht."
+}]

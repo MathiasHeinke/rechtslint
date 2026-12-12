@@ -1,0 +1,154 @@
+[
+ {
+  "nr": "T38a",
+  "thema": "Rang der Urlaubsabgeltung in der Insolvenz",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Welchen insolvenzrechtlichen Rang hat der Urlaubsabgeltungsanspruch, wenn der starke vorläufige Insolvenzverwalter oder der Insolvenzverwalter nach Anzeige der Masseunzulänglichkeit die Arbeitsleistung bis zur Beendigung des Arbeitsverhältnisses in Anspruch genommen hat?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": false,
+  "rechtsgrundlage": "§ 55 Abs. 2 Satz 2 InsO und § 209 Abs. 2 Nr. 3 InsO (Rang der Masseverbindlichkeit); § 7 Abs. 4 BUrlG liefert nur den Abgeltungsanspruch selbst",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2021-11-25",
+  "stand": [
+   {
+    "satz": "Der Urlaubsabgeltungsanspruch ist eine nach § 55 Abs. 2 Satz 2 InsO in voller Höhe zu erfüllende Masseverbindlichkeit, wenn der starke vorläufige Insolvenzverwalter die Arbeitsleistung zum Zeitpunkt der Beendigung des Arbeitsverhältnisses noch in Anspruch genommen hat.",
+    "kennung": "E328",
+    "rn": "12",
+    "zitat": "Der Anspruch auf Urlaubsabgeltung nach § 7 Abs. 4 BUrlG ist mangels insolvenzrechtlicher Sonderregelung somit ebenfalls eine nach § 55 Abs. 2 Satz 2 InsO in voller Höhe zu erfüllende Masseverbindlichkeit, falls der starke vorläufige Insolvenzverwalter die Arbeitsleistung zum Zeitpunkt der Beendigung des Arbeitsverhältnisses noch in Anspruch genommen hat"
+   },
+   {
+    "satz": "Nimmt der starke vorläufige Insolvenzverwalter oder der Insolvenzverwalter nach Anzeige der Masseunzulänglichkeit die Arbeitsleistung in Anspruch, sind Urlaubsvergütung und Urlaubsabgeltung uneingeschränkt als Masse- bzw. Neumasseverbindlichkeiten zu berichtigen, wenn der Urlaub in diesem Zeitraum gewährt wird oder unmittelbar im Anschluss das Arbeitsverhältnis endet.",
+    "kennung": "E303",
+    "rn": "3",
+    "zitat": "Nimmt der starke vorläufige Insolvenzverwalter oder der Insolvenzverwalter nach Anzeige der Masseunzulänglichkeit die Arbeitsleistung in Anspruch, sind die Ansprüche des Arbeitnehmers auf Urlaubsvergütung und auf Abgeltung des Urlaubs uneingeschränkt als Masseverbindlichkeiten (§ 55 Abs. 2 Satz 2 InsO) bzw. als Neumasseverbindlichkeiten (§ 209 Abs. 2 Nr. 3 InsO) zu berichtigen, wenn der Urlaub innerhalb dieses Zeitraums gewährt wird bzw. unmittelbar im Anschluss hieran das Arbeitsverhältnis endet."
+   },
+   {
+    "satz": "§ 55 Abs. 2 Satz 2 InsO setzt für die Einordnung als Masseverbindlichkeit nur die grundsätzliche Inanspruchnahme der Arbeitsleistung des Arbeitnehmers voraus.",
+    "kennung": "E328",
+    "rn": "19",
+    "zitat": "§ 55 Abs. 2 Satz 2 InsO setzt nur die grundsätzliche Inanspruchnahme der Arbeitsleistung des Arbeitnehmers für die Einordnung als Masseverbindlichkeit voraus."
+   },
+   {
+    "satz": "Wird die Arbeitsleistung in Anspruch genommen, sind offene Urlaubsansprüche aus dem laufenden Jahr wie aus Vorjahren entweder in natura mit Urlaubsentgelt als (Neu)Masseverbindlichkeit zu erfüllen oder im gleichen Rang abzugelten, wenn das Arbeitsverhältnis unmittelbar im Anschluss beendet wird.",
+    "kennung": "E303",
+    "rn": "9",
+    "zitat": "Wird die Arbeitsleitung nach Anzeige der Masseunzulänglichkeit oder während der vorläufigen starken Insolvenzverwaltung in Anspruch genommen, sind die offenen Urlaubsansprüche - unabhängig davon, ob sie aus dem laufenden Urlaubsjahr oder den Vorjahren resultieren - entweder durch die Gewährung des Urlaubs in natura, dh. Freistellung von der Arbeitspflicht und Zahlung von Urlaubsentgelt als (Neu)Masseverbindlichkeit zu erfüllen, oder im gleichen Rang abzugelten, falls das Arbeitsverhältnis unmittelbar im Anschluss an die Inanspruchnahme der Arbeitsleistung beendet wird"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Für die insolvenzrechtliche Einordnung des Urlaubsabgeltungsanspruchs sind grundsätzlich die Verhältnisse bei Beendigung des Arbeitsverhältnisses maßgeblich.",
+    "kennung": "E303",
+    "rn": "15",
+    "zitat": "Maßgeblich sind insoweit grundsätzlich die Verhältnisse bei Beendigung des Arbeitsverhältnisses"
+   },
+   {
+    "satz": "§ 55 Abs. 2 Satz 2 InsO bezieht sich allein auf eine Leistung an den starken vorläufigen Insolvenzverwalter mit Verfügungsbefugnis.",
+    "kennung": "E295",
+    "rn": "41",
+    "zitat": "§ 55 Abs. 2 Satz 2 InsO bezieht sich ebenso wie § 55 Abs. 2 Satz 1 InsO aber allein auf eine Leistung an den sog. starken vorläufigen Insolvenzverwalter mit Verfügungsbefugnis iSv. § 21 Abs. 2 Satz 1 Nr. 2 Alt. 1 iVm. § 22 Abs. 1 Satz 1 InsO"
+   },
+   {
+    "satz": "Die Maßgeblichkeit des Beendigungsstichtags kann wie jede Stichtagsregelung zu Härten führen.",
+    "kennung": "E295",
+    "rn": "47",
+    "zitat": "Dies kann wie jede Stichtagsregelung zu Härten führen."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Neunte Senat hält an seiner früheren Rechtsprechung zur nur anteiligen Einordnung der Urlaubsvergütung und Urlaubsabgeltung nicht fest.",
+    "kennung": "E303",
+    "rn": "3",
+    "zitat": "An dieser Rechtsprechung hält der Senat nicht fest."
+   },
+   {
+    "satz": "Der Neunte Senat hat auf die Anfrage des Sechsten Senats erklärt, an seiner bisherigen Auffassung nicht festzuhalten, und sich der Ansicht des Sechsten Senats auch in Bezug auf § 55 Abs. 2 Satz 2 InsO angeschlossen.",
+    "kennung": "E328",
+    "rn": "16",
+    "zitat": "Auf Anfrage des erkennenden Senats nach § 45 Abs. 3 Satz 1 ArbGG (BAG 10. September 2020 - 6 AZR 94/19 (A) - Rn. 55 ff.) hat der Neunte Senat des Bundesarbeitsgerichts mit Beschluss vom 16. Februar 2021 (- 9 AS 1/21 -) erklärt, dass er an dieser Auffassung nicht festhalte und sich der Ansicht des erkennenden Senats bzgl. der insolvenzrechtlichen Einordnung von Urlaubsabgeltungsansprüchen auch in Bezug auf § 55 Abs. 2 Satz 2 InsO anschließe"
+   }
+  ],
+  "offen": "Die Akte beantwortet nicht den Rang der Urlaubsabgeltung, wenn der Verwalter die Arbeitsleistung nicht in Anspruch genommen hat; E295 Rn. 39 nennt für einen vor Eröffnung begründeten Anspruch nur die Einordnung als Insolvenzforderung vor der Prüfung der Privilegierung. Offen ist auch, wie der Fall entschieden wird, dass der Arbeitnehmer kurz vor Beendigung freigestellt wurde (E295 Rn. 47: Einzelfall, offen gelassen), und der Rang bei schwacher vorläufiger Verwaltung."
+ },
+ {
+  "nr": "T38b",
+  "thema": "Aufspaltung des Urlaubs in Freistellung und Geldanspruch, quotale Einordnung in der Insolvenz",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Darf der Urlaubs- und Urlaubsabgeltungsanspruch im Insolvenzfall in einen Freistellungs- und einen Geldanspruch aufgespalten oder nur anteilig als Masseverbindlichkeit eingeordnet werden?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": false,
+  "rechtsgrundlage": "§ 1 BUrlG in richtlinienkonformer Auslegung (Art. 7 RL 2003/88/EG) und §§ 55 Abs. 2 Satz 2, 209 Abs. 2 Nr. 3 InsO; § 7 Abs. 4 BUrlG wird nur als Abgeltungsanspruch angewendet",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2021-11-25",
+  "stand": [
+   {
+    "satz": "§ 1 BUrlG lässt im bestehenden Arbeitsverhältnis eine Aufspaltung des Anspruchs auf bezahlten Erholungsurlaub in einen Freistellungsanspruch und die mit dem Urlaub verbundenen Geldansprüche nicht zu.",
+    "kennung": "E303",
+    "rn": "10",
+    "zitat": "§ 1 BUrlG lässt in richtlinienkonformer Auslegung im bestehenden Arbeitsverhältnis eine Aufspaltung des Anspruchs auf bezahlten Erholungsurlaub in einen Anspruch auf Freistellung von der Arbeitspflicht und die mit dem Urlaub verbundenen Geldansprüche nicht zu."
+   },
+   {
+    "satz": "Weder § 209 Abs. 2 Nr. 3 InsO noch § 55 Abs. 2 Satz 2 InsO sehen die nur anteilige Zuordnung der geldwerten Urlaubsansprüche als Masse- bzw. Neumasseverbindlichkeiten vor.",
+    "kennung": "E303",
+    "rn": "9",
+    "zitat": "Weder § 209 Abs. 2 Nr. 3 InsO noch § 55 Abs. 2 Satz 2 InsO sehen die (nur) anteilige Zuordnung der „geldwerten Urlaubsansprüche“ als Masse- bzw. Neumasseverbindlichkeiten vor"
+   },
+   {
+    "satz": "Die nur quotale Einordnung von Urlaubsvergütung und Urlaubsabgeltung als (Neu)Masseverbindlichkeit hat keine insolvenzrechtliche Grundlage, wenn Arbeitsleistung in Anspruch genommen und der Urlaub in diesem Zeitraum gewährt wird oder das Arbeitsverhältnis unmittelbar im Anschluss endet.",
+    "kennung": "E303",
+    "rn": "7",
+    "zitat": "Die (nur) quotale Einordnung des Anspruchs auf Urlaubsvergütung und auf Urlaubsabgeltung als (Neu)Masseverbindlichkeit hat danach keine insolvenzrechtliche Grundlage, wenn nach Anzeige der Masseunzulänglichkeit oder während der vorläufigen Insolvenzverwaltung die Arbeitsleistung nach § 209 Abs. 2 Nr. 3 InsO oder nach § 55 Abs. 2 Satz 2 InsO in Anspruch genommen und Urlaub während dieses Zeitraums gewährt wird bzw. unmittelbar im Anschluss an diesen Zeitraum das Arbeitsverhältnis endet."
+   },
+   {
+    "satz": "Der zeitanteiligen Aufteilung des Urlaubsabgeltungsanspruchs steht entgegen, dass dieser Anspruch keinem insolvenzrechtlichen Zeitraum zuordenbar ist.",
+    "kennung": "E328",
+    "rn": "20",
+    "zitat": "Der von Stimmen im Schrifttum geforderten zeitanteiligen Aufteilung des Urlaubsabgeltungsanspruchs (vgl. Breitenbücher EWiR 2021, 371, 372; Ganter Anm. NZI 2021, 446, 452; Klinck Anm. AP BUrlG § 7 Abgeltung Nr. 116 unter III; Ries EWiR 2021, 49, 50) steht schon entgegen, dass dieser Anspruch - im Gegensatz zum Anspruch auf Entgelt für Arbeitsleistung - keinem insolvenzrechtlichen Zeitraum zuordenbar ist"
+   },
+   {
+    "satz": "Urlaubsvergütung und Urlaubsabgeltung sind nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar, weil sie keine Gegenleistung für eine bestimmte Arbeitsleistung sind.",
+    "kennung": "E303",
+    "rn": "16",
+    "zitat": "Die Ansprüche auf Urlaubsvergütung und Urlaubsabgeltung sind auch deshalb nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar, weil sie keine Gegenleistung für eine bestimmte Arbeitsleistung sind"
+   },
+   {
+    "satz": "Auch Ansprüche auf Urlaubsvergütung und Urlaubsabgeltung aus Vorjahresurlaub sind im Anwendungsbereich von § 209 Abs. 2 Nr. 3 InsO oder § 55 Abs. 2 Satz 2 InsO nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar.",
+    "kennung": "E303",
+    "rn": "22",
+    "zitat": "Auch Ansprüche auf Urlaubsvergütung und Urlaubsabgeltung, die auf Urlaub aus den Vorjahren beruhen, sind im Anwendungsbereich von § 209 Abs. 2 Nr. 3 InsO oder nach § 55 Abs. 2 Satz 2 InsO nicht im Sinne einer zeitabschnittsbezogenen Rangzuordnung teilbar."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Urlaubsentgelt und Urlaubsabgeltung können erst dann einem bestimmten Zeitabschnitt vor oder nach Eröffnung des Insolvenzverfahrens zugeordnet werden, wenn der Arbeitnehmer die Auszahlung des Geldbetrags verlangen kann.",
+    "kennung": "E303",
+    "rn": "21",
+    "zitat": "Die Ansprüche auf Urlaubsentgelt und Urlaubsabgeltung können danach erst, wenn der Arbeitnehmer die Auszahlung des Geldbetrags verlangen kann, einem bestimmten Zeitabschnitt vor oder nach Eröffnung des Insolvenzverfahrens zugeordnet werden."
+   },
+   {
+    "satz": "Eine rechnerische Aufteilung des Urlaubsabgeltungsanspruchs gibt § 55 Abs. 2 Satz 2 InsO nicht vor, sodass sich die Frage nicht stellt, ob eine Aufteilung unionsrechtlich zulässig wäre.",
+    "kennung": "E328",
+    "rn": "20",
+    "zitat": "Eine rechnerische Aufteilung des Urlaubsabgeltungsanspruchs gibt § 55 Abs. 2 Satz 2 InsO bezogen auf die insolvenzrechtliche Einordnung wie ausgeführt nicht vor, so dass sich nicht die Frage stellt, ob eine solche Aufteilung unionsrechtlich überhaupt zulässig wäre oder ob die insolvenzrechtliche Regelung wegen des Vorrangs des Unionsrechts insoweit unangewendet bleiben müsste"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Neunte Senat hat die strikte Trennung von Befreiung von der Arbeitspflicht und Fortzahlung der Vergütung aufgegeben.",
+    "kennung": "E303",
+    "rn": "12",
+    "zitat": "Der Senat hat die strikte Trennung von der Befreiung von der Arbeitspflicht und der Fortzahlung der vertraglichen Vergütung aufgegeben"
+   },
+   {
+    "satz": "Der Neunte Senat hält an seiner früheren Rechtsprechung zur nur anteiligen Einordnung nicht fest.",
+    "kennung": "E303",
+    "rn": "3",
+    "zitat": "An dieser Rechtsprechung hält der Senat nicht fest."
+   }
+  ],
+  "offen": "Die Akte beantwortet nicht, ob eine rechnerische Aufteilung unionsrechtlich zulässig wäre (E328 Rn. 20 lässt das ausdrücklich offen), und enthält keine Entscheidung zu einer Aufspaltung des Urlaubs im Insolvenzfall außerhalb von starker vorläufiger Verwaltung und Masseunzulänglichkeit."
+ }
+]

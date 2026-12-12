@@ -1,0 +1,68 @@
+[
+  {
+    "nr": "T03",
+    "thema": "„Bezahlter“ Urlaub: Einheitsanspruch auf Freistellung und gewöhnliches Entgelt",
+    "paragraf": "§ 1",
+    "frage": "Was „bezahlten“ Erholungsurlaub bedeutet: nur Freistellung oder auch Vergütung, und welcher Teil davon zwingend ist.",
+    "wortlaut_zitat": "Jeder Arbeitnehmer hat in jedem Kalenderjahr Anspruch auf bezahlten Erholungsurlaub.",
+    "fund": true,
+    "rechtsgrundlage": "§ 1 iVm. § 11 BUrlG, unionsrechtskonform ausgelegt nach Art. 7 Abs. 1 der Richtlinie 2003/88/EG",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand_datum": "2026-09-30",
+    "stand": [
+      {
+        "satz": "Der Anspruch auf bezahlten Urlaub ist ein einheitlicher Anspruch auf Freistellung und auf Fortzahlung des Arbeitsentgelts.",
+        "kennung": "E373",
+        "rn": "39",
+        "zitat": "Das von §§ 1, 3 Abs. 1 BUrlG gewährleistete Recht des Arbeitnehmers auf bezahlten Jahresurlaub ist ein einheitlicher Anspruch, der sich zum einen auf die Freistellung von der Verpflichtung zur Arbeitsleistung und zum anderen auf die Fortzahlung des Arbeitsentgelts richtet."
+      },
+      {
+        "satz": "Das Urlaubsentgelt errechnet sich nach dem Bundesurlaubsgesetz aus Zeitfaktor mal Geldfaktor.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Nach den Vorgaben des Bundesurlaubsgesetzes errechnet sich das Urlaubsentgelt aus einer Multiplikation von Zeit- und Geldfaktor."
+      },
+      {
+        "satz": "Der Zeitfaktor gehört zum unabdingbaren Teil der Bezahlung nach § 1 BUrlG und bestimmt sich nach der am Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Der - zum unabdingbaren Teil der Bezahlung iSd. § 1 BUrlG gehörende (vgl. BAG 3. Juni 2025 - 9 AZR 137/24 - Rn. 15; 20. November 2018 - 9 AZR 349/18 - Rn. 31) - Zeitfaktor bestimmt sich nach der am jeweiligen Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit."
+      },
+      {
+        "satz": "Die Höhe der Vergütung je Zeiteinheit (Geldfaktor) bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern keine andere zulässige Berechnung greift.",
+        "kennung": "E396",
+        "rn": "16",
+        "zitat": "Der Geldfaktor, dh. die Höhe der Vergütung, die je Zeiteinheit zu zahlen ist, bemisst sich gemäß § 11 Abs. 1 Satz 1 BUrlG nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten 13 Wochen vor dem Beginn des Urlaubs erhalten hat, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Die Aufrechterhaltung des Vergütungsanspruchs für die ausfallende Arbeitszeit (Zeitfaktor) wird für die Dauer des gesetzlichen Mindesturlaubs festgestellt.",
+        "kennung": "E373",
+        "rn": "39",
+        "zitat": "§ 1 BUrlG erhält für die Dauer des gesetzlichen Mindesturlaubs den Anspruch auf Vergütung der infolge des Urlaubs ausfallenden Arbeitszeit aufrecht, sog. Zeitfaktor."
+      },
+      {
+        "satz": "Tarifvertragsparteien haben für abweichende Bemessungsregeln beim gesetzlichen Mindesturlaub nur einen eingeschränkten Gestaltungsspielraum.",
+        "kennung": "E028",
+        "rn": "Leitsatz",
+        "zitat": "Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen."
+      },
+      {
+        "satz": "Zeiten unverschuldeter Arbeitsversäumnis im Referenzzeitraum umfassen auch den Bezug von Rente wegen voller Erwerbsminderung.",
+        "kennung": "E396",
+        "rn": "18",
+        "zitat": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch solche, in denen der Arbeitnehmer Rente wegen voller Erwerbsminderung bezieht."
+      },
+      {
+        "satz": "Ob das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat das Gericht ausdrücklich offengelassen.",
+        "kennung": "E396",
+        "rn": "19",
+        "zitat": "Ob und ggf. unter welchen Voraussetzungen das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, bedarf vorliegend keiner Entscheidung."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte enthält keine Entscheidung zu der Frage, ob und unter welchen Voraussetzungen eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis zulässig ist. E411 ist in der Akte nur auszugsweise wiedergegeben (Rn. 24 bricht ab)."
+  }
+]

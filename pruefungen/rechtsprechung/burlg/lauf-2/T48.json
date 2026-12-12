@@ -1,0 +1,80 @@
+[
+  {
+    "nr": "T48",
+    "thema": "Urlaubsentgelt und gesetzlicher Mindestlohn",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "frage": "Wird das Urlaubsentgelt mindestens nach dem gesetzlichen Mindestlohn bemessen, wenn die vertragliche oder tarifliche Vergütung im Referenzzeitraum niedriger war?",
+    "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat, mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes.",
+    "fund": false,
+    "rechtsgrundlage": "§ 1 Abs. 2 MiLoG (Mindestlohn als Untergrenze des Geldfaktors) in Verbindung mit § 11 Abs. 1 Satz 2 und § 13 Abs. 1 Satz 3 BUrlG; das Bundesurlaubsgesetz liefert nur das Referenzprinzip",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2017-12-06",
+    "stand": [
+      {
+        "satz": "Für den gesetzlichen und, sofern keine abweichende Regelung gilt, für den übergesetzlichen Urlaubsanspruch ist der gesetzliche Mindestlohn als das dem Arbeitnehmer zumindest zustehende gewöhnliche Arbeitsentgelt der Berechnung des Urlaubsentgelts zugrunde zu legen.",
+        "kennung": "E226",
+        "rn": "20",
+        "zitat": "Für den gesetzlichen und - sofern keine abweichende Regelung gilt - für den übergesetzlichen Urlaubsanspruch ist danach der gesetzliche Mindestlohn als das dem Arbeitnehmer zumindest zustehende gewöhnliche Arbeitsentgelt (Geldfaktor) der Berechnung des Urlaubsentgelts zugrunde zu legen."
+      },
+      {
+        "satz": "Wie die infolge Urlaubs ausfallenden Arbeitsstunden zu vergüten sind (Geldfaktor), bestimmt sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip.",
+        "kennung": "E226",
+        "rn": "20",
+        "zitat": "Wie die infolge Urlaubs ausfallenden Arbeitsstunden zu vergüten sind (sog. Geldfaktor), bestimmt sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip (BAG 21. September 2010 - 9 AZR 510/09 - Rn. 16 mwN, BAGE 135, 301)."
+      },
+      {
+        "satz": "Die Einführung des gesetzlichen Mindestlohns zum 1. Januar 2015 war, sofern die vertragliche oder tarifliche Vergütung geringer ist, eine nicht nur vorübergehende Verdiensterhöhung, so dass nach § 11 Abs. 1 Satz 2 BUrlG von dem erhöhten Verdienst auszugehen ist.",
+        "kennung": "E226",
+        "rn": "20",
+        "zitat": "Durch die Einführung des gesetzlichen Mindestlohns von (damals) 8,50 Euro brutto ist - sofern die auf vertraglicher oder tariflicher Grundlage zu zahlende Vergütung geringer ist - zum 1. Januar 2015 eine nicht nur vorübergehende Verdiensterhöhung eingetreten, so dass nach § 11 Abs. 1 Satz 2 BUrlG von dem erhöhten Verdienst auszugehen ist (vgl. BAG 20. September 2017 - 10 AZR 171/16 - Rn. 21)."
+      },
+      {
+        "satz": "Dies gilt auch, soweit der Berechnungszeitraum in das Jahr 2014 hineinreicht.",
+        "kennung": "E226",
+        "rn": "20",
+        "zitat": "Dies gilt auch, soweit der Berechnungszeitraum (§ 11 Abs. 1 Satz 1 BUrlG) in das Jahr 2014 hineinreicht."
+      },
+      {
+        "satz": "Ein Rückgriff auf die niedrigere vertragliche oder tarifliche Vergütung scheidet nach § 13 Abs. 1 Satz 3 BUrlG aus.",
+        "kennung": "E226",
+        "rn": "20",
+        "zitat": "Ein Rückgriff auf die niedrigere vertragliche oder tarifliche Vergütung scheidet nach § 13 Abs. 1 Satz 3 BUrlG aus (vgl. BAG 13. Mai 2015 - 10 AZR 191/14 - Rn. 31)."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Der Mindestlohn gilt für den übergesetzlichen Urlaub nur, sofern die Parteien dafür keine vom Bundesurlaubsgesetz abweichende Vereinbarung über die Bemessung des Urlaubsentgelts getroffen haben.",
+        "kennung": "E226",
+        "rn": "19",
+        "zitat": "(1) Die Berechnung des Urlaubsentgeltanspruchs der Klägerin erfolgt für den gesetzlichen und den übergesetzlichen Urlaub nach § 611 Abs. 1 BGB iVm. § 1 BUrlG, § 11 Abs. 1 Satz 1 und Satz 2 BUrlG, denn die Parteien haben für den übergesetzlichen Urlaubsanspruch keine von den Bestimmungen des Bundesurlaubsgesetzes abweichenden Vereinbarungen über die Bemessung des Urlaubsentgelts getroffen (vgl. BAG 20. September 2011 - 9 AZR 416/10 - Rn. 43 mwN, BAGE 139, 168)."
+      },
+      {
+        "satz": "Eine vom durchschnittlichen Arbeitsverdienst der letzten 13 Wochen abweichende Berechnung kommt in Betracht, wenn sie aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat.",
+        "kennung": "E396",
+        "rn": "16",
+        "zitat": "Der Geldfaktor, dh. die Höhe der Vergütung, die je Zeiteinheit zu zahlen ist, bemisst sich gemäß § 11 Abs. 1 Satz 1 BUrlG nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten 13 Wochen vor dem Beginn des Urlaubs erhalten hat, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat"
+      },
+      {
+        "satz": "Eine im Austauschverhältnis gezahlte Ausgleichszulage ist nicht zusätzlich zum gesetzlichen Mindestlohn zu zahlen, sondern erfüllt den Anspruch auf diesen.",
+        "kennung": "E226",
+        "rn": "22",
+        "zitat": "Entgegen der Auffassung der Klägerin ist die Ausgleichszulage nicht zusätzlich zum gesetzlichen Mindestlohn zu zahlen, sondern erfüllt den Anspruch auf diesen."
+      },
+      {
+        "satz": "Für den Branchenmindestlohn nach dem TV Mindestbedingungen kommt eine Addition von Mindestlohn, Treueprämie und Schichtzulage bei der Berechnung des Durchschnittsverdiensts der letzten dreizehn Wochen nicht in Betracht.",
+        "kennung": "E207",
+        "rn": "40",
+        "zitat": "Entgegen der Auffassung der Klägerin kommt eine Addition von Mindestlohn, Treueprämie und Schichtzulage zur Berechnung des Durchschnittsverdiensts der letzten dreizehn Wochen vor Urlaubsbeginn nicht in Betracht."
+      },
+      {
+        "satz": "Für die Urlaubsabgeltung war im Fall des Mindestlohntarifvertrags der Berechnung die tarifliche Mindeststundenvergütung zugrunde zu legen, weil diese die Höhe des Verdienstes im Referenzzeitraum bestimmt hatte.",
+        "kennung": "E166",
+        "rn": "31",
+        "zitat": "Dementsprechend ist der Berechnung der Urlaubsabgeltung die Mindeststundenvergütung von 12,60 Euro nach § 3 Nr. 1 TV Mindestlohn zugrunde zu legen, da diese die Höhe des Verdienstes im Referenzzeitraum bestimmt hat."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte enthält kein Urteil nach 2017, das die Mindestlohnfrage entscheidet. E396 (2025-06-03) nennt in Rn. 10 einen Streit, ob beim Geldfaktor auf den Mindestlohn aus 2018 oder 2022 abzustellen ist, die Entscheidung dazu steht in den ausgewählten Randnummern nicht. Die Wirkung späterer Mindestlohnerhöhungen im Referenzzeitraum ist nicht belegt. Der Wortlaut des MiLoG steht nicht in der Akte."
+  }
+]

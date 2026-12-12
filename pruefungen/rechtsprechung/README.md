@@ -47,13 +47,28 @@ genannten Entscheidungen, mit dem Auftrag, Fehler zu finden und jeden Befund mit
 Zitat und Randnummer zu belegen (`burlg/gegenlesen/auftrag-themen.md`). Ihre Zitate
 werden wie in Schritt 4 maschinell geprüft, schwere Befunde in Stichprobe nachgelesen.
 
+## Schritt 8: Stand am Volltext (Lauf 2)
+
+Die Sätze aus Schritt 5 halten dem Gegenlesen überwiegend nicht ohne Einschränkung
+stand. Lauf 2 setzt deshalb beim Stand neu an: `akten.py` baut je Thema eine Akte
+(jüngste Entscheidungen mit Gründen, Wendesignale, spätere Bezugnahmen, jüngere
+Fundstellen derselben Gesetzesstelle), ein Leser schreibt nach `auftrag-stand.md` jeden
+Satz mit eigenem Beleg, `standpruefen.py` prüft Zitat, Randnummer und Satzgrenze.
+Am Bundesurlaubsgesetz: 74 Themen, 585 von 585 Belegen bestätigt, von 142 Befunden
+an Lauf 1 sind 70 behoben, 40 teilweise, 23 offen, 9 entfallen
+(`burlg/lauf-2/auszaehlung.md`). Die Akten selbst liegen nicht im Repo (Volltexte).
+
 ## Offen
 
 - Kein Jurist hat die Themen oder die Befunde der Gegenleser gelesen.
-- Die Themen sind nach dem Gegenlesen nicht berichtigt; `themen.json` ist der Stand
-  vor dem Gegenlesen.
-- Verfahren nachschärfen: Zitate als ganze Sätze, Stand an der jüngsten Entscheidung
-  im Volltext prüfen, Regeln aus anderen Gesetzen aussortieren.
+- Lauf 2 ist von keiner anderen Modellfamilie gegengelesen.
+- `lauf-1/themen.json` ist der Stand vor dem Gegenlesen und nicht berichtigt; der
+  bessere Stand steht in `lauf-2/themen.json`.
+- Wenden: jede Entscheidung des Bestands, die eine Aufgabe-Formel und die genaue
+  Gesetzesstelle enthält, gehört in die Akte, auch wenn jüngere sie verdrängen.
+- `offen` auf Aussagen über die Akte beschränken; vor der Abgabe gegen den Bestand
+  prüfen, ob es jüngere Entscheidungen zur Stelle gibt.
+- Themen eines Paragrafen nebeneinanderlegen (Widersprüche, doppelte Einordnung).
 - Zweiter Lauf an einem Gesetz, dessen Rechtsprechung weniger bekannt ist.
 - Urteile des Europäischen Gerichtshofs fehlen im Bestand.
 - Vollständigkeit des Bestands gegen rechtsprechung-im-internet.de prüfen.

@@ -1,0 +1,23 @@
+[{
+  "nr": "T44",
+  "thema": "Ambulante Vorsorge- und Rehabilitationsmaßnahmen",
+  "paragraf": "§ 10",
+  "frage": "Wann besteht bei einer ambulanten Vorsorge- oder Rehabilitationsmaßnahme der vom Wortlaut vorausgesetzte Entgeltfortzahlungsanspruch?",
+  "wortlaut_zitat": "Maßnahmen der medizinischen Vorsorge oder Rehabilitation dürfen nicht auf den Urlaub angerechnet werden, soweit ein Anspruch auf Fortzahlung des Arbeitsentgelts nach den gesetzlichen Vorschriften über die Entgeltfortzahlung im Krankheitsfall besteht.",
+  "fund": false,
+  "rechtsgrundlage": "§ 9 Abs. 1 Satz 1 EFZG in Verbindung mit § 107 Abs. 2 SGB V",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2016-05-25",
+  "stand": [
+    {"satz": "Der Entgeltfortzahlungsanspruch bei einer Kur richtet sich nach § 9 Abs. 1 Satz 1 EFZG; er setzt eine von einem Sozialleistungsträger bewilligte Maßnahme voraus, die in einer Einrichtung der medizinischen Vorsorge oder Rehabilitation durchgeführt wird.", "kennung": "E185", "rn": "18", "zitat": "Nach § 9 Abs. 1 Satz 1 iVm. § 3 Abs. 1 Satz 1 EFZG haben Mitglieder einer gesetzlichen Krankenkasse als gesetzlich Versicherte Anspruch auf Entgeltfortzahlung für eine Arbeitsverhinderung infolge einer Maßnahme der medizinischen Vorsorge oder Rehabilitation, die ein Träger der gesetzlichen Renten-, Kranken- oder Unfallversicherung, eine Verwaltungsbehörde der Kriegsopferversorgung oder ein sonstiger Sozialleistungsträger bewilligt hat und die in einer Einrichtung der medizinischen Vorsorge oder Rehabilitation durchgeführt wird."},
+    {"satz": "Auch ambulante Maßnahmen können den Anspruch auslösen.", "kennung": "E185", "rn": "19", "zitat": "Nach der Streichung des Wortes „stationär“ in § 9 Abs. 1 Satz 1 EFZG aF durch Art. 38 des Begleitgesetzes zum SGB IX vom 19. Juni 2001 (BGBl. I S. 1046) erfasst die Vorschrift auch ambulante Maßnahmen iSd. § 23 Abs. 2 SGB V"},
+    {"satz": "Eine ambulante Maßnahme löst den Anspruch nur aus, wenn sie in einer Vorsorge- oder Rehabilitationseinrichtung im Sinne des § 107 Abs. 2 SGB V durchgeführt wird.", "kennung": "E185", "rn": "23", "zitat": "Deshalb löst eine ambulante Maßnahme der medizinischen Vorsorge oder Rehabilitation nur dann einen Entgeltfortzahlungsanspruch des Arbeitnehmers aus, wenn sie in einer Vorsorge- oder Rehabilitationseinrichtung iSd. § 107 Abs. 2 SGB V durchgeführt wird"}
+  ],
+  "grenzen": [
+    {"satz": "Entfallen ist nur das Erfordernis, in der Einrichtung untergebracht und verpflegt zu werden, nicht das Erfordernis, sich dort behandeln zu lassen.", "kennung": "E185", "rn": "24", "zitat": "Damit entfiel lediglich das Erfordernis, in der Einrichtung der medizinischen Vorsorge oder Rehabilitation untergebracht und verpflegt zu werden, nicht jedoch, sich dort behandeln zu lassen."},
+    {"satz": "Wo ein Entgeltfortzahlungsanspruch fehlt, hindert § 10 BUrlG die Gewährung von Urlaub für die Dauer der Maßnahme nicht.", "kennung": "E185", "rn": "18", "zitat": "2. § 10 BUrlG, der bestimmt, dass Maßnahmen der medizinischen Vorsorge oder Rehabilitation nicht auf den Urlaub angerechnet werden dürfen, soweit ein Anspruch auf Fortzahlung des Arbeitsentgelts nach den gesetzlichen Vorschriften über die Entgeltfortzahlung im Krankheitsfall besteht, hinderte die wirksame Gewährung von Urlaub in der Zeit vom 4. bis zum 24. Oktober 2013 nicht."}
+  ],
+  "verlauf": [],
+  "offen": "Das Gericht lässt offen, ob der Anspruch auch daran scheitert, dass die Kur einen urlaubsähnlichen Charakter hatte und die Lebensführung nicht maßgeblich gestaltete (E185 Rn. 25). Die Akte enthält keine Entscheidung zu ambulanten Maßnahmen in einer Einrichtung im Sinne des § 107 Abs. 2 SGB V und keine zu privat versicherten Arbeitnehmern."
+}]

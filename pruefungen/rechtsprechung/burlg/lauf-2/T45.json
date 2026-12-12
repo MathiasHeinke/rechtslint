@@ -1,0 +1,62 @@
+[
+  {
+    "nr": "T45",
+    "thema": "Urlaubsentgelt von Leiharbeitnehmern",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "frage": "Wie bemisst sich das Urlaubsentgelt eines Leiharbeitnehmers während der Überlassung, und wessen tarifliche Urlaubsregelung ist maßgeblich?",
+    "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat, mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes.",
+    "fund": false,
+    "rechtsgrundlage": "§ 10 Abs. 4 AÜG (gleiches Arbeitsentgelt) iVm. Art. 3 Abs. 1 Buchst. f, i RL 2008/104/EG; § 9 Nr. 2 AÜG; § 13 Abs. 1 BUrlG nur für die Rückfallregel",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2015-01-28",
+    "stand": [
+      {
+        "satz": "Urlaub ist eine wesentliche, dem Gebot der Gleichbehandlung unterliegende Arbeitsbedingung im Sinne von § 10 Abs. 4 AÜG.",
+        "kennung": "E163",
+        "rn": "26",
+        "zitat": "Urlaub ist ein in Art. 3 Abs. 1 Buchst. f, i der Richtlinie 2008/104/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Leiharbeit genannter Regelungsgegenstand und damit eine wesentliche, dem Gebot der Gleichbehandlung unterliegende Arbeitsbedingung iSv. § 10 Abs. 4 AÜG."
+      },
+      {
+        "satz": "Gewährt der Verleiher dem Leiharbeitnehmer während einer Überlassung Urlaub, berechnet sich das Urlaubsentgelt nach den dafür beim Entleiher anzuwendenden Bestimmungen.",
+        "kennung": "E163",
+        "rn": "26",
+        "zitat": "Gewährt der Verleiher dem Leiharbeitnehmer während des Zeitraums einer Überlassung Urlaub, berechnet sich das Urlaubsentgelt nach den dafür beim Entleiher anzuwendenden Bestimmungen."
+      },
+      {
+        "satz": "Fehlt es beim Entleiher an einschlägigen tariflichen Urlaubsregelungen, bleibt es bei der Bemessung nach § 11 Abs. 1 BUrlG.",
+        "kennung": "E163",
+        "rn": "26",
+        "zitat": "Fehlt es an einschlägigen tariflichen Urlaubsregelungen (§ 13 Abs. 1 Satz 1 und Satz 2 BUrlG) beim Entleiher, bleibt es bei der Bemessung des Urlaubsentgelts nach den Vorgaben des § 11 Abs. 1 BUrlG (BAG 23. Oktober 2013 - 5 AZR 135/12 - Rn. 34)."
+      },
+      {
+        "satz": "Erhielten Stammarbeitnehmer des Entleihers Urlaubsentgelt nach den gesetzlichen Bestimmungen, kann der Leiharbeitnehmer für den im Überlassungszeitraum gewährten Urlaub Urlaubsentgelt nach § 11 BUrlG verlangen.",
+        "kennung": "E141",
+        "rn": "52",
+        "zitat": "Erhielten Stammarbeitnehmer der Entleiherin Urlaubsentgelt nach den gesetzlichen Bestimmungen, kann der Kläger für den ihm im Überlassungszeitraum gewährten Erholungsurlaub Urlaubsentgelt nach § 11 BUrlG verlangen."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Für außerhalb der Überlassungszeiträume gewährten Urlaub ist das Urlaubsentgelt nach § 11 BUrlG aus dem Entgelt der letzten 13 Wochen vor Urlaubsantritt zu berechnen, unabhängig davon, ob der Leiharbeitnehmer in diesem Zeitraum durchgehend überlassen wurde.",
+        "kennung": "E170",
+        "rn": "37",
+        "zitat": "Für außerhalb der Überlassungszeiträume gewährten Erholungsurlaub ist bei der Berechnung des Urlaubsentgeltanspruchs nach § 11 BUrlG das Entgelt zugrunde zu legen, das der Kläger in den letzten 13 Wochen vor Urlaubsantritt erzielte, unabhängig davon, ob er in diesem Zeitraum durchgehend überlassen wurde (vgl. BAG 19. Februar 2014 - 5 AZR 700/12 - Rn. 60)."
+      },
+      {
+        "satz": "Die Urlaubsabgeltung ist bei durchgehender Überlassung an einen Entleiher nach § 7 Abs. 4, § 11 BUrlG zu berechnen.",
+        "kennung": "E141",
+        "rn": "60",
+        "zitat": "Die Urlaubsabgeltung ist bei durchgehender Überlassung an einen Entleiher gemäß § 7 Abs. 4, § 11 BUrlG zu berechnen."
+      },
+      {
+        "satz": "Im entschiedenen Fall fehlte Vortrag des Klägers dazu, welche Bestimmungen zur Berechnung des Urlaubsentgelts beim Entleiher Anwendung finden.",
+        "kennung": "E163",
+        "rn": "27",
+        "zitat": "Er hat aber nicht vorgetragen, welche Bestimmungen zur Berechnung des Urlaubsentgelts beim Entleiher Anwendung finden."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte nennt keine Entscheidung nach 2015 zum Urlaubsentgelt von Leiharbeitnehmern während der Überlassung und keine spätere Änderung des AÜG. Sie beantwortet nicht, wessen Tarifvertrag gilt, wenn beim Verleiher und beim Entleiher unterschiedliche tarifliche Urlaubsregelungen bestehen und eine Abweichung nach § 9 Nr. 2 AÜG wirksam vereinbart ist; E163 lässt die Wirksamkeit der Bezugnahme auf DGB-Tarifverträge offen (Rn. 12)."
+  }
+]

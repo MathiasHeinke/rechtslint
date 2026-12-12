@@ -1,0 +1,110 @@
+[
+ {
+  "nr": "T49a",
+  "thema": "Unverschuldete Arbeitsversäumnis",
+  "paragraf": "§ 11 Abs. 1 Satz 3",
+  "frage": "Was ist eine unverschuldete Arbeitsversäumnis, deren Verdienstkürzung bei der Berechnung des Urlaubsentgelts außer Betracht bleibt?",
+  "wortlaut_zitat": "Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgelts außer Betracht.",
+  "fund": true,
+  "rechtsgrundlage": "§ 11 Abs. 1 Satz 3 BUrlG; Art. 7 Abs. 1 der Richtlinie 2003/88/EG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+   {
+    "satz": "Unverschuldet ist die Versäumnis der Arbeit, wenn der Arbeitnehmer durch einen in seiner Person liegenden Grund ohne sein Verschulden an der Arbeitsleistung gehindert ist.",
+    "kennung": "E377",
+    "rn": "42",
+    "zitat": "Die Versäumnis der Arbeit ist unverschuldet, wenn der Arbeitnehmer durch einen in seiner Person liegenden Grund ohne sein Verschulden an der Arbeitsleistung gehindert ist."
+   },
+   {
+    "satz": "Ohne Rechtsverstoß liegt kein Verschulden vor.",
+    "kennung": "E377",
+    "rn": "42",
+    "zitat": "Verschulden setzt daher Rechtswidrigkeit voraus."
+   },
+   {
+    "satz": "Abwesenheitszeiten infolge Elternzeit zählen zur unverschuldeten Arbeitsversäumnis.",
+    "kennung": "E377",
+    "rn": "41",
+    "zitat": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch Abwesenheitszeiten infolge Elternzeit."
+   },
+   {
+    "satz": "Die Inanspruchnahme von Erwerbsminderungsrente führt jedenfalls nicht zu einer verschuldeten Arbeitsversäumnis.",
+    "kennung": "E396",
+    "rn": "19",
+    "zitat": "Die Inanspruchnahme von Erwerbsminderungsrente führt jedenfalls nicht zu einer verschuldeten Arbeitsversäumnis"
+   },
+   {
+    "satz": "Bei unverschuldeter Versäumnis im Referenzzeitraum ist der gewöhnliche Arbeitsverdienst für die nach dem Arbeitsvertrag geschuldete regelmäßige Arbeitszeit zugrunde zu legen.",
+    "kennung": "E396",
+    "rn": "17",
+    "zitat": "Hat der Arbeitnehmer im Referenzzeitraum seine Arbeit unverschuldet versäumt, ist sein gewöhnlicher Arbeitsverdienst für die nach dem Arbeitsvertrag geschuldete regelmäßige Arbeitszeit zugrunde zu legen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Aus dem Jahr 2013: Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch ist unter anderem eine unverschuldete Arbeitsversäumnis.",
+    "kennung": "E111",
+    "rn": "16",
+    "zitat": "Unverschuldete Arbeitsversäumnis iSd. Norm liegt ua. vor bei Arbeitsunfähigkeit ohne Entgeltfortzahlungsanspruch"
+   },
+   {
+    "satz": "Aus dem Jahr 2014: Unbezahlter Sonderurlaub galt als unverschuldete Arbeitsversäumnis.",
+    "kennung": "E149",
+    "rn": "24",
+    "zitat": "Unbezahlter Sonderurlaub stellt eine unverschuldete Arbeitsversäumnis iSd. § 11 Abs. 1 Satz 3 BUrlG dar"
+   },
+   {
+    "satz": "Ob das Unionsrecht eine Kürzung bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat der Senat offengelassen.",
+    "kennung": "E396",
+    "rn": "19",
+    "zitat": "Ob und ggf. unter welchen Voraussetzungen das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, bedarf vorliegend keiner Entscheidung."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Ob unbezahlter Sonderurlaub nach E267 (Rn. 17, 2019, zum Urlaubsanspruch bei Sonderurlaub) weiter als unverschuldete Arbeitsversäumnis gilt, sagt die Akte nicht. Sie nennt keine Fallgruppe, in der das Gericht eine Versäumnis als verschuldet einstuft."
+ },
+ {
+  "nr": "T49b",
+  "thema": "Tarifliche Abweichung von § 11 Abs. 1 Satz 3",
+  "paragraf": "§ 11 Abs. 1 Satz 3",
+  "frage": "Dürfen Tarifverträge die Außerbetrachtlassung von Verdienstkürzungen wegen unverschuldeter Arbeitsversäumnis (Krankheit) abbedingen?",
+  "wortlaut_zitat": "Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgelts außer Betracht.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 1 BUrlG iVm. § 1 BUrlG; Art. 7 Abs. 1 der Richtlinie 2003/88/EG",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2016-09-20",
+  "stand": [
+   {
+    "satz": "Tarifverträge dürfen die Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung mindern.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Tarifverträge dürfen die aus § 1 BUrlG folgende Entgeltfortzahlungspflicht nicht durch eine von § 11 Abs. 1 BUrlG abweichende Berechnung der weiterzuzahlenden Vergütung mindern."
+   },
+   {
+    "satz": "Eine tarifliche Abbedingung von § 11 Abs. 1 Satz 3 BUrlG für krankheitsbedingte Arbeitsversäumnis wird weder von § 13 Abs. 1 Satz 1 noch von § 13 Abs. 2 BUrlG getragen.",
+    "kennung": "E111",
+    "rn": "18",
+    "zitat": "Jedenfalls soweit die Tarifbestimmungen § 11 Abs. 1 Satz 3 BUrlG abbedingen, wonach Verdienstkürzungen im Berechnungszeitraum infolge von unverschuldeter Arbeitsversäumnis wegen Krankheit für die Berechnung des Urlaubsentgelts außer Betracht bleiben, werden diese Regelungen weder von der allgemeinen Öffnungsklausel für Tarifverträge in § 13 Abs. 1 Satz 1 BUrlG noch von der speziellen Öffnungsklausel für das Baugewerbe in § 13 Abs. 2 BUrlG getragen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die Tarifvertragsparteien können jede Berechnungsmethode wählen, die ein Urlaubsentgelt sicherstellt, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können.",
+    "kennung": "E192",
+    "rn": "22",
+    "zitat": "Die Tarifvertragsparteien können jedoch jede Berechnungsmethode wählen, die geeignet ist, ein Urlaubsentgelt sicherzustellen, wie es der Arbeitnehmer bei Weiterarbeit ohne Freistellung voraussichtlich hätte erwarten können"
+   },
+   {
+    "satz": "Im entschiedenen Fall war die tarifliche Verminderung jedenfalls für den gesetzlichen Mindesturlaubsanspruch unwirksam.",
+    "kennung": "E111",
+    "rn": "15",
+    "zitat": "Diese Regelung steht jedoch im Widerspruch zu den Bestimmungen des BUrlG und ist - jedenfalls in Bezug auf den gesetzlichen Mindesturlaubsanspruch - insoweit unwirksam."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte sagt nicht, ob eine tarifliche Abweichung beim über den gesetzlichen Mindesturlaub hinausgehenden Mehrurlaub wirksam ist. Die Entscheidungen betreffen krankheitsbedingte Arbeitsunfähigkeit; für andere Fälle unverschuldeter Versäumnis enthält sie keine tarifrechtliche Aussage."
+ }
+]

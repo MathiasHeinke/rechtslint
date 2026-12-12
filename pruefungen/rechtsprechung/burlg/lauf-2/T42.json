@@ -1,0 +1,25 @@
+[{
+"nr":"T42","thema":"Urlaubsstörende Ereignisse nach Festlegung des Urlaubs (Quarantäne)","paragraf":"§ 9",
+"frage":"Wird bewilligter Urlaub entsprechend § 9 BUrlG nicht angerechnet, wenn danach eine behördliche Quarantäne den nicht erkrankten Arbeitnehmer trifft?",
+"wortlaut_zitat":"Erkrankt ein Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Jahresurlaub nicht angerechnet.",
+"fund":false,
+"rechtsgrundlage":"§ 362 Abs. 1 BGB (Erfüllung durch Freistellung, Risikoverteilung); für Quarantäne seit 16.09.2022 § 59 Abs. 1 IfSG; § 9 BUrlG wird nur als nicht entsprechend anwendbar abgegrenzt",
+"klasse":null,"gewicht":null,
+"stand_datum":"2024-05-28",
+"stand":[
+{"satz":"Quarantänezeiten fallen weder unter § 9 BUrlG noch rechtfertigen sie dessen entsprechende Anwendung.","kennung":"E379","rn":"10","zitat":"Zeiten häuslicher Quarantäne fallen weder unter das gesetzliche Anrechnungsverbot des § 9 BUrlG noch rechtfertigen sie eine entsprechende Anwendung dieser gesetzlichen Ausnahmevorschrift."},
+{"satz":"Die Voraussetzungen des § 9 BUrlG sind bei Quarantäne eines nicht arbeitsunfähig kranken Arbeitnehmers nicht erfüllt.","kennung":"E379","rn":"17","zitat":"Die Voraussetzungen des § 9 BUrlG sind nicht erfüllt, wenn ein Arbeitnehmer während einer angeordneten Quarantäne nicht arbeitsunfähig krank ist."},
+{"satz":"Mit der Festlegung des Urlaubszeitraums auf Wunsch des Arbeitnehmers hat der Arbeitgeber das zu seiner Leistung Erforderliche getan.","kennung":"E379","rn":"13","zitat":"Mit der Festlegung des Urlaubszeitraums auf Wunsch des Arbeitnehmers (§ 7 Abs. 1 BUrlG) hat der Arbeitgeber als Schuldner des Anspruchs auf bezahlte Freistellung das zu seiner Leistung Erforderliche getan."},
+{"satz":"Nach der Bewilligung eintretende Umstände, die der Arbeitgeber nicht unmittelbar beeinflusst, fallen regelmäßig in die Risikosphäre des Arbeitnehmers.","kennung":"E379","rn":"14","zitat":"Nach Urlaubsbewilligung eintretende und vom Arbeitgeber nicht unmittelbar zu beeinflussende Umstände sind regelmäßig dem persönlichen Lebensbereich des Arbeitnehmers zuzuordnen und fallen grundsätzlich in seine Risikosphäre."},
+{"satz":"Beeinträchtigter Urlaub ist nur nachzugewähren, soweit Gesetzgeber oder Tarifvertragsparteien das Risiko dem Arbeitgeber auferlegt haben.","kennung":"E379","rn":"15","zitat":"Dem Arbeitnehmer ist wegen nachträglichen Eintritts urlaubsstörender Umstände der beeinträchtigte Urlaub nur nachzugewähren, soweit der Gesetzgeber oder die Tarifvertragsparteien das Urlaubsrisiko dem Arbeitgeber auferlegt haben."}
+],
+"grenzen":[
+{"satz":"Für Absonderungen im Urlaub gilt seit der Neuregelung vom 16.09.2022 mit Wirkung für die Zukunft § 59 Abs. 1 IfSG: Absonderungstage werden nicht auf den Jahresurlaub angerechnet.","kennung":"E379","rn":"28","zitat":"Die neu in das Infektionsschutzgesetz aufgenommene Bestimmung des § 59 Abs. 1 IfSG ordnet mit ex-nunc-Wirkung an, dass in Fällen, in denen ein Beschäftigter während seines Urlaubs nach § 30 IfSG, auch in Verbindung mit § 32 IfSG, abgesondert wird oder sich aufgrund einer nach § 36 Abs. 8 Satz 1 Nr. 1 IfSG erlassenen Rechtsverordnung abzusondern hat, die Tage der Absonderung nicht auf den Jahresurlaub angerechnet werden."},
+{"satz":"Die Aussage gilt für den Zeitraum bis zu dieser Neuregelung.","kennung":"E379","rn":"15","zitat":"Im streitgegenständlichen Zeitraum enthielt das Recht keine (Ausnahme-)Bestimmung, nach der vom Arbeitgeber gewährter Urlaub bei nachfolgend angeordneter häuslicher Quarantäne nicht auf den Jahresurlaub anzurechnen ist."},
+{"satz":"Ob die frühere abweichende BGH-Rechtsprechung zu seuchenpolizeilichen Tätigkeitsverboten mit der Auffassung des Senats im Einklang steht, ließ der Senat offen.","kennung":"E379","rn":"27","zitat":"Es bedarf keiner Entscheidung darüber, ob diese Rechtsprechung des Bundesgerichtshofs mit der Auffassung des Senats im Einklang steht."}
+],
+"verlauf":[
+{"satz":"Der Senat hält nicht mehr daran fest, dass der durch die Leistungshandlung konkretisierte Urlaubsanspruch bei nachträglichem Ereignis nach § 275 Abs. 1 BGB ersatzlos untergeht.","kennung":"E379","rn":"29","zitat":"Soweit der Senat bislang davon ausgegangen ist, der durch die Leistungshandlung konkretisierte Urlaubsanspruch des Arbeitnehmers gehe in einem Fall wie dem vorliegenden gemäß § 275 Abs. 1 BGB nachträglich ersatzlos unter (vgl. BAG 9. August 2016 - 9 AZR 575/15 - Rn. 12, BAGE 156, 65; 16. Dezember 2008 - 9 AZR 164/08 - Rn. 38 mwN, BAGE 129, 46), hält der Senat daran nicht fest."}
+],
+"offen":"Beschäftigungsverbote nach MuSchG (E189, 2016): Die Akte enthält dazu nur Leitsätze und Rn. 15 aus der Zeit vor der Aufgabe der § 275-Linie; eine jüngere Entscheidung dazu steht nicht in der Akte. Frage p10#2 (§ 10 BUrlG entsprechend auf andere Ereignisse): nur § 10 als Parallelregel erwähnt (E344), kein Stand der jüngsten Entscheidung. Anspruch auf Ersatzurlaub als Schadensersatz nur im Verfahren E380 Rn. 35 ff. behandelt, nicht als Stand erfasst."
+}]

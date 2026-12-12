@@ -1,0 +1,116 @@
+[
+ {
+  "nr": "T22a",
+  "thema": "Festlegung des Urlaubs durch den Arbeitgeber ohne Urlaubswunsch",
+  "paragraf": "§ 7 Abs. 1 Satz 1",
+  "frage": "Kann der Arbeitgeber die zeitliche Lage des Urlaubs festlegen, wenn der Arbeitnehmer keinen Urlaubswunsch geäußert hat, und wann liegt ein Urlaubsverlangen vor?",
+  "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen, es sei denn, daß ihrer Berücksichtigung dringende betriebliche Belange oder Urlaubswünsche anderer Arbeitnehmer, die unter sozialen Gesichtspunkten den Vorrang verdienen, entgegenstehen.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 1 Satz 1 BUrlG; Initiativlast aus richtlinienkonformer Auslegung (Art. 7 RL 2003/88/EG)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2023-01-31",
+  "stand": [
+   {
+    "satz": "Ein dem Arbeitgeber mitgeteilter Urlaubswunsch ist nicht Voraussetzung für dessen Recht, die zeitliche Lage des Urlaubs festzulegen.",
+    "kennung": "E334",
+    "rn": "18",
+    "zitat": "Allerdings ist ein dem Arbeitgeber mitgeteilter Urlaubswunsch nicht Voraussetzung für dessen Recht, die zeitliche Lage des Urlaubs festzulegen."
+   },
+   {
+    "satz": "Eine ohne Wunsch des Arbeitnehmers erfolgte Festlegung ist rechtswirksam, wenn der Arbeitnehmer auf die Erklärung hin keinen anderweitigen Urlaubswunsch äußert.",
+    "kennung": "E334",
+    "rn": "18",
+    "zitat": "Die ohne einen Wunsch des Arbeitnehmers erfolgte zeitliche Festlegung des Urlaubs durch den Arbeitgeber ist rechtswirksam, wenn der Arbeitnehmer auf die Erklärung des Arbeitgebers hin keinen anderweitigen Urlaubswunsch äußert (BAG 25. August 2020 - 9 AZR 612/19 - Rn. 14 mwN)."
+   },
+   {
+    "satz": "Den Arbeitgeber trifft in richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG die Initiativlast bei der Verwirklichung des Urlaubsanspruchs.",
+    "kennung": "E359",
+    "rn": "47",
+    "zitat": "In richtlinienkonformer Auslegung von § 7 Abs. 1 Satz 1 BUrlG trifft den Arbeitgeber die Initiativlast bei der Verwirklichung des Urlaubsanspruchs."
+   },
+   {
+    "satz": "Für ein konkretes Verlangen des Arbeitnehmers, Urlaub zu gewähren, ist nach der Rechtsprechung des 9. Senats zumindest erforderlich, dass der Arbeitgeber nach den Grundsätzen des § 133 BGB davon ausgehen muss, der Arbeitnehmer wünsche ab einem bestimmten Zeitpunkt Erholungsurlaub.",
+    "kennung": "E199",
+    "rn": "32",
+    "zitat": "Nach der Rechtsprechung des Senats ist hierfür zumindest erforderlich, dass der Arbeitgeber nach den Grundsätzen des § 133 BGB davon ausgehen muss, der Arbeitnehmer wünsche ab einem bestimmten Zeitpunkt Erholungsurlaub (BAG 20. März 2012 - 9 AZR 529/10 - Rn. 35, BAGE 141, 73; vgl. BAG 17. November 2009 - 9 AZR 745/08 - Rn. 45; 11. April 2006 - 9 AZR 523/05 - Rn. 28)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Ein Tarifvertrag kann die Voraussetzungen der Gewährung und Inanspruchnahme von Urlaub gegenüber § 7 Abs. 1 Satz 1 BUrlG eigenständig regeln; für die Tarifbestimmung im TVK nahm der 9. Senat das an.",
+    "kennung": "E374",
+    "rn": "27",
+    "zitat": "Die Tarifbestimmung regelt damit die Voraussetzungen der Gewährung und Inanspruchnahme von Urlaub gegenüber der gesetzlichen Bestimmung des § 7 Abs. 1 Satz 1 BUrlG eigenständig."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung, die über den Fall der unterbliebenen Äußerung hinaus bestimmt, wie deutlich ein Urlaubswunsch sein muss. E199 äußert sich dazu nur im Rahmen von Ersatzurlaub und Verzug. Welche Fristen für die Reaktion des Arbeitnehmers auf eine Festlegung gelten, sagt die Akte nicht."
+ },
+ {
+  "nr": "T22b",
+  "thema": "Urlaubsgewährung: Anforderungen an die Freistellungserklärung",
+  "paragraf": "§ 7 Abs. 1 Satz 1",
+  "frage": "Was ist Urlaubsgewährung, und wie deutlich muss die Freistellungserklärung des Arbeitgebers sein?",
+  "wortlaut_zitat": "Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers zu berücksichtigen, es sei denn, daß ihrer Berücksichtigung dringende betriebliche Belange oder Urlaubswünsche anderer Arbeitnehmer, die unter sozialen Gesichtspunkten den Vorrang verdienen, entgegenstehen.",
+  "fund": false,
+  "rechtsgrundlage": "§ 362 Abs. 1 BGB, § 130 Abs. 1 Satz 1 BGB, § 133 BGB (Erfüllung und Auslegung der Freistellungserklärung); § 1 BUrlG nur ergänzend",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2024-05-28",
+  "stand": [
+   {
+    "satz": "Urlaubsgewährung ist nach § 7 Abs. 1 BUrlG die Befreiung von der Arbeitspflicht für einen bestimmten zukünftigen Zeitraum.",
+    "kennung": "E057",
+    "rn": "19",
+    "zitat": "Urlaubsgewährung ist nach § 7 Abs. 1 BUrlG die Befreiung von der Arbeitspflicht für einen bestimmten zukünftigen Zeitraum (BAG 11. Juli 2006 - 9 AZR 535/05 - Rn. 20, AuA 2007, 52)."
+   },
+   {
+    "satz": "Der Arbeitgeber schuldet bezahlte Freistellung zum Zwecke der Erholung und Entspannung, jedoch keinen bestimmten Urlaubserfolg.",
+    "kennung": "E386",
+    "rn": "15",
+    "zitat": "Der Arbeitgeber schuldet bezahlte Freistellung zum Zwecke der Erholung und Entspannung, jedoch keinen bestimmten „Urlaubserfolg“ (vgl. BAG 25. August 2020 - 9 AZR 612/19 - Rn. 28, BAGE 172, 66)."
+   },
+   {
+    "satz": "Die Freistellungserklärung bewirkt nach § 362 Abs. 1 BGB das Erlöschen des Urlaubsanspruchs nur, soweit für den Freistellungszeitraum eine Arbeitspflicht besteht.",
+    "kennung": "E334",
+    "rn": "19",
+    "zitat": "Die Freistellungserklärung des Arbeitgebers kann nach § 362 Abs. 1 BGB das Erlöschen des Urlaubsanspruchs allerdings nur bewirken, soweit für den Freistellungszeitraum eine Arbeitspflicht des Arbeitnehmers besteht (st. Rspr., zB BAG 25. August 2020 - 9 AZR 612/19 - Rn. 17; 9. August 2016 - 9 AZR 575/19 - Rn. 11, BAGE 156, 65 mwN)."
+   },
+   {
+    "satz": "Die Erklärung muss hinreichend deutlich erkennen lassen, dass eine Befreiung von der Arbeitspflicht zur Erfüllung des Urlaubsanspruchs gewährt wird.",
+    "kennung": "E057",
+    "rn": "27",
+    "zitat": "Die Erklärung muss hinreichend deutlich erkennen lassen, dass eine Befreiung von der Arbeitspflicht zur Erfüllung des Anspruchs auf Urlaub gewährt wird."
+   },
+   {
+    "satz": "Erklärt sich der Arbeitgeber nicht mit der erforderlichen Deutlichkeit, geht dies zu seinen Lasten.",
+    "kennung": "E057",
+    "rn": "27",
+    "zitat": "Erklärt sich der Arbeitgeber nicht mit der erforderlichen Deutlichkeit, geht dies zu seinen Lasten."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Bei vorsorglicher Urlaubsgewährung im Zusammenhang mit einer fristlosen Kündigung muss der Arbeitgeber den Arbeitnehmer unmissverständlich und endgültig von der Arbeitspflicht befreien und das Urlaubsentgelt vor Antritt zahlen oder vorbehaltlos zusagen.",
+    "kennung": "E293",
+    "rn": "Leitsatz",
+    "zitat": "Dazu muss er den Arbeitnehmer unmissverständlich und endgültig zur Erfüllung des Anspruchs auf Erholungsurlaub von der Arbeitspflicht befreien und das Urlaubsentgelt entweder vor Antritt des Urlaubs zahlen oder dessen Zahlung vorbehaltlos zusagen."
+   },
+   {
+    "satz": "Ist der Fortbestand des Arbeitsverhältnisses ungewiss, kommt es nicht darauf an, ob der Arbeitnehmer das Bestehen seiner Arbeitspflicht kennt, sondern darauf, dass er die Gewissheit hat, nicht zur Arbeit herangezogen zu werden.",
+    "kennung": "E293",
+    "rn": "Leitsatz",
+    "zitat": "Maßgeblich ist nicht, ob der Arbeitnehmer das Bestehen seiner Arbeitspflicht kennt, sondern dass er die Gewissheit hat, während eines bestimmten Zeitraums nicht zur Arbeit herangezogen zu werden, und sich deshalb nicht zur Erbringung einer Arbeitsleistung bereithalten muss."
+   },
+   {
+    "satz": "Treten nach der Urlaubsbewilligung zusätzlich Umstände eines anderen Freistellungstatbestands ein, kann die mit der Erfüllungshandlung suspendierte Leistungspflicht nach dem 9. Senat nicht nochmals entfallen.",
+    "kennung": "E386",
+    "rn": "15",
+    "zitat": "Treten anschließend zusätzlich Umstände eines anderen Freistellungstatbestands ein, kann die mit der Erfüllungshandlung suspendierte Leistungspflicht durch spätere Ereignisse nicht nochmals entfallen."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte nennt für die Anforderungen an die Freistellungserklärung (Deutlichkeit, Zugang, Auslegung) keine Entscheidung nach 2011 außer den Rn. aus E293 zur vorsorglichen Gewährung bei Kündigung. Wie deutlich die Erklärung im ungekündigten Arbeitsverhältnis sein muss, folgt nur aus E057 (2011)."
+ }
+]

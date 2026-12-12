@@ -1,0 +1,93 @@
+[
+ {
+  "nr": "T10",
+  "thema": "Erfüllungsreihenfolge bei gesetzlichem und übergesetzlichem Urlaub",
+  "paragraf": "§ 3 Abs. 1",
+  "frage": "Welcher Urlaubsanspruch wird zuerst erfüllt, wenn der Arbeitgeber Urlaub ohne Tilgungsbestimmung gewährt und gesetzlicher Mindesturlaub und übergesetzlicher Urlaub nebeneinander bestehen?",
+  "wortlaut_zitat": "Der Urlaub beträgt jährlich mindestens 24 Werktage.",
+  "fund": false,
+  "rechtsgrundlage": "§ 366 BGB (Tilgungsreihenfolge), nach dem hypothetischen Parteiwillen so angepasst, dass gesetzliche Ansprüche zuerst erfüllt werden; §§ 1, 3 Abs. 1, 13 BUrlG nur als Begründung der Anpassung",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2023-03-28",
+  "stand": [
+   {
+    "satz": "Nimmt der Arbeitgeber bei der Urlaubsgewährung keine Tilgungsbestimmung vor, werden nach der Tilgungsreihenfolge des § 366 Abs. 2 BGB mit der Maßgabe zuerst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende Urlaubsansprüche erfüllt.",
+    "kennung": "E362",
+    "rn": "22",
+    "zitat": "Nimmt der Arbeitgeber keine Tilgungsbestimmung iSv. § 366 Abs. 1 BGB vor, ist die in § 366 Abs. 2 BGB vorgegebene Tilgungsreihenfolge mit der Maßgabe heranzuziehen, dass zuerst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende Urlaubsansprüche erfüllt werden, um anderenfalls eintretende systemwidrige und dem hypothetischen Parteiwillen widersprechende Ergebnisse zu vermeiden"
+   },
+   {
+    "satz": "Beruhen Urlaubsansprüche eines Kalenderjahres auf unterschiedlichen Anspruchsgrundlagen, für die unterschiedliche Regelungen gelten, sind sie selbständige Urlaubsansprüche.",
+    "kennung": "E362",
+    "rn": "21",
+    "zitat": "Stehen dem Arbeitnehmer im Kalenderjahr auf unterschiedlichen Anspruchsgrundlagen beruhende Ansprüche auf Erholungsurlaub zu, für die unterschiedliche Regelungen gelten, handelt es sich um selbständige Urlaubsansprüche."
+   },
+   {
+    "satz": "§ 366 BGB findet Anwendung, wenn die Urlaubsgewährung nicht zur Erfüllung sämtlicher Urlaubsansprüche ausreicht.",
+    "kennung": "E362",
+    "rn": "21",
+    "zitat": "Deshalb findet § 366 BGB Anwendung, wenn die Urlaubsgewährung durch den Arbeitgeber nicht zur Erfüllung sämtlicher Urlaubsansprüche ausreicht."
+   },
+   {
+    "satz": "§ 366 Abs. 1 BGB räumt dem Schuldner, hier dem Arbeitgeber, ein Bestimmungsrecht ein, in welcher Reihenfolge geleistet wird.",
+    "kennung": "E338",
+    "rn": "22",
+    "zitat": "Für diese Situation räumt § 366 Abs. 1 BGB dem Schuldner ein Bestimmungsrecht ein."
+   },
+   {
+    "satz": "Die bezahlte Freistellung von der Arbeit als solche ist nicht als Bestimmung zu verstehen, dass bestimmte Urlaubsansprüche vorrangig erfüllt werden sollen.",
+    "kennung": "E362",
+    "rn": "24",
+    "zitat": "Die bezahlte Freistellung von der Arbeit als solche lässt sich nach §§ 133, 157 BGB nicht so verstehen, dass bestimmte Urlaubsansprüche vorrangig erfüllt werden sollen"
+   },
+   {
+    "satz": "Die Tilgungsbestimmung muss bei Leistung getroffen werden.",
+    "kennung": "E362",
+    "rn": "24",
+    "zitat": "Die Tilgungsbestimmung muss „bei Leistung“ getroffen werden."
+   },
+   {
+    "satz": "Für den Zusatzurlaub für schwerbehinderte Menschen gilt wegen der urlaubsrechtlichen Akzessorietät Entsprechendes wie für den gesetzlichen Mindesturlaub, er wird also vor übergesetzlichem Urlaub erfüllt.",
+    "kennung": "E362",
+    "rn": "22",
+    "zitat": "Aufgrund seiner sog. urlaubsrechtlichen Akzessorietät gilt Entsprechendes für den Zusatzurlaub für schwerbehinderte Menschen, der zusammen mit dem bezahlten Erholungsurlaub aus §§ 1, 3 Abs. 1 BUrlG den Mindesturlaub für diese Personengruppe bildet."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Soweit sich gesetzlicher Mindesturlaub und Tarifurlaub überschneiden, liegt eine Anspruchskonkurrenz vor.",
+    "kennung": "E362",
+    "rn": "14",
+    "zitat": "Soweit sich gesetzlicher Mindesturlaub und Tarifurlaub überschneiden, liegt eine Anspruchskonkurrenz vor"
+   },
+   {
+    "satz": "Eine nachträgliche Bestimmung der Tilgungsreihenfolge kommt nicht in Betracht; zu etwaigen Ausnahmen verweist das Gericht nur auf Schrifttum.",
+    "kennung": "E362",
+    "rn": "24",
+    "zitat": "Eine nachträgliche Bestimmung kommt nicht in Betracht (vgl. zu etwaigen Ausn. Grüneberg/Grüneberg 82. Aufl. § 366 BGB Rn. 7)."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Neunte Senat hält im Ergebnis daran fest, dass ohne Tilgungsbestimmung zunächst gesetzliche und erst dann übergesetzliche Urlaubsansprüche erfüllt werden.",
+    "kennung": "E338",
+    "rn": "20",
+    "zitat": "Der Senat hält im Ergebnis daran fest, dass bei Fehlen einer Tilgungsbestimmung zunächst gesetzliche Urlaubsansprüche und erst dann den gesetzlichen Mindesturlaub übersteigende, nur arbeits- oder tarifvertraglich begründete Urlaubsansprüche erfüllt werden."
+   },
+   {
+    "satz": "Der Senat will die bisherige Rechtsprechung zur Anwendbarkeit des § 366 BGB nuancieren und weiterentwickeln.",
+    "kennung": "E338",
+    "rn": "20",
+    "zitat": "Hinsichtlich der Anwendbarkeit des § 366 BGB ist die bisherige Rechtsprechung jedoch zu nuancieren und weiterzuentwickeln."
+   },
+   {
+    "satz": "Nach der weiterentwickelten Rechtsprechung des Senats ist im Verhältnis von gesetzlichen Urlaubsansprüchen zu arbeits- und tarifvertraglichem Mehrurlaub nicht von einer einheitlichen Forderung auszugehen.",
+    "kennung": "E362",
+    "rn": "21",
+    "zitat": "Nach der weiterentwickelten Rechtsprechung des Senats, die das Landesarbeitsgericht seiner Entscheidung noch nicht zugrunde legen konnte, ist im Verhältnis von gesetzlichen Urlaubsansprüchen aus Mindesturlaub und Zusatzurlaub wegen Schwerbehinderung zu arbeits- und tarifvertraglichem Mehrurlaub nicht von einer einheitlichen Forderung auszugehen"
+   }
+  ],
+  "offen": "Die Akte sagt nicht, welche Ausnahmen von der Regel gelten, dass die Tilgungsbestimmung bei Leistung getroffen werden muss (E362 verweist dazu nur auf Schrifttum); sie sagt nichts zur Reihenfolge mehrerer übergesetzlicher Ansprüche untereinander und nichts zu Fällen, in denen eine arbeits- oder tarifvertragliche Regelung selbst eine Reihenfolge vorgibt."
+ }
+]

@@ -1,0 +1,23 @@
+[{
+"nr":"T50","thema":"Urlaubsentgelt vor Antritt: Zahlung oder vorbehaltlose Zusage","paragraf":"§ 11 Abs. 2",
+"frage":"Ist Urlaub nur erfüllt, wenn das Urlaubsentgelt vor Antritt tatsächlich ausgezahlt wird, oder genügt eine vorbehaltlose Zusage, und was gilt bei Freistellung nach fristloser Kündigung?",
+"wortlaut_zitat":"Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+"fund":true,
+"rechtsgrundlage":"§ 11 Abs. 2 BUrlG iVm. § 1 BUrlG, unionsrechtskonform ausgelegt (Art. 7 RL 2003/88/EG), § 362 Abs. 1 BGB, § 157 BGB",
+"klasse":"Wortlaut überholt","gewicht":"hoch",
+"stand_datum":"2025-08-19",
+"stand":[
+{"satz":"Der Urlaubsanspruch ist erfüllt, wenn der Arbeitgeber freistellt und das Urlaubsentgelt vor Antritt zahlt oder dessen Zahlung vorbehaltlos zusagt.","kennung":"E403","rn":"17","zitat":"Die Erfüllung des Urlaubsanspruchs setzt voraus, dass der Arbeitgeber den Arbeitnehmer durch entsprechende Erklärung von der Arbeitspflicht freistellt und ihm das Urlaubsentgelt entweder nach § 11 BUrlG vor Antritt des Urlaubs zahlt oder dessen Zahlung vorbehaltlos zusagt."},
+{"satz":"Fehlen Zahlung und Zusage, versteht sich die Urlaubserteilung regelmäßig als Zusage, dem Grunde nach zur Zahlung von Urlaubsentgelt verpflichtet zu sein.","kennung":"E403","rn":"17","zitat":"Liegen diese Voraussetzungen nicht vor, ist die Urlaubserteilung des Arbeitgebers regelmäßig gesetzeskonform so zu verstehen, dass der Arbeitgeber damit zugleich streitlos stellt, für den gewährten Urlaub dem Grunde nach zur Zahlung von Urlaubsentgelt nach den gesetzlichen Vorgaben und etwaigen arbeitsvertraglichen Vereinbarungen verpflichtet zu sein."},
+{"satz":"Nach einer fristlosen Kündigung kann der Arbeitgeber Urlaub vorsorglich für den Fall gewähren, dass die Kündigung das Arbeitsverhältnis nicht auflöst (E293, 2020).","kennung":"E293","rn":"Leitsatz","zitat":"Im Zusammenhang mit dem Ausspruch einer fristlosen Kündigung kann der Arbeitgeber dem Arbeitnehmer Urlaub vorsorglich für den Fall gewähren, dass die außerordentliche Kündigung das Arbeitsverhältnis nicht auflöst."},
+{"satz":"Dazu muss er unmissverständlich und endgültig freistellen und das Urlaubsentgelt vor Antritt zahlen oder vorbehaltlos zusagen (E293, 2020).","kennung":"E293","rn":"Leitsatz","zitat":"Dazu muss er den Arbeitnehmer unmissverständlich und endgültig zur Erfüllung des Anspruchs auf Erholungsurlaub von der Arbeitspflicht befreien und das Urlaubsentgelt entweder vor Antritt des Urlaubs zahlen oder dessen Zahlung vorbehaltlos zusagen."},
+{"satz":"Die Ungewissheit über den Fortbestand des Arbeitsverhältnisses nach erhobener Kündigungsschutzklage steht der Erfüllung nicht entgegen (E293, 2020).","kennung":"E293","rn":"Leitsatz","zitat":"Ist der Fortbestand des Arbeitsverhältnisses ungewiss, weil der Arbeitnehmer gegen die fristlose Kündigung Kündigungsschutzklage erhoben hat, steht dies der Erfüllung des Urlaubsanspruchs nicht entgegen."}
+],
+"grenzen":[
+{"satz":"Die Auslegung als Zusage gilt jedenfalls im bestehenden Arbeitsverhältnis und nur, sofern dem nicht konkrete Anhaltspunkte entgegenstehen (E255, 2019).","kennung":"E255","rn":"Leitsatz","zitat":"Zahlt der Arbeitgeber dem Arbeitnehmer das Urlaubsentgelt nicht vor Urlaubsantritt aus, ist die Urlaubserteilung des Arbeitgebers jedenfalls im bestehenden Arbeitsverhältnis nach Treu und Glauben gesetzeskonform so zu verstehen (§ 157 BGB), dass der Arbeitgeber damit zugleich streitlos stellt, dass er für den gewährten Urlaub dem Grunde nach zur Zahlung von Urlaubsentgelt nach den gesetzlichen Vorgaben und etwaigen arbeitsvertraglichen Vereinbarungen verpflichtet ist, sofern dem nicht konkrete Anhaltspunkte entgegenstehen."}
+],
+"verlauf":[
+{"satz":"Der 9. Senat hat die strikte Trennung von Befreiung von der Arbeitspflicht und Fortzahlung der Vergütung aufgegeben (E303, 2021).","kennung":"E303","rn":"12","zitat":"Der Senat hat die strikte Trennung von der Befreiung von der Arbeitspflicht und der Fortzahlung der vertraglichen Vergütung aufgegeben."}
+],
+"offen":"Ob die Auslegung als Zusage auch außerhalb eines bestehenden Arbeitsverhältnisses gilt, beantwortet die Akte nicht (E255 sagt nur 'jedenfalls im bestehenden Arbeitsverhältnis'). Die Akte enthält keine Entscheidung nach E293 mit Gründen zur Freistellung nach fristloser Kündigung außer den Leitsätzen und der Belegstelle E299 Rn. 36. Keine Gesetzesänderung genannt."
+}]

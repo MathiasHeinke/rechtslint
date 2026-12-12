@@ -1,0 +1,69 @@
+[
+  {
+    "nr": "T21",
+    "thema": "Doppelarbeitsverhältnis nach unwirksamer Kündigung: Anrechnung des Urlaubs des neuen Arbeitgebers",
+    "paragraf": "§ 6 Abs. 1",
+    "frage": "Muss sich der Arbeitnehmer bei fortbestehendem gekündigtem Arbeitsverhältnis und neuem Arbeitsverhältnis den Urlaub des neuen Arbeitgebers auf den Urlaub beim alten Arbeitgeber anrechnen lassen?",
+    "wortlaut_zitat": "Der Anspruch auf Urlaub besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist.",
+    "fund": false,
+    "rechtsgrundlage": "§ 11 Nr. 1 KSchG und § 615 Satz 2 BGB in entsprechender Anwendung; § 6 Abs. 1 BUrlG wird nur abgegrenzt und für nicht anwendbar erklärt.",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2023-12-05",
+    "stand": [
+      {
+        "satz": "In einem Doppelarbeitsverhältnis entstehen Urlaubsansprüche in beiden Arbeitsverhältnissen.",
+        "kennung": "E373",
+        "rn": "16",
+        "zitat": "Geht ein Arbeitnehmer ein Doppelarbeitsverhältnis ein, entstehen nach §§ 1, 3 Abs. 1 BUrlG Urlaubsansprüche in beiden Arbeitsverhältnissen."
+      },
+      {
+        "satz": "§ 6 Abs. 1 BUrlG erfasst den Fall nicht, dass der Arbeitnehmer nach einer Kündigung ein anderweitiges Arbeitsverhältnis eingeht und das zuerst begründete Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist.",
+        "kennung": "E373",
+        "rn": "20",
+        "zitat": "Die Regelung des § 6 Abs. 1 BUrlG erfasst jedoch nicht den - hier vorliegenden - Fall, dass ein Arbeitnehmer nach einer Kündigung des Arbeitgebers ein anderweitiges Arbeitsverhältnis eingegangen ist und festgestellt wird, dass das zuerst begründete Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist."
+      },
+      {
+        "satz": "Kann der Arbeitnehmer die Arbeitspflichten aus beiden Arbeitsverhältnissen nicht kumulativ erfüllen, ist die Verdopplung von Urlaubsansprüchen durch Anrechnung zu vermeiden, abgeleitet aus § 11 Nr. 1 KSchG und § 615 Satz 2 BGB.",
+        "kennung": "E373",
+        "rn": "24",
+        "zitat": "Kann der Arbeitnehmer die Arbeitspflichten aus beiden Arbeitsverhältnissen nicht kumulativ erfüllen, gebietet der aus § 11 Nr. 1 KSchG und § 615 Satz 2 BGB abzuleitende Rechtsgedanke, die Verdopplung von Urlaubsansprüchen durch eine Anrechnung von Urlaubsansprüchen zu vermeiden."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Bei mehreren zeitlich nicht kollidierenden Arbeitsverhältnissen ist grundsätzlich jeder Arbeitgeber zur Urlaubsgewährung verpflichtet.",
+        "kennung": "E080",
+        "rn": "19",
+        "zitat": "Geht ein Arbeitnehmer gleichzeitig mehrere zeitlich nicht kollidierende Arbeitsverhältnisse ein, ist grundsätzlich jeder Arbeitgeber zur Urlaubsgewährung verpflichtet."
+      },
+      {
+        "satz": "Die Anrechnung setzt einen kausalen Zusammenhang zwischen dem kündigungsbedingten Freiwerden von der Arbeitspflicht und dem Erwerb von Urlaubsansprüchen im neuen Arbeitsverhältnis voraus.",
+        "kennung": "E373",
+        "rn": "26",
+        "zitat": "Eine Anrechnung von Urlaubsansprüchen setzt voraus, dass zwischen dem kündigungsbedingten - rein tatsächlichen - Freiwerden des Arbeitnehmers von der Verpflichtung, seine Arbeitspflicht in dem früheren Arbeitsverhältnis zu erfüllen, und dem Erwerb von Urlaubsansprüchen in dem neuen Arbeitsverhältnis ein kausaler Zusammenhang besteht."
+      },
+      {
+        "satz": "Im neuen Arbeitsverhältnis gewährter Urlaub, der den Anspruch gegen den ursprünglichen Arbeitgeber für dasselbe Jahr übersteigt, mindert den Anspruch im Folgejahr nicht.",
+        "kennung": "E373",
+        "rn": "31",
+        "zitat": "Ein im neuen Arbeitsverhältnis gewährter Urlaub, der den Urlaubsanspruch des Arbeitnehmers gegenüber seinem ursprünglichen Arbeitgeber für dasselbe Jahr übersteigt, vermindert nicht den Urlaubsanspruch gegenüber dem ursprünglichen Arbeitgeber im Folgejahr."
+      },
+      {
+        "satz": "Fehlen deutliche Anhaltspunkte für einen entgegenstehenden Willen der Vertragsparteien, ist neben dem gesetzlichen Mindesturlaub auch der vertragliche Mehrurlaub anzurechnen.",
+        "kennung": "E373",
+        "rn": "36",
+        "zitat": "Fehlen solche, ist davon auszugehen, dass zugunsten des Arbeitgebers nicht nur der gesetzliche Mindesturlaub, sondern auch der vertragliche Mehrurlaub anzurechnen ist."
+      }
+    ],
+    "verlauf": [
+      {
+        "satz": "Der Neunte Senat hält nicht mehr an der Rechtsprechung des Achten Senats von 1991 fest, die eine Anrechnungsbefugnis des Arbeitgebers verneinte, weil Urlaub keine Vergütung sei.",
+        "kennung": "E080",
+        "rn": "17",
+        "zitat": "Soweit der Achte Senat des Bundesarbeitsgerichts im Urteil vom 28. Februar 1991 (- 8 AZR 196/90 - zu II 4 b bb der Gründe, BAGE 67, 283) eine Anrechnungsbefugnis des Arbeitgebers mit der Begründung verneint hat, der Urlaub sei keine Vergütung, hält der nunmehr für das Urlaubsrecht allein zuständige Neunte Senat daran nicht fest."
+      }
+    ],
+    "offen": "Offen bleibt in der Akte, ob die Anrechnung auch gilt, wenn der Arbeitnehmer im Lauf einer Freistellung Urlaub von einem neuen Arbeitgeber erhält (E305 Rn. 32 lässt das ausdrücklich offen, dort fehlte die Wartezeit), und wie der Fall liegt, wenn der neue Arbeitsplatz nicht vollzeitig ist; E373 Rn. 26 nennt nur den Regelfall der Vollzeit."
+  }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "nr": "T56",
+  "thema": "Tarifliche Abweichung von nicht genannten Vorschriften",
+  "paragraf": "§ 13 Abs. 1 Satz 1",
+  "frage": "Dürfen Tarifverträge zu Lasten des Arbeitnehmers auch von Vorschriften abweichen, die nicht in der Ausnahmeliste der §§ 1, 2, 3 Abs. 1 stehen, deren Gehalt sich aber aus ihnen ergibt, etwa vom Abgeltungsanspruch?",
+  "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 1 BUrlG",
+  "klasse": "Wortlaut überholt",
+  "gewicht": "hoch",
+  "stand_datum": "2024-04-16",
+  "stand": [
+   {
+    "satz": "Von Vorschriften des BUrlG, die in § 13 Abs. 1 nicht genannt sind, darf in Tarifverträgen nicht zu Lasten der Arbeitnehmer abgewichen werden, soweit sich ihr Regelungsgehalt bereits unmittelbar aus den §§ 1, 2 und 3 Abs. 1 BUrlG ergibt.",
+    "kennung": "E360",
+    "rn": "71",
+    "zitat": "Auch von Vorschriften des BUrlG, die in § 13 Abs. 1 BUrlG nicht genannt sind, darf in Tarifverträgen nicht zu Lasten der Arbeitnehmer abgewichen werden, soweit sich ihr Regelungsgehalt bereits unmittelbar aus den Bestimmungen der §§ 1, 2 und 3 Abs. 1 BUrlG ergibt"
+   },
+   {
+    "satz": "Die Unabdingbarkeit des gesetzlichen Mindesturlaubs erstreckt sich auf den Urlaubsabgeltungsanspruch nach § 7 Abs. 4 BUrlG.",
+    "kennung": "E360",
+    "rn": "72",
+    "zitat": "Die in § 13 Abs. 1 Satz 3 BUrlG angeordnete Unabdingbarkeit des gesetzlichen Mindesturlaubs erstreckt sich auf den - vom Kläger im Streitfall geltend gemachten - Urlaubsabgeltungsanspruch iSv. § 7 Abs. 4 BUrlG"
+   },
+   {
+    "satz": "Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.",
+    "kennung": "E378",
+    "rn": "23",
+    "zitat": "Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu."
+   },
+   {
+    "satz": "Den Tarifvertragsparteien wäre es verwehrt, den gesetzlichen Urlaubsanspruch bei einem Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte zu kürzen.",
+    "kennung": "E188",
+    "rn": "16",
+    "zitat": "Dementsprechend wäre es den Tarifvertragsparteien des TV-L gemäß § 13 Abs. 1 Satz 1 BUrlG verwehrt, den gesetzlichen Urlaubsanspruch nach dem BUrlG bei einem Ausscheiden nach erfüllter Wartezeit in der zweiten Jahreshälfte zu kürzen."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Greift eine abweichende Tarifnorm mittelbar in den Regelungsbereich der §§ 1, 2 und 3 Abs. 1 BUrlG ein, ist sie insoweit unwirksam.",
+    "kennung": "E153",
+    "rn": "19",
+    "zitat": "In solchen Fällen greift die abweichende Tarifnorm im Ergebnis (mittelbar) in den Regelungsbereich der §§ 1, 2 und § 3 Abs. 1 BUrlG ein und ist damit insoweit unwirksam."
+   },
+   {
+    "satz": "Tarifvertragsparteien können eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe dies erforderlich machen.",
+    "kennung": "E374",
+    "rn": "33",
+    "zitat": "Die Tarifvertragsparteien können auch eine von § 7 Abs. 2 Satz 1 BUrlG abweichende Teilung des Urlaubs zulassen, wenn dringende betriebliche Gründe iSd. § 7 Abs. 3 Satz 2 BUrlG dies erforderlich machen"
+   }
+  ],
+  "verlauf": [],
+  "offen": "E374 beschreibt die Ausnahme in § 13 Abs. 1 Satz 1 mit „lediglich“ den §§ 1, 2 und 3 Abs. 1; wie das zur Erweiterung in E360 Rn. 71 steht, sagt die Akte nicht. Die Akte nennt keine abschließende Liste der Vorschriften, deren Gehalt sich aus §§ 1, 2, 3 Abs. 1 ergibt; belegt sind nur § 7 Abs. 4 (Abgeltung), § 7 Abs. 3 und die Zwölftelung nach § 5 Abs. 1 Buchst. c. Ob der Abgeltungsanspruch dennoch tariflichen Ausschlussfristen unterliegen kann, ist in T53 behandelt. Eine Gesetzesänderung nennt die Akte nicht."
+ }
+]

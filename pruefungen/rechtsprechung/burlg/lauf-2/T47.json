@@ -1,0 +1,116 @@
+[
+  {
+    "nr": "T47a",
+    "thema": "Begriff des durchschnittlichen Arbeitsverdienstes",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "frage": "Was gehört zum durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten dreizehn Wochen erhalten hat?",
+    "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat, mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes.",
+    "fund": true,
+    "rechtsgrundlage": "§ 11 Abs. 1 Satz 1 BUrlG, § 1 BUrlG (richtlinienkonform, Art. 7 Abs. 1 RL 2003/88/EG)",
+    "klasse": "Begriff ausgelegt",
+    "gewicht": "mittel",
+    "stand_datum": "2026-09-30",
+    "stand": [
+      {
+        "satz": "Die Höhe der Urlaubsvergütung je Zeiteinheit bemisst sich nach dem durchschnittlichen Arbeitsverdienst der letzten 13 Wochen vor Urlaubsbeginn, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger Vereinbarungen zu erfolgen hat.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Danach bemisst sich Höhe der Vergütung, die je Zeiteinheit zu zahlen ist, nach dem durchschnittlichen Arbeitsverdienst (mit Ausnahme des zusätzlich für Überstunden gezahlten Verdienstes), den der Arbeitnehmer in den letzten 13 Wochen vor dem Beginn des Urlaubs erhalten hat, sofern nicht eine andere Berechnung aufgrund gesetzlicher Bestimmungen oder nach § 13 BUrlG zulässiger kollektivrechtlicher oder vertraglicher Vereinbarungen zu erfolgen hat"
+      },
+      {
+        "satz": "Zum Arbeitsverdienst zählt jede Form der Vergütung, die als Gegenleistung für erbrachte Tätigkeiten im Referenzzeitraum gezahlt wird.",
+        "kennung": "E028",
+        "rn": "16",
+        "zitat": "Dazu zählt jede Form der Vergütung, die als Gegenleistung für erbrachte Tätigkeiten im Referenzzeitraum gezahlt wird."
+      },
+      {
+        "satz": "Der Begriff Arbeitsverdienst kennzeichnet die Gegenleistung, die der Arbeitgeber dem Arbeitnehmer für die im Abrechnungszeitraum erbrachten Dienste nach § 611 BGB geschuldet und vergütet hat.",
+        "kennung": "E030",
+        "rn": "23",
+        "zitat": "Er wird dort zur Kennzeichnung der Gegenleistung verwandt, die der Arbeitgeber dem Arbeitnehmer für die im Abrechnungszeitraum erbrachten Dienste nach § 611 BGB geschuldet und vergütet hat"
+      },
+      {
+        "satz": "Im entschiedenen Fall war der variable erfolgsabhängige Gehaltsbestandteil bei der Bemessung des Urlaubsentgelts als Teil des gewöhnlichen Arbeitsentgelts zu berücksichtigen, gleichgültig ob gesetzlicher Mindesturlaub oder vertraglicher Mehrurlaub genommen wurde.",
+        "kennung": "E312",
+        "rn": "29",
+        "zitat": "Entgegen der Annahme des Landesarbeitsgerichts ist bei der Bemessung des Urlaubsentgelts - unabhängig davon, ob der Kläger gesetzlichen Mindesturlaub oder vertraglichen Mehrurlaub in Anspruch genommen hat - der variable erfolgsabhängige Gehaltsbestandteil nach §§ 1, 11 Abs. 1 Satz 1 BUrlG als Teil seines gewöhnlichen Arbeitsentgelts, zu berücksichtigen."
+      },
+      {
+        "satz": "Im entschiedenen Fall war eine erhöhte Treueprämie bei der Berechnung des Urlaubsentgelts zu berücksichtigen.",
+        "kennung": "E207",
+        "rn": "27",
+        "zitat": "Die erhöhte Treueprämie ist auch bei Berechnung des Urlaubsentgelts zu berücksichtigen."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Vom Arbeitsverdienst ausgenommen sind Einmalzahlungen.",
+        "kennung": "E028",
+        "rn": "16",
+        "zitat": "Ausgenommen sind für Überstunden geleistete Vergütungen (§ 11 Abs. 1 Satz 1 letzter Halbsatz BUrlG) und Einmalzahlungen"
+      },
+      {
+        "satz": "Dass bei der Festlegung der Zielvorgaben Urlaubszeiten berücksichtigt sind, rechtfertigt es nicht, den individuellen variablen Gehaltsbestandteil außer Betracht zu lassen.",
+        "kennung": "E312",
+        "rn": "38",
+        "zitat": "Der Einwand der Beklagten, bei der Festlegung der Zielvorgaben seien Urlaubszeiten bereits berücksichtigt, denn die Ziele seien so festgelegt, dass eine Zielerreichung in Höhe von 100 %, auch bei Inanspruchnahme von Urlaub möglich sei, rechtfertigt es nicht, den individuellen variablen Gehaltsbestandteil außer Betracht zu lassen."
+      },
+      {
+        "satz": "Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen.",
+        "kennung": "E028",
+        "rn": "Leitsatz",
+        "zitat": "Die Tarifvertragsparteien haben nur einen eingeschränkten Gestaltungsspielraum, wenn sie für den gesetzlichen Mindesturlaub von § 11 Abs. 1 BUrlG abweichende Bemessungsregeln aufstellen."
+      }
+    ],
+    "verlauf": [],
+    "offen": "Die Akte nennt kein Kriterium, wann eine Zahlung als nicht berücksichtigungsfähige Einmalzahlung gilt (E028 Rn. 16 nennt sie nur als Ausnahme). Ob und in welchem Referenzzeitraum erfolgsabhängige Vergütung bei längeren Abrechnungszeiträumen zu berechnen ist, entscheidet die Akte nicht (E312 verweist insoweit auf die Zurückverweisung)."
+  },
+  {
+    "nr": "T47b",
+    "thema": "Nachtarbeitszuschläge und die Überstundenausnahme",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "frage": "Zählen Zuschläge wie der Nachtarbeitszuschlag zum durchschnittlichen Arbeitsverdienst, und was gilt für den ausgenommenen Überstundenverdienst?",
+    "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat, mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes.",
+    "fund": true,
+    "rechtsgrundlage": "§ 11 Abs. 1 Satz 1 BUrlG in unionsrechtskonformer Auslegung (Art. 7 RL 2003/88/EG, EuGH Hein)",
+    "klasse": "Wortlaut überholt",
+    "gewicht": "hoch",
+    "stand_datum": "2026-09-30",
+    "stand": [
+      {
+        "satz": "Aus der Durchschnittsvergütung des Bemessungszeitraums ist nur der zusätzlich für Überstunden gezahlte Arbeitsverdienst herauszunehmen.",
+        "kennung": "E346",
+        "rn": "32",
+        "zitat": "Aus der Durchschnittsvergütung des Bemessungszeitraums ist nur der zusätzlich für Überstunden gezahlte Arbeitsverdienst herauszunehmen"
+      },
+      {
+        "satz": "Zur Arbeitsvergütung zählt auch der Nachtarbeitszuschlag, soweit er im Referenzzeitraum angefallen ist.",
+        "kennung": "E346",
+        "rn": "32",
+        "zitat": "Zur Arbeitsvergütung zählt daher auch der Nachtarbeitszuschlag, soweit er im Referenzzeitraum - wie hier - angefallen ist"
+      },
+      {
+        "satz": "Die Ausklammerung von Überstunden(-zuschlägen) bei der Berechnung des Geldfaktors steht grundsätzlich im Einklang mit dem Unionsrecht.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Die damit einhergehende Ausklammerung von Überstunden(-zuschlägen) bei der Berechnung des Geldfaktors steht zwar grundsätzlich im Einklang mit dem Unionsrecht."
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Etwas anderes gilt, wenn der Arbeitnehmer arbeitsvertraglich zu weitgehend vorhersehbaren und gewöhnlichen Überstunden verpflichtet ist, deren Vergütung einen wesentlichen Teil des gesamten Arbeitsentgelts ausmacht.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Etwas anderes gilt aber, wenn der Arbeitnehmer arbeitsvertraglich verpflichtet ist, Überstunden zu leisten, die weitgehend vorhersehbar und gewöhnlich sind und deren Vergütung einen wesentlichen Teil des gesamten Arbeitsentgelts ausmacht, das er in Ausübung seiner Berufstätigkeit erhält."
+      },
+      {
+        "satz": "Aufgrund unionsrechtskonformer Auslegung liegen Überstunden im Sinne von § 11 Abs. 1 Satz 1 BUrlG nur vor, wenn der Arbeitnehmer die vertragliche Arbeitszeit nur gelegentlich anlassbezogen überschreitet.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Da in diesem Fall nach der Rechtsprechung des Gerichtshofs der Europäischen Union die Vergütung für die Überstunden in das Urlaubsentgelt einzubeziehen ist (vgl. EuGH 13. Dezember 2018 - C-385/17 - [Hein] Rn. 46 f.), liegen - aufgrund einer unionsrechtskonformen Auslegung - „Überstunden“ iSv. § 11 Abs. 1 Satz 1 BUrlG nur dann vor, wenn der Arbeitnehmer die vertragliche Arbeitszeit nur gelegentlich anlassbezogen überschreitet"
+      }
+    ],
+    "verlauf": [],
+    "offen": "E411 Rn. 24 ist in der Akte nach der Fundstellenklammer abgebrochen („[…]“); ob der Satz zur Überstundenausnahme dort weiterführt, zeigt die Akte nicht. Sie sagt nicht, ob und wie ein Nachtarbeitszuschlag für Überstunden zu behandeln ist, und nennt keine Entscheidung nach E346, die den Nachtarbeitszuschlag selbst behandelt."
+  }
+]

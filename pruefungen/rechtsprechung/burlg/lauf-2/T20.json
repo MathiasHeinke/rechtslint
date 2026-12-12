@@ -1,0 +1,74 @@
+[
+ {
+  "nr": "T20",
+  "thema": "Beweislast für Vorurlaub und Beweiswert der Urlaubsbescheinigung",
+  "paragraf": "§ 6 Abs. 1, 2",
+  "frage": "Wer muss im Prozess darlegen und beweisen, ob der frühere Arbeitgeber im laufenden Kalenderjahr bereits Urlaub gewährt hat, und welchen Beweiswert hat die Urlaubsbescheinigung?",
+  "wortlaut_zitat": "Der Anspruch auf Urlaub besteht nicht, soweit dem Arbeitnehmer für das laufende Kalenderjahr bereits von einem früheren Arbeitgeber Urlaub gewährt worden ist.",
+  "fund": true,
+  "rechtsgrundlage": "§ 6 Abs. 1 und 2 BUrlG (für das Bestreiten ergänzend § 138 Abs. 4 ZPO)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2014-12-16",
+  "stand": [
+   {
+    "satz": "§ 6 Abs. 1 BUrlG ist nach dem BAG eine negative Anspruchsvoraussetzung.",
+    "kennung": "E155",
+    "rn": "38",
+    "zitat": "In § 6 Abs. 1 BUrlG formuliert das Gesetz eine negative Anspruchsvoraussetzung."
+   },
+   {
+    "satz": "Der Arbeitnehmer muss darlegen und gegebenenfalls beweisen, dass die Anrechnungsvoraussetzungen des § 6 Abs. 1 BUrlG nicht vorliegen.",
+    "kennung": "E155",
+    "rn": "38",
+    "zitat": "Dem Arbeitnehmer als Gläubiger des Urlaubsanspruchs obliegt es, darzulegen und gegebenenfalls zu beweisen, dass die Voraussetzungen, unter denen § 6 Abs. 1 BUrlG eine Anrechnung bereits gewährten Urlaubs vorsieht, nicht vorliegen."
+   },
+   {
+    "satz": "Es gelten die Grundsätze der abgestuften Darlegungs- und Beweislast.",
+    "kennung": "E155",
+    "rn": "40",
+    "zitat": "Es gelten die Grundsätze der abgestuften Darlegungs- und Beweislast."
+   },
+   {
+    "satz": "Bestreitet der Arbeitgeber den Vortrag des Arbeitnehmers, auch mit Nichtwissen, muss der Arbeitnehmer seine Darlegungen substanziieren.",
+    "kennung": "E155",
+    "rn": "40",
+    "zitat": "Bestreitet der Arbeitgeber den Vortrag des Arbeitnehmers - gegebenenfalls mit Nichtwissen (§ 138 Abs. 4 ZPO) -, hat der Arbeitnehmer seine Darlegungen zu substanziieren."
+   },
+   {
+    "satz": "Als Beweismittel kommt neben anderen insbesondere die Urlaubsbescheinigung nach § 6 Abs. 2 BUrlG in Betracht.",
+    "kennung": "E155",
+    "rn": "40",
+    "zitat": "Neben anderen Beweismitteln kommt hierbei insbesondere die Urlaubsbescheinigung gemäß § 6 Abs. 2 BUrlG in Betracht."
+   },
+   {
+    "satz": "Legt der Arbeitnehmer eine Urlaubsbescheinigung vor, muss der Arbeitgeber deren besonderen Beweiswert durch konkreten Sachvortrag erschüttern.",
+    "kennung": "E155",
+    "rn": "40",
+    "zitat": "Legt der Arbeitnehmer eine solche vor, obliegt es dem Arbeitgeber, den besonderen Beweiswert dieser Bescheinigung, der in § 6 Abs. 2 BUrlG zum Ausdruck kommt, durch konkreten Sachvortrag zu erschüttern."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Bei aufeinanderfolgenden Arbeitsverhältnissen schließt § 6 Abs. 1 BUrlG den Anspruch im neuen Arbeitsverhältnis nur aus, wenn früher Urlaub erfüllt wurde und im neuen Arbeitsverhältnis kein höherer Anspruch entsteht.",
+    "kennung": "E155",
+    "rn": "37",
+    "zitat": "Bei aufeinanderfolgenden Arbeitsverhältnissen wird durch § 6 Abs. 1 BUrlG der Anspruch im neuen Arbeitsverhältnis ganz oder teilweise ausgeschlossen, wenn Urlaubsansprüche des Arbeitnehmers bereits im früheren Arbeitsverhältnis erfüllt worden sind und auch im neuen Arbeitsverhältnis kein Anspruch auf eine höhere Anzahl von Urlaubstagen als im früheren Arbeitsverhältnis entsteht"
+   },
+   {
+    "satz": "Es genügt nicht, dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand.",
+    "kennung": "E155",
+    "rn": "37",
+    "zitat": "Es genügt allerdings nicht, dass dem Arbeitnehmer gegen den früheren Arbeitgeber nur ein Anspruch auf Urlaub zustand"
+   },
+   {
+    "satz": "Ein Doppelarbeitsverhältnis wird von § 6 Abs. 1 BUrlG nicht erfasst.",
+    "kennung": "E373",
+    "rn": "20",
+    "zitat": "In einem solchen Fall liegt ein Doppelarbeitsverhältnis vor, das von dem Regelungsbereich des § 6 Abs. 1 BUrlG nicht erfasst wird"
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung nach 2014, die die Beweislast oder den Beweiswert der Bescheinigung erneut behandelt. Ob ein ausdrücklich eingeräumter Beweiswert der Bescheinigung auch ohne Vortrag des Arbeitgebers trägt, sagt die Akte nicht. Rn. 39 beschreibt die frühere Einordnung als rechtshindernde Einwendung nur als bisherige Ansicht, ohne eine förmliche Aufgabe auszusprechen."
+ }
+]

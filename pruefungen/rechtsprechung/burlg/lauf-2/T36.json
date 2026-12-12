@@ -1,0 +1,81 @@
+[
+ {
+  "nr": "T36",
+  "thema": "Beendigung des Arbeitsverhältnisses im Sinne des § 7 Abs. 4",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Wann ist das Arbeitsverhältnis im Sinne des § 7 Abs. 4 BUrlG beendet, und welcher Urlaub ist dann abzugelten?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 4 BUrlG; zum Verzicht § 13 Abs. 1 Satz 3 BUrlG und Art. 7 Abs. 2 Richtlinie 2003/88/EG",
+  "klasse": "Begriff ausgelegt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+   {
+    "satz": "Maßgeblich ist die rechtliche Beendigung des Arbeitsverhältnisses.",
+    "kennung": "E397",
+    "rn": "14",
+    "zitat": "Gemäß § 7 Abs. 4 BUrlG ist Urlaub abzugelten, der wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden kann. Darunter ist dessen rechtliche Beendigung zu verstehen"
+   },
+   {
+    "satz": "Das Arbeitsverhältnis endet erst mit der Beendigung des Arbeitsvertrags.",
+    "kennung": "E397",
+    "rn": "22",
+    "zitat": "Mit dem Begriff „Arbeitsverhältnis“ werden zusammenfassend die Rechtsbeziehungen zwischen Arbeitgeber und Arbeitnehmer bezeichnet, die regelmäßig durch einen Arbeitsvertrag begründet werden. Das Arbeitsverhältnis endet iSv. § 7 Abs. 4 BUrlG daher erst mit der Beendigung des Arbeitsvertrags"
+   },
+   {
+    "satz": "Der Abgeltungsanspruch setzt voraus, dass bei rechtlicher Beendigung offene Urlaubsansprüche bestehen, die wegen der Beendigung nicht mehr erfüllt werden können.",
+    "kennung": "E389",
+    "rn": "10",
+    "zitat": "Der Anspruch setzt voraus, dass zum Zeitpunkt der rechtlichen Beendigung des Arbeitsverhältnisses offene Urlaubsansprüche bestehen, die nicht mehr erfüllt werden können, weil das Arbeitsverhältnis beendet ist"
+   },
+   {
+    "satz": "Ein Altersteilzeitarbeitsverhältnis endet zum vereinbarten Endtermin und nicht schon mit dem Übergang in die Freistellungsphase.",
+    "kennung": "E100",
+    "rn": "19",
+    "zitat": "Ist das Arbeitsverhältnis ein Altersteilzeitarbeitsverhältnis, endet es zum vereinbarten Endtermin und nicht bereits mit dem Übergang von der Arbeits- in die Freistellungsphase"
+   },
+   {
+    "satz": "Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nach § 7 Abs. 4 BUrlG.",
+    "kennung": "E215",
+    "rn": "11",
+    "zitat": "Der Anspruch auf Abgeltung von Ersatzurlaub richtet sich nach den Vorgaben des § 7 Abs. 4 BUrlG."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Der Abgeltungsanspruch entsteht mit der Beendigung und wird dann fällig; § 7 Abs. 4 BUrlG bestimmt aber keine Leistungszeit nach dem Kalender.",
+    "kennung": "E397",
+    "rn": "35",
+    "zitat": "Der Anspruch eines Arbeitnehmers auf Abgeltung des nicht erfüllten Urlaubs entsteht mit der Beendigung des Arbeitsverhältnisses und wird zu diesem Zeitpunkt fällig. § 7 Abs. 4 BUrlG enthält jedoch keine Bestimmung einer Leistungszeit iSd. § 286 Abs. 2 Nr. 1 BGB"
+   },
+   {
+    "satz": "Im bestehenden Arbeitsverhältnis kann über den gesetzlichen Mindesturlaub nicht durch Erlassvertrag oder negatives Schuldanerkenntnis verfügt werden.",
+    "kennung": "E397",
+    "rn": "21",
+    "zitat": "Im bestehenden Arbeitsverhältnis können die Parteien über einen Anspruch auf gesetzlichen Mindesturlaub nicht wirksam durch Erlassvertrag oder konstitutives negatives Schuldanerkenntnis verfügen."
+   },
+   {
+    "satz": "Auch über den erst künftig entstehenden Abgeltungsanspruch kann im laufenden Arbeitsverhältnis nicht verfügt werden, selbst wenn die Beendigung feststeht.",
+    "kennung": "E397",
+    "rn": "23",
+    "zitat": "Im laufenden Arbeitsverhältnis kann der Arbeitnehmer selbst dann nicht über einen erst künftig - mit der rechtlichen Beendigung des Arbeitsverhältnisses - entstehenden Anspruch auf Abgeltung des gesetzlichen Mindesturlaubs disponieren, wenn die Beendigung des Arbeitsverhältnisses bereits feststeht"
+   },
+   {
+    "satz": "Wer mit dem Ende des Urlaubsjahres oder Übertragungszeitraums ausscheidet und dessen Urlaub wegen Fristablaufs verfällt, hat keinen Abgeltungsanspruch.",
+    "kennung": "E258",
+    "rn": "11",
+    "zitat": "Dementsprechend steht dem Arbeitnehmer ein Anspruch auf Urlaubsabgeltung nach § 7 Abs. 4 BUrlG nicht zu, wenn er mit dem Ende des Urlaubsjahres oder Übertragungszeitraums aus dem Arbeitsverhältnis ausscheidet und der nicht genommene Urlaub wegen Fristablaufs verfällt"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Ersatzurlaubsanspruch in Geld folgt nicht mehr aus § 251 Abs. 1 BGB; daran hält der Senat nicht mehr fest.",
+    "kennung": "E215",
+    "rn": "11",
+    "zitat": "Soweit der Senat in der Vergangenheit angenommen hat, der an die Stelle des Ersatzurlaubsanspruchs tretende Schadensersatzanspruch in Geld ergäbe sich aus § 251 Abs. 1 BGB (vgl. BAG 6. August 2013 - 9 AZR 956/11 - Rn. 20; 20. April 2012 - 9 AZR 504/10 - Rn. 12), wird daran nicht festgehalten."
+   }
+  ],
+  "offen": "Die Akte enthält außer der Altersteilzeit keine Entscheidung zu anderen Beendigungsformen (etwa Tod, Betriebsübergang, Aufhebungsvertrag mit Freistellung)."
+ }
+]

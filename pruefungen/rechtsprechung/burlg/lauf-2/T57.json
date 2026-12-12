@@ -1,0 +1,80 @@
+[
+  {
+    "nr": "T57",
+    "thema": "Rechtsfolge tariflicher Verstöße gegen die Unabdingbarkeit",
+    "paragraf": "§ 13 Abs. 1 Satz 1",
+    "frage": "Welche Rechtsfolge hat der Verstoß einer Tarifnorm gegen die Unabdingbarkeit, wenn sie Mindest- und Mehrurlaub gemeinsam regelt?",
+    "wortlaut_zitat": "Von den vorstehenden Vorschriften mit Ausnahme der §§ 1, 2 und 3 Abs. 1 kann in Tarifverträgen abgewichen werden.",
+    "fund": false,
+    "rechtsgrundlage": "§ 134 BGB (Verbotsgesetz § 13 Abs. 1 BUrlG); Teilnichtigkeit nach allgemeinem Tarifvertragsrecht, § 139 BGB nicht anwendbar",
+    "klasse": null,
+    "gewicht": null,
+    "stand_datum": "2024-04-16",
+    "stand": [
+      {
+        "satz": "Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu.",
+        "kennung": "E378",
+        "rn": "23",
+        "zitat": "Eine Verminderung des gesetzlichen Mindesturlaubs lässt § 13 Abs. 1 Satz 1 BUrlG nicht zu."
+      },
+      {
+        "satz": "Der Verstoß gegen §§ 1, 2 und 3 Abs. 1 BUrlG führt lediglich zur Teilunwirksamkeit der tariflichen Regelung nach § 13 Abs. 1 Satz 1 BUrlG in Verbindung mit § 134 BGB.",
+        "kennung": "E297",
+        "rn": "26",
+        "zitat": "Der Verstoß gegen §§ 1, 2 und 3 Abs. 1 BUrlG führt lediglich zur Teilunwirksamkeit der tariflichen Regelung gemäß § 13 Abs. 1 Satz 1 BUrlG iVm. § 134 BGB."
+      },
+      {
+        "satz": "Die Nichtigkeit der Tarifbestimmung ist auf den gesetzlichen Mindesturlaub beschränkt und lässt die Wirksamkeit der Tarifnorm im Übrigen unberührt.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "Entgegen der Auffassung des Klägers ist die Nichtigkeit der Tarifbestimmung (§ 13 Abs. 1 Satz 3 BUrlG) auf den gesetzlichen Mindesturlaub beschränkt und lässt die Wirksamkeit der Tarifnorm des § 17 Nr. 5 Abs. 2 MTV im Übrigen unberührt."
+      },
+      {
+        "satz": "§ 139 BGB findet auf Tarifverträge keine Anwendung.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "§ 139 BGB findet auf Tarifverträge keine Anwendung."
+      },
+      {
+        "satz": "Maßgebend ist, ob der Tarifvertrag ohne die unwirksame Bestimmung noch eine sinnvolle, in sich geschlossene Regelung enthält.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "Maßgebend ist vielmehr, ob der Tarifvertrag ohne die unwirksame Bestimmung noch eine sinnvolle, in sich geschlossene Regelung enthält."
+      },
+      {
+        "satz": "Dieser Grundsatz gilt auch, wenn die Tarifnorm nicht zwischen gesetzlichem Mindesturlaub und Mehrurlaub differenziert.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "Dieser Grundsatz gilt auch für den vorliegenden Fall, in dem § 17 Nr. 5 Abs. 2 MTV nicht zwischen dem gesetzlichen Mindesturlaub und dem Mehrurlaub differenziert."
+      },
+      {
+        "satz": "Im Übrigen bleibt die tarifliche Regelung wirksam, weil sich der Schutzbereich der §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG nicht auf den tariflichen Mehrurlaub erstreckt.",
+        "kennung": "E297",
+        "rn": "26",
+        "zitat": "Im Übrigen bleibt sie wirksam (vgl. BAG 14. Februar 2017 - 9 AZR 386/16 - Rn. 23 ; 19. Januar 2016 - 9 AZR 507/14 - Rn. 19; 12. November 2013 - 9 AZR 551/12 - Rn. 13), weil sich der Schutzbereich von §§ 1, 3 Abs. 1, § 13 Abs. 1 Satz 1 BUrlG, ebenso wie der von Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC, nicht auf den tariflichen Mehrurlaub erstreckt"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Eine Unwirksamkeit des gesamten Tarifvertrags kann bei Nichtigkeit einzelner Tarifbestimmungen nur ausnahmsweise angenommen werden.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "Eine Unwirksamkeit des gesamten Tarifvertrags kann bei Nichtigkeit einzelner Tarifbestimmungen nur ausnahmsweise angenommen werden"
+      },
+      {
+        "satz": "Im entschiedenen Fall behält die Tarifnorm selbst bei teilweiser Unwirksamkeit bezogen auf den tariflichen Mehrurlaub eine sinnvolle, in sich geschlossene Regelung.",
+        "kennung": "E378",
+        "rn": "24",
+        "zitat": "Selbst bei einer teilweisen Unwirksamkeit behält die Tarifnorm bezogen auf den tariflichen Mehrurlaub eine sinnvolle, in sich geschlossene Regelung"
+      },
+      {
+        "satz": "Im entschiedenen Fall bleibt der gesetzliche Mindesturlaub von der unwirksamen Tarifregelung unberührt.",
+        "kennung": "E378",
+        "rn": "36",
+        "zitat": "Allerdings bleibt der ihm für das gesamte Jahr 2021 zustehende gesetzliche Mindesturlaub iHv. 20 Arbeitstage von der Regelung des § 17 Nr. 5 MTV unberührt."
+      }
+    ],
+    "verlauf": [],
+    "offen": "E378 Rn. 24 nennt für die Nichtigkeit § 13 Abs. 1 Satz 3, Rn. 23 und E297 Rn. 26 nennen Satz 1; die Akte klärt den Unterschied nicht. Sie nennt kein Beispiel, in dem die Restnorm für den Mehrurlaub keine sinnvolle Regelung mehr enthielte, und keine Entscheidung zu einem Tarifvertrag mit abweichender Kürzungsfolge für den Mehrurlaub außerhalb der Fälle E378, E326 und E297."
+  }
+]

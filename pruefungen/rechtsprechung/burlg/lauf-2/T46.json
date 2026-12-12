@@ -1,0 +1,80 @@
+[
+  {
+    "nr": "T46",
+    "thema": "Zeitfaktor des Urlaubsentgelts: alle ausfallenden Stunden einschließlich Mehrarbeit",
+    "paragraf": "§ 11 Abs. 1 Satz 1",
+    "frage": "Für wie viele Stunden je Urlaubstag ist Urlaubsentgelt zu zahlen, und zählen Mehrarbeitsstunden dazu?",
+    "wortlaut_zitat": "Das Urlaubsentgelt bemißt sich nach dem durchschnittlichen Arbeitsverdienst, das der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat, mit Ausnahme des zusätzlich für Überstunden gezahlten Arbeitsverdienstes.",
+    "fund": true,
+    "rechtsgrundlage": "§ 1 BUrlG (Zeitfaktor), § 13 Abs. 1 BUrlG",
+    "klasse": "Lücke gefüllt",
+    "gewicht": "mittel",
+    "stand_datum": "2026-09-30",
+    "stand": [
+      {
+        "satz": "Das Urlaubsentgelt errechnet sich aus Zeitfaktor mal Geldfaktor.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Nach den Vorgaben des Bundesurlaubsgesetzes errechnet sich das Urlaubsentgelt aus einer Multiplikation von Zeit- und Geldfaktor."
+      },
+      {
+        "satz": "Der Zeitfaktor, der zum unabdingbaren Teil der Bezahlung nach § 1 BUrlG gehört, bestimmt sich nach der am Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Der - zum unabdingbaren Teil der Bezahlung iSd. § 1 BUrlG gehörende (vgl. BAG 3. Juni 2025 - 9 AZR 137/24 - Rn. 15; 20. November 2018 - 9 AZR 349/18 - Rn. 31) - Zeitfaktor bestimmt sich nach der am jeweiligen Urlaubstag infolge der Freistellung ausfallenden Arbeitszeit."
+      },
+      {
+        "satz": "Der Arbeitgeber hat die Stunden zu vergüten, die der Arbeitnehmer ohne die Befreiung von der Arbeitspflicht gearbeitet hätte.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Der Arbeitgeber hat die Arbeitsstunden zu vergüten, die der Arbeitnehmer während des Urlaubs gearbeitet hätte, wäre er an diesen Tagen nicht von seiner Arbeitspflicht befreit worden"
+      },
+      {
+        "satz": "Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, sind beim Zeitfaktor zwingend zu berücksichtigen.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Dabei sind auch Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen"
+      },
+      {
+        "satz": "Die Vergütung der ausfallenden Zeit je Zeiteinheit (Geldfaktor) richtet sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Wie die infolge Urlaubs ausfallende Arbeitszeit zu vergüten ist (sog. Geldfaktor), richtet sich nach dem in § 11 Abs. 1 BUrlG geregelten Referenzprinzip"
+      }
+    ],
+    "grenzen": [
+      {
+        "satz": "Der Zeitfaktor kann selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden.",
+        "kennung": "E249",
+        "rn": "31",
+        "zitat": "Deshalb kann der Zeitfaktor, der zugleich auch den Multiplikator für das Urlaubsentgelt iSd. § 11 BUrlG darstellt, selbst von den Tarifvertragsparteien nicht zulasten des Arbeitnehmers verändert werden."
+      },
+      {
+        "satz": "Die zwingende Berücksichtigung von Mehrarbeitsstunden beim Zeitfaktor ist für den gesetzlichen Mindesturlaub festgestellt.",
+        "kennung": "E230",
+        "rn": "16",
+        "zitat": "Soweit der gesetzliche Mindesturlaub betroffen ist, sind danach beim Zeitfaktor gemäß § 1 BUrlG, § 611 Abs. 1 BGB Mehrarbeitsstunden, die am jeweiligen Urlaubstag angefallen wären, zwingend zu berücksichtigen."
+      },
+      {
+        "satz": "Die Ausklammerung von Überstunden beim Geldfaktor steht grundsätzlich im Einklang mit dem Unionsrecht.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Die damit einhergehende Ausklammerung von Überstunden(-zuschlägen) bei der Berechnung des Geldfaktors steht zwar grundsätzlich im Einklang mit dem Unionsrecht."
+      },
+      {
+        "satz": "Bei vorhersehbaren, gewöhnlichen und wesentlichen Überstunden liegen Überstunden im Sinne des § 11 Abs. 1 Satz 1 BUrlG nur vor, wenn die vertragliche Arbeitszeit lediglich gelegentlich anlassbezogen überschritten wird.",
+        "kennung": "E411",
+        "rn": "24",
+        "zitat": "Da in diesem Fall nach der Rechtsprechung des Gerichtshofs der Europäischen Union die Vergütung für die Überstunden in das Urlaubsentgelt einzubeziehen ist (vgl. EuGH 13. Dezember 2018 - C-385/17 - [Hein] Rn. 46 f.), liegen - aufgrund einer unionsrechtskonformen Auslegung - „Überstunden“ iSv. § 11 Abs. 1 Satz 1 BUrlG nur dann vor, wenn der Arbeitnehmer die vertragliche Arbeitszeit nur gelegentlich anlassbezogen überschreitet"
+      },
+      {
+        "satz": "Die urlaubsbedingt ausfallende Zeit von Betriebsratsarbeit außerhalb der individuellen Arbeitszeit, für die eine Abgeltung zu leisten wäre, ist bei der Bemessung des Urlaubsentgelts einzubeziehen.",
+        "kennung": "E224",
+        "rn": "Leitsatz",
+        "zitat": "Die urlaubsbedingt ausfallende Zeit der Betriebsratsarbeit außerhalb der individuellen Arbeitszeit des Betriebsratsmitglieds für die nach § 37 Abs. 3 Satz 3 Halbs. 2 BetrVG eine Abgeltung vom Arbeitgeber zu leisten wäre, ist bei der Bemessung des Urlaubsentgelts iSv. § 11 Abs. 1 BUrlG einzubeziehen."
+      }
+    ],
+    "verlauf": [],
+    "offen": "E411 ist in der Akte nur auszugsweise wiedergegeben (Rn. 24 bricht ab). Der Wortlaut des § 11 Abs. 1 Satz 1 regelt nach der Akte nur den Geldfaktor; ob die Abgrenzung gewöhnlicher gegenüber gelegentlichen Überstunden weiter konkretisiert wird, beantwortet die Akte nicht."
+  }
+]

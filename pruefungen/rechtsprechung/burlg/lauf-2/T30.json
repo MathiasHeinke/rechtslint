@@ -1,0 +1,22 @@
+[{
+  "nr": "T30",
+  "thema": "Urlaubsgewährung im Vorgriff auf das nächste Urlaubsjahr",
+  "paragraf": "§ 7 Abs. 3 Satz 1",
+  "frage": "Kann Urlaub im Vorgriff auf das kommende Urlaubsjahr gewährt werden?",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 3 Satz 1 BUrlG",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "niedrig",
+  "stand_datum": "2023-12-05",
+  "stand": [
+    {"satz": "Nach dem jüngsten Senatsurteil der Akte ist eine Urlaubsgewährung im Vorgriff auf das nächste Urlaubsjahr nicht zulässig.", "kennung": "E373", "rn": "32", "zitat": "Ebenso wenig wie eine Urlaubsgewährung im Vorgriff auf das nächste Urlaubsjahr zulässig ist, kann zu viel gewährter Urlaub des Vorjahres auf den Urlaubsanspruch des nächsten Jahres angerechnet werden"},
+    {"satz": "Die Bindung des Urlaubs an das Kalenderjahr soll sicherstellen, dass der Erholungszweck in jedem Jahr erfüllt wird.", "kennung": "E373", "rn": "32", "zitat": "Durch die Bindung des Urlaubs an das Kalenderjahr soll gewährleistet werden, dass der Erholungszweck in jedem Jahr erfüllt wird."}
+  ],
+  "grenzen": [
+    {"satz": "Älter: Der 9. Senat hielt 2011 bei einer jahresübergreifenden Kündigungsfrist eine Freistellungserklärung zur Urlaubserfüllung im Vorgriff auf das Urlaubsjahr für zulässig, soweit kein abweichender Festlegungswunsch des Arbeitnehmers verbindlich ist.", "kennung": "E057", "rn": "Leitsatz", "zitat": "1. Bei einer jahresübergreifenden Kündigungsfrist kann der Arbeitgeber die Freistellungserklärung zum Zweck der Erfüllung des Urlaubsanspruchs auch - soweit kein abweichender Festlegungswunsch des Arbeitnehmers verbindlich ist - im Vorgriff auf das Urlaubsjahr abgeben."},
+    {"satz": "Älter: In diesem Fall trat der Erfüllungserfolg erst ein, wenn der Arbeitnehmer den Urlaub im Folgejahr tatsächlich antrat.", "kennung": "E057", "rn": "18", "zitat": "Der Erfüllungserfolg tritt in einem solchen Falle erst ein, indem der Arbeitnehmer den Urlaub im Folgejahr tatsächlich antritt."}
+  ],
+  "verlauf": [],
+  "offen": "E373 (2023) erwähnt den Vorgriff nur beiläufig im Zusammenhang mit der Anrechnung zu viel gewährten Urlaubs und nimmt auf E057 (2011) nicht Bezug; eine Randnummer, die E057 ausdrücklich aufgibt, enthält die Akte nicht. Die Akte beantwortet daher nicht, ob die Freistellungserklärung im Vorgriff bei jahresübergreifender Kündigungsfrist noch gilt."
+}]

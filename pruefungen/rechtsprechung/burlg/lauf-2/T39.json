@@ -1,0 +1,62 @@
+[
+ {
+  "nr": "T39",
+  "thema": "Verjährung des Abgeltungsanspruchs",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Verjährt der Anspruch auf Urlaubsabgeltung und wann beginnt die Verjährungsfrist?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": false,
+  "rechtsgrundlage": "§§ 194 Abs. 1, 195, 199 Abs. 1 BGB; Art. 14 Abs. 1 Satz 1, Art. 2 Abs. 1 iVm. Art. 20 Abs. 3 GG",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2023-01-31",
+  "stand": [
+   {
+    "satz": "Der Abgeltungsanspruch verjährt.",
+    "kennung": "E359",
+    "rn": "17",
+    "zitat": "Der Anspruch eines Arbeitnehmers auf Urlaubsabgeltung unterliegt der Verjährung."
+   },
+   {
+    "satz": "Die dreijährige Verjährungsfrist beginnt in der Regel mit dem Ende des Jahres, in dem der Arbeitnehmer ausscheidet.",
+    "kennung": "E359",
+    "rn": "17",
+    "zitat": "Die dreijährige Verjährungsfrist (§ 195 BGB) beginnt in der Regel mit dem Ende des Jahres, in dem der Arbeitnehmer aus dem Arbeitsverhältnis ausscheidet (§ 199 Abs. 1 BGB)."
+   },
+   {
+    "satz": "Der Fristbeginn mit dem Ende des Beendigungsjahres gilt unabhängig davon, ob der Arbeitgeber zuvor seinen Mitwirkungsobliegenheiten genügt hat.",
+    "kennung": "E359",
+    "rn": "Leitsatz",
+    "zitat": "Dies gilt unabhängig davon, ob der Arbeitgeber zuvor seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub im laufenden Arbeitsverhältnis genügt hat."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Die Frist ist gehemmt, solange die Erhebung einer Klage wegen des Eigentumsschutzes und des Anspruchs auf effektiven Rechtsschutz als unzumutbar erscheint.",
+    "kennung": "E359",
+    "rn": "17",
+    "zitat": "Die Frist ist allerdings gehemmt, solange der verfassungsrechtliche Schutz des Eigentums (Art. 14 Abs. 1 Satz 1 GG) und der Anspruch des Arbeitnehmers auf effektiven Rechtsschutz (Art. 2 Abs. 1 GG iVm. Art. 20 Abs. 3 GG) die Erhebung einer Klage als unzumutbar erscheinen lassen."
+   },
+   {
+    "satz": "Altfälle: Stand der Durchsetzung die frühere Verfallsrechtsprechung des Senats entgegen, begann die Frist ausnahmsweise erst mit dem Ende des Jahres 2018.",
+    "kennung": "E359",
+    "rn": "36",
+    "zitat": "In den Fällen, in denen der Durchsetzung des Abgeltungsanspruchs die gegenteilige Rechtsprechung des Senats zum Verfall von Urlaubsansprüchen entgegenstand, begann die Verjährungsfrist ausnahmsweise erst mit dem Ende des Jahres 2018."
+   },
+   {
+    "satz": "Im entschiedenen Fall begann die Frist für den Urlaub des Beendigungsjahres 2015 mit dem Ende des Jahres 2015.",
+    "kennung": "E359",
+    "rn": "62",
+    "zitat": "Anders als hinsichtlich der Abgeltung des Urlaubs aus den Jahren 2010 bis 2014 begann die dreijährige Verjährungsfrist für die Abgeltung des Urlaubs aus dem Jahr 2015 mit dem Ende des Jahres 2015."
+   },
+   {
+    "satz": "Nach Beendigung des Arbeitsverhältnisses trifft den Arbeitgeber die Mitwirkungsobliegenheit nicht mehr.",
+    "kennung": "E359",
+    "rn": "42",
+    "zitat": "Ist das Arbeitsverhältnis beendet, trifft den Arbeitgeber nicht mehr die Obliegenheit, daran mitzuwirken, dass der Arbeitnehmer seinen Urlaub tatsächlich in Anspruch nimmt."
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte enthält keine Entscheidung nach dem 31.01.2023 zur Verjährung der Abgeltung; ob und wie der Fristbeginn bei Beendigung nach 2018 anders zu beurteilen ist, sagt sie nicht. Zur Hemmung nennt sie nur die Unzumutbarkeit der Klage vor dem 6.11.2018, keine weiteren Fallgruppen."
+ }
+]

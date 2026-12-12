@@ -1,0 +1,62 @@
+[
+ {
+  "nr": "T60",
+  "thema": "Kein Abkauf des Mindesturlaubs im bestehenden Arbeitsverhältnis",
+  "paragraf": "§ 13 Abs. 1 Satz 3",
+  "frage": "Darf gesetzlicher Mindesturlaub im bestehenden Arbeitsverhältnis finanziell abgegolten werden?",
+  "wortlaut_zitat": "Im übrigen kann, abgesehen von § 7 Abs. 2 Satz 2, von den Bestimmungen dieses Gesetzes nicht zuungunsten des Arbeitnehmers abgewichen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§ 13 Abs. 1 Satz 3 BUrlG iVm. § 7 Abs. 4 BUrlG, § 134 BGB",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+   {
+    "satz": "§ 13 Abs. 1 Satz 3 BUrlG stellt sicher, dass der Arbeitnehmer im laufenden Arbeitsverhältnis Anspruch auf den gesetzlichen Mindesturlaub hat.",
+    "kennung": "E397",
+    "rn": "18",
+    "zitat": "Sie stellt sicher, dass der Arbeitnehmer im laufenden Arbeitsverhältnis Anspruch auf den gesetzlichen Mindesturlaub hat."
+   },
+   {
+    "satz": "Der Schutzzweck würde verfehlt, wenn Urlaub oder Urlaubsabgeltung während des Arbeitsverhältnisses durch Vereinbarung ausgeschlossen oder beschränkt werden könnte.",
+    "kennung": "E397",
+    "rn": "18",
+    "zitat": "Der gesetzliche Schutzzweck würde verfehlt, wenn der Anspruch auf Urlaub oder Urlaubsabgeltung während des Arbeitsverhältnisses durch eine rechtsgeschäftliche Vereinbarung der Arbeitsvertragsparteien ausgeschlossen oder beschränkt werden könnte"
+   },
+   {
+    "satz": "Im bestehenden Arbeitsverhältnis kann der Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen.",
+    "kennung": "E397",
+    "rn": "17",
+    "zitat": "Im bestehenden Arbeitsverhältnis kann ein Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen (vgl. dagegen zur grundsätzlich zulässigen rechtsgeschäftlichen Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung BAG 14. Mai 2013 - 9 AZR 844/11 - Rn. 12 ff., BAGE 145, 107)."
+   },
+   {
+    "satz": "Die finanzielle Abgeltung des nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis ist grundsätzlich verboten.",
+    "kennung": "E069",
+    "rn": "45",
+    "zitat": "Darüber hinaus ist die finanzielle Abgeltung des nicht verfallenen gesetzlichen Mindesturlaubs im bestehenden Arbeitsverhältnis grundsätzlich verboten."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Eine rechtsgeschäftliche Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung ist nach dem Verweis grundsätzlich zulässig.",
+    "kennung": "E397",
+    "rn": "17",
+    "zitat": "Im bestehenden Arbeitsverhältnis kann ein Arbeitnehmer auch durch gerichtlichen Vergleich nicht über seinen gesetzlichen Mindesturlaub verfügen (vgl. dagegen zur grundsätzlich zulässigen rechtsgeschäftlichen Einschränkung des bereits entstandenen Anspruchs auf Urlaubsabgeltung BAG 14. Mai 2013 - 9 AZR 844/11 - Rn. 12 ff., BAGE 145, 107)."
+   },
+   {
+    "satz": "Über den gesetzlichen Mindesturlaub hinausgehende Urlaubsansprüche können die Arbeitsvertragsparteien frei regeln.",
+    "kennung": "E359",
+    "rn": "50",
+    "zitat": "Während der Anspruch auf den gesetzlichen Mindesturlaub arbeitsvertraglichen Dispositionen entzogen ist, die sich zuungunsten des Arbeitnehmers auswirken (§ 13 Abs. 1 Satz 3 BUrlG), können die Arbeitsvertragsparteien Urlaubsansprüche, die den von Art. 7 Abs. 1 der Richtlinie 2003/88/EG gewährleisteten und von §§ 1, 3 Abs. 1 BUrlG begründeten Anspruch auf Mindestjahresurlaub von vier Wochen übersteigen, frei regeln."
+   },
+   {
+    "satz": "Der gesetzliche Mindestschutz ist auch einer tariflichen Ausgestaltung zu Ungunsten der Arbeitnehmer entzogen.",
+    "kennung": "E360",
+    "rn": "72",
+    "zitat": "Der gesetzliche Mindestschutz ist einer tariflichen Ausgestaltung zu Ungunsten der Arbeitnehmer entzogen"
+   }
+  ],
+  "verlauf": [],
+  "offen": "Die Akte beantwortet nicht, ob und wie weit der bereits entstandene Abgeltungsanspruch vertraglich beschränkt werden darf; sie verweist dazu nur auf BAG 14. Mai 2013 - 9 AZR 844/11, dessen Gründe nicht enthalten sind. E233 (BSG) behandelt den vorzeitigen Abkauf nur sozialrechtlich (Hinzuverdienst) und nennt das gesetzliche Verbot dort nebenbei. Rn. 45 in E069 stützt das Verbot zusätzlich auf Art. 7 Abs. 2 der Richtlinie 2003/88/EG."
+ }
+]

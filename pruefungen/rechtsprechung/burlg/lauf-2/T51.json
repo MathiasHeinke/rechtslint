@@ -1,0 +1,45 @@
+[
+ {
+  "nr": "T51",
+  "thema": "Fälligkeit des Urlaubsentgelts vor Urlaubsantritt",
+  "paragraf": "§ 11 Abs. 2",
+  "frage": "Kann von der Fälligkeit des Urlaubsentgelts vor Urlaubsantritt abgewichen werden?",
+  "wortlaut_zitat": "Das Urlaubsentgelt ist vor Antritt des Urlaubs auszuzahlen.",
+  "fund": true,
+  "rechtsgrundlage": "§ 11 Abs. 2, § 13 Abs. 1 BUrlG; § 1 BUrlG iVm. Art. 7 Abs. 1 der Richtlinie 2003/88/EG; § 362 Abs. 1 BGB",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-05-28",
+  "stand": [
+   {
+    "satz": "Das Urlaubsentgelt ist nach § 11 Abs. 2 BUrlG grundsätzlich bei Antritt des Urlaubs fällig; die Vorschrift ist arbeitsvertraglich nicht abdingbar, eine abweichende tarifliche Regelung bleibt vorbehalten.",
+    "kennung": "E303",
+    "rn": "21",
+    "zitat": "Der Anspruch ist nach § 11 Abs. 2 BUrlG, der arbeitsvertraglich nicht abdingbar ist (BAG 20. August 2019 - 9 AZR 468/18 - Rn. 22; 30. Januar 2019 - 5 AZR 43/18 - Rn. 44), vorbehaltlich einer abweichenden tariflichen Regelung, grundsätzlich zu diesem Zeitpunkt fällig."
+   },
+   {
+    "satz": "Der Urlaubsanspruch ist erfüllt, wenn der Arbeitgeber den Arbeitnehmer freistellt und ihm das Urlaubsentgelt vor Antritt zahlt oder dessen Zahlung vorbehaltlos zusagt.",
+    "kennung": "E386",
+    "rn": "13",
+    "zitat": "Die Erfüllung des Urlaubsanspruchs setzt voraus, dass der Arbeitgeber den Arbeitnehmer durch entsprechende Erklärung von der Arbeitspflicht freistellt (st. Rspr., BAG 25. August 2020 - 9 AZR 612/19 - Rn. 15, BAGE 172, 66; 9. August 2016 - 9 AZR 575/15 - Rn. 11 mwN, BAGE 156, 65) und ihm das Urlaubsentgelt entweder nach § 11 BUrlG vor Antritt des Urlaubs zahlt oder dessen Zahlung vorbehaltlos zusagt (st. Rspr., BAG 19. Februar 2019 - 9 AZR 321/16 - Rn. 56; 19. Juni 2018 - 9 AZR 615/17 - Rn. 21, BAGE 163, 72)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Fehlt Zahlung oder vorbehaltlose Zusage, ist die Urlaubserteilung regelmäßig so zu verstehen, dass der Arbeitgeber den Zahlungsanspruch dem Grunde nach streitlos stellt.",
+    "kennung": "E386",
+    "rn": "13",
+    "zitat": "Liegen diese Voraussetzungen nicht vor, ist die Urlaubserteilung des Arbeitgebers regelmäßig gesetzeskonform so zu verstehen, dass der Arbeitgeber damit zugleich streitlos stellt, für den gewährten Urlaub dem Grunde nach zur Zahlung von Urlaubsentgelt nach den gesetzlichen Vorgaben und etwaigen arbeitsvertraglichen Vereinbarungen verpflichtet zu sein"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Senat hat die strikte Trennung von Freistellung und Vergütung aufgegeben.",
+    "kennung": "E303",
+    "rn": "12",
+    "zitat": "Der Senat hat die strikte Trennung von der Befreiung von der Arbeitspflicht und der Fortzahlung der vertraglichen Vergütung aufgegeben"
+   }
+  ],
+  "offen": "Welche tarifliche Regelung von § 11 Abs. 2 abweichen darf und wie weit, sagt die Akte nicht; E303 spricht den Vorbehalt nur an und betrifft die insolvenzrechtliche Rangzuordnung (starker vorläufiger Verwalter, Masseunzulänglichkeit). Ob § 11 Abs. 2 für den vertraglichen Mehrurlaub gilt, bleibt offen."
+ }
+]

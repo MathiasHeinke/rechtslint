@@ -1,0 +1,87 @@
+[
+ {
+  "nr": "T34",
+  "thema": "Höhe der Urlaubsabgeltung und Referenzzeitraum",
+  "paragraf": "§ 7 Abs. 4",
+  "frage": "Wie wird die Höhe des Urlaubsabgeltungsanspruchs berechnet und welcher Referenzzeitraum gilt, wenn kein Urlaub mehr beginnt?",
+  "wortlaut_zitat": "Kann der Urlaub wegen Beendigung des Arbeitsverhältnisses ganz oder teilweise nicht mehr gewährt werden, so ist er abzugelten.",
+  "fund": true,
+  "rechtsgrundlage": "§ 7 Abs. 4 BUrlG entsprechend § 11 Abs. 1 BUrlG",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2025-06-03",
+  "stand": [
+   {
+    "satz": "Der Abgeltungsanspruch ist entsprechend § 11 BUrlG zu berechnen.",
+    "kennung": "E396",
+    "rn": "14",
+    "zitat": "Der Abgeltungsanspruch ist entsprechend § 11 BUrlG zu berechnen"
+   },
+   {
+    "satz": "Die Höhe ergibt sich wie beim Urlaubsentgelt aus Zeitfaktor mal Geldfaktor.",
+    "kennung": "E396",
+    "rn": "14",
+    "zitat": "Die Höhe errechnet sich, ebenso wie die des Urlaubsentgelts, aus einer Multiplikation von Zeit- und Geldfaktor"
+   },
+   {
+    "satz": "Maßgeblich sind die Verhältnisse im Zeitpunkt der rechtlichen Beendigung.",
+    "kennung": "E396",
+    "rn": "14",
+    "zitat": "Maßgeblich sind die Verhältnisse im Zeitpunkt der rechtlichen Beendigung"
+   },
+   {
+    "satz": "Referenzzeitraum ist der durchschnittliche Arbeitsverdienst der letzten 13 Wochen vor Beendigung des Arbeitsverhältnisses.",
+    "kennung": "E396",
+    "rn": "16",
+    "zitat": "Für die Ermittlung der Höhe des nach Beendigung des Arbeitsverhältnisses begründeten Urlaubsabgeltungsanspruchs ist ebenfalls auf den durchschnittlichen Arbeitsverdienst in den letzten 13 Wochen vor Beendigung des Arbeitsverhältnisses abzustellen"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Hat der Arbeitnehmer im Referenzzeitraum unverschuldet nicht gearbeitet, ist sein gewöhnlicher Arbeitsverdienst für die geschuldete regelmäßige Arbeitszeit zugrunde zu legen.",
+    "kennung": "E396",
+    "rn": "17",
+    "zitat": "Hat der Arbeitnehmer im Referenzzeitraum seine Arbeit unverschuldet versäumt, ist sein gewöhnlicher Arbeitsverdienst für die nach dem Arbeitsvertrag geschuldete regelmäßige Arbeitszeit zugrunde zu legen."
+   },
+   {
+    "satz": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählt auch der Bezug von Rente wegen voller Erwerbsminderung.",
+    "kennung": "E396",
+    "rn": "18",
+    "zitat": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch solche, in denen der Arbeitnehmer Rente wegen voller Erwerbsminderung bezieht."
+   },
+   {
+    "satz": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch Abwesenheitszeiten infolge Elternzeit.",
+    "kennung": "E377",
+    "rn": "41",
+    "zitat": "Zu den Zeiten unverschuldeter Arbeitsversäumnis zählen auch Abwesenheitszeiten infolge Elternzeit."
+   },
+   {
+    "satz": "Ob das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, hat das BAG offengelassen.",
+    "kennung": "E396",
+    "rn": "19",
+    "zitat": "Ob und ggf. unter welchen Voraussetzungen das Unionsrecht eine Kürzung des Urlaubsentgelts bei schuldhafter Arbeitsversäumnis ausnahmsweise zulässt, bedarf vorliegend keiner Entscheidung."
+   },
+   {
+    "satz": "Bei gleichmäßiger täglicher Arbeitszeit und konstanter Tagesvergütung bedarf es keiner ins Detail gehenden Berechnung.",
+    "kennung": "E396",
+    "rn": "21",
+    "zitat": "Bei Arbeitnehmern mit gleichmäßiger täglicher Arbeitszeit und konstanter Tagesvergütung bedarf es keiner ins Detail gehenden Berechnung"
+   },
+   {
+    "satz": "Die Grundsätze gelten auch für den übergesetzlichen Urlaub, wenn die Parteien keine abweichenden Vereinbarungen getroffen haben.",
+    "kennung": "E377",
+    "rn": "38",
+    "zitat": "Die Grundsätze gelten auch für die Abgeltung des übergesetzlichen Urlaubs, wenn die Parteien insoweit keine von den Bestimmungen des Bundesurlaubsgesetzes abweichenden Vereinbarungen getroffen haben"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Senat hat die Surrogatstheorie vollständig aufgegeben.",
+    "kennung": "E377",
+    "rn": "25",
+    "zitat": "Der Senat hat die Surrogatstheorie vollständig aufgegeben."
+   }
+  ],
+  "offen": "Die Höhe der Abgeltung folgt aus § 11 BUrlG, den § 7 Abs. 4 BUrlG nicht erwähnt; das ist die gesetzliche Lücke. Offen bleibt in der Akte die Behandlung von Überstundenverdienst und von Verdienst bei anderweitiger Arbeit im Referenzzeitraum (E279 Rn. 29 nennt letzteres nur in einem Satz mit weiteren Aussagen). Die Akte sagt nicht, wie weit schuldhafte Arbeitsversäumnis die Abgeltung mindern darf."
+ }
+]
