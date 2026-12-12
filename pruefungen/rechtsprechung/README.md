@@ -32,13 +32,28 @@ Die Lesepakete (`pakete/p*.md`) liegen nicht in Git, sie entstehen aus Schritt 1
 ## Ergebnis Bundesurlaubsgesetz
 
 411 Entscheidungen, 177 Meldungen, 61 Themen. Alle 619 Zitate wörtlich bestätigt.
-Von 20 vorab bekannten Stellen 19 gefunden, eine zur Hälfte. Fehler lagen in
-Zusammenfassung und Einordnung, nicht in den Zitaten. Einzelheiten und Grenzen:
-`burlg/auszaehlung.md`.
+Von 20 vorab bekannten Stellen keine verfehlt (erste Lesung 19 ganz, zweite 16 ganz).
+
+Das Gegenlesen durch Gemini 4 Neon und GPT-6.2 Sol am Volltext ergab: 4 Themen
+tragen, 47 tragen mit Einschränkung, 10 tragen nicht. Das Verfahren findet die
+Stellen; der Satz zum geltenden Stand ist oft zu weit, veraltet oder stammt aus einem
+anderen Gesetz. Einzelheiten und Grenzen: `burlg/auszaehlung.md`, Befunde der
+Gegenleser in `burlg/gegenlesen/`.
+
+## Schritt 7: Gegenlesen
+
+Eine andere Modellfamilie bekommt Themen, Belege, Gesetzestext und die Volltexte der
+genannten Entscheidungen, mit dem Auftrag, Fehler zu finden und jeden Befund mit
+Zitat und Randnummer zu belegen (`burlg/gegenlesen/auftrag-themen.md`). Ihre Zitate
+werden wie in Schritt 4 maschinell geprüft, schwere Befunde in Stichprobe nachgelesen.
 
 ## Offen
 
-- Kein Jurist hat die Themen gelesen, auch nicht die 42 jenseits der Vorab-Liste.
+- Kein Jurist hat die Themen oder die Befunde der Gegenleser gelesen.
+- Die Themen sind nach dem Gegenlesen nicht berichtigt; `themen.json` ist der Stand
+  vor dem Gegenlesen.
+- Verfahren nachschärfen: Zitate als ganze Sätze, Stand an der jüngsten Entscheidung
+  im Volltext prüfen, Regeln aus anderen Gesetzen aussortieren.
 - Zweiter Lauf an einem Gesetz, dessen Rechtsprechung weniger bekannt ist.
-- Leser einer anderen Modellfamilie.
+- Urteile des Europäischen Gerichtshofs fehlen im Bestand.
 - Vollständigkeit des Bestands gegen rechtsprechung-im-internet.de prüfen.

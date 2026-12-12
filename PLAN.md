@@ -216,8 +216,10 @@ Ergebnisse in `pilot/out/`. Es sind Rohzahlen eines groben Parsers, keine Funde.
 Auf Mathias' Wort am Bundesurlaubsgesetz durchgespielt, Verfahren und Ergebnis in
 `pruefungen/rechtsprechung/`. 411 Entscheidungen der Bundesgerichte, 21 Leser,
 177 Meldungen, 61 Themen, alle 619 Zitate maschinell bestätigt; von 20 vorab
-bekannten Stellen 19 gefunden, eine zur Hälfte. Kein Jurist hat gelesen. Das
-bleibt ein Versuch: nichts davon steht in `befunde/` oder auf der Website.
+bekannten Stellen keine verfehlt. Gegengelesen von Gemini 4 Neon und GPT-6.2 Sol am
+Volltext: 4 Themen tragen, 47 mit Einschränkung, 10 nicht. Das Verfahren findet die
+Stellen, der Satz zum geltenden Stand ist nicht verlässlich. Kein Jurist hat gelesen.
+Das bleibt ein Versuch: nichts davon steht in `befunde/` oder auf der Website.
 
 ## Prüfklassen
 
