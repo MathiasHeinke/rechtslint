@@ -9,7 +9,7 @@ Die Leser von Lauf 2 kannten diese Befunde nicht.
 Kurz: Ja, deutlich, aber nicht vollständig. 70 Befunde sind behoben, 40 teilweise,
 23 stehen weiter, 9 entfallen. Von den 25 schweren Befunden stehen noch 2. Am
 schwächsten bleibt die Geschichte der Rechtsprechung (Wenden). Fremd gegengelesen
-ist Lauf 2 zur Hälfte (`gegenlesen/auszaehlung.md`): Der fremde Leser findet neue
+ist Lauf 2 inzwischen ganz (`gegenlesen/auszaehlung.md`): Der fremde Leser findet neue
 Fehler, die dieser Abgleich nicht sehen konnte. Kein Jurist hat gelesen.
 
 ## Was anders ist
@@ -89,8 +89,8 @@ Die drei Fehler, an denen Lauf 1 gezeigt wurde:
   Sonnet, Abgleich Opus), nur anhand von alter Fassung, Befund und neuer Fassung, ohne
   Volltext. Die schweren Befunde zu T05, T08 und T31 sind von Hand nachgelesen, die
   übrigen nicht.
-- Fremdes Gegenlesen von Lauf 2: 36 von 74 Themen durch GPT-6.3 Astra, Ergebnis in
-  `gegenlesen/auszaehlung.md`; der Rest steht aus (Kontingent).
+- Fremdes Gegenlesen von Lauf 2: alle 74 Themen durch GPT-6.3 Astra, Ergebnis in
+  `gegenlesen/auszaehlung.md`.
 - Der Abgleich misst, ob alte Fehler weg sind. Neue Fehler findet er nur nebenbei.
 - Kein Jurist hat gelesen. Europäischer Gerichtshof und Landesarbeitsgerichte fehlen
   im Bestand wie in Lauf 1.

@@ -1,4 +1,13 @@
 thema	urteil	leser	volltexte_gelesen	befunde	davon_schwer
+T01a	trägt mit Einschränkung	GPT-6.3 Astra	19	5	2
+T01b	trägt mit Einschränkung	GPT-6.3 Astra	22	8	2
+T02	trägt mit Einschränkung	GPT-6.3 Astra	8	6	0
+T03	trägt mit Einschränkung	GPT-6.3 Astra	19	7	4
+T04	trägt mit Einschränkung	GPT-6.3 Astra	12	7	4
+T05	trägt mit Einschränkung	GPT-6.3 Astra	12	3	0
+T06	trägt nicht	GPT-6.3 Astra	20	12	8
+T07	trägt	GPT-6.3 Astra	2	0	0
+T08	trägt mit Einschränkung	GPT-6.3 Astra	6	5	1
 T09	trägt mit Einschränkung	GPT-6.3 Astra	23	8	2
 T10	trägt mit Einschränkung	GPT-6.3 Astra	14	3	0
 T11a	trägt mit Einschränkung	GPT-6.3 Astra	12	4	2
@@ -25,6 +34,14 @@ T29	trägt mit Einschränkung	GPT-6.3 Astra	13	6	4
 T30	trägt nicht	GPT-6.3 Astra	5	5	3
 T31	trägt mit Einschränkung	GPT-6.3 Astra	21	7	2
 T32	trägt mit Einschränkung	GPT-6.3 Astra	16	7	3
+T33	trägt mit Einschränkung	GPT-6.3 Astra	29	9	4
+T34	trägt mit Einschränkung	GPT-6.3 Astra	13	6	1
+T35	trägt mit Einschränkung	GPT-6.3 Astra	12	6	2
+T36	trägt mit Einschränkung	GPT-6.3 Astra	14	7	2
+T37	trägt mit Einschränkung	GPT-6.3 Astra	20	4	1
+T38a	trägt	GPT-6.3 Astra	8	0	0
+T38b	trägt mit Einschränkung	GPT-6.3 Astra	11	3	0
+T39	trägt mit Einschränkung	GPT-6.3 Astra	8	4	2
 T40a	trägt mit Einschränkung	GPT-6.3 Astra	13	3	0
 T40b	trägt mit Einschränkung	GPT-6.3 Astra	6	2	0
 T40c	trägt mit Einschränkung	GPT-6.3 Astra	3	3	0
@@ -35,3 +52,24 @@ T43b	trägt mit Einschränkung	GPT-6.3 Astra	19	4	0
 T44	trägt mit Einschränkung	GPT-6.3 Astra	4	2	0
 T45	trägt nicht	GPT-6.3 Astra	9	6	3
 T46	trägt mit Einschränkung	GPT-6.3 Astra	12	8	1
+T47a	trägt mit Einschränkung	GPT-6.3 Astra	14	5	2
+T47b	trägt mit Einschränkung	GPT-6.3 Astra	10	5	0
+T48	trägt mit Einschränkung	GPT-6.3 Astra	10	5	2
+T49a	trägt mit Einschränkung	GPT-6.3 Astra	9	3	1
+T49b	trägt mit Einschränkung	GPT-6.3 Astra	11	5	2
+T50	trägt mit Einschränkung	GPT-6.3 Astra	10	4	1
+T51	trägt mit Einschränkung	GPT-6.3 Astra	13	5	2
+T52a	trägt	GPT-6.3 Astra	3	0	0
+T52b	trägt mit Einschränkung	GPT-6.3 Astra	3	3	0
+T53	trägt mit Einschränkung	GPT-6.3 Astra	16	8	1
+T54	trägt mit Einschränkung	GPT-6.3 Astra	23	7	3
+T55a	trägt mit Einschränkung	GPT-6.3 Astra	17	5	0
+T55b	trägt mit Einschränkung	GPT-6.3 Astra	12	5	1
+T56	trägt mit Einschränkung	GPT-6.3 Astra	17	4	0
+T57	trägt mit Einschränkung	GPT-6.3 Astra	14	5	0
+T58	trägt mit Einschränkung	GPT-6.3 Astra	8	5	1
+T59a	trägt mit Einschränkung	GPT-6.3 Astra	7	3	0
+T59b	trägt mit Einschränkung	GPT-6.3 Astra	10	4	1
+T60	trägt mit Einschränkung	GPT-6.3 Astra	11	5	1
+T61a	trägt mit Einschränkung	GPT-6.3 Astra	5	2	0
+T61b	trägt mit Einschränkung	GPT-6.3 Astra	4	1	0

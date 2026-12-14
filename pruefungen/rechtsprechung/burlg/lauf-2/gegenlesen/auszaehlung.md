@@ -1,14 +1,12 @@
-# Lauf 2, fremdes Gegenlesen durch GPT-6.3 Astra (12.12.2026)
+# Lauf 2, fremdes Gegenlesen durch GPT-6.3 Astra (12. und 14.12.2026)
 
-Stand: 36 von 74 Themen gelesen (T09 bis T32 und T40a bis T46), 38 stehen aus
-(T01a bis T08, T33 bis T39, T47a bis T61b). Der Lauf hat nach vier von acht Blöcken
-das Fünf-Stunden-Kontingent des OpenAI-Kontos aufgebraucht; die übrigen vier Blöcke
-kamen nicht mehr durch.
+Alle 74 Themen sind gelesen: 36 am 12.12. (T09 bis T32, T40a bis T46), 38 am 14.12.
+(T01a bis T08, T33 bis T39, T47a bis T61b).
 
 ## Kurzfazit
 
 Lauf 2 hält dem fremden Leser nicht besser stand als Lauf 1, gemessen am Urteil je
-Thema: 1 Thema trägt, 29 tragen mit Einschränkung, 6 tragen nicht. Der interne
+Thema: 4 Themen tragen, 63 tragen mit Einschränkung, 7 tragen nicht. Der interne
 Abgleich („70 von 142 Befunden behoben“) hat gestimmt, soweit er reicht, aber er hat
 nur die alten Fehler nachgezählt. Der fremde Leser findet neue, vor allem an drei
 Stellen: Sätze unter „Stand“, denen eine wesentliche Einschränkung fehlt; das Feld
@@ -21,18 +19,18 @@ Beleg. Die Belegprüfung (585 von 585) sichert die Fundstelle, nicht die Aussage
   Randnummern, je Thema die Fassung aus `themen.json`). Auftrag: `auftrag.md`, sechs
   Prüfpunkte, eigene Schlüsse des Verfahrens nicht mitgegeben.
 - Leser: GPT-6.3 Astra, Denkstufe hoch, über `codex exec`, nur lesend. Acht Blöcke
-  nach Paragrafen, damit Themen derselben Gesetzesstelle nebeneinanderliegen; vier
-  Blöcke gelesen (`astra-T09-T15.md`, `astra-T16-T24.md`, `astra-T25-T32.md`,
-  `astra-T40-T46.md`), je rund fünf Minuten und 180.000 bis 190.000 Tokens.
+  nach Paragrafen, damit Themen derselben Gesetzesstelle nebeneinanderliegen
+  (`astra-T01-T08.md` bis `astra-T55-T61.md`), je rund fünf Minuten und 180.000 bis
+  190.000 Tokens.
 - Zitate der Befunde maschinell am Volltext geprüft (`befunde.tsv`, Spalte
   `zitatpruefung`).
 
-## Zahlen (36 Themen)
+## Zahlen
 
 | | Themen | trägt | mit Einschränkung | trägt nicht | Befunde | davon schwer |
 | --- | --- | --- | --- | --- | --- | --- |
-| Lauf 2, Astra | 36 | 1 | 29 | 6 | 171 | 49 |
-| Lauf 1, dieselben 31 Ausgangsthemen (Gemini 4 Neon, GPT-6.2 Sol) | 31 | 2 | 24 | 5 | 74 | 12 |
+| Lauf 2, Astra | 74 | 4 | 63 | 7 | 352 | 100 |
+| Lauf 1, Gemini 4 Neon und GPT-6.2 Sol | 61 | 4 | 47 | 10 | 142 | 25 |
 
 Die Zeilen sind nicht gleich gemessen: anderer Leser, anderer Auftrag (Lauf 2 hat
 einzeln belegte Sätze und das neue Feld „Offen“, beides eigene Prüfpunkte), mehr
@@ -43,37 +41,43 @@ Nach Prüfpunkt:
 
 | Punkt | Befunde | schwer | mittel | leicht |
 | --- | --- | --- | --- | --- |
-| Stand (unvollständig, veraltet, Grenze fehlt) | 50 | 15 | 32 | 3 |
-| Offen (behauptete Lücke besteht nicht) | 48 | 14 | 25 | 9 |
-| Satz (sagt mehr als der Beleg) | 31 | 12 | 17 | 2 |
-| Verlauf (Wende fehlt oder falsch) | 16 | 4 | 10 | 2 |
-| Zuschnitt | 15 | 1 | 8 | 6 |
-| Fund, Klasse, Gewicht | 11 | 3 | 6 | 2 |
+| Stand (unvollständig, veraltet, Grenze fehlt) | 115 | 32 | 73 | 10 |
+| Offen (behauptete Lücke besteht nicht) | 99 | 33 | 49 | 17 |
+| Satz (sagt mehr als der Beleg) | 59 | 21 | 33 | 5 |
+| Zuschnitt | 28 | 3 | 16 | 9 |
+| Verlauf (Wende fehlt oder falsch) | 27 | 6 | 17 | 4 |
+| Fund, Klasse, Gewicht | 24 | 5 | 17 | 2 |
 
-- Trägt: T14. Trägt nicht: T15, T22b, T27, T30, T43a, T45.
-- 15 Themen ohne schweren Befund; ohne das Feld „Offen“ gerechnet 18.
-- Von den 8 Ausgangsthemen, die der interne Abgleich ohne Rest sah (T14, T18, T21,
-  T22, T23, T25, T41, T45), bestätigt Astra nur T14 ganz; T22b und T45 tragen nicht.
-- Fund ja oder nein macht im Urteil kaum einen Unterschied: 19 Funde (1 trägt, 15 mit
-  Einschränkung, 3 nicht), 17 Themen ohne Fund (14 mit Einschränkung, 3 nicht).
+- Trägt: T07, T14, T38a, T52a. Trägt nicht: T06, T15, T22b, T27, T30, T43a, T45.
+- 29 Themen ohne schweren Befund; ohne das Feld „Offen“ gerechnet 36.
+- Fund ja oder nein macht im Urteil kaum einen Unterschied: 44 Funde (2 tragen, 39
+  mit Einschränkung, 3 nicht), 30 Themen ohne Fund (2 tragen, 24 mit Einschränkung,
+  4 nicht).
+- Die 12 Funde mit Gewicht „hoch“ tragen alle nur mit Einschränkung; vier davon ohne
+  schweren Befund (T28, T47b, T55a, T56).
+- Von den 18 Ausgangsthemen, die der interne Abgleich ohne Rest sah, bestätigt Astra
+  zwei ganz; aus ihnen stammen 23 Themen von Lauf 2: 2 tragen, 19 mit Einschränkung,
+  2 nicht.
 
 ## Zitate der Befunde
 
-168 Befunde nennen ein Zitat: 159 stehen wörtlich in der genannten Randnummer, 9
-weichen ab (Zitat über zwei Randnummern, ein ausgelassener Zwischensatz oder ein
-fehlendes Wort; keines in der Stichprobe sinnverändernd). 3 Befunde stützen sich
-gekennzeichnet auf eigenes Wissen (Inkrafttreten § 59 IfSG, AÜG-Reform 2017, ein
+349 Befunde nennen ein Zitat: 322 stehen wörtlich in der genannten Randnummer. Bei 17
+steht jeder Satz wörtlich im Volltext, aber nicht zusammenhängend (zwei Randnummern,
+ausgelassener Zwischensatz). Bei 10 weicht mindestens ein Satz ab (fehlendes Wort,
+gekürzte Fundstelle); in der Stichprobe war keines sinnverändernd. 3 Befunde stützen
+sich gekennzeichnet auf eigenes Wissen (Inkrafttreten § 59 IfSG, AÜG-Reform 2017, ein
 Urteil des Europäischen Gerichtshofs zur Leiharbeit); sie sind nicht nachgeprüft.
 
 ## Stichprobe (von der Hauptsitzung gelesen)
 
-Sieben zufällig gezogene schwere Befunde, je betroffener Satz gegen das Zitat
-gelesen: alle sieben sind in der Sache berechtigt. Bei etwa drei von sieben ist
-„schwer“ hoch gegriffen (T17 Aufrundung, T45 fehlende Voraussetzung in einem Thema
-ohne Fund, T43a „Offen“). Zwei bestätigen bekannte Schwächen: T22b fehlt die Wende
-aus E386 Rn. 31 („hält der Senat daran nicht fest“), T43a stützt die
-Leistungsfreiheit weiter auf E142, dessen Begründung der Senat 2022 aufgegeben hat.
-Die Stichprobe ist klein und ersetzt keinen Juristen.
+Zwölf zufällig gezogene schwere Befunde (sieben am 12.12., fünf am 14.12.), je
+betroffener Satz gegen das Zitat gelesen: alle zwölf sind in der Sache berechtigt.
+Bei etwa fünf ist „schwer“ hoch gegriffen (zum Beispiel T17 Aufrundung, T45 fehlende
+Voraussetzung in einem Thema ohne Fund, T04, wo die Einschränkung im Nachbarsatz
+steht, T06 Zuschnitt). Sechs der zwölf betreffen das Feld „Offen“. Zwei bestätigen
+bekannte Schwächen: T22b fehlt die Wende aus E386 Rn. 31 („hält der Senat daran nicht
+fest“), T43a stützt die Leistungsfreiheit weiter auf E142, dessen Begründung der
+Senat 2022 aufgegeben hat. Die Stichprobe ist klein und ersetzt keinen Juristen.
 
 ## Was daraus für das Verfahren folgt
 
@@ -90,7 +94,6 @@ Die Stichprobe ist klein und ersetzt keinen Juristen.
 
 ## Grenzen
 
-- 38 Themen sind nicht gegengelesen.
 - Ein einziger Leser je Thema; kein zweiter fremder Leser, kein Jurist.
 - Die Befunde sind bis auf die Stichprobe nicht nachgeprüft; ihre Zitate stehen an
   der Stelle, ob der Schluss daraus trägt, hat niemand geprüft.

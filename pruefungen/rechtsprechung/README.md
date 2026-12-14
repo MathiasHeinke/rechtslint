@@ -62,8 +62,8 @@ an Lauf 1 sind 70 behoben, 40 teilweise, 23 offen, 9 entfallen
 
 `gegenlesematerial.py` baut Gesetz, Bestandsliste, alle Volltexte und je Thema die
 Fassung des Laufs; der Auftrag steht in `burlg/lauf-2/gegenlesen/auftrag.md`. GPT-6.3
-Astra hat 36 von 74 Themen gelesen (dann war das Kontingent leer): 1 trägt, 29 tragen
-mit Einschränkung, 6 nicht, 171 Befunde, 49 schwer
+Astra hat alle 74 Themen gelesen: 4 tragen, 63 tragen mit Einschränkung, 7 nicht,
+352 Befunde, 100 schwer
 (`burlg/lauf-2/gegenlesen/auszaehlung.md`). Die alten Fehler sind seltener, der
 fremde Leser findet neue: fehlende Grenzen im Stand, behauptete Lücken unter „Offen“,
 Sätze, die weiter gehen als ihr Beleg. Die Belegprüfung sichert die Fundstelle, nicht
@@ -72,8 +72,8 @@ die Aussage.
 ## Offen
 
 - Kein Jurist hat die Themen oder die Befunde der Gegenleser gelesen.
-- Lauf 2 ist zur Hälfte fremd gegengelesen: 38 Themen (T01a bis T08, T33 bis T39,
-  T47a bis T61b) stehen aus; die 171 Befunde sind nicht eingearbeitet.
+- Die 352 Befunde des fremden Lesers an Lauf 2 sind nicht eingearbeitet und bis auf
+  eine Stichprobe von zwölf nicht nachgeprüft.
 - Zweiter Durchgang je Thema am Bestand („Was fehlt diesem Stand?“), mit den
   Entscheidungen derselben Gesetzesstelle aus Nachbarthemen.
 - `lauf-1/themen.json` ist der Stand vor dem Gegenlesen und nicht berichtigt; der
