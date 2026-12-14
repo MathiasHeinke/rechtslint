@@ -1,0 +1,196 @@
+[
+ {
+  "nr": "T43a",
+  "thema": "Rechtsfolge der Nichtanrechnung nach § 9 BUrlG",
+  "paragraf": "§ 9",
+  "frage": "Was folgt aus der Nichtanrechnung der Krankheitstage und muss der Arbeitnehmer die Nachgewährung selbst betreiben?",
+  "wortlaut_zitat": "Erkrankt ein Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Jahresurlaub nicht angerechnet.",
+  "fund": true,
+  "rechtsgrundlage": "§ 9 BUrlG als Ausnahme von § 362 Abs. 1 BGB",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-05-28",
+  "stand": [
+   {
+    "satz": "§ 9 BUrlG greift nur für Tage der Arbeitsunfähigkeit, die durch ärztliches Zeugnis nachgewiesen sind; sie werden auf den bewilligten Jahresurlaub nicht angerechnet.",
+    "kennung": "E386",
+    "rn": "18",
+    "zitat": "§ 9 BUrlG bestimmt, dass durch ärztliches Zeugnis nachgewiesene Tage der Arbeitsunfähigkeit auf den bewilligten Jahresurlaub nicht angerechnet werden."
+   },
+   {
+    "satz": "Der durch die Erkrankung unterbrochene Urlaub wird zu einem späteren Zeitpunkt gewährt.",
+    "kennung": "E386",
+    "rn": "18",
+    "zitat": "Der Urlaub wird, soweit er gemäß § 9 BUrlG unterbrochen wird, zu einem späteren Zeitpunkt gewährt."
+   },
+   {
+    "satz": "Der Arbeitnehmer kann nach Wiedergenesung die Nachgewährung des Urlaubs verlangen, wenn er während eines im Voraus festgelegten Urlaubszeitraums erkrankt.",
+    "kennung": "E386",
+    "rn": "24",
+    "zitat": "Aufgrund der unterschiedlichen Zweckrichtung der Arbeitsbefreiung aufgrund von Krankheit und Urlaub ist es auch unionsrechtlich geboten, dass ein Arbeitnehmer, der während eines im Voraus festgelegten Urlaubszeitraums erkrankt, nach Wiedergenesung die Nachgewährung des Urlaubs verlangen kann"
+   },
+   {
+    "satz": "§ 9 BUrlG ist systematisch eine spezialgesetzliche Ausnahme von § 362 Abs. 1 BGB zugunsten des Arbeitnehmers und unionsrechtlich geboten.",
+    "kennung": "E386",
+    "rn": "18",
+    "zitat": "Systematisch handelt es sich bei § 9 BUrlG um eine spezialgesetzliche Ausnahme von der Bestimmung des § 362 Abs. 1 BGB zugunsten des Arbeitnehmers (BAG 18. März 2014 - 9 AZR 669/12 - Rn. 23), die unionsrechtlich geboten ist (vgl. EuGH 30. Juni 2016 - C-178/15 - [Sobczyszyn] Rn. 26; 10. September 2009 - C-277/08 - [Vicente Pereda] Rn. 22)."
+   },
+   {
+    "satz": "Der Grund der Regel: Der Urlaubszweck wird durch die Krankheit vereitelt, und das soll nicht zu Lasten des Arbeitnehmers gehen, dessen Erholungsbedürfnis weiterbesteht.",
+    "kennung": "E386",
+    "rn": "18",
+    "zitat": "Dies soll nicht zu Lasten des Arbeitnehmers gehen, dessen Erholungsbedürfnis weiterbesteht"
+   },
+   {
+    "satz": "In diesem gesetzlich geregelten Fall hat der Arbeitnehmer keinen Anspruch auf Urlaubsentgelt, sondern auf Entgeltfortzahlung im Krankheitsfall.",
+    "kennung": "E386",
+    "rn": "18",
+    "zitat": "Der Arbeitnehmer hat damit in diesem gesetzlich geregelten Fall keinen Anspruch auf Urlaubsentgelt, sondern auf Entgeltfortzahlung im Krankheitsfall"
+   },
+   {
+    "satz": "Die Nichtanrechnung gilt auch für übergesetzlichen Urlaub: Wegen der krankheitsbedingten Arbeitsunfähigkeit bestand ein Erfüllungshindernis, in dessen Folge der Urlaub nicht anzurechnen ist.",
+    "kennung": "E326",
+    "rn": "23",
+    "zitat": "Aufgrund der krankheitsbedingten Arbeitsunfähigkeit des Klägers bestand in dieser Zeit ein Erfüllungshindernis (BAG 19. Januar 2016 - 9 AZR 507/14 - Rn. 15), in dessen Folge der Urlaub nicht „anzurechnen“ ist (§ 9 BUrlG)."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Ist der Arbeitnehmer während einer angeordneten Quarantäne nicht arbeitsunfähig krank, sind die Voraussetzungen des § 9 BUrlG nicht erfüllt.",
+    "kennung": "E386",
+    "rn": "19",
+    "zitat": "Die Voraussetzungen des § 9 BUrlG sind nicht erfüllt, wenn ein Arbeitnehmer während einer angeordneten Quarantäne nicht arbeitsunfähig krank ist."
+   },
+   {
+    "satz": "Für Absonderungen im Urlaub ordnet seit der Änderung vom 16. September 2022 § 59 Abs. 1 IfSG mit Wirkung für die Zukunft (ex nunc) an, dass die Tage der Absonderung nicht auf den Jahresurlaub angerechnet werden.",
+    "kennung": "E386",
+    "rn": "30",
+    "zitat": "Die neu in das Infektionsschutzgesetz aufgenommene Bestimmung des § 59 Abs. 1 IfSG ordnet mit ex-nunc-Wirkung an, dass in Fällen, in denen ein Beschäftigter während seines Urlaubs nach § 30 IfSG, auch in Verbindung mit § 32 IfSG, abgesondert wird oder sich aufgrund einer nach § 36 Abs. 8 Satz 1 Nr. 1 IfSG erlassenen Rechtsverordnung abzusondern hat, die Tage der Absonderung nicht auf den Jahresurlaub angerechnet werden."
+   },
+   {
+    "satz": "Bei Freistellungstagen nach dem T-ZUG-Tarifvertrag wird der Anspruch nicht erfüllt, wenn der Arbeitnehmer am Freistellungstag arbeitsunfähig erkrankt ist.",
+    "kennung": "E336",
+    "rn": "Leitsatz",
+    "zitat": "Der Anspruch auf bezahlte arbeitsfreie Tage, der an die Stelle des Anspruchs auf ein tarifliches Zusatzgeld nach dem Tarifvertrag Tarifliches Zusatzgeld (TV T-ZUG) tritt, wird nicht erfüllt, wenn der Arbeitnehmer am Freistellungstag arbeitsunfähig erkrankt ist."
+   },
+   {
+    "satz": "Nach dem Manteltarifvertrag der Chemischen Industrie ermöglicht dessen Unterbrechungsregelung die Nachgewährung nicht, wenn der Arbeitnehmer wegen bestehender Arbeitsunfähigkeit gehindert ist, seinen tariflichen Urlaub in Anspruch zu nehmen.",
+    "kennung": "E367",
+    "rn": "20",
+    "zitat": "§ 12 Abschn. I Nr. 8 MTV ermöglicht die Nachgewährung nicht, wenn der Arbeitnehmer aufgrund einer bestehenden krankheitsbedingten Arbeitsunfähigkeit daran gehindert ist, seinen tariflichen Urlaub in Anspruch zu nehmen."
+   },
+   {
+    "satz": "Beim tariflichen Mehrurlaub käme nach diesem Tarifvertrag mangels Gleichlaufs mit dem gesetzlichen Fristenregime eine Nachgewährung nach dem 31. März des Folgejahres nicht in Betracht.",
+    "kennung": "E367",
+    "rn": "20",
+    "zitat": "Aufgrund des fehlenden Gleichlaufs zum gesetzlichen Fristenregime des § 7 Abs. 1 und Abs. 3 BUrlG käme eine Nachgewährung des tariflichen Mehrurlaubs nach dem 31. März des Folgejahres ohnehin nicht in Betracht"
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Neunte Senat hält am 28. Mai 2024 nicht mehr daran fest, dass der konkretisierte Urlaubsanspruch in einem Fall wie dem damaligen (nachträglich eintretendes urlaubsstörendes Ereignis nach Bewilligung) nach § 275 Abs. 1 BGB ersatzlos untergeht.",
+    "kennung": "E386",
+    "rn": "31",
+    "zitat": "Soweit der Senat bislang davon ausgegangen ist, der durch die Leistungshandlung konkretisierte Urlaubsanspruch des Arbeitnehmers gehe in einem Fall wie dem vorliegenden gemäß § 275 Abs. 1 BGB nachträglich ersatzlos unter (vgl. BAG 9. August 2016 - 9 AZR 575/15 - Rn. 12, BAGE 156, 65; 16. Dezember 2008 - 9 AZR 164/08 - Rn. 38 mwN, BAGE 129, 46), hält der Senat daran nicht fest."
+   }
+  ],
+  "gelesen": [
+   "E386",
+   "E142",
+   "E143",
+   "E379",
+   "E344",
+   "E336",
+   "E367",
+   "E326",
+   "E324",
+   "E271",
+   "E293",
+   "E189",
+   "E181",
+   "E135",
+   "E327"
+  ]
+ },
+ {
+  "nr": "T43b",
+  "thema": "Anwendungsbereich von § 9 BUrlG bei schon bestehender oder fortdauernder Arbeitsunfähigkeit",
+  "paragraf": "§ 9",
+  "frage": "Greift § 9 auch, wenn die Arbeitsunfähigkeit schon bei der Urlaubsgewährung bestand oder fortdauert?",
+  "wortlaut_zitat": "Erkrankt ein Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Jahresurlaub nicht angerechnet.",
+  "fund": false,
+  "rechtsgrundlage": "§ 275 Abs. 1 BGB (Unmöglichkeit der Freistellung bei Arbeitsunfähigkeit); § 9 BUrlG regelt nur die Erkrankung nach bereits gewährtem Urlaub",
+  "klasse": null,
+  "gewicht": null,
+  "stand_datum": "2021-09-07",
+  "stand": [
+   {
+    "satz": "Die Gewährung von Urlaub setzt nach der Rechtsprechung Arbeitsfähigkeit voraus.",
+    "kennung": "E324",
+    "rn": "31",
+    "zitat": "Soweit der Kläger in den Vorinstanzen gegen das Erlöschen seiner Urlaubsansprüche eingewandt hat, er sei aufgrund der unterlassenen Aufforderungen und Hinweise durch die Beklagte nicht in der Lage gewesen, bei den behandelnden Ärzten auf seine Gesundschreibung „zwecks Urlaubsnahme“ hinzuwirken, lässt er außer Acht, dass die Gewährung von Urlaub, wie sich aus § 9 BUrlG ergibt, Arbeitsfähigkeit voraussetzt."
+   },
+   {
+    "satz": "Wer arbeitsunfähig krank ist, kann durch Urlaubserteilung von seiner Arbeitspflicht nicht mehr befreit werden.",
+    "kennung": "E142",
+    "rn": "16",
+    "zitat": "Wer arbeitsunfähig krank ist, kann durch Urlaubserteilung von seiner Arbeitspflicht nicht mehr befreit werden"
+   },
+   {
+    "satz": "§ 9 BUrlG regelt den Fall, dass der Arbeitgeber vor dem Eintritt der Arbeitsunfähigkeit Urlaub gewährt hat.",
+    "kennung": "E142",
+    "rn": "23",
+    "zitat": "Die Vorschrift regelt den Fall, dass der Arbeitgeber vor dem Eintritt der Arbeitsunfähigkeit des Arbeitnehmers diesem Urlaub gewährt hat, indem er ihn für einen bestimmten Zeitraum von der Verpflichtung zur Arbeitsleistung befreit hat."
+   },
+   {
+    "satz": "Bei fortdauernder krankheitsbedingter Arbeitsunfähigkeit war eine Befreiung von der Arbeitspflicht durch Urlaubsgewährung rechtlich unmöglich.",
+    "kennung": "E324",
+    "rn": "31",
+    "zitat": "Eine Befreiung des Klägers von der Arbeitspflicht durch Urlaubsgewährung war vor Ablauf des 31. März 2018 bzw. bis zum 31. März 2019 rechtlich unmöglich, weil er aufgrund seiner fortdauernden krankheitsbedingten Arbeitsunfähigkeit nach § 275 Abs. 1 BGB von der Pflicht zur Arbeitsleistung befreit war"
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "§ 9 BUrlG führt nicht dazu, dass der Arbeitnehmer den Urlaub während der Arbeitsunfähigkeit nehmen kann.",
+    "kennung": "E142",
+    "rn": "23",
+    "zitat": "Diese führt indes nicht dazu, dass der Arbeitnehmer den Urlaub während der Arbeitsunfähigkeit nehmen kann."
+   },
+   {
+    "satz": "War der Arbeitnehmer durchgehend bis zum Ende des Übertragungszeitraums arbeitsunfähig, erlischt der gesetzliche Urlaub nach § 7 Abs. 3 Satz 3 BUrlG, obwohl der Arbeitgeber seinen Aufforderungs- und Hinweisobliegenheiten nicht nachgekommen ist.",
+    "kennung": "E324",
+    "rn": "31",
+    "zitat": "Ausgehend von diesen Grundsätzen ist der Urlaubsanspruch des Klägers aus den Jahren 2016 und 2017 nach § 7 Abs. 3 Satz 3 BUrlG erloschen, obwohl die Beklagte ihren Aufforderungs- und Hinweisobliegenheiten nicht nachgekommen ist."
+   },
+   {
+    "satz": "Urlaub dient der Erhaltung der Arbeitsfähigkeit, nicht ihrer Wiederherstellung oder der Wiedereingliederung.",
+    "kennung": "E324",
+    "rn": "31",
+    "zitat": "Urlaub dient der Erhaltung der Arbeitsfähigkeit, nicht aber ihrer Wiederherstellung oder der Wiedereingliederung des Arbeitnehmers."
+   },
+   {
+    "satz": "Ob sich der Arbeitnehmer trotz seiner Krankheit hätte erholen können, ist unerheblich, weil es nur auf die Möglichkeit der Erfüllungshandlung des Arbeitgebers ankommt.",
+    "kennung": "E142",
+    "rn": "26",
+    "zitat": "Da es nur darauf ankommt, ob dem Arbeitgeber die von ihm geschuldete Erfüllungshandlung möglich ist, ist es unerheblich, ob unabhängig davon bei dem Arbeitnehmer der Zweck der Urlaubsgewährung eintreten kann."
+   },
+   {
+    "satz": "Der Urlaubsanspruch ist auch dann erfüllbar, wenn der Arbeitnehmer andere Arbeitsleistungen hätte erbringen können, die der Arbeitgeber nach dem Arbeitsvertrag als vertragsgemäß hätte annehmen müssen.",
+    "kennung": "E142",
+    "rn": "25",
+    "zitat": "Der Urlaubsanspruch ist auch dann erfüllbar, wenn der Arbeitnehmer andere Arbeitsleistungen hätte erbringen können, welche der Arbeitgeber nach dem Arbeitsvertrag als vertragsgemäß hätte annehmen müssen"
+   }
+  ],
+  "verlauf": [],
+  "gelesen": [
+   "E142",
+   "E143",
+   "E324",
+   "E402",
+   "E396",
+   "E392",
+   "E397",
+   "E386"
+  ]
+ }
+]

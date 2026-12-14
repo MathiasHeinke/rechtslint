@@ -1,0 +1,139 @@
+[
+ {
+  "nr": "T27",
+  "thema": "Verjährung des Urlaubsanspruchs",
+  "paragraf": "§ 7 Abs. 3",
+  "frage": "Verjährt der gesetzliche Urlaubsanspruch und wann beginnt die Verjährungsfrist?",
+  "wortlaut_zitat": "Der Urlaub muß im laufenden Kalenderjahr gewährt und genommen werden.",
+  "fund": true,
+  "rechtsgrundlage": "§§ 1, 3 Abs. 1, § 7 Abs. 1 BUrlG in unionsrechtskonformer Auslegung als Bestimmung eines anderen Verjährungsbeginns iSd. § 199 Abs. 1 Nr. 1 BGB (§§ 194 Abs. 1, 195 BGB)",
+  "klasse": "Lücke gefüllt",
+  "gewicht": "mittel",
+  "stand_datum": "2024-08-20",
+  "stand": [
+   {
+    "satz": "Der gesetzliche Mindesturlaub unterliegt grundsätzlich der Verjährung.",
+    "kennung": "E356",
+    "rn": "38",
+    "zitat": "Der Anspruch des Arbeitnehmers auf den gesetzlichen Mindesturlaub unterliegt zwar grundsätzlich der Verjährung."
+   },
+   {
+    "satz": "Die regelmäßige Verjährungsfrist beträgt drei Jahre und beginnt grundsätzlich mit dem Schluss des Jahres, in dem der Anspruch entstanden ist und der Gläubiger Kenntnis erlangt oder ohne grobe Fahrlässigkeit erlangen müsste.",
+    "kennung": "E377",
+    "rn": "30",
+    "zitat": "Soweit nicht ein anderer Verjährungsbeginn bestimmt ist, beginnt die regelmäßige Verjährungsfrist, die nach § 195 BGB drei Jahre beträgt, mit dem Schluss des Jahres, in dem der Anspruch entstanden ist (§ 199 Abs. 1 Nr. 1 BGB) und der Gläubiger von den Umständen, die den Anspruch begründen, sowie von der Person des Schuldners Kenntnis erlangt oder ohne grobe Fahrlässigkeit erlangen müsste (§ 199 Abs. 1 Nr. 2 BGB)."
+   },
+   {
+    "satz": "Beim gesetzlichen Mindesturlaub beginnt die Verjährungsfrist dagegen mit dem Schluss des Jahres, in dem der Arbeitgeber seine Mitwirkungsobliegenheiten bei der Gewährung und Inanspruchnahme des Urlaubs erfüllt hat.",
+    "kennung": "E356",
+    "rn": "31",
+    "zitat": "Nach der unionsrechtskonformen Auslegung des § 199 Abs. 1 Nr. 1 BGB beginnt die Verjährungsfrist mit dem Schluss des Jahres, in dem der Arbeitgeber seine Mitwirkungsobliegenheiten im Zusammenhang mit der Gewährung und Inanspruchnahme des gesetzlichen Mindesturlaubs erfüllt hat."
+   },
+   {
+    "satz": "Die Verjährung beginnt erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub nachgekommen ist.",
+    "kennung": "E356",
+    "rn": "42",
+    "zitat": "Die Verjährung beginnt danach erst, wenn der Arbeitgeber seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub nachgekommen ist."
+   },
+   {
+    "satz": "Dem Arbeitgeber obliegt es zunächst, an der Gewährung von Urlaub mitzuwirken, indem er seine Aufforderungs- und Hinweisobliegenheiten erfüllt.",
+    "kennung": "E356",
+    "rn": "49",
+    "zitat": "Zunächst obliegt es dem Arbeitgeber, an der Gewährung von Urlaub mitzuwirken, indem er seine Aufforderungs- und Hinweisobliegenheiten erfüllt."
+   },
+   {
+    "satz": "§ 7 Abs. 3 Satz 1 und 3 BUrlG bestimmen Verfalls-, nicht Verjährungsfristen; der Fristablauf nach § 7 Abs. 3 vernichtet den Anspruch von Amts wegen, die Verjährung gibt dem Schuldner nur eine Einrede.",
+    "kennung": "E356",
+    "rn": "45",
+    "zitat": "Während der Ablauf des in § 7 Abs. 3 BUrlG vorgesehenen Bezugs- bzw. Übertragungszeitraums rechtsvernichtende Wirkung hat und von Amts wegen zu berücksichtigen ist, gibt die Verjährung dem Schuldner gemäß § 214 BGB eine Einrede und hindert damit die Durchsetzung der rechtlich fortbestehenden Forderung"
+   },
+   {
+    "satz": "Das BUrlG sieht für den Anspruch auf den gesetzlichen Mindesturlaub eine anderweitige Bestimmung des Verjährungsbeginns iSd. § 199 Abs. 1 BGB vor.",
+    "kennung": "E356",
+    "rn": "44",
+    "zitat": "Eine solche anderweitige Bestimmung des Verjährungsbeginns sieht das BUrlG für den Anspruch auf den gesetzlichen Mindesturlaub vor."
+   }
+  ],
+  "grenzen": [
+   {
+    "satz": "Der andere Verjährungsbeginn gilt, soweit der unionsrechtlich garantierte Mindesturlaub in Rede steht.",
+    "kennung": "E356",
+    "rn": "42",
+    "zitat": "Die Vorgaben des Unionsrechts, die der EuGH in seiner Entscheidung vom 22. September 2022 (- C-120/21 -) konkretisiert hat, erfordern bei unionsrechtskonformer Auslegung der §§ 1, 3 Abs. 1 BUrlG einen „anderen Verjährungsbeginn“ iSd. § 199 Abs. 1 Nr. 1 BGB, soweit der Anspruch des Arbeitnehmers auf den unionsrechtlich garantierten Mindesturlaub in Rede steht."
+   },
+   {
+    "satz": "Für vertraglichen Mehrurlaub gilt dasselbe nur, wenn die Parteien nichts Abweichendes vereinbart haben.",
+    "kennung": "E356",
+    "rn": "31",
+    "zitat": "Dasselbe gilt für den arbeitsvertraglichen Mehrurlaub, wenn die Parteien - wie im Streitfall - nichts Abweichendes vereinbart haben."
+   },
+   {
+    "satz": "Während eines Beschäftigungsverbots oder einer Elternzeit, in der keine Arbeitspflicht besteht, kann Verjährung nicht eintreten.",
+    "kennung": "E377",
+    "rn": "33",
+    "zitat": "Während des Beschäftigungsverbots bzw. der suspendierten Arbeitspflicht kann daher Verjährung nicht eintreten."
+   },
+   {
+    "satz": "Nach § 24 Satz 2 MuSchG und § 17 Abs. 2 BEEG kann Urlaub vor Ablauf des dadurch verschobenen Urlaubsjahres weder verfallen noch verjähren.",
+    "kennung": "E377",
+    "rn": "34",
+    "zitat": "Zudem kann Urlaub vor Ablauf des Urlaubsjahres weder verfallen noch verjähren."
+   },
+   {
+    "satz": "Der Abgeltungsanspruch nach § 7 Abs. 4 BUrlG unterliegt ebenfalls der Verjährung.",
+    "kennung": "E359",
+    "rn": "17",
+    "zitat": "Der Anspruch eines Arbeitnehmers auf Urlaubsabgeltung unterliegt der Verjährung."
+   },
+   {
+    "satz": "Beim Abgeltungsanspruch beginnt die dreijährige Frist im Regelfall mit dem Schluss des Jahres, in dem das Arbeitsverhältnis rechtlich endet.",
+    "kennung": "E359",
+    "rn": "Leitsatz",
+    "zitat": "Die dreijährige Verjährungsfrist (§ 195 BGB) beginnt im Regelfall mit dem Schluss des Jahres, in dem das Arbeitsverhältnis rechtlich endet."
+   },
+   {
+    "satz": "Das gilt beim Abgeltungsanspruch unabhängig davon, ob der Arbeitgeber zuvor im laufenden Arbeitsverhältnis seinen Mitwirkungsobliegenheiten genügt hat.",
+    "kennung": "E359",
+    "rn": "Leitsatz",
+    "zitat": "Dies gilt unabhängig davon, ob der Arbeitgeber zuvor seinen Mitwirkungsobliegenheiten bei der tatsächlichen Gewährung von Urlaub im laufenden Arbeitsverhältnis genügt hat."
+   },
+   {
+    "satz": "Nach Beendigung des Arbeitsverhältnisses trifft den Arbeitgeber die Mitwirkungsobliegenheit nicht mehr.",
+    "kennung": "E359",
+    "rn": "42",
+    "zitat": "Ist das Arbeitsverhältnis beendet, trifft den Arbeitgeber nicht mehr die Obliegenheit, daran mitzuwirken, dass der Arbeitnehmer seinen Urlaub tatsächlich in Anspruch nimmt."
+   },
+   {
+    "satz": "Der Vorrang des Gesundheitsschutzes vor dem Interesse an Rechtssicherheit und dem Interesse des Arbeitgebers, nach Fristablauf nicht in Anspruch genommen zu werden, gilt nach dem Senat im laufenden Arbeitsverhältnis.",
+    "kennung": "E356",
+    "rn": "48",
+    "zitat": "Sowohl das öffentliche Interesse an Rechtssicherheit als auch das Interesse des Arbeitgebers, nach Ablauf der Verjährungsfristen nicht befürchten zu müssen, von dem Arbeitnehmer in Anspruch genommen zu werden, treten im laufenden Arbeitsverhältnis nach der für den Senat bindenden Auslegung der unionsrechtlichen Vorgaben in Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC hinter dem Ziel des Gesundheitsschutzes zurück."
+   }
+  ],
+  "verlauf": [
+   {
+    "satz": "Der Neunte Senat legte am 29. September 2020 dem EuGH die Frage vor, ob das Unionsrecht die Verjährung des Urlaubsanspruchs nach Ablauf der regelmäßigen Frist gestattet, wenn der Arbeitgeber den Arbeitnehmer nicht durch Aufforderung und Hinweise tatsächlich in die Lage versetzt hat, den Urlaub auszuüben.",
+    "kennung": "E356",
+    "rn": "33",
+    "zitat": "Mit Beschluss vom 29. September 2020 (- 9 AZR 266/20 (A) - BAGE 172, 337) hat der Senat den EuGH um Vorabentscheidung nach Art. 267 AEUV über die Frage ersucht, ob das Unionsrecht die Verjährung des Urlaubsanspruchs nach Ablauf der regelmäßigen Verjährungsfrist gemäß § 194 Abs. 1, § 195 BGB gestattet, wenn der Arbeitgeber den Arbeitnehmer nicht durch entsprechende Aufforderung und Hinweise tatsächlich in die Lage versetzt hat, seinen Urlaubsanspruch auszuüben."
+   },
+   {
+    "satz": "Der EuGH entschied am 22. September 2022, dass Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC einer dreijährigen Verjährung ab dem Schluss des Entstehungsjahres entgegenstehen, wenn der Arbeitgeber den Arbeitnehmer nicht tatsächlich in die Lage versetzt hat, den Anspruch wahrzunehmen.",
+    "kennung": "E356",
+    "rn": "34",
+    "zitat": "Der EuGH hat durch Urteil vom 22. September 2022 (- C-120/21 -) entschieden, dass Art. 7 der Richtlinie 2003/88/EG und Art. 31 Abs. 2 GRC einer nationalen Regelung entgegenstehen, nach der der Anspruch auf bezahlten Jahresurlaub, den ein Arbeitnehmer für einen Bezugszeitraum erworben hat, nach Ablauf einer Frist von drei Jahren verjährt, deren Lauf mit dem Schluss des Jahres beginnt, in dem dieser Anspruch entstanden ist, wenn der Arbeitgeber den Arbeitnehmer nicht tatsächlich in die Lage versetzt hat, diesen Anspruch wahrzunehmen."
+   }
+  ],
+  "gelesen": [
+   "E356",
+   "E377",
+   "E389",
+   "E359",
+   "E360",
+   "E298",
+   "E340",
+   "E341",
+   "E324"
+  ]
+ }
+]

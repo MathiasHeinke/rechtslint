@@ -17,11 +17,13 @@ Ordner `material/`:
 - `bestand.tsv`: alle Entscheidungen mit Datum, Aktenzeichen und betroffenen Paragrafen.
 - `volltext/E###.md`: jede Entscheidung mit Leitsatz und Randnummern (`Rn. n: …`).
 - `themen/T##.md`: die Fassung des ersten Lesers, am Ende sein Abschnitt „Offen“.
-- `zettel/T##.md`: dein Prüfzettel mit drei Listen: (1) Entscheidungen zur selben
+- `zettel/T##.md`: dein Prüfzettel mit vier Listen: (1) Entscheidungen zur selben
   Stelle, die die Fassung nicht zitiert, jüngste zuerst, mit den Randnummern, die die
-  Stelle nennen; (2) Wenden; (3) Nachbarthemen desselben Paragrafen.
+  Stelle nennen; (1b) jüngere Entscheidungen, die eine zitierte Entscheidung beim
+  Aktenzeichen nennen; (2) Wenden; (3) Nachbarthemen desselben Paragrafen.
 
-Suche im Volltext nach Stichworten der Rechtsfrage, nicht nur nach dem Paragrafen.
+Der Zettel findet nur, was den Paragrafen oder ein Aktenzeichen nennt. Viele jüngere
+Entscheidungen behandeln die Frage, ohne die Stelle zu zitieren.
 
 ## Arbeitsschritte je Thema
 
@@ -32,12 +34,19 @@ Suche im Volltext nach Stichworten der Rechtsfrage, nicht nur nach dem Paragrafe
    eine referierte Gegenmeinung oder eine aufgegebene Ansicht. Der Satz sagt nicht mehr
    als das Zitat: „kann“ bleibt „kann“, ein Einzelfall bleibt ein Einzelfall, „Zugang“
    wird nicht „Abgabe“, eine Regel für einen bestimmten Tarifvertrag wird keine Regel
-   für alle.
+   für alle. Nennt das Zitat einen Zeitraum oder eine Bedingung („seit Beginn des
+   Urlaubsjahres“, „durchgehend bis zum 31. März des zweiten Folgejahres“), steht sie
+   auch im Satz.
 2. **Den jüngsten Stand suchen.** Gehe Liste 1 des Zettels von oben durch. Öffne jede
    Entscheidung, deren Leitsatz oder genannte Randnummern die Frage des Themas
    betreffen können, mindestens die zehn jüngsten. Entscheidet eine jüngere
    Entscheidung die Frage, bestätigt, ändert oder beschränkt sie die Linie, dann stützt
    sich `stand` auf sie, und `stand_datum` ist ihr Datum.
+   Gehe Liste 1b genauso durch. Suche danach mit mindestens zwei Stichworten der
+   Rechtsfrage in `volltext/` (zum Beispiel „Arbeitsunfähigkeit“ und „Urlaubsgewährung“)
+   und öffne jeden Treffer aus den letzten drei Jahren des Bestands. Die Suchworte
+   stehen in der Ausgabe unter `gesucht`. Das gilt für jeden Teil eines geteilten
+   Themas für sich.
 3. **Wenden.** Lies jede Randnummer aus Liste 2. Betrifft sie die Frage, steht die
    Wende unter `verlauf` mit dieser Randnummer als Zitat (wer, wann, was aufgegeben).
    Stützt sich ein Satz unter `stand` oder `grenzen` auf die aufgegebene Linie oder auf
@@ -98,7 +107,8 @@ Suche im Volltext nach Stichworten der Rechtsfrage, nicht nur nach dem Paragrafe
   "stand": [{"satz": "…", "kennung": "E354", "rn": "14", "zitat": "…"}],
   "grenzen": [{"satz": "…", "kennung": "E354", "rn": "15", "zitat": "…"}],
   "verlauf": [{"satz": "…", "kennung": "E258", "rn": "36", "zitat": "…"}],
-  "gelesen": ["E354", "E258"]
+  "gelesen": ["E354", "E258"],
+  "gesucht": ["Stichwort eins", "Stichwort zwei"]
 }]
 ```
 

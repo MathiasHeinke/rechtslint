@@ -7,6 +7,7 @@ Setzt voraus, dass gegenlesematerial.py denselben Zielordner schon gefüllt hat
 (material/gesetz.md, bestand.tsv, volltext/, themen/). Schreibt material/zettel/T##.md:
   1. Entscheidungen des Bestands zur selben Gesetzesstelle, die die Fassung nicht zitiert,
      jüngste zuerst, mit Leitsatz und den Randnummern, die die Stelle nennen
+  1b. jüngere Entscheidungen, die eine zitierte Entscheidung beim Aktenzeichen nennen
   2. Wenden: Randnummern mit einer Aufgabe-Formel aus Entscheidungen, die die Fassung
      zitiert oder die zur Stelle ergangen sind, die den Paragrafen nennen oder eine
      Entscheidung des Themas beim Aktenzeichen nennen
@@ -24,6 +25,7 @@ from akten import AUFGABE, GRUENDE, kurz
 
 NICHT_ZITIERT = 40   # so viele Entscheidungen zur Stelle je Zettel
 WENDEN = 40
+BEZUG = 15        # so viele jüngere Bezugnahmen je Zettel
 
 
 def main():
@@ -77,8 +79,27 @@ def main():
         if not zahl:
             zl.append("(keine)")
 
-        zl += ["", "## 2. Wenden: Randnummern, in denen ein Gericht eine frühere Linie aufgibt"]
         eigene_az = {re.sub(r"\s*\([A-Z]\)$", "", ent[k]["aktenzeichen"]): k for k in zitiert}
+        nennung = {q: re.compile(r"(?<!\d)" + re.escape(a) + r"(?!\d)") for a, q in eigene_az.items()}
+        zl += ["", "## 1b. Jüngere Entscheidungen, die eine zitierte Entscheidung beim Aktenzeichen nennen"]
+        zahl = 0
+        for k in nach_datum:
+            if k in zitiert or k in zur_stelle:
+                continue
+            nennt = sorted(q for q, m in nennung.items() if ent[q]["datum"] < ent[k]["datum"]
+                           and any(m.search(text) for _, text in texte[k][1]))
+            if not nennt:
+                continue
+            zahl += 1
+            zl.append(f"- {kopf(k)} · nennt {', '.join(nennt)}")
+            for satz in texte[k][0].get("Leitsatz", [])[:1]:
+                zl.append(f"  Leitsatz: {kurz(satz, 400)}")
+            if zahl == BEZUG:
+                break
+        if not zahl:
+            zl.append("(keine)")
+
+        zl += ["", "## 2. Wenden: Randnummern, in denen ein Gericht eine frühere Linie aufgibt"]
         zahl = 0
         for k in nach_datum:
             for nr, text in texte[k][1]:
