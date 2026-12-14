@@ -46,7 +46,8 @@ def main():
 
     alle, zeilen = [], []
     zahl = {"belege": 0, "wörtlich": 0, "ganzer Satz": 0, "ohne Beleg": 0}
-    for datei in sorted((ordner / lauf).glob("T*.json")):
+    einzeln = sys.argv[4:]  # nur diese Dateien prüfen und nichts schreiben (Selbstprüfung eines Lesers)
+    for datei in ([ordner / lauf / n for n in einzeln] or sorted((ordner / lauf).glob("T*.json"))):
         for t in json.loads(datei.read_text()):
             t["_datei"] = datei.name
             juengste = ""
@@ -76,6 +77,12 @@ def main():
                     zeilen.append([t["nr"], feld, s.get("kennung", ""), s.get("rn", ""), urteil, s.get("satz", "")])
             t["_stand_juengster_beleg"] = juengste
             alle.append(t)
+    if einzeln:
+        print(", ".join(f"{k}: {v}" for k, v in zahl.items()))
+        for zeile in zeilen:
+            if zeile[4] != "ok":
+                print("  ", *zeile[:5])
+        return
     with (ordner / lauf / "belegpruefung.tsv").open("w", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["thema", "feld", "kennung", "rn", "pruefung", "satz"])
